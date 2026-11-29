@@ -2,7 +2,7 @@
 
 
 **Bottom line:** none of the description prompts tested (structured slots v1–v4, leaner VIBE-based
-variants v5–v8, temporal segmentation) beats VIBE's own prompt on questions they were not designed on. Every
+variants v5–v8, temporal segmentation) beats the baseline or VIBE's own prompt on questions they were not designed on. Every
 change fixes some questions and breaks about as many. The two strongest clues to where the remaining errors
 come from point at perception reliability and the decide step, not the description wording.
 
@@ -17,9 +17,11 @@ the description into assertions (`prompts/decompose.txt`) → Qwen3-Omni, text o
 | Dev | `data/sampled100` (238 questions, 100 clips) | develop prompts. **Questions 1–50 were used to design v1–v3**, so comparisons use **51–238** where possible. |
 | Test | `data/test391` (391 questions, 175 English clips not in sampled100) | held out; run once per finished method |
 
-**Baseline** = `prompts/describe_speaker_focused.txt`. It is VIBE's Appendix D prompts (Figs. 13, 14, 17,
-checked against the paper's PDF) plus "Quote what the speaker says", so it is the proposal's "VIBE's original
-prompt" (§4.3). `describe_speaker_and_surroundings.txt` adds a "Rest of the clip" section and is not VIBE's.
+**Baseline** = `prompts/describe_speaker_and_surroundings.txt` (speech; changes in the speaker's face and
+body without adjectives or emotions; rest of the clip). Every prompt is compared with it below.
+
+**VIBE prompt** = `prompts/describe_speaker_focused.txt`: VIBE's Appendix D prompts (Figs. 13, 14, 17,
+checked against the paper's PDF) plus "Quote what the speaker says". It is kept as a second reference.
 
 ## Prompts tested
 
@@ -41,37 +43,42 @@ prompt" (§4.3). `describe_speaker_and_surroundings.txt` adds a "Rest of the cli
 
 | Prompt | All 238 | Qs 1–50 (v1–v3 designed here) | **Qs 51–238** |
 | --- | --- | --- | --- |
-| **Baseline** (`describe_speaker_focused`) | 170 (0.714) | 30 | **140 (0.745)** |
+| **Baseline** (`describe_speaker_and_surroundings`) | 164 (0.689) | 28 | 136 (0.723) |
+| VIBE prompt (`describe_speaker_focused`) | 170 (0.714) | 30 | **140 (0.745)** |
 | v3 | **174 (0.731)** | **38** | 136 (0.723) |
 | v7 | 163 (0.685) | 31 | 132 (0.702) |
 | v8 | 161 (0.676) | 27 | 134 (0.713) |
 
-v3's lead on all 238 comes entirely from questions 1–50. On 51–238 the baseline is ahead of every variant.
+v3's lead on all 238 comes entirely from questions 1–50. On 51–238, v3 ties the baseline (136) and the VIBE
+prompt is ahead of every other prompt.
 
 Paired with the baseline on all 238 (questions only one of the two got right):
 
 | Prompt | Only baseline right | Only prompt right | p (sign test) |
 | --- | --- | --- | --- |
-| v3 | 23 | 27 | 0.67 |
-| v7 | 22 | 15 | 0.32 |
-| v8 | 22 | 13 | 0.18 |
+| VIBE prompt | 12 | 18 | 0.36 |
+| v3 | 23 | 33 | 0.23 |
+| v7 | 25 | 24 | 1.00 |
+| v8 | 23 | 20 | 0.76 |
 
 By cue type (all 238):
 
-| Cue | n | Baseline | v3 | v7 | v8 |
-| --- | --- | --- | --- | --- | --- |
-| smile/laugh | 39 | 21 | **26** | 14 | 14 |
-| face | 112 | 86 | 87 | 88 | 87 |
-| hands/gesture | 30 | **22** | 19 | 18 | 18 |
-| voice/speech | 21 | 14 | 16 | 14 | 16 |
-| gaze | 19 | 15 | 14 | 15 | 14 |
-| posture/movement | 17 | 12 | 12 | 14 | 12 |
+| Cue | n | Baseline | VIBE prompt | v3 | v7 | v8 |
+| --- | --- | --- | --- | --- | --- | --- |
+| smile/laugh | 39 | 19 | 21 | **26** | 14 | 14 |
+| face | 112 | 83 | 86 | 87 | **88** | 87 |
+| hands/gesture | 30 | 20 | **22** | 19 | 18 | 18 |
+| voice/speech | 21 | 13 | 14 | **16** | 14 | **16** |
+| gaze | 19 | **15** | **15** | 14 | **15** | 14 |
+| posture/movement | 17 | **14** | 12 | 12 | **14** | 12 |
 
-Smile questions differ most: v3 gets 26/39, the baseline 21, the voice-sentence variants 14.
+Smile questions differ most: v3 gets 26/39, the VIBE prompt 21, the baseline 19, the voice-sentence variants 14.
 
-### Partial runs (compared with the baseline on the same questions)
+### Partial runs (compared with the VIBE prompt on the same questions)
 
-| Prompt | Questions | Prompt | Baseline | v3 | Only baseline / only prompt right |
+These batches were compared with the VIBE prompt, which has answers on every question.
+
+| Prompt | Questions | Prompt | VIBE prompt | v3 | Only VIBE / only prompt right |
 | --- | --- | --- | --- | --- | --- |
 | v1 | 1–50 | 25 | 30 | 38 | 8 / 3 |
 | v2 (4 qs skipped: looping) | 1–50 | 29 | 30 | 38 | 7 / 6 |
@@ -112,14 +119,35 @@ No difference here is statistically significant.
 - **GPT-OSS decompose is not deterministic across runs.** The VLM descriptions for a prompt are identical
   between runs, but 16/50 decompositions differed in one check, and v7 scored 137 vs 132 on the same 188
   questions in two runs. That is about ±5 questions from decompose alone, larger than most prompt gaps.
+- Same check with the baseline: its full run and an earlier 50-question run give identical descriptions on
+  questions 1–50 (50/50), but 3 of the 50 answers differ (47/50 the same), again from decompose.
 - One question is 0.4 points on 238, 2 points on 50, 5 points on 20.
+
+## Decide-step experiments (in progress)
+
+`scripts/run_decide.py` reruns only the decide step from a finished run's saved assertions, with a different
+decide prompt (`prompts/decide/`) or GPT-OSS-120B as the decider. Re-running the original decide prompt
+reproduces all 238 answers exactly, so differences come from the change being tested.
+
+On the VIBE prompt's assertions (all 238):
+
+| Decide variant | Accuracy | vs original: only original right / only variant right |
+| --- | --- | --- |
+| `d0_original` (control) | 170 (0.714) | — |
+| `d0_swap` (options in reverse order) | 158 (0.664) | 50 answers change with the order, all toward the second-listed option (see `results/ORDER_BIAS.md`) |
+| `d1_evidence` (list support and contradictions for each option) | 157 (0.660) | 29 / 16 |
+| `d2_negation` (handle "does not" pairs and non-literal readings) | 171 (0.718) | 14 / 15 |
+| GPT-OSS-120B as decider (original prompt) | 170 (0.714) | 19 / 19 |
+
+On v3's assertions, GPT-OSS-120B as decider: 174, the same as Qwen (20 / 20).
+
+So far no decide prompt or decider beats the original, and the largest single effect is the option order.
+The baseline (`describe_speaker_and_surroundings`) is now being run with every decide prompt
+(`d0_original`, `d0_swap`, `d1_evidence`, `d2_negation`, `d3_fewshot`, `d4_both_orders`).
 
 ## Next steps
 
-- **Decide step** (in progress): `scripts/run_decide.py` reruns only the decide step from saved assertions.
-  Four decide prompts in `prompts/decide/` (original with A/B swap for position bias, evidence weighing,
-  explicit negation handling, three invented few-shot examples) plus GPT-OSS as the decider, run on the
-  baseline and v7 assertions. The baseline decider leans toward B (98 A answers vs 116 correct A).
+- **Decide step:** finish the decide prompts on the baseline; score methods in both option orders.
 - **Verification loop** (proposal §3.2), motivated by finding 5.
 - **Final test:** run the chosen method and the baseline once on all of test391.
 
