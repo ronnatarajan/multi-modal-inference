@@ -98,6 +98,16 @@ on 38 questions (19 each way). A stronger reasoner changes which questions are r
 limit is mostly the information in the assertions, not reasoning capacity. (Not yet run on the baseline's
 assertions.)
 
+## Patterns to target in new decide prompts
+
+- **Arguing correctly, then picking the wrong letter** (`video_150_1`). Have the decider state its conclusion
+  in words ("the smile does not show contentment") before naming a letter, and check the letter matches.
+- **"Lack of X" reasoning** (`video_48_4`, `video_48_2`). The decider treats cues that are not mentioned as
+  absent ("no clenched fists, so not anger"). A rule such as "Do not rule out an interpretation because a cue
+  is not mentioned in the observations" targets this directly.
+- **"Equally consistent with..." hedging** (`video_87_0`, `video_157_4`). The decider calls both readings
+  possible and then falls back to the literal or positive one.
+
 ## Results by decide prompt (baseline assertions, all 238)
 
 | Decide prompt | Accuracy | vs original: only original right / only this right |
