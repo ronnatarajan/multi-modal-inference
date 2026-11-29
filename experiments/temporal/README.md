@@ -134,17 +134,30 @@ two baseline runs with identical descriptions differed on 25 of 50 clips' assert
 
 ## Results (dev set, data/sampled100)
 
-All with `prompts/describe_speaker_and_surroundings.txt` and the original decide prompt, on the 67 clips that
-get split (`min=2`: 154 questions; clips under 2 s get the baseline's exact description). Baseline:
-`results/sampled100/describe_speaker_and_surroundings_2.jsonl` on the same questions.
+All with `prompts/describe_speaker_and_surroundings.txt` and the original decide prompt. Baseline:
+`results/sampled100/describe_speaker_and_surroundings_2.jsonl`. Each m was run twice: once on the 67 clips that
+get split (`min=2`, 154 questions) and once on all 100 clips (238 questions; clips under 2 s get the
+baseline's exact request).
 
-| Run | File (`results/sampled100/`) | Correct (of 154) | Only baseline right / only this right | p |
-|---|---|---|---|---|
-| Baseline | | 107 (0.695) | | |
-| Temporal m = 2 | `describe_speaker_and_surroundings_m2` | **108 (0.701)** | 13 / 14 | 1.0 |
-| Temporal m = 3 | `describe_speaker_and_surroundings_m3_5` | 106 (0.688) | 15 / 14 | 1.0 |
+| Run | File (`results/sampled100/`) | Split clips (154) | Unsplit clips (84) | All 238 | vs baseline: only baseline / only this right (p) |
+|---|---|---|---|---|---|
+| Baseline | | 107 | 57 | **164 (0.689)** | |
+| Temporal m = 2 | `describe_speaker_and_surroundings_m2` | 108 | – | – | 13 / 14 on 154 (1.0) |
+| Temporal m = 2 | `describe_speaker_and_surroundings_m2_2` | 110 | 60 | **170 (0.714)** | 12 / 18 on 238 (0.36) |
+| Temporal m = 3 | `describe_speaker_and_surroundings_m3_5` | 106 | – | – | 15 / 14 on 154 (1.0) |
+| Temporal m = 3 | `describe_speaker_and_surroundings_m3_6` | 109 | 56 | **165 (0.693)** | 15 / 16 on 238 (1.0) |
 
-**Temporal prompting ties the baseline** at m = 2 and m = 3. Likely reasons:
+By clip length (all-clip runs): clips with 3 segments (>= 3 s, 63 questions) get 48 baseline, 47 at m = 2,
+47 at m = 3; clips with 2 segments (2-3 s, 91 questions) 59, 63 and 62.
+
+**Repeat runs vary by about 3 questions, more than the methods differ.** `m3_5` and `m3_6` have identical
+descriptions for all 154 split-clip questions but score 106 and 109 (9 answers differ), because decompose
+(and decide) give different outputs on a rerun. On the unsplit clips, where temporal sends the baseline's
+request (82 of 84 descriptions identical), scores range from 56 to 60 against the baseline's 57. Averaged over
+the two runs on the 154 split-clip questions: m = 2 **109**, m = 3 **107.5**, baseline 107. So m = 2's 170/238
+is within run-to-run variation; report it with the repeat runs, not alone.
+
+**Temporal prompting does not measurably change accuracy** at m = 2 or m = 3. Likely reasons:
 
 - Only 5 of the 154 facts are about change or time ("frequently gestures"); most ask about a single cue.
 - Clips are 2-4 s long: in 19 of 67 clips the two halves' face/body descriptions are identical, and 45% of
