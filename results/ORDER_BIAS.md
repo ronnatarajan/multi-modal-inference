@@ -1,10 +1,9 @@
 # Why we should run the decide step in both option orders
 
-Sophia Yang · 2026-11-29
 
 **Summary.** The decide step (Qwen3-Omni choosing between interpretations A and B) is strongly biased toward
 whichever interpretation is listed **second**. When we swap the two options, the decider changes its chosen
-interpretation on **50 of 238** dev questions (21%), and in **all 50** it picks the second-listed option both
+interpretation on **50 of 238** of the /sample100 questions (21%), and in **all 50** it picks the second-listed option both
 times. Accuracy then drops from 170 to 158, with nothing else changed. This effect is larger than any
 difference we found between description prompts, so single-order scores are not reliable enough to compare
 methods. We should score every method in both orders and report how often the answer depends on order.
