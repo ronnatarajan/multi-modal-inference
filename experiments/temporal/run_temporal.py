@@ -3,8 +3,8 @@
 Start it with:  bash experiments/temporal/start.sh            (tmux session "vlm", default data/sampled100)
 
 Then at the prompt:
-    temporal> prompts/describe_speaker_focused.txt m=3                 # all questions, 3 segments
-    temporal> prompts/describe_speaker_focused.txt m=3 min=3 limit=20  # test: first 20 questions on clips >= 3 s
+    temporal> prompts/describe_speaker_and_surroundings.txt m=3                 # all questions, 3 segments
+    temporal> prompts/describe_speaker_and_surroundings.txt m=3 min=3 limit=20  # test: first 20 questions on clips >= 3 s
     temporal> q
 
 m=1 is the baseline (identical output), so it isn't needed here: use the run_baseline.py results.
@@ -52,36 +52,60 @@ def run_experiment(llm, processor, items, prompt_path, m, data_dir, out_dir, tag
     plans, seg_descs, joined = temporal.describe_all(llm, processor, [paths[v] for v in videos], describe_prompt, m)
     print(f"Described {len(videos)} clips in {time.time() - t_start:.0f}s", flush=True)
 
-    # 2. Decompose (GPT-OSS on RCAC), as in the baseline.
-    t0 = time.time()
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        assertions = dict(zip(videos, pool.map(decompose, (joined[paths[v]] for v in videos))))
-    print(f"Decomposed {len(videos)} descriptions in {time.time() - t0:.0f}s", flush=True)
+    def segments_of(v):
+        p = plans[paths[v]]
+        return [{"label": s["label"], "start": round(s["start"], 3), "end": round(s["end"], 3),
+                 "frames": s["frames"], "description": d} for s, d in zip(p["segments"], seg_descs[paths[v]])]
 
-    # 3. Decide (VLM, text only), as in the baseline.
-    t0 = time.time()
-    replies = generate(llm, [decide_request(processor, assertions[item["video"]], item) for item in items])
-    print(f"Decided {len(items)} questions in {time.time() - t0:.0f}s", flush=True)
-
+    # Save the descriptions now (as run_baseline.py does), so a failure in the steps below doesn't lose them:
+    # <name>.descriptions.json = the joined text per clip (what goes to decompose, same format as the baseline's),
+    # <name>.segments.json = each clip's segments with their own descriptions.
     out_path = new_out_path(out_dir, f"{prompt_path.stem}_m{m}{tag}")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.with_suffix(".prompt.txt").write_text(
         describe_prompt + "\n\n--- experiments/temporal/prompts/earlier_segments.txt ---\n" + block)
+    out_path.with_suffix(".descriptions.json").write_text(
+        json.dumps({v: joined[paths[v]] for v in videos}, ensure_ascii=False, indent=1))
+    out_path.with_suffix(".segments.json").write_text(
+        json.dumps({v: {"m_eff": plans[paths[v]]["m_eff"], "segments": segments_of(v)} for v in videos},
+                   ensure_ascii=False, indent=1))
+
+    # 2. Decompose (GPT-OSS on RCAC), as in the baseline. Same failure rule as run_baseline.py: a description
+    # that still fails after ask_llm's retries is skipped (its questions count as wrong, decompose_failed).
+    def safe_decompose(v):
+        try:
+            return decompose(joined[paths[v]])
+        except Exception as e:
+            print(f"Decompose failed for {v}: {type(e).__name__}: {e}", flush=True)
+            return None
+
+    t0 = time.time()
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        assertions = dict(zip(videos, pool.map(safe_decompose, videos)))
+    failed = [v for v in videos if assertions[v] is None]
+    print(f"Decomposed {len(videos) - len(failed)}/{len(videos)} descriptions in {time.time() - t0:.0f}s", flush=True)
+
+    # 3. Decide every question whose clip was decomposed (VLM, text only), as in the baseline.
+    t0 = time.time()
+    todo = [item for item in items if assertions[item["video"]] is not None]
+    decided = dict(zip((item["qid"] for item in todo),
+                       generate(llm, [decide_request(processor, assertions[item["video"]], item) for item in todo])))
+    replies = [decided.get(item["qid"]) for item in items]
+    print(f"Decided {len(todo)} questions in {time.time() - t0:.0f}s", flush=True)
+
     rel_prompt = str(prompt_path.relative_to(ROOT)) if prompt_path.is_relative_to(ROOT) else str(prompt_path)
     correct = unparsed = split_q = split_correct = 0
     with open(out_path, "w") as f:
         for item, reply in zip(items, replies):
             p = plans[paths[item["video"]]]
-            pred = parse_answer(reply)
+            pred = parse_answer(reply) if reply is not None else None
             ok = pred == item["answer"]
             correct += ok
-            unparsed += pred is None
+            unparsed += pred is None and reply is not None
             if p["m_eff"] > 1:
                 split_q += 1
                 split_correct += ok
-            segments = [{"label": s["label"], "start": round(s["start"], 3), "end": round(s["end"], 3),
-                         "frames": s["frames"], "description": d}
-                        for s, d in zip(p["segments"], seg_descs[paths[item["video"]]])]
+            segments = segments_of(item["video"])
             f.write(json.dumps({"qid": item["qid"], "video": item["video"], "model": MODEL_NAME,
                                 "describe_prompt": rel_prompt, "method": "temporal",
                                 "m": m, "m_eff": p["m_eff"], "duration": round(p["duration"], 3),
@@ -90,7 +114,8 @@ def run_experiment(llm, processor, items, prompt_path, m, data_dir, out_dir, tag
                                 "inference_A": item["inference_A"], "inference_B": item["inference_B"],
                                 "description": joined[paths[item["video"]]],
                                 "assertions": assertions[item["video"]], "reply": reply,
-                                "pred": pred, "answer": item["answer"], "correct": ok},
+                                "pred": pred, "answer": item["answer"], "correct": ok,
+                                "decompose_failed": assertions[item["video"]] is None},
                                ensure_ascii=False) + "\n")
 
     counts = {k: sum(plans[paths[v]]["m_eff"] == k for v in videos) for k in (1, 2, 3)}
@@ -98,6 +123,9 @@ def run_experiment(llm, processor, items, prompt_path, m, data_dir, out_dir, tag
     if split_q:
         print(f"Accuracy on split clips (>= 2 s): {split_correct}/{split_q} = {split_correct / split_q:.3f}")
     print(f"Unparseable replies: {unparsed}")
+    if failed:
+        n_failed = sum(assertions[item["video"]] is None for item in items)
+        print(f"Decompose failed (counted wrong): {len(failed)} clips, {n_failed} questions: {', '.join(failed)}")
     print(f"Clips with 1 / 2 / 3 segments: {counts[1]} / {counts[2]} / {counts[3]}")
     print(f"Total time: {time.time() - t_start:.0f}s  -> {out_path.relative_to(ROOT)}\n", flush=True)
 

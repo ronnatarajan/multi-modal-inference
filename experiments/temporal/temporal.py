@@ -20,11 +20,14 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # for join.py
 
 from qwen_omni_utils.v2_5 import vision_process  # noqa: E402
 
 from pipeline import N_FRAMES, USE_AUDIO, describe_request, fill, n_frames  # noqa: E402  (imports qwen_omni)
 from qwen_omni import build_request, generate_in_chunks  # noqa: E402
+
+from join import join_segments  # noqa: E402  (experiments/temporal/join.py)
 
 HERE = Path(__file__).resolve().parent
 EARLIER_BLOCK = HERE / "prompts" / "earlier_segments.txt"  # re-read every run, so it can be edited live
@@ -90,14 +93,17 @@ def _time_label(seg):
 
 
 def join_descriptions(clip_plan, descriptions):
-    """The text that goes to decompose: one description for an unsplit clip, else labelled segments."""
+    """The text that goes to decompose: the baseline's description for an unsplit clip; for a split clip, one
+    combined Speech line and every face/body/rest sentence with its time (see join.py)."""
     if clip_plan["m_eff"] == 1:
         return descriptions[0]
-    return "\n\n".join(f"{_time_label(seg)}:\n{d}" for seg, d in zip(clip_plan["segments"], descriptions))
+    return join_segments([seg["label"] for seg in clip_plan["segments"]], descriptions)
 
 
 def segment_text(prompt, clip_plan, k, earlier, block):
-    """Prompt for segment k: the baseline prompt, plus the earlier segments' descriptions after segment 0."""
+    """Prompt for segment k: the baseline prompt, plus the earlier segments' descriptions after segment 0.
+    The earlier descriptions are passed whole, Speech included: without the earlier quote, later segments
+    invented speech (test 3, Nov 29); with it they sometimes repeat it, and join.py drops exact repeats."""
     if k == 0:
         return prompt
     seg = clip_plan["segments"][k]

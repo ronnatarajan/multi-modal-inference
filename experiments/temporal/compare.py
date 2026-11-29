@@ -1,8 +1,8 @@
 """Compare two runs on the same questions: accuracy, and an exact McNemar test on the paired answers.
 
 Usage (from the repo root):
-    .venv/bin/python experiments/temporal/compare.py results/sampled100/describe_speaker_focused.jsonl \
-        experiments/temporal/results/sampled100/describe_speaker_focused_m3.jsonl [more runs ...]
+    .venv/bin/python experiments/temporal/compare.py results/sampled100/describe_speaker_and_surroundings_2.jsonl \
+        experiments/temporal/results/sampled100/describe_speaker_and_surroundings_m3.jsonl [more runs ...]
 
 The first file is the reference (normally the baseline). Questions are paired by qid. "Split clips" are the
 questions whose clip a temporal run actually split (m_eff > 1, i.e. clips >= 2 s); clips that weren't split

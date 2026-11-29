@@ -2,4 +2,8 @@ This video is the {part} of a longer clip. The earlier parts of the clip were de
 
 {earlier}
 
+Describe only this part of the clip, from what you see and hear in it. Do not copy the descriptions above.
+For Speech, quote only the words spoken in this part; they usually continue the sentence above. If no one
+speaks in this part, write Speech: none.
+
 {prompt}

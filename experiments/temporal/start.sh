@@ -30,5 +30,5 @@ tmux send-keys -t "$SESSION" "source scripts/env.sh && .venv/bin/python experime
 
 echo "Loading the model for temporal prompting in tmux session '$SESSION' (~5.5 min)."
 echo "  Watch / type runs:  tmux attach -t $SESSION     (detach: Ctrl-b then d)"
-echo "  When it says 'Ready.', type e.g.:  prompts/describe_speaker_focused.txt m=3"
+echo "  When it says 'Ready.', type e.g.:  prompts/describe_speaker_and_surroundings.txt m=3"
 echo "  Don't kill the session until you're done for the day: memory isn't freed on exit (see README)."
