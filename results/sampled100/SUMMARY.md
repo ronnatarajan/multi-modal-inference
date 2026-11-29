@@ -59,7 +59,7 @@ Paired with `describe_speaker_and_surroundings_2` on the questions both runs hav
 | `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d2_negation.txt` | qwen | False | 171/238 = 0.718 | 13 | 20 | 0.296 |
 | `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d3_fewshot.txt` | qwen | False | 165/238 = 0.693 | 17 | 18 | 1.000 |
 | `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d4_both_orders.txt` | qwen | False | 175/238 = 0.735 | 9 | 20 | 0.061 |
-| `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d4_both_orders.txt` | qwen | True | 172/238 = 0.723 | 24 | 32 | 0.350 |
+| `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d4_both_orders_swap.txt` | qwen | True | 172/238 = 0.723 | 24 | 32 | 0.350 |
 | `describe_speaker_focused` (`prompts/describe_speaker_focused.txt`) | `prompts/decide/d0_original.txt` | qwen | False | 170/238 = 0.714 | 0 | 0 | 1.000 |
 | `describe_speaker_focused` (`prompts/describe_speaker_focused.txt`) | `prompts/decide/d0_original.txt` | gpt-oss | False | 170/238 = 0.714 | 19 | 19 | 1.000 |
 | `describe_speaker_focused` (`prompts/describe_speaker_focused.txt`) | `prompts/decide/d0_original.txt` | qwen | True | 158/238 = 0.664 | 31 | 19 | 0.119 |
