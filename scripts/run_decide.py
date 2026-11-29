@@ -9,8 +9,9 @@ then at the prompt:
 GPT-OSS-120B (RCAC API) as the decider, no GPU needed:
     python3 scripts/run_decide.py --decider gpt-oss <results.jsonl> <decide prompt> [swap]
 
-"swap" presents the two interpretations in reverse order (A<->B) and maps the answer back, to test for
-position bias. Output: results/<set>/decide/<run>__<prompt>[_swap][_gpt-oss].jsonl, same fields as the run,
+Position-bias check: use prompts/decide/d0_swap.txt (the original prompt with the two interpretations listed in
+reverse order). The runner sees the reversed placeholders and maps the answer back to the original A/B. The
+older "swap" argument does the same with any prompt. Output: results/<set>/decide/<run>__<prompt>[_swap][_gpt-oss].jsonl, same fields as the run,
 with reply/pred/correct replaced and decide_prompt / decider / swapped added.
 """
 import argparse
@@ -46,7 +47,7 @@ def prompts_for(rows, template, swap):
 
 def save(rows, replies, results_path, prompt_path, swap, decider):
     flip = {"A": "B", "B": "A"}
-    tag = ("_swap" if swap else "") + ("_gpt-oss" if decider == "gpt-oss" else "")
+    tag = ("_swap" if swap and "swap" not in prompt_path.stem else "") + ("_gpt-oss" if decider == "gpt-oss" else "")
     out_dir = results_path.parent / "decide"
     out_dir.mkdir(exist_ok=True)
     out = out_dir / f"{results_path.stem}__{prompt_path.stem}{tag}.jsonl"
@@ -76,10 +77,18 @@ def parse_line(parts):
     return res, prm, len(parts) == 3
 
 
+def template_swapped(template):
+    """True if the prompt itself lists the interpretations in reverse order ({inference_B} under 'A.')."""
+    return 0 <= template.find("{inference_B}") < template.find("{inference_A}")
+
+
 def run(res, prm, swap, decide_fn, decider):
     rows = [json.loads(line) for line in open(res)]
+    if template_swapped(prm.read_text()):
+        swap = not swap  # a swap prompt file: map its answers back (and fill it normally)
     t0 = time.time()
-    replies = decide_fn(prompts_for(rows, prm.read_text(), swap))
+    fill_swap = swap != template_swapped(prm.read_text())  # only the runner's own 'swap' changes the filling
+    replies = decide_fn(prompts_for(rows, prm.read_text(), fill_swap))
     print(f"Decided {len(rows)} questions in {time.time() - t0:.0f}s with {decider}", flush=True)
     save(rows, replies, res, prm, swap, decider)
 
