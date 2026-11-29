@@ -22,22 +22,38 @@ Only stage 1 (describe) differs from the baseline. Decompose and decide are the 
   | *m* = 2 | 33 | 67 | – |
   | *m* = 3 | 33 | 39 | 28 |
 
-- **Prompt.** Every segment gets the baseline describe prompt unchanged (`prompts/describe_speaker_focused.txt`).
+- **Prompt.** Every segment gets the baseline describe prompt unchanged
+  (`prompts/describe_speaker_and_surroundings.txt`, the team's baseline since Nov 29).
   Segment 1 gets only that. Later segments also get the earlier segments' descriptions, through
-  [`prompts/earlier_segments.txt`](prompts/earlier_segments.txt), which is placed before the baseline prompt.
+  [`prompts/earlier_segments.txt`](prompts/earlier_segments.txt) (placed before the baseline prompt), which
+  also tells them to describe only their own part, quote only the words spoken in it, and write
+  `Speech: none` if no one speaks in it.
+  - Test runs on 8 clips (Nov 29): with no such instructions, later segments copied the earlier descriptions
+    and quotes; with them, copying mostly stopped (test 2). Passing the earlier descriptions *without* their
+    Speech lines stopped quote copying completely but made later segments invent speech ("I'm so glad you
+    called" for "that would be difficult", test 3), so the Speech lines are passed forward, and quotes that
+    exactly repeat an earlier segment's are dropped when joining.
 - **Order.** Round 1 describes segment 1 of every clip as one batch (plus every unsplit clip), round 2
   segment 2, and so on.
-- **Output.** The segment descriptions are joined with time labels and sent to decompose in place of the
-  baseline's single description:
+- **Output** ([`join.py`](join.py)). The segment descriptions are combined into one description in the
+  baseline's format, sent to decompose in place of the baseline's single description. Decompose writes one
+  observation per line and drops headings, so the time goes on every sentence instead of in a heading:
 
   ```
-  Beginning (0.0-1.2 s):
-  ...
-  Middle (1.2-2.3 s):
-  ...
-  End (2.3-3.5 s):
-  ...
+  Speech: "Fine. We don't need to. … have to have a roommate agreement. … if you don't want to."
+  Face and body: At the beginning and at the end, the man's eyebrows are raised. Throughout the clip, his
+  forehead is wrinkled. ... In the middle, the man's eyebrows are lowered. ...
+  Rest of the clip: Throughout the clip, a man in a blue t-shirt ... stands in a room. ...
   ```
+
+  - Speech: the segments' quotes in order, joined with `…` where the cuts were, without `none` and without a
+    quote that exactly repeats an earlier segment's.
+  - A sentence several segments say is written once with all their times, or "Throughout the clip" if every
+    segment says it.
+  - Each segment's own description is kept in the results (`segments`, and `<run>.segments.json`).
+- **Known limits.** Each segment hears only about a second of audio, so words cut at a boundary can come out
+  wrong ("it won't" as "it was" / "won't") and short phrases can be misheard ("I don't want you thinking of
+  me" as "I don't know"); in the first test, about 2 of 8 split clips lost some meaning this way.
 
 **What a result means.** The method changes two things relative to the baseline: the clip is segmented, and
 later segments see the earlier descriptions. A difference from the baseline is the effect of the method as a
@@ -49,26 +65,37 @@ without the earlier-descriptions block.)
 Needs a fresh OnDemand session on a GB10 node, like the baseline (one model load per node).
 
 ```bash
-bash experiments/temporal/start.sh        # tmux session "vlm", dataset data/sampled100 (238 questions)
-tmux attach -t vlm                        # detach with Ctrl-b then d; don't press Ctrl-C while it loads
+bash experiments/temporal/start.sh                      # tmux session "vlm", dev set data/sampled100 (238 questions)
+bash experiments/temporal/start.sh --data data/test391  # held-out test set (391 questions), final runs only
+tmux attach -t vlm                                      # detach with Ctrl-b then d; never press Ctrl-C
 ```
 
-At `temporal>`:
+At `temporal>`, `<describe prompt> m=<2|3>` plus any of `limit=N` (first N questions), `range=A:B` (questions
+A+1..B, as in run_baseline.py's `A:B`) and `min=S` (only clips at least S seconds long):
 
 ```
-prompts/describe_speaker_focused.txt m=3 min=3 limit=20   # test: first 20 questions on clips >= 3 s
-prompts/describe_speaker_focused.txt m=2                  # full run, all 238 questions
-prompts/describe_speaker_focused.txt m=3
-q                                                         # quit for the day
+prompts/describe_speaker_and_surroundings.txt m=3 min=3 limit=20   # test: first 20 questions on clips >= 3 s
+prompts/describe_speaker_and_surroundings.txt m=2                  # full run, all questions
+prompts/describe_speaker_and_surroundings.txt m=3
+prompts/describe_speaker_and_surroundings.txt m=2 range=50:100     # questions 51-100 (-> ..._m2_q51-100.jsonl)
+q                                                                  # quit for the day
 ```
 
 `prompts/earlier_segments.txt` and the describe, decompose and decide prompts are re-read every run, so they
 can be edited between runs without reloading. Python changes need a new session.
 
-Results go to `results/sampled100/<prompt name>_m<m>.jsonl` in this folder (`_2`, `_3`, ... for reruns),
-with `<same name>.prompt.txt` holding the exact describe prompt and earlier-segments block used. Rows have the
-baseline's fields plus `m`, `m_eff`, `duration` and `segments` (label, start, end, frames and description of
-each segment); `description` is the joined text that went to decompose.
+Results go to `results/<dataset>/<prompt name>_m<m>[_qA-B].jsonl` in this folder (`_2`, `_3`, ... for
+reruns). Rows have the baseline's fields plus `m`, `m_eff`, `duration` and `segments` (label, start, end,
+frames and description of each segment); `description` is the joined text that went to decompose. Next to
+each run:
+
+- `<same name>.prompt.txt`: the exact describe prompt and earlier-segments block used.
+- `<same name>.descriptions.json` and `<same name>.segments.json`: the joined descriptions and every
+  segment's description, written as soon as stage 1 finishes, so a later failure doesn't lose them.
+
+Failures are handled as in `run_baseline.py`: if decompose still fails for a clip after the retries in
+`llm.py`, that clip is skipped, its questions count as wrong and are marked `decompose_failed`, and the run
+goes on.
 
 **What to check in the test run** (then edit `prompts/earlier_segments.txt` if needed):
 
@@ -78,21 +105,80 @@ each segment); `description` is the joined text that went to decompose.
 - Segments with no speech: does the model say so, or invent words?
 - Does every segment describe the same main speaker?
 
+## Dev and test sets
+
+- **`data/sampled100` (dev).** Do everything here: the test run, any edits to `prompts/earlier_segments.txt`,
+  and the full m = 2 and m = 3 runs. Compare with the baseline's full run on it.
+- **`data/test391` (test).** Once the method is final, run m = 2 and m = 3 **once** each on all 391 questions
+  and compare with a full baseline run on test391. Don't change anything after looking at test391 results.
+
+The two sets don't have the same mix of questions (sampled100 was picked for variety; test391 is every other
+English clip), so compare methods within a set, never a dev number with a test number.
+
 ## Comparing with the baseline
 
 ```bash
 .venv/bin/python experiments/temporal/compare.py \
-    results/sampled100/describe_speaker_focused.jsonl \
-    experiments/temporal/results/sampled100/describe_speaker_focused_m2.jsonl \
-    experiments/temporal/results/sampled100/describe_speaker_focused_m3.jsonl
+    results/sampled100/describe_speaker_and_surroundings_2.jsonl \
+    experiments/temporal/results/sampled100/describe_speaker_and_surroundings_m2.jsonl \
+    experiments/temporal/results/sampled100/describe_speaker_and_surroundings_m3.jsonl
 ```
 
-For every run: accuracy on all questions and on the split clips (≥ 2 s), with an exact McNemar test on the
-paired answers. The two runs must use the same frame count (36) and the same questions.
+The first file is the baseline's full sampled100 run (164/238). For every run: accuracy on all questions and
+on the split clips (≥ 2 s), with an exact McNemar test on the paired answers; a `range=` run is compared on
+its questions only. Both runs must use the same frame count (36), decompose prompt and decide prompt.
+
+Decompose (GPT-OSS on the RCAC server) does not give the same output on every call, even at temperature 0:
+two baseline runs with identical descriptions differed on 25 of 50 clips' assertions and 4 of 50 answers
+(questions 51-100). So differences of a few questions between two runs can be noise.
+
+## Results (dev set, data/sampled100)
+
+All with `prompts/describe_speaker_and_surroundings.txt` and the original decide prompt, on the 67 clips that
+get split (`min=2`: 154 questions; clips under 2 s get the baseline's exact description). Baseline:
+`results/sampled100/describe_speaker_and_surroundings_2.jsonl` on the same questions.
+
+| Run | File (`results/sampled100/`) | Correct (of 154) | Only baseline right / only this right | p |
+|---|---|---|---|---|
+| Baseline | | 107 (0.695) | | |
+| Temporal m = 2 | `describe_speaker_and_surroundings_m2` | **108 (0.701)** | 13 / 14 | 1.0 |
+| Temporal m = 3 | `describe_speaker_and_surroundings_m3_5` | 106 (0.688) | 15 / 14 | 1.0 |
+
+**Temporal prompting ties the baseline** at m = 2 and m = 3. Likely reasons:
+
+- Only 5 of the 154 facts are about change or time ("frequently gestures"); most ask about a single cue.
+- Clips are 2-4 s long: in 19 of 67 clips the two halves' face/body descriptions are identical, and 45% of
+  face/body sentences are "Throughout the clip".
+- Decide errors dominate: 33 questions are wrong with both descriptions. (A better decide prompt,
+  `d4_both_orders`, takes the baseline to 113/154.)
+- Short segments hear speech worse. At m = 2, 52 of 67 clips keep at least 80% of the baseline's words in the
+  combined quote (50 at m = 3); on the other clips temporal and the baseline still tie (30 vs 30 at m = 2).
+
+Run-to-run noise: for the 39 clips of 2-3 s, m = 3 makes the same two segments as m = 2, and their
+descriptions are identical in both runs; decompose still gave different assertions for 54 of their 91
+questions and 4 answers changed. Differences of 1-2 questions are within that noise.
+
+The baseline and temporal m = 2 get different questions right (either one right: 121 of 154), so temporal adds
+information on some questions and loses some on others. Adding temporal's change lines to the baseline's
+description (instead of replacing it) might use that, but would then be "baseline + temporal", not temporal
+prompting on its own: possible future work.
+
+### Test runs (20 questions on clips >= 3 s, m = 3)
+
+Used to develop the method; each was made with a different version of the code or block, so they are not
+comparable runs of one method. Baseline on these 20 questions: 16.
+
+| File | Setup | Correct | What it showed |
+|---|---|---|---|
+| `_m3` | first block, segments joined under headings | 16 | later segments copied earlier quotes and descriptions |
+| `_m3_2` | block: "describe only this part, don't copy" | 16 | copying mostly stopped; decompose dropped the time headings |
+| `_m3_3` | + new join (`join.py`), earlier Speech not passed forward | 17 | times reach the assertions; later segments invented speech |
+| `_m3_4` | new join, earlier Speech passed forward (final setup) | 15 | speech as in `_m3_2`, times as in `_m3_3`; video_14's misheard speech cost 2 |
 
 ## Files
 
 - `temporal.py`: segment planning, the segment frame reader, segment prompts, stage 1 for all clips.
+- `join.py`: combining a clip's segment descriptions into the text that goes to decompose (plain text).
 - `run_temporal.py`: the interactive runner (same workflow as `run_baseline.py`).
 - `start.sh`: starts the runner in tmux.
 - `compare.py`: accuracy and McNemar test against a reference run.
