@@ -117,7 +117,8 @@ assertions.)
 | `d1_evidence` | 163 (0.685) | 26 / 25 |
 | `d2_negation` | **171 (0.718)** | 13 / 20 |
 | `d3_fewshot` | 165 (0.693) | 17 / 18 |
-| `d4_both_orders` | pending | |
+| `d4_both_orders` | **175 (0.735)** | 9 / 20 (p = 0.06) |
+| `d4_both_orders`, options swapped | 172 (0.723) | |
 
 Where each prompt's changes land (baseline assertions):
 
@@ -126,9 +127,13 @@ Where each prompt's changes land (baseline assertions):
 | `d0_original` | 80 | 84 | 20 | 92 |
 | `d1_evidence` | 77 | **86** | 19 | 123 |
 | `d2_negation` | **87** | 84 | 20 | 109 |
-| `d3_fewshot` | 83 | 82 | **22** | 101 |
+| `d3_fewshot` | 83 | 82 | 22 | 101 |
+| `d4_both_orders` | 85 | **90** | **26** | 97 |
 
 `d2_negation` gains only where it was aimed (negation pairs, +7) and changes nothing elsewhere. `d3_fewshot`
 gains a little on negation pairs (+3) and smiles (+2), which its examples cover, and loses 2 elsewhere.
-`d1_evidence` overshoots the position bias (chooses the first option 123 times). None of these differences is
-statistically significant on 238 questions.
+`d1_evidence` overshoots the position bias (chooses the first option 123 times). `d4_both_orders` gains in
+every group (+5 negation pairs, +6 other, +6 smiles) and is the best decide prompt (175, p = 0.06 vs the
+original). It scores 172 with the options swapped, so the gain holds in both orders, but it does **not** reduce
+the order dependence: 55 answers still change with the order (56 for the original), 50 toward the second
+option. Its gain comes from better judgments, not from removing the position bias.

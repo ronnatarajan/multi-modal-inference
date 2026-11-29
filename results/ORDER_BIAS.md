@@ -98,8 +98,10 @@ comes second, even reading the same cue ("open hands") in opposite ways.
   how many needed it.
 - **Test decide prompts that reduce the bias.** `prompts/decide/d4_both_orders.txt` tells the decider the
   order is random, has it rate each interpretation 1-5 independently, re-check in reverse order, and pick
-  the higher rating. Its effect is measured by running it in both orders and counting order-dependent
-  answers (results pending).
+  the higher rating. Result on the baseline's assertions: it is more accurate in both orders (175 original,
+  172 swapped, vs 164 and 160), but **it does not reduce order dependence**: 55 answers still change with the
+  order (56 before), 50 of them toward the second option. A prompt instruction alone does not remove the bias,
+  so running both orders is still needed.
 
 This only adds a second decide call per question (text only, about 4 minutes per 238 questions), and the
 descriptions and assertions are reused, so it costs almost nothing.

@@ -150,10 +150,13 @@ On the baseline's assertions (`describe_speaker_and_surroundings`, all 238):
 | `d1_evidence` | 163 (0.685) | 26 / 25 |
 | `d2_negation` | **171 (0.718)** | 13 / 20 (p = 0.30); all of the net gain is on "does / does not" pairs (80 → 87) |
 | `d3_fewshot` | 165 (0.693) | 17 / 18 |
-| `d4_both_orders` | pending | |
+| `d4_both_orders` (rate each option 1-5 on its own, re-check in reverse order) | **175 (0.735)** | 9 / 20 (p = 0.06); 172 with options swapped; questions 51-238: 141 |
 
-`d2_negation` is the only change so far, to either the description or the decide step, whose gain lands
-on the error type it targets. It is not significant on 238 questions and should be confirmed on test391.
+`d4_both_orders` is the best result so far: 175/238 on the baseline's assertions, above the VIBE prompt
+(170) and v3 (174) with the original decide prompt, and 141 on questions 51-238, above every description
+variant. It holds in both option orders (172 swapped) but does not reduce order dependence (55 answers still
+change with the order). `d2_negation` gains only on "does / does not" pairs, the error type it targets.
+Neither is significant on 238 questions; both should be run with v3, v7 and v8 and confirmed on test391.
 Per-error examples behind each decide prompt: `results/DECIDER_ERRORS.md`.
 
 ## Next steps
