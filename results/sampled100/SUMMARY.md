@@ -46,3 +46,23 @@ Paired with `describe_speaker_and_surroundings_2` on the questions both runs hav
 | `mainprompt_v7_q171-238` | 68 | 54 | 58 | 4 | 8 | 0.388 |
 | `mainprompt_v7_q51-120` | 70 | 49 | 48 | 6 | 5 | 1.000 |
 | `mainprompt_v8` | 238 | 164 | 161 | 23 | 20 | 0.761 |
+
+## Decide-step reruns
+
+`scripts/run_decide.py` reruns only the decide step on a source run's saved assertions. Each row is paired with the source run (original decide prompt) on the same questions.
+
+| Source run (describe prompt) | Decide prompt | Decider | Options swapped | Accuracy | Only original right | Only this right | p (sign test) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d0_original.txt` | qwen | False | 164/238 = 0.689 | 0 | 0 | 1.000 |
+| `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d0_swap.txt` | qwen | True | 160/238 = 0.672 | 30 | 26 | 0.689 |
+| `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d1_evidence.txt` | qwen | False | 163/238 = 0.685 | 26 | 25 | 1.000 |
+| `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d2_negation.txt` | qwen | False | 171/238 = 0.718 | 13 | 20 | 0.296 |
+| `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d3_fewshot.txt` | qwen | False | 165/238 = 0.693 | 17 | 18 | 1.000 |
+| `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d4_both_orders.txt` | qwen | False | 175/238 = 0.735 | 9 | 20 | 0.061 |
+| `describe_speaker_and_surroundings_2` (`prompts/describe_speaker_and_surroundings.txt`) | `prompts/decide/d4_both_orders.txt` | qwen | True | 172/238 = 0.723 | 24 | 32 | 0.350 |
+| `describe_speaker_focused` (`prompts/describe_speaker_focused.txt`) | `prompts/decide/d0_original.txt` | qwen | False | 170/238 = 0.714 | 0 | 0 | 1.000 |
+| `describe_speaker_focused` (`prompts/describe_speaker_focused.txt`) | `prompts/decide/d0_original.txt` | gpt-oss | False | 170/238 = 0.714 | 19 | 19 | 1.000 |
+| `describe_speaker_focused` (`prompts/describe_speaker_focused.txt`) | `prompts/decide/d0_original.txt` | qwen | True | 158/238 = 0.664 | 31 | 19 | 0.119 |
+| `describe_speaker_focused` (`prompts/describe_speaker_focused.txt`) | `prompts/decide/d1_evidence.txt` | qwen | False | 157/238 = 0.660 | 29 | 16 | 0.072 |
+| `describe_speaker_focused` (`prompts/describe_speaker_focused.txt`) | `prompts/decide/d2_negation.txt` | qwen | False | 171/238 = 0.718 | 14 | 15 | 1.000 |
+| `mainprompt_v3_2` (`prompts/mainprompt_v3`) | `prompts/decide/d0_original.txt` | gpt-oss | False | 174/238 = 0.731 | 20 | 20 | 1.000 |

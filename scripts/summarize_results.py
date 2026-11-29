@@ -97,6 +97,31 @@ def paired_table(runs):
     return lines
 
 
+def decide_table(folder, runs):
+    """Decide-only reruns (results/<set>/decide/): each paired with the same source run's original decide
+    prompt (the source run itself, whose answers d0_original reproduces exactly)."""
+    dfolder = folder / "decide"
+    if not dfolder.exists():
+        return []
+    lines = ["## Decide-step reruns", "",
+             "`scripts/run_decide.py` reruns only the decide step on a source run's saved assertions. "
+             "Each row is paired with the source run (original decide prompt) on the same questions.", "",
+             "| Source run (describe prompt) | Decide prompt | Decider | Options swapped | Accuracy "
+             "| Only original right | Only this right | p (sign test) |",
+             "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for path in sorted(dfolder.glob("*.jsonl")):
+        rows = [json.loads(line) for line in open(path)]
+        src_name = path.stem.split("__")[0]
+        src = {r["qid"]: r for r in runs.get(src_name, [])}
+        shared = [r for r in rows if r["qid"] in src]
+        a = sum(1 for r in shared if src[r["qid"]]["correct"] and not r["correct"])
+        b = sum(1 for r in shared if r["correct"] and not src[r["qid"]]["correct"])
+        lines.append(f"| `{src_name}` (`{rows[0].get('describe_prompt', '?')}`) | `{rows[0].get('decide_prompt', '?')}` "
+                     f"| {rows[0].get('decider', '?')} | {rows[0].get('swapped', '?')} | {acc(rows)} "
+                     f"| {a} | {b} | {sign_p(a, b):.3f} |")
+    return lines
+
+
 SECTIONS = {
     "sampled100": ("DEV set: data/sampled100",
                    "238 questions on 100 clips. Develop prompts here, e.g. in batches of 30 "
@@ -121,6 +146,7 @@ def main():
         lines += run_table(runs, sampled100_split() if split else None)
         if paired:
             lines += [""] + paired_table(runs)
+        lines += [""] + decide_table(folder, runs)
         text = "\n".join(lines) + "\n"
         print(text)
         if write:

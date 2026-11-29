@@ -2,7 +2,8 @@
 
 
 **Bottom line:** none of the description prompts tested (structured slots v1–v4, leaner VIBE-based
-variants v5–v8, temporal segmentation) beats the baseline or VIBE's own prompt on questions they were not designed on. Every
+variants v5–v8, temporal segmentation) beats the baseline or VIBE's own prompt on questions they were not designed on
+(the decide-step change `d4_both_orders` does better; see below). Every
 change fixes some questions and breaks about as many. The two strongest clues to where the remaining errors
 come from point at perception reliability and the decide step, not the description wording.
 
@@ -31,9 +32,9 @@ checked against the paper's PDF) plus "Quote what the speaker says". It is kept 
 | v2 | v1 minus Mismatches slot and laugh track; no absence statements; more banned words; "describe changes over time". **8/24 descriptions looped** ("Her mouth opens again. Her mouth closes…") to the token cap. |
 | v3 | v2 with change-over-time limited (start/end + at most two changes, no repeats, ≤4 sentences per slot). |
 | v4 | v3 + intensity rule (slight / moderate / strong). |
-| v5 | Baseline + voice sentence + intensity rule. |
+| v5 | VIBE prompt + voice sentence + intensity rule. |
 | v6 | v5 with a voice sentence based on sarcasm-prosody research (pitch contour, rate change, stretched syllables). |
-| v7 | **Baseline + one voice sentence** (pitch, loudness, speed, pauses, emphasis). Single change. |
+| v7 | **VIBE prompt + one voice sentence** (pitch, loudness, speed, pauses, emphasis). Single change. |
 | v8 | v7 + voice quality (shaky, breathy, tense, flat, strained) and stretched-out words. |
 | v4 temporal m=2 | v4 through the temporal runner, clip split in halves. |
 
@@ -96,8 +97,9 @@ No difference here is statistically significant.
 1. **Description changes trade wins for losses.** On 188 untouched dev questions and on 200 test questions,
    every variant lands within a few questions of the baseline. Single 50-question batches are misleading:
    which prompt "wins" flips from batch to batch (e.g. v3 last on 51–100, first on 121–170).
-2. **Voice is what v3 adds, but it cuts both ways.** 14 of v3's 17 wins over the baseline on 51–238 cite the
-   speaker's voice. Voice-quality words act like emotion labels for the decider: "strained" helped on anger
+2. **Voice is what v3 adds, but it cuts both ways.** On 51–238, v3's reasoning cites the speaker's voice in
+   18 of its 21 wins over the baseline (and 14 of 17 over the VIBE prompt); the baseline's reasoning on the
+   same questions cites voice in 5. Voice-quality words act like emotion labels for the decider: "strained" helped on anger
    and frustration and hurt on passion and "not anger"; "clear and steady" pushed answers toward "calm".
 3. **Extra slots give the decider more to over-read.** 91% of question cues are the speaker's own face and
    body, which VIBE's prompt already targets. In the 20 questions v7 got right and v3 missed, v3's reasoning
@@ -108,9 +110,9 @@ No difference here is statistically significant.
 5. **Perception is not stable across prompts.** On `video_280` (a man shouting), v3's description says
    "loud, forceful"; v7's says "low". Same audio, same model. A verification step could catch this; prompt
    wording cannot.
-6. **The baseline never names the smile.** In all 27 smile questions in 51–238, the baseline and v8
-   descriptions never mention a smile (the "no adjectives" rule). It doesn't predict accuracy, since the
-   decider receives the fact anyway.
+6. **The VIBE prompt never names the smile.** In the 27 smile questions in 51–238, the VIBE prompt and v8
+   descriptions never mention a smile (their "no adjectives" rule); the baseline mentions it in 6, v3 in 15.
+   It doesn't predict accuracy, since the decider receives the fact anyway.
 7. **Temporal segmentation (m=2) hurt v4** on 51–100 (33 vs 37); all losses were on split clips. No temporal
    baseline run exists to tell whether this holds for every prompt.
 
@@ -168,5 +170,5 @@ Per-error examples behind each decide prompt: `results/DECIDER_ERRORS.md`.
 - **Final test:** run the chosen method and the baseline once on all of test391.
 
 All runs: `results/sampled100/`, `results/test391/`, `experiments/temporal/results/`. Per-question
-side-by-sides: `results/sampled100/v3_v7_baseline_disagreements.md`. Score tables:
+side-by-sides (v3, v7 and the VIBE prompt): `results/sampled100/v3_v7_baseline_disagreements.md`. Score tables:
 `python3 scripts/summarize_results.py --write`.

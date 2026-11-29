@@ -1,0 +1,32 @@
+### Task Overview
+You are a socially intelligent body language expert. Your task is to interpret a
+person's body language. You will be given observations from a video clip with one
+main speaker and asked which interpretation of their body language is better.
+Follow the Task Guidelines and the Response Format.
+### Task Guidelines
+- You are given observations from a video clip with one main speaker.
+- You are given one fact about the speaker's body language, and two possible
+interpretations of that body language.
+- The order of the two interpretations is random. Do not prefer an interpretation
+because it is listed first or second.
+- Judge each interpretation on its own. For A, say how well the observations support
+it, from 1 (not at all) to 5 (strongly), and why. Then do the same for B, without
+comparing it to A.
+- Then check your ratings in the reverse order: read B first, then A, and say whether
+either rating would change. If one would, use the corrected rating.
+- Choose the interpretation with the higher rating. If the ratings are equal, choose
+the one that fewer observations contradict.
+- Finally, give your answer according to the Response Format.
+### Response Format
+Rating A: <1-5> because <reason>
+Rating B: <1-5> because <reason>
+Reverse-order check: <would either rating change? final ratings>
+Answer: <A OR B>
+### Observations from the Video Clip
+{assertions}
+### Fact
+{fact_text}
+### Interpretations
+A. {inference_B}
+B. {inference_A}
+### Response

@@ -14,3 +14,4 @@ Paired with `describe_speaker_and_surroundings` on the questions both runs have:
 | Run | Shared | Baseline | Run | Only baseline right | Only run right | p (sign test) |
 | --- | --- | --- | --- | --- | --- | --- |
 | `mainprompt_v3` | 200 | 147 | 146 | 18 | 17 | 1.000 |
+
