@@ -27,7 +27,7 @@ checked against the paper's PDF) plus "Quote what the speaker says". It is kept 
 
 | Prompt | What it is |
 | --- | --- |
-| v1 `mainprompt` | Structured slots per proposal §3.1: setting, people, speaker face/gaze/body, contact, others, speech, tone, sounds, mismatches. |
+| v1 `mainprompt` | Structured slots per proposal §3.1: setting, people, speaker face/gaze/body, contact, others, speech, tone, sounds, mismatches. `prompts/mainprompt` was edited later; the text v1 ran with is `results/sampled100/mainprompt_2.prompt.txt`. |
 | v2 | v1 minus Mismatches slot and laugh track; no absence statements; more banned words; "describe changes over time". **8/24 descriptions looped** ("Her mouth opens again. Her mouth closes…") to the token cap. |
 | v3 | v2 with change-over-time limited (start/end + at most two changes, no repeats, ≤4 sentences per slot). |
 | v4 | v3 + intensity rule (slight / moderate / strong). |
@@ -141,13 +141,25 @@ On the VIBE prompt's assertions (all 238):
 
 On v3's assertions, GPT-OSS-120B as decider: 174, the same as Qwen (20 / 20).
 
-So far no decide prompt or decider beats the original, and the largest single effect is the option order.
-The baseline (`describe_speaker_and_surroundings`) is now being run with every decide prompt
-(`d0_original`, `d0_swap`, `d1_evidence`, `d2_negation`, `d3_fewshot`, `d4_both_orders`).
+On the baseline's assertions (`describe_speaker_and_surroundings`, all 238):
+
+| Decide variant | Accuracy | vs original: only original right / only variant right |
+| --- | --- | --- |
+| `d0_original` (control; reproduces the baseline run's 238 answers exactly) | 164 (0.689) | — |
+| `d0_swap` | 160 (0.672) | 56 answers change with the order, 54 toward the second-listed option |
+| `d1_evidence` | 163 (0.685) | 26 / 25 |
+| `d2_negation` | **171 (0.718)** | 13 / 20 (p = 0.30); all of the net gain is on "does / does not" pairs (80 → 87) |
+| `d3_fewshot` | 165 (0.693) | 17 / 18 |
+| `d4_both_orders` | pending | |
+
+`d2_negation` is the only change so far, to either the description or the decide step, whose gain lands
+on the error type it targets. It is not significant on 238 questions and should be confirmed on test391.
+Per-error examples behind each decide prompt: `results/DECIDER_ERRORS.md`.
 
 ## Next steps
 
-- **Decide step:** finish the decide prompts on the baseline; score methods in both option orders.
+- **Decide step:** score methods in both option orders; try `d2_negation` with other descriptions (v3) and
+  confirm on test391.
 - **Verification loop** (proposal §3.2), motivated by finding 5.
 - **Final test:** run the chosen method and the baseline once on all of test391.
 

@@ -116,5 +116,19 @@ assertions.)
 | `d0_swap` | 160 (0.672) | 56 answers change with the order |
 | `d1_evidence` | 163 (0.685) | 26 / 25 |
 | `d2_negation` | **171 (0.718)** | 13 / 20 |
-| `d3_fewshot` | pending | |
+| `d3_fewshot` | 165 (0.693) | 17 / 18 |
 | `d4_both_orders` | pending | |
+
+Where each prompt's changes land (baseline assertions):
+
+| Decide prompt | "Does / does not" pairs (118) | Other questions (120) | Smile facts (40) | Chooses first-listed option (correct: 116) |
+| --- | --- | --- | --- | --- |
+| `d0_original` | 80 | 84 | 20 | 92 |
+| `d1_evidence` | 77 | **86** | 19 | 123 |
+| `d2_negation` | **87** | 84 | 20 | 109 |
+| `d3_fewshot` | 83 | 82 | **22** | 101 |
+
+`d2_negation` gains only where it was aimed (negation pairs, +7) and changes nothing elsewhere. `d3_fewshot`
+gains a little on negation pairs (+3) and smiles (+2), which its examples cover, and loses 2 elsewhere.
+`d1_evidence` overshoots the position bias (chooses the first option 123 times). None of these differences is
+statistically significant on 238 questions.
