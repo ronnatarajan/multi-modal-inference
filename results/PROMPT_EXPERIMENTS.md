@@ -70,12 +70,12 @@ Re-running the original decide prompt reproduces the baseline's 238 answers exac
 | Decide prompt | What it does | All 238 | Qs 51–238 | vs original: only original / only this (p) |
 | --- | --- | --- | --- | --- |
 | `d0_original` | `prompts/decide.txt` unchanged | 164 (0.689) | 136 | — |
-| `d0_swap` | same, options listed in reverse order | 160 (0.672) | 132 | 30 / 26 (0.69) |
+| `d0_swap` | check: `d0_original` with the options listed in reverse order (see Position bias) | 160 (0.672) | 132 | 30 / 26 (0.69) |
 | `d1_evidence` | list support and contradictions for each option, then decide | 163 (0.685) | 134 | 26 / 25 (1.00) |
 | `d2_negation` | handle "does / does not" pairs and non-literal readings explicitly | 171 (0.718) | 137 | 13 / 20 (0.30) |
 | `d3_fewshot` | three invented worked examples (none from VIBE) | 165 (0.693) | 135 | 17 / 18 (1.00) |
 | **`d4_both_orders`** | order is random; rate each option 1–5 on its own; re-check in reverse order; pick the higher | **175 (0.735)** | **141** | **9 / 20 (0.06)** |
-| `d4_both_orders_swap` | `d4_both_orders`, options listed in reverse order | 172 (0.723) | 142 | |
+| `d4_both_orders_swap` | check: `d4_both_orders` with the options listed in reverse order (see Position bias) | 172 (0.723) | 142 | |
 
 Where the changes land:
 
@@ -93,10 +93,20 @@ Where the changes land:
 
 ## Position bias in the decide step
 
-With the original decide prompt, swapping the order of the two options changes **56 of 238** answers, **54**
-of them toward whichever option is listed second (164 → 160). `d4_both_orders` was written to remove this; it
-is more accurate in both orders (175 and 172) but **55** answers still change with the order, so the bias is
-not removed. Details and examples: `results/ORDER_BIAS.md`.
+We tested whether the order of the two options changes the decider's answer, tried to fix it, and checked
+the fix the same way. Each check runs the same decide prompt on the same assertions, once in the dataset's
+order and once with the two options listed in reverse order (`*_swap.txt`, where the answer is mapped back
+to the dataset's lettering). If the order did not matter, the two runs would give the same answers.
+
+| Step | Runs | Result |
+| --- | --- | --- |
+| 1. Does the order matter? (original prompt, no reverse check) | `d0_original` vs `d0_swap` | **Yes.** 164 vs 160, and **56 of 238** answers change with the order, 54 of them toward the option listed second. |
+| 2. Fix: `d4_both_orders` | `d4_both_orders` | Tells the decider the order is random, rates each option 1–5 on its own, re-checks reading B first. **175/238**, the best result. |
+| 3. Did the fix work? | `d4_both_orders` vs `d4_both_orders_swap` | **No.** 175 vs 172, and **55 of 238** answers still change with the order, 50 toward the option listed second. |
+
+So `d4_both_orders` is more accurate in both orders, but the reverse-order check in the prompt does not stop
+the order from deciding the answer. The order effect is not removed by a prompt; making answers independent
+of the order needs both orders to be run and combined. Details and examples: `results/ORDER_BIAS.md`.
 
 ## Findings
 
