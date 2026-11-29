@@ -77,6 +77,7 @@ Re-running the original decide prompt reproduces the baseline's 238 answers exac
 | **`d4_both_orders`** | order is random; rate each option 1–5 on its own; re-check in reverse order; pick the higher | **175 (0.735)** | **141** | **9 / 20 (0.06)** |
 | `d4_both_orders_swap` | check: `d4_both_orders` with the options listed in reverse order (see Position bias) | 172 (0.723) | 142 | |
 
+d4_both_orders_swap is to verify that d4_both_orders actually worked and that reswitching orders does not affect anything anymore
 Where the changes land:
 
 | Decide prompt | "Does / does not" pairs (118) | Other questions (120) | Chooses the first-listed option (correct: 116) |
@@ -95,17 +96,18 @@ Where the changes land:
 
 The three best decide prompts on the baseline, run on v3's saved assertions (`mainprompt_v3_2.jsonl`):
 
-| Decide prompt | v3: all 238 | v3: Qs 51–238 | Baseline, same decide prompt: all 238 / Qs 51–238 |
-| --- | --- | --- | --- |
-| original (`prompts/decide.txt`) | 174 | 136 | 164 / 136 |
-| `d4_both_orders` | 173 | 135 | **175 / 141** |
-| `d2_negation` | 170 | 132 | 171 / 137 |
-| `d3_fewshot` | **180** | **139** | 165 / 135 |
+| Decide prompt | v3: all 238 | v3: Qs 51–238 | Baseline: all 238 | Baseline: Qs 51–238 |
+| --- | --- | --- | --- | --- |
+| original (`prompts/decide.txt`) | 174 (73.1%) | 136 (72.3%) | 164 (68.9%) | 136 (72.3%) |
+| `d4_both_orders` | 173 (72.7%) | 135 (71.8%) | **175 (73.5%)** | **141 (75.0%)** |
+| `d2_negation` | 170 (71.4%) | 132 (70.2%) | 171 (71.8%) | 137 (72.9%) |
+| `d3_fewshot` | **180 (75.6%)** | **139 (73.9%)** | 165 (69.3%) | 135 (71.8%) |
 
-- **The best decide prompt depends on the description.** `d4_both_orders` helps the baseline (+11) but not v3
-  (−1); `d3_fewshot` helps v3 (+6) but barely the baseline (+1); `d2_negation` lowers v3 (−4).
-- **v3 + `d3_fewshot` is the highest score on all 238 (180)**, but much of it is on questions 1–50, which v3
-  was designed on. On 51–238 it is 139, behind the baseline + `d4_both_orders` (141).
+- **The best decide prompt depends on the description.** `d4_both_orders` helps the baseline (+11 questions,
+  68.9% → 73.5%) but not v3 (73.1% → 72.7%); `d3_fewshot` helps v3 (73.1% → 75.6%) but barely the baseline
+  (68.9% → 69.3%); `d2_negation` lowers v3 (73.1% → 71.4%).
+- **v3 + `d3_fewshot` is the highest score on all 238 (180, 75.6%)**, but much of it is on questions 1–50,
+  which v3 was designed on. On 51–238 it is 73.9%, behind the baseline + `d4_both_orders` (75.0%).
 - **Nothing here is significant on 51–238.** v3 + `d3_fewshot` vs v3 original: 8 / 11 questions only one gets
   right (p = 0.65); vs baseline + `d4_both_orders`: 14 / 16.
 
