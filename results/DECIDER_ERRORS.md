@@ -4,10 +4,40 @@ Examples are from the baseline run (`prompts/describe_speaker_and_surroundings.t
 questions) with the original decide prompt (`prompts/decide.txt`), unless marked otherwise.
 "Baseline reasoning" is the decider's own text before its answer.
 
-## 1. Position bias → `d0_swap.txt` (measure it), `d4_both_orders.txt` (reduce it)
+## 1. Position bias → `d0_swap.txt` (measure it), `d4_both_orders.txt` (try to reduce it)
 
-The decider favors whichever option is listed second. Swapping the order changes 56 of 238 answers, 54 of
-them toward the second-listed option (`results/ORDER_BIAS.md`).
+The decider favors whichever option is listed second (`results/ORDER_BIAS.md`).
+
+**How we found it.** `d0_swap.txt` is the original decide prompt with the two interpretations listed in
+reverse order; nothing else changes. Running both on the baseline's assertions:
+
+| Original decide prompt | Accuracy | Chooses the first-listed option |
+| --- | --- | --- |
+| Dataset order (`d0_original.txt`) | 164/238 (0.689) | 92 times (the correct answer is first 116 times) |
+| Options swapped (`d0_swap.txt`) | 160/238 (0.672) | 94 times |
+
+56 of 238 answers change with the order, 54 of them toward the second-listed option. On those questions the
+order decides the answer, not the evidence.
+
+**Why `d4_both_orders.txt`.** The original prompt asks for one comparison ("which interpretation is
+better"), so the second option is read last and argued for. `d4_both_orders` instead tells the decider the
+order is random, has it rate each interpretation 1-5 on its own, re-check the ratings reading B first, and
+pick the higher rating. The aim was to make the answer independent of the order.
+
+**What happened.** To test that aim, `d4_both_orders` was also run with the options swapped (the runner's
+`swap` option, the same as listing B first):
+
+| Decide prompt | Dataset order | Options swapped | Order-dependent answers |
+| --- | --- | --- | --- |
+| Original (`d0_original` / `d0_swap`) | 164 | 160 | 56 (54 toward the second option) |
+| `d4_both_orders` | **175** | **172** | 55 (50 toward the second option) |
+
+`d4_both_orders` is more accurate in both orders (+11 and +12) but did **not** reduce the order dependence.
+Its gain comes from rating each option separately, which seems to give better judgments, not from removing
+the bias. In normal use it is a single prompt and a single run; the swapped run was only to test whether it
+removed the bias.
+
+Examples of the bias with the original decide prompt:
 
 **`video_2_3`.** Fact: "There is a smile on the speaker's face." Correct: sarcastic or mocking.
 - Sarcastic listed first → chose joy: "...seem to emphasize a point rather than convey negativity, suggesting

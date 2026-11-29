@@ -163,6 +163,7 @@ Per-error examples behind each decide prompt: `results/DECIDER_ERRORS.md`.
 
 - **Decide step:** score methods in both option orders; try `d2_negation` with other descriptions (v3) and
   confirm on test391.
+
 - **Verification loop** (proposal §3.2), motivated by finding 5.
 - **Final test:** run the chosen method and the baseline once on all of test391.
 
