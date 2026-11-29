@@ -91,6 +91,24 @@ Where the changes land:
 - `d2_negation` gains only on the "does / does not" pairs it targets (80 → 87).
 - `d1_evidence` overshoots the position bias (it now favors the first option).
 
+## v3 with the top decide prompts
+
+The three best decide prompts on the baseline, run on v3's saved assertions (`mainprompt_v3_2.jsonl`):
+
+| Decide prompt | v3: all 238 | v3: Qs 51–238 | Baseline, same decide prompt: all 238 / Qs 51–238 |
+| --- | --- | --- | --- |
+| original (`prompts/decide.txt`) | 174 | 136 | 164 / 136 |
+| `d4_both_orders` | 173 | 135 | **175 / 141** |
+| `d2_negation` | 170 | 132 | 171 / 137 |
+| `d3_fewshot` | **180** | **139** | 165 / 135 |
+
+- **The best decide prompt depends on the description.** `d4_both_orders` helps the baseline (+11) but not v3
+  (−1); `d3_fewshot` helps v3 (+6) but barely the baseline (+1); `d2_negation` lowers v3 (−4).
+- **v3 + `d3_fewshot` is the highest score on all 238 (180)**, but much of it is on questions 1–50, which v3
+  was designed on. On 51–238 it is 139, behind the baseline + `d4_both_orders` (141).
+- **Nothing here is significant on 51–238.** v3 + `d3_fewshot` vs v3 original: 8 / 11 questions only one gets
+  right (p = 0.65); vs baseline + `d4_both_orders`: 14 / 16.
+
 ## Position bias in the decide step
 
 We tested whether the order of the two options changes the decider's answer, tried to fix it, and checked

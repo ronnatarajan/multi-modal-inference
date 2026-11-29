@@ -66,3 +66,6 @@ Paired with `describe_speaker_and_surroundings_2` on the questions both runs hav
 | `describe_speaker_focused` (`prompts/describe_speaker_focused.txt`) | `prompts/decide/d1_evidence.txt` | qwen | False | 157/238 = 0.660 | 29 | 16 | 0.072 |
 | `describe_speaker_focused` (`prompts/describe_speaker_focused.txt`) | `prompts/decide/d2_negation.txt` | qwen | False | 171/238 = 0.718 | 14 | 15 | 1.000 |
 | `mainprompt_v3_2` (`prompts/mainprompt_v3`) | `prompts/decide/d0_original.txt` | gpt-oss | False | 174/238 = 0.731 | 20 | 20 | 1.000 |
+| `mainprompt_v3_2` (`prompts/mainprompt_v3`) | `prompts/decide/d2_negation.txt` | qwen | False | 170/238 = 0.714 | 16 | 12 | 0.572 |
+| `mainprompt_v3_2` (`prompts/mainprompt_v3`) | `prompts/decide/d3_fewshot.txt` | qwen | False | 180/238 = 0.756 | 11 | 17 | 0.345 |
+| `mainprompt_v3_2` (`prompts/mainprompt_v3`) | `prompts/decide/d4_both_orders.txt` | qwen | False | 173/238 = 0.727 | 15 | 14 | 1.000 |
