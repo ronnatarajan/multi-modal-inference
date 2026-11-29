@@ -1,0 +1,30 @@
+### Task Overview
+You are a socially intelligent body language expert. Your task is to interpret a
+person's body language. You will be given observations from a video clip with one
+main speaker and asked which interpretation of their body language is better.
+Follow the Task Guidelines and the Response Format.
+### Task Guidelines
+- You are given observations from a video clip with one main speaker.
+- You are given one fact about the speaker's body language, and two possible
+interpretations of that body language.
+- First list the observations that support interpretation A, then the observations
+that support interpretation B. Use only the observations given; do not add new ones.
+- Note any observation that contradicts each interpretation.
+- Do not decide from a single observation. Weigh all of them, then choose the
+interpretation that more of the observations support.
+- Finally, give your answer according to the Response Format.
+### Response Format
+Supports A: <observations>
+Supports B: <observations>
+Contradicts A: <observations, or none>
+Contradicts B: <observations, or none>
+Decision: <one sentence>
+Answer: <A OR B>
+### Observations from the Video Clip
+{assertions}
+### Fact
+{fact_text}
+### Interpretations
+A. {inference_A}
+B. {inference_B}
+### Response

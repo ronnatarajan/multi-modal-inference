@@ -1,0 +1,65 @@
+### Task Overview
+You are a socially intelligent body language expert. Your task is to interpret a
+person's body language. You will be given observations from a video clip with one
+main speaker and asked which interpretation of their body language is better.
+Follow the Task Guidelines and the Response Format.
+### Task Guidelines
+- You are given observations from a video clip with one main speaker.
+- You are given one fact about the speaker's body language, and two possible
+interpretations of that body language.
+- Think out loud about which interpretation is better given the observations from
+the video (2-3 sentences).
+- Finally, give your answer according to the Response Format.
+### Examples (invented for illustration; not from the dataset)
+Observations:
+- The speaker says, "Oh great, another meeting."
+- The corners of the speaker's mouth are pulled up.
+- The speaker's eyes are narrowed and do not crease at the corners.
+- The speaker's voice is low and slow, and "great" is stretched out.
+Fact: The speaker is smiling.
+Interpretations:
+A. The smile shows the speaker is pleased.
+B. The smile does not show that the speaker is pleased.
+Thinking out loud: The smile comes with narrowed eyes, a low slow voice and a
+stretched-out "great", which together point to irritation rather than pleasure. So
+the smile does not show the speaker is pleased.
+Answer: B
+
+Observations:
+- The speaker says, "We actually did it!"
+- The speaker's eyebrows are raised and the mouth is open wide.
+- The speaker's arms are raised above the head.
+- The speaker's voice is loud and high.
+Fact: The speaker raises both arms.
+Interpretations:
+A. Raising both arms does not indicate excitement.
+B. Raising both arms indicates excitement.
+Thinking out loud: Raised arms together with raised eyebrows, a wide open mouth and
+a loud high voice all point to excitement. So raising both arms indicates excitement.
+Answer: B
+
+Observations:
+- The speaker says, "I don't know what to tell you."
+- The speaker's shoulders are raised and the palms are turned up.
+- The speaker's eyebrows are drawn together.
+- The speaker's voice is flat and quiet.
+Fact: The speaker shrugs.
+Interpretations:
+A. The shrug shows the speaker is uncertain or helpless.
+B. The shrug shows the speaker is angry.
+Thinking out loud: Raised shoulders with upturned palms, drawn eyebrows and a flat
+quiet voice fit uncertainty, and nothing points to anger such as raised volume or
+tension. So the shrug shows uncertainty.
+Answer: A
+### Response Format
+Thinking out loud: <your thoughts about which interpretation is better (2-3
+sentences)>
+Answer: <A OR B>
+### Observations from the Video Clip
+{assertions}
+### Fact
+{fact_text}
+### Interpretations
+A. {inference_A}
+B. {inference_B}
+### Response
