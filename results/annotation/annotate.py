@@ -1,10 +1,10 @@
 """Side-by-side annotation tool: clip on the left, its claims on the right, one click per label.
 
-Every click is appended to labels/<name>.jsonl and flushed to disk immediately, so a crashed browser,
+Every click is appended to labels/<claims file>__<name>.jsonl and flushed to disk immediately, so a crashed browser,
 VS Code window or OnDemand session loses at most the click in flight. Restarting picks up where you left off.
 
 Run from anywhere (standard library only, no GPU, does not touch the model in tmux):
-    python3 results/annotation/annotate.py --name <your name>
+    python3 results/annotation/annotate.py --name <your name> --claims results/annotation/baseline_assertions.csv
 then open the https://gateway.scholar.rcac.purdue.edu/rnode/... link it prints (OnDemand's proxy to this
 node). The link contains a random secret, since the server listens on the cluster network.
 """
@@ -166,9 +166,9 @@ def make_handler(state):
 def main():
     import threading
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--name", required=True, help="your name; labels go to labels/<name>.jsonl")
-    ap.add_argument("--claims", default=str(HERE / "k0_assertions.csv"))
-    ap.add_argument("--videos", default=str(ROOT / "data/sampled100/videos"))
+    ap.add_argument("--name", required=True, help="your name; labels go to labels/<claims file>__<name>.jsonl")
+    ap.add_argument("--claims", required=True, help="e.g. results/annotation/baseline_assertions.csv")
+    ap.add_argument("--videos", default=str(ROOT / "data/test100/videos"))
     ap.add_argument("--port", type=int, default=8577)
     ap.add_argument("--clips", default="", help="only clips A to B in claims-file order, 1-based inclusive, e.g. 1:20")
     args = ap.parse_args()
