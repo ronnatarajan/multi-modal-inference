@@ -109,8 +109,11 @@ goes on.
 
 - **`data/sampled100` (dev).** Do everything here: the test run, any edits to `prompts/earlier_segments.txt`,
   and the full m = 2 and m = 3 runs. Compare with the baseline's full run on it.
-- **`data/test391` (test).** Once the method is final, run m = 2 and m = 3 **once** each on all 391 questions
-  and compare with a full baseline run on test391. Don't change anything after looking at test391 results.
+- **`data/test100` (test).** The first 100 clips of `data/test391` (a seeded random sample of the English clips
+  not in sampled100; 232 questions), which the team also uses for the hallucination annotation. m = 2 and
+  m = 3 were run **once** each on it with the final method; see Results (test set) below. Don't change the
+  method after looking at these results.
+- **`data/test391`.** All 175 English clips not in sampled100 (391 questions); test100 is its first 100 clips.
 
 The two sets don't have the same mix of questions (sampled100 was picked for variety; test391 is every other
 English clip), so compare methods within a set, never a dev number with a test number.
@@ -131,6 +134,34 @@ its questions only. Both runs must use the same frame count (36), decompose prom
 Decompose (GPT-OSS on the RCAC server) does not give the same output on every call, even at temperature 0:
 two baseline runs with identical descriptions differed on 25 of 50 clips' assertions and 4 of 50 answers
 (questions 51-100). So differences of a few questions between two runs can be noise.
+
+## Results (test set, data/test100)
+
+The final method (as in the dev runs below), run once per m on all 232 questions. Baseline:
+`results/test100/describe_speaker_and_surroundings.jsonl` (the team's run).
+
+| Run | File (`results/test100/`) | All 232 | Split clips (188) | vs baseline on 232: only baseline / only this right (p) |
+|---|---|---|---|---|
+| Baseline | | **170 (0.733)** | 137 | |
+| Temporal m = 2 | `describe_speaker_and_surroundings_m2` | 163 (0.703) | 134 | 24 / 17 (0.35) |
+| Temporal m = 3 | `describe_speaker_and_surroundings_m3` | 163 (0.703) | 135 | 21 / 14 (0.31) |
+
+| Clips | Questions | Baseline | m = 2 | m = 3 |
+|---|---|---|---|---|
+| Unsplit (< 2 s) | 44 | 33 | 29 | 28 |
+| 2 segments at m = 3 (2-3 s) | 108 | 79 | 73 | 77 |
+| 3 segments at m = 3 (>= 3 s) | 80 | 58 | 61 | 58 |
+
+Temporal scores 7 lower overall, but **not significantly**, and over half of the gap is run-to-run noise:
+
+- On the unsplit clips all 44 descriptions are identical to the baseline's, yet temporal scores 4-5 lower:
+  decompose and decide alone.
+- On the 2-3 s clips m = 2 and m = 3 make the same two segments (identical descriptions for all 108
+  questions) and score 73 and 77.
+- On the split clips alone the gap is 2-3 questions (p = 0.74 and 0.86).
+
+Together with the dev results (+1 to +6 there, also within noise): **temporal prompting has no measurable
+effect on accuracy in either direction.**
 
 ## Results (dev set, data/sampled100)
 
