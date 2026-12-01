@@ -1,0 +1,96 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the exact phrase spoken by the speaker.\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's head is visibly tilted back throughout the clip.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are closed for the majority of the clip.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open, showing her teeth, for most of the clip.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's facial muscles, particularly around the eyes and mouth, are visibly tensed.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's cheeks are raised, consistent with a grimace.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms are extended outward from her body.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands are open and visible.\", \"correction\": null, \"claim_id\": \"r1_c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman's torso is arched upwards from the floor.\", \"correction\": null, \"claim_id\": \"r1_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's body is lying on a patterned rug.\", \"correction\": null, \"claim_id\": \"r1_c10\"}, {\"action\": \"supported\", \"evidence\": \"The woman remains lying on the floor with her head tilted back.\", \"correction\": null, \"claim_id\": \"r1_c11\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes remain closed.\", \"correction\": null, \"claim_id\": \"r1_c12\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth opens and closes as she speaks.\", \"correction\": null, \"claim_id\": \"r1_c13\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms stay extended outward with open hands.\", \"correction\": null, \"claim_id\": \"r1_c14\"}, {\"action\": \"supported\", \"evidence\": \"The woman's torso remains arched.\", \"correction\": null, \"claim_id\": \"r1_c15\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the exact phrase spoken by the speaker.",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's head is visibly tilted back throughout the clip.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are closed for the majority of the clip.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open, showing her teeth, for most of the clip.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's facial muscles, particularly around the eyes and mouth, are visibly tensed.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's cheeks are raised, consistent with a grimace.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's arms are extended outward from her body.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands are open and visible.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's torso is arched upwards from the floor.",
+      "correction": null,
+      "claim_id": "r1_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's body is lying on a patterned rug.",
+      "correction": null,
+      "claim_id": "r1_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman remains lying on the floor with her head tilted back.",
+      "correction": null,
+      "claim_id": "r1_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes remain closed.",
+      "correction": null,
+      "claim_id": "r1_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth opens and closes as she speaks.",
+      "correction": null,
+      "claim_id": "r1_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's arms stay extended outward with open hands.",
+      "correction": null,
+      "claim_id": "r1_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's torso remains arched.",
+      "correction": null,
+      "claim_id": "r1_c15"
+    }
+  ],
+  "seconds": 35.62083309000445
+}

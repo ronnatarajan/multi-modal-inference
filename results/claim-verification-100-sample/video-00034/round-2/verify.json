@@ -1,0 +1,90 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The man's mouth moves to form the words, and the audio confirms the phrase.\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows raise slightly at the beginning of the phrase.\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's forehead shows a slight crease.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes widen a little.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth opens as he speaks.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's lips move to form the words.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"After speaking, the man's mouth closes.\", \"correction\": null, \"claim_id\": \"r2_c7\"}, {\"action\": \"supported\", \"evidence\": \"After speaking, the man's lips purse slightly.\", \"correction\": null, \"claim_id\": \"r2_c8\"}, {\"action\": \"supported\", \"evidence\": \"The man's head tilts forward slightly as he speaks.\", \"correction\": null, \"claim_id\": \"r2_c9\"}, {\"action\": \"supported\", \"evidence\": \"The man's hands are clasped together in his lap.\", \"correction\": null, \"claim_id\": \"r2_c10\"}, {\"action\": \"supported\", \"evidence\": \"A woman with blonde hair is sitting on a couch.\", \"correction\": null, \"claim_id\": \"r2_c11\"}, {\"action\": \"supported\", \"evidence\": \"The woman is wearing a red jacket.\", \"correction\": null, \"claim_id\": \"r2_c12\"}, {\"action\": \"supported\", \"evidence\": \"The woman is looking at the man.\", \"correction\": null, \"claim_id\": \"r2_c13\"}, {\"action\": \"supported\", \"evidence\": \"The woman has a concerned expression on her face.\", \"correction\": null, \"claim_id\": \"r2_c14\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The man's mouth moves to form the words, and the audio confirms the phrase.",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows raise slightly at the beginning of the phrase.",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's forehead shows a slight crease.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes widen a little.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth opens as he speaks.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's lips move to form the words.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "After speaking, the man's mouth closes.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "After speaking, the man's lips purse slightly.",
+      "correction": null,
+      "claim_id": "r2_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head tilts forward slightly as he speaks.",
+      "correction": null,
+      "claim_id": "r2_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's hands are clasped together in his lap.",
+      "correction": null,
+      "claim_id": "r2_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with blonde hair is sitting on a couch.",
+      "correction": null,
+      "claim_id": "r2_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is wearing a red jacket.",
+      "correction": null,
+      "claim_id": "r2_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is looking at the man.",
+      "correction": null,
+      "claim_id": "r2_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman has a concerned expression on her face.",
+      "correction": null,
+      "claim_id": "r2_c14"
+    }
+  ],
+  "seconds": 29.580446935004147
+}

@@ -1,0 +1,159 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The ground is covered in red and orange leaves, and the trees have sparse, autumn-colored foliage, indicating the season is fall.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's facial expression is one of questioning and slight exasperation as she looks at the man.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"Her arms are held out to her sides with her palms facing upwards, a common gesture for explaining or questioning.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The audio clearly captures the woman saying, 'No, it's not. It's second.' The timing of her speech aligns with her visible mouth movements.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"Her expression changes from questioning to a more assertive one as she speaks, and then she smiles slightly at the end of her sentence.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"She continues to hold her hands open and gesturing throughout her speech.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's head turns slightly towards the woman, indicating he is listening to her.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"He remains relatively still, with his back mostly to the camera, as he listens.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"In the background, a child is visible on a swing, and two other people are standing near the playground equipment.\", \"correction\": null, \"claim_id\": \"c9\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 3, \"c8\": 3, \"c9\": 3}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The ground is covered in red and orange leaves, and the trees have sparse, autumn-colored foliage, indicating the season is fall.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's facial expression is one of questioning and slight exasperation as she looks at the man.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "Her arms are held out to her sides with her palms facing upwards, a common gesture for explaining or questioning.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio clearly captures the woman saying, 'No, it's not. It's second.' The timing of her speech aligns with her visible mouth movements.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "Her expression changes from questioning to a more assertive one as she speaks, and then she smiles slightly at the end of her sentence.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "She continues to hold her hands open and gesturing throughout her speech.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's head turns slightly towards the woman, indicating he is listening to her.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "He remains relatively still, with his back mostly to the camera, as he listens.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "In the background, a child is visible on a swing, and two other people are standing near the playground equipment.",
+        "correction": null,
+        "claim_id": "c9"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 3,
+        "c8": 3,
+        "c9": 3
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene takes place outdoors in what appears to be a park during autumn, indicated by the fallen red leaves covering the ground."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A woman with dark hair pulled back looks towards a man off-screen to her right, speaking with a questioning expression."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "She stands with her arms slightly extended from her sides, palms up, in a gesture of explanation or exasperation."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "speech",
+          "text": "The woman says, 'No, it's not. It's second.'"
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "Her expression shifts from questioning to more assertive as she speaks, then softens into a slight smile."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "She maintains her open-handed gesturing throughout her statement."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "face",
+          "text": "The man, seen from behind, turns his head slightly towards the woman as he listens."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "body",
+          "text": "He remains mostly still, listening to the woman speak."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "surroundings",
+          "text": "In the background, other people are present: a child swings on a swing set, and two adults stand nearby."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 30.177191871684045
+}

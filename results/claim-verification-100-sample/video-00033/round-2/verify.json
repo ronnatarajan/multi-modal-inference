@@ -1,0 +1,96 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the exact phrase spoken by the character in the red shirt.\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"The character's eyebrows are visibly raised at 00:15.\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The character's eyebrows are visibly lowered at 00:16.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"The character's forehead is wrinkled at 00:15.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"The character's eyes are wide open at 00:15.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"The character's eyes are narrowed at 00:16.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"The character's mouth is open at 00:15.\", \"correction\": null, \"claim_id\": \"r2_c7\"}, {\"action\": \"supported\", \"evidence\": \"The character's mouth is closed at 00:16.\", \"correction\": null, \"claim_id\": \"r2_c8\"}, {\"action\": \"supported\", \"evidence\": \"The character extends his right arm forward with his palm up at 00:14.\", \"correction\": null, \"claim_id\": \"r2_c9\"}, {\"action\": \"supported\", \"evidence\": \"The character's left arm is resting on the counter at 00:14.\", \"correction\": null, \"claim_id\": \"r2_c10\"}, {\"action\": \"supported\", \"evidence\": \"The character's torso turns slightly to the left at 00:14.\", \"correction\": null, \"claim_id\": \"r2_c11\"}, {\"action\": \"supported\", \"evidence\": \"A man in a blue shirt and green pants is standing in the background throughout the clip.\", \"correction\": null, \"claim_id\": \"r2_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man in the blue shirt and green pants looks down at 00:15.\", \"correction\": null, \"claim_id\": \"r2_c13\"}, {\"action\": \"supported\", \"evidence\": \"The man in the blue shirt and green pants looks up at 00:16.\", \"correction\": null, \"claim_id\": \"r2_c14\"}, {\"action\": \"supported\", \"evidence\": \"The man in the red shirt turns his head to the left at 00:15.\", \"correction\": null, \"claim_id\": \"r2_c15\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the exact phrase spoken by the character in the red shirt.",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's eyebrows are visibly raised at 00:15.",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's eyebrows are visibly lowered at 00:16.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's forehead is wrinkled at 00:15.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's eyes are wide open at 00:15.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's eyes are narrowed at 00:16.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's mouth is open at 00:15.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's mouth is closed at 00:16.",
+      "correction": null,
+      "claim_id": "r2_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character extends his right arm forward with his palm up at 00:14.",
+      "correction": null,
+      "claim_id": "r2_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's left arm is resting on the counter at 00:14.",
+      "correction": null,
+      "claim_id": "r2_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's torso turns slightly to the left at 00:14.",
+      "correction": null,
+      "claim_id": "r2_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "A man in a blue shirt and green pants is standing in the background throughout the clip.",
+      "correction": null,
+      "claim_id": "r2_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man in the blue shirt and green pants looks down at 00:15.",
+      "correction": null,
+      "claim_id": "r2_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man in the blue shirt and green pants looks up at 00:16.",
+      "correction": null,
+      "claim_id": "r2_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man in the red shirt turns his head to the left at 00:15.",
+      "correction": null,
+      "claim_id": "r2_c15"
+    }
+  ],
+  "seconds": 36.39986042599776
+}

@@ -1,0 +1,538 @@
+{
+  "dataset": "/home/natara28/cs577/multi-modal-inference/data/sampled100",
+  "questions_sha256": "b1534db2df5bb77500ec23f9efcd44c5d70843d0f5d1c87a8e7d669e773c8cc2",
+  "videos": {
+    "video_2.mp4": [
+      922984,
+      1795590824000000000
+    ],
+    "video_6.mp4": [
+      1904465,
+      1795590824000000000
+    ],
+    "video_8.mp4": [
+      677575,
+      1795590824000000000
+    ],
+    "video_9.mp4": [
+      919583,
+      1795590824000000000
+    ],
+    "video_14.mp4": [
+      1457530,
+      1795590824000000000
+    ],
+    "video_18.mp4": [
+      1822503,
+      1795590824000000000
+    ],
+    "video_19.mp4": [
+      1201517,
+      1795590824000000000
+    ],
+    "video_20.mp4": [
+      696711,
+      1795590824000000000
+    ],
+    "video_21.mp4": [
+      1250747,
+      1795590824000000000
+    ],
+    "video_22.mp4": [
+      582986,
+      1795590824000000000
+    ],
+    "video_23.mp4": [
+      1619964,
+      1795590824000000000
+    ],
+    "video_26.mp4": [
+      1152271,
+      1795590824000000000
+    ],
+    "video_28.mp4": [
+      1150007,
+      1795590824000000000
+    ],
+    "video_35.mp4": [
+      1498739,
+      1795590824000000000
+    ],
+    "video_36.mp4": [
+      1984605,
+      1795590824000000000
+    ],
+    "video_37.mp4": [
+      1421818,
+      1795590824000000000
+    ],
+    "video_45.mp4": [
+      1138919,
+      1795590824000000000
+    ],
+    "video_48.mp4": [
+      482683,
+      1795590824000000000
+    ],
+    "video_52.mp4": [
+      1244752,
+      1795590824000000000
+    ],
+    "video_59.mp4": [
+      703834,
+      1795590824000000000
+    ],
+    "video_60.mp4": [
+      1819579,
+      1795590824000000000
+    ],
+    "video_61.mp4": [
+      2665205,
+      1795590824000000000
+    ],
+    "video_64.mp4": [
+      776232,
+      1795590824000000000
+    ],
+    "video_72.mp4": [
+      2372142,
+      1795590824000000000
+    ],
+    "video_73.mp4": [
+      812965,
+      1795590824000000000
+    ],
+    "video_76.mp4": [
+      886804,
+      1795590824000000000
+    ],
+    "video_77.mp4": [
+      2245555,
+      1795590824000000000
+    ],
+    "video_84.mp4": [
+      802544,
+      1795590824000000000
+    ],
+    "video_87.mp4": [
+      689538,
+      1795590824000000000
+    ],
+    "video_89.mp4": [
+      739820,
+      1795590824000000000
+    ],
+    "video_92.mp4": [
+      2027291,
+      1795590824000000000
+    ],
+    "video_94.mp4": [
+      1726195,
+      1795590824000000000
+    ],
+    "video_99.mp4": [
+      2495084,
+      1795590824000000000
+    ],
+    "video_105.mp4": [
+      1672766,
+      1795590824000000000
+    ],
+    "video_106.mp4": [
+      1130277,
+      1795590824000000000
+    ],
+    "video_112.mp4": [
+      1415955,
+      1795590824000000000
+    ],
+    "video_114.mp4": [
+      1365298,
+      1795590824000000000
+    ],
+    "video_147.mp4": [
+      640866,
+      1795590824000000000
+    ],
+    "video_148.mp4": [
+      1104531,
+      1795590824000000000
+    ],
+    "video_150.mp4": [
+      1585344,
+      1795590824000000000
+    ],
+    "video_157.mp4": [
+      1714435,
+      1795590824000000000
+    ],
+    "video_160.mp4": [
+      937500,
+      1795590824000000000
+    ],
+    "video_168.mp4": [
+      2127397,
+      1795590824000000000
+    ],
+    "video_169.mp4": [
+      1123573,
+      1795590824000000000
+    ],
+    "video_177.mp4": [
+      801982,
+      1795590824000000000
+    ],
+    "video_193.mp4": [
+      1572688,
+      1795590824000000000
+    ],
+    "video_206.mp4": [
+      953125,
+      1795590824000000000
+    ],
+    "video_207.mp4": [
+      1256522,
+      1795590824000000000
+    ],
+    "video_208.mp4": [
+      844793,
+      1795590824000000000
+    ],
+    "video_213.mp4": [
+      1807286,
+      1795590824000000000
+    ],
+    "video_215.mp4": [
+      392830,
+      1795590824000000000
+    ],
+    "video_217.mp4": [
+      530963,
+      1795590824000000000
+    ],
+    "video_222.mp4": [
+      1308829,
+      1795590824000000000
+    ],
+    "video_224.mp4": [
+      936344,
+      1795590824000000000
+    ],
+    "video_227.mp4": [
+      1061761,
+      1795590824000000000
+    ],
+    "video_232.mp4": [
+      536839,
+      1795590824000000000
+    ],
+    "video_233.mp4": [
+      1505107,
+      1795590824000000000
+    ],
+    "video_236.mp4": [
+      1429308,
+      1795590824000000000
+    ],
+    "video_240.mp4": [
+      1344455,
+      1795590824000000000
+    ],
+    "video_243.mp4": [
+      1745371,
+      1795590824000000000
+    ],
+    "video_244.mp4": [
+      718844,
+      1795590824000000000
+    ],
+    "video_249.mp4": [
+      1159773,
+      1795590824000000000
+    ],
+    "video_253.mp4": [
+      2514612,
+      1795590824000000000
+    ],
+    "video_258.mp4": [
+      453336,
+      1795590824000000000
+    ],
+    "video_267.mp4": [
+      1238738,
+      1795590824000000000
+    ],
+    "video_269.mp4": [
+      1699746,
+      1795590824000000000
+    ],
+    "video_273.mp4": [
+      715937,
+      1795590824000000000
+    ],
+    "video_274.mp4": [
+      682802,
+      1795590824000000000
+    ],
+    "video_278.mp4": [
+      1489923,
+      1795590824000000000
+    ],
+    "video_280.mp4": [
+      1912639,
+      1795590824000000000
+    ],
+    "video_282.mp4": [
+      1040055,
+      1795590824000000000
+    ],
+    "video_286.mp4": [
+      1517589,
+      1795590824000000000
+    ],
+    "video_290.mp4": [
+      1033098,
+      1795590824000000000
+    ],
+    "video_294.mp4": [
+      1511114,
+      1795590824000000000
+    ],
+    "video_298.mp4": [
+      1379825,
+      1795590824000000000
+    ],
+    "video_299.mp4": [
+      965036,
+      1795590824000000000
+    ],
+    "video_306.mp4": [
+      1814765,
+      1795590824000000000
+    ],
+    "video_308.mp4": [
+      2417482,
+      1795590824000000000
+    ],
+    "video_319.mp4": [
+      1756907,
+      1795590824000000000
+    ],
+    "video_322.mp4": [
+      698668,
+      1795590824000000000
+    ],
+    "video_323.mp4": [
+      687019,
+      1795590824000000000
+    ],
+    "video_330.mp4": [
+      1490559,
+      1795590824000000000
+    ],
+    "video_333.mp4": [
+      795440,
+      1795590824000000000
+    ],
+    "video_334.mp4": [
+      1568562,
+      1795590824000000000
+    ],
+    "video_338.mp4": [
+      1333569,
+      1795590824000000000
+    ],
+    "video_349.mp4": [
+      1033815,
+      1795590824000000000
+    ],
+    "video_351.mp4": [
+      1236983,
+      1795590824000000000
+    ],
+    "video_359.mp4": [
+      1979006,
+      1795590824000000000
+    ],
+    "video_368.mp4": [
+      440596,
+      1795590824000000000
+    ],
+    "video_378.mp4": [
+      849409,
+      1795590824000000000
+    ],
+    "video_379.mp4": [
+      659183,
+      1795590824000000000
+    ],
+    "video_383.mp4": [
+      633518,
+      1795590824000000000
+    ],
+    "video_393.mp4": [
+      2499044,
+      1795590824000000000
+    ],
+    "video_398.mp4": [
+      870036,
+      1795590824000000000
+    ],
+    "video_409.mp4": [
+      808302,
+      1795590824000000000
+    ],
+    "video_413.mp4": [
+      636301,
+      1795590824000000000
+    ],
+    "video_417.mp4": [
+      1047958,
+      1795590824000000000
+    ],
+    "video_419.mp4": [
+      945305,
+      1795590824000000000
+    ],
+    "video_428.mp4": [
+      1855258,
+      1795590824000000000
+    ],
+    "video_430.mp4": [
+      1122089,
+      1795590824000000000
+    ]
+  },
+  "video_order": [
+    "video_2.mp4",
+    "video_6.mp4",
+    "video_8.mp4",
+    "video_9.mp4",
+    "video_14.mp4",
+    "video_18.mp4",
+    "video_19.mp4",
+    "video_20.mp4",
+    "video_21.mp4",
+    "video_22.mp4",
+    "video_23.mp4",
+    "video_26.mp4",
+    "video_28.mp4",
+    "video_35.mp4",
+    "video_36.mp4",
+    "video_37.mp4",
+    "video_45.mp4",
+    "video_48.mp4",
+    "video_52.mp4",
+    "video_59.mp4",
+    "video_60.mp4",
+    "video_61.mp4",
+    "video_64.mp4",
+    "video_72.mp4",
+    "video_73.mp4",
+    "video_76.mp4",
+    "video_77.mp4",
+    "video_84.mp4",
+    "video_87.mp4",
+    "video_89.mp4",
+    "video_92.mp4",
+    "video_94.mp4",
+    "video_99.mp4",
+    "video_105.mp4",
+    "video_106.mp4",
+    "video_112.mp4",
+    "video_114.mp4",
+    "video_147.mp4",
+    "video_148.mp4",
+    "video_150.mp4",
+    "video_157.mp4",
+    "video_160.mp4",
+    "video_168.mp4",
+    "video_169.mp4",
+    "video_177.mp4",
+    "video_193.mp4",
+    "video_206.mp4",
+    "video_207.mp4",
+    "video_208.mp4",
+    "video_213.mp4",
+    "video_215.mp4",
+    "video_217.mp4",
+    "video_222.mp4",
+    "video_224.mp4",
+    "video_227.mp4",
+    "video_232.mp4",
+    "video_233.mp4",
+    "video_236.mp4",
+    "video_240.mp4",
+    "video_243.mp4",
+    "video_244.mp4",
+    "video_249.mp4",
+    "video_253.mp4",
+    "video_258.mp4",
+    "video_267.mp4",
+    "video_269.mp4",
+    "video_273.mp4",
+    "video_274.mp4",
+    "video_278.mp4",
+    "video_280.mp4",
+    "video_282.mp4",
+    "video_286.mp4",
+    "video_290.mp4",
+    "video_294.mp4",
+    "video_298.mp4",
+    "video_299.mp4",
+    "video_306.mp4",
+    "video_308.mp4",
+    "video_319.mp4",
+    "video_322.mp4",
+    "video_323.mp4",
+    "video_330.mp4",
+    "video_333.mp4",
+    "video_334.mp4",
+    "video_338.mp4",
+    "video_349.mp4",
+    "video_351.mp4",
+    "video_359.mp4",
+    "video_368.mp4",
+    "video_378.mp4",
+    "video_379.mp4",
+    "video_383.mp4",
+    "video_393.mp4",
+    "video_398.mp4",
+    "video_409.mp4",
+    "video_413.mp4",
+    "video_417.mp4",
+    "video_419.mp4",
+    "video_428.mp4",
+    "video_430.mp4"
+  ],
+  "prompts": {
+    "describe": "Watch the entire clip with audio. Return compact JSON with a \"moments\" array in playback order. Each moment has an \"observations\" array, and each observation has \"kind\" and \"text\" string fields. Do not use timestamps.\nInclude the opening shot and begin a new moment at each distinct cut, speaker change, or meaningful change in visible action. Anchor observations with concrete cues such as \"in the opening shot,\" \"after the cut,\" or \"while the line is spoken\" when the clip supports them. Group observations that happen together. If speech continues across a cut, describe the audible overlap without assigning the words to the person on screen unless the evidence supports that attribution.\nFor every moment, check speech, face, body, and surroundings separately. For the visible speaker, look for concrete changes in the eyebrows, eyes, mouth, and jaw; describe the movement or position you can see. For body, check hands, posture, and head movement. For surroundings, include relevant changes such as a cut or another person's action. Use kind speech, face, body, or surroundings. Put on-screen text under surroundings, not speech. Leave out any category you cannot observe or hear clearly; never invent a detail to fill a category. Write one observable fact per entry. Identify the speaker when you can tell who spoke and quote only clearly audible words. Describe facial movements and body actions without guessing emotions. Report persistent surroundings once. Repeat an action only if it clearly happens again. End after the last distinct moment. Return JSON without extra fields or Markdown.\n",
+    "decide": "### Task Overview\nYou are a socially intelligent body language expert. Your task is to interpret a\nperson's body language. You will be given observations from a video clip with one\nmain speaker and asked which interpretation of their body language is better.\nFollow the Task Guidelines and the Response Format.\n### Task Guidelines\n- You are given observations from a video clip with one main speaker.\n- You are given one fact about the speaker's body language, and two possible\ninterpretations of that body language.\n- Think out loud about which interpretation is better given the observations from\nthe video (2-3 sentences).\n- Finally, give your answer according to the Response Format.\n### Response Format\nThinking out loud: <your thoughts about which interpretation is better (2-3\nsentences)>\nAnswer: <A OR B>\n### Observations from the Video Clip\n{assertions}\n### Fact\n{fact_text}\n### Interpretations\nA. {inference_A}\nB. {inference_B}\n### Response\n",
+    "timeline_verify": "Verify this timeline against the original video and audio. Check every claim individually, using audio for speech and video for visible behavior. Independently verify the order and grouping of the moments. Return only JSON:\n{\"judgments\":[{\"claim_id\":\"c1\",\"action\":\"supported\",\"evidence\":\"brief evidence\",\"correction\":null}],\"timing\":{\"status\":\"supported\",\"groups\":[[1],[2]],\"moves\":{}}}\nInclude each claim ID exactly once. Actions: supported, needs_update (give a specific correction and observed evidence), delete (unsupported with no reliable replacement), unclear (insufficient evidence). Use null correction for other actions.\nTiming status is supported, needs_update, or unclear. Include all input moment IDs exactly once in groups. For supported or unclear, retain the input grouping and order with empty moves. For needs_update, return the corrected groups in playback order (for example [[1],[3],[2]]). Combine IDs in a group only for simultaneous moments. To move an individual retained claim to an existing moment, use moves mapping claim ID to moment ID. Keep evidence short. Do not invent timing or observations.\n\nAlso check for an omitted shot, speaker change, or distinct event that matters to the sequence. If one is missing and cannot be represented by reordering or moving the existing claims, set timing status to unclear, keep the input groups and empty moves, and briefly describe what is missing in timing.missing_evidence. Do not invent a new claim ID.\n"
+  },
+  "generation": {
+    "qwen": "Qwen3-Omni-30B-A3B-Instruct",
+    "weights_revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+    "temperature": 0.0,
+    "seed": 0,
+    "max_tokens": 512,
+    "verify_max_tokens": 2048,
+    "frames": 36,
+    "audio": true,
+    "timeline_description_max_tokens": 768,
+    "timeline_description_repetition_penalty": 1.1
+  },
+  "source_sha256": {
+    "experiments/verification/workflow.py": "5f31417085faf562c12b8f4695dc6541e96b9c8ac2b25d7b0a569fa97132c36a",
+    "experiments/verification/run_timeline.py": "1abb310860374d7033bb86b774eecaad01b0e70a96a8a8dee9d635c9b310dda0",
+    "experiments/verification/timeline.py": "e599138a71c768deb4d8763a04f2c585843b74ace2487dda494df67c335951fe",
+    "pipeline.py": "06065701f89bd495cea3c14bc02a10cf2df1434950ff193f2436b8a8bd1183c6",
+    "qwen_omni.py": "d117daa7df312a244786b2ef9b726acac8530c8bcef6b37ea48cbb6202372082",
+    "run_baseline.py": "d129e5a699ab5786a3bccce2f4d3b805dd8f0bc3a2b9259f03881a1ea4f3a670",
+    "requirements.txt": "333b2aaa87acdf1ed475676952e50a1c862ee3f7ef1d16b1fbfe26bacbadf052",
+    "scripts/env.sh": "1a483d07e3f422b4835e831cfb6f8db866e0d63346e880bee4457bcdca18fe53"
+  },
+  "revision": "3b648cc2fe360e46fc74e6d81f9152a4c4a400c8",
+  "mode": "timeline",
+  "output_schema_sha256": "fea41da2ec170d43d64bba888ab28b95d338ebd354a4a6d60cda361fd6943e12"
+}

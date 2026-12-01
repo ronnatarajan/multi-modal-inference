@@ -1,0 +1,127 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a male voice saying, 'I know it sounds crazy.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man in the video is looking towards the woman on his right, speaking with his mouth open and raised eyebrows.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's left hand is seen moving in a gesturing motion as he speaks.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"A poster with Cyrillic text is visible on the wall in the background.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is closed, and he is looking down and then back up, indicating he is listening.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man stops gesturing and stands still, listening to the other person.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The background environment, including the poster, remains consistent.\", \"correction\": null, \"claim_id\": \"c7\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1, \"c5\": 2, \"c6\": 2, \"c7\": 2}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains a male voice saying, 'I know it sounds crazy.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the video is looking towards the woman on his right, speaking with his mouth open and raised eyebrows.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's left hand is seen moving in a gesturing motion as he speaks.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "A poster with Cyrillic text is visible on the wall in the background.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's mouth is closed, and he is looking down and then back up, indicating he is listening.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man stops gesturing and stands still, listening to the other person.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The background environment, including the poster, remains consistent.",
+        "correction": null,
+        "claim_id": "c7"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "I know it sounds crazy."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A man with dark hair looks towards his right, speaking with his mouth open and eyebrows raised."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man gestures with his left hand while talking."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "In the background, there is a poster with Cyrillic text on the wall."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man closes his mouth and listens intently, looking slightly down and then back up."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "The man stops gesturing and stands still, listening."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "The scene remains unchanged from the previous moment."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 21.358364851010265
+}

@@ -1,0 +1,108 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker says the words 'Scared, happy.'\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are raised.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead is wrinkled.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are open wide.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's nose is flared.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's cheeks are raised.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips are parted.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand is raised with the palm facing up.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's left hand is raised with the palm facing down.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"The other person is sitting at a desk.\", \"correction\": null, \"claim_id\": \"r3_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker is sitting at a desk.\", \"correction\": null, \"claim_id\": \"r3_c12\"}, {\"action\": \"supported\", \"evidence\": \"The speaker is wearing a red shirt.\", \"correction\": null, \"claim_id\": \"r3_c13\"}, {\"action\": \"supported\", \"evidence\": \"The other person is wearing a green shirt.\", \"correction\": null, \"claim_id\": \"r3_c14\"}, {\"action\": \"supported\", \"evidence\": \"There is a picture on the desk.\", \"correction\": null, \"claim_id\": \"r3_c15\"}, {\"action\": \"supported\", \"evidence\": \"There is a phone on the desk.\", \"correction\": null, \"claim_id\": \"r3_c16\"}, {\"action\": \"supported\", \"evidence\": \"There is a water cooler in the background.\", \"correction\": null, \"claim_id\": \"r3_c17\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker says the words 'Scared, happy.'",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are raised.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead is wrinkled.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are open wide.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's nose is flared.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's cheeks are raised.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips are parted.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand is raised with the palm facing up.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's left hand is raised with the palm facing down.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person is sitting at a desk.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker is sitting at a desk.",
+      "correction": null,
+      "claim_id": "r3_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker is wearing a red shirt.",
+      "correction": null,
+      "claim_id": "r3_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person is wearing a green shirt.",
+      "correction": null,
+      "claim_id": "r3_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "There is a picture on the desk.",
+      "correction": null,
+      "claim_id": "r3_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "There is a phone on the desk.",
+      "correction": null,
+      "claim_id": "r3_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "There is a water cooler in the background.",
+      "correction": null,
+      "claim_id": "r3_c17"
+    }
+  ],
+  "seconds": 33.91094690421596
+}

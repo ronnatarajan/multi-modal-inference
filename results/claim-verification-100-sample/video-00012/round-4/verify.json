@@ -1,0 +1,72 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r4_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The audio contains the line, 'They delivered it to the wrong address again.'\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's eyebrows are visibly raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's forehead has visible wrinkles.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's eyes are wide open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's eyes are directed forward, looking at someone off-screen.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's mouth is slightly open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"Both of the man's hands are resting on the table.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"One of the man's hands is positioned near the open pizza box.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's torso is leaning forward slightly.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"A person in a black shirt walks from the left side of the frame to the right.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The person in the black shirt partially blocks the view of the man.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "action": "supported",
+      "evidence": "The audio contains the line, 'They delivered it to the wrong address again.'",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c2",
+      "action": "supported",
+      "evidence": "The man's eyebrows are visibly raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c3",
+      "action": "supported",
+      "evidence": "The man's forehead has visible wrinkles.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c4",
+      "action": "supported",
+      "evidence": "The man's eyes are wide open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c5",
+      "action": "supported",
+      "evidence": "The man's eyes are directed forward, looking at someone off-screen.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c6",
+      "action": "supported",
+      "evidence": "The man's mouth is slightly open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c7",
+      "action": "supported",
+      "evidence": "Both of the man's hands are resting on the table.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c8",
+      "action": "supported",
+      "evidence": "One of the man's hands is positioned near the open pizza box.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c9",
+      "action": "supported",
+      "evidence": "The man's torso is leaning forward slightly.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c10",
+      "action": "supported",
+      "evidence": "A person in a black shirt walks from the left side of the frame to the right.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c11",
+      "action": "supported",
+      "evidence": "The person in the black shirt partially blocks the view of the man.",
+      "correction": null
+    }
+  ],
+  "seconds": 32.26233423408121
+}

@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_308_0",
+      "reply": "Thinking out loud: The woman's relaxed posture with arms hanging by her sides typically signals comfort and ease, especially when contrasted with the speaker's tense facial expressions and forward-leaning body language. Given that the speaker is expressing frustration and surprise, the relaxed posture likely reflects a lack of concern or emotional investment rather than defeat. Therefore, the interpretation aligning with confidence and comfort is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a relaxed posture with her arms hanging by her sides.",
+      "inference_A": "Her relaxed posture may indicate that she is feeling defeated or resigned in the conversation.",
+      "inference_B": "Her relaxed posture suggests that she is feeling confident and comfortable in the conversation.",
+      "chosen_interpretation": "Her relaxed posture suggests that she is feeling confident and comfortable in the conversation.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_308_0",
+      "reply": "Thinking out loud: The woman's relaxed posture with arms hanging by her sides typically signals comfort and ease, especially when contrasted with the speaker's tense facial expressions and forward-leaning body language. Given that the speaker is expressing frustration and surprise, the relaxed posture likely reflects a lack of concern or emotional investment rather than defeat. Therefore, the interpretation aligning with confidence and comfort is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a relaxed posture with her arms hanging by her sides.",
+      "inference_A": "Her relaxed posture may indicate that she is feeling defeated or resigned in the conversation.",
+      "inference_B": "Her relaxed posture suggests that she is feeling confident and comfortable in the conversation.",
+      "chosen_interpretation": "Her relaxed posture suggests that she is feeling confident and comfortable in the conversation.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.055902893189341
+}

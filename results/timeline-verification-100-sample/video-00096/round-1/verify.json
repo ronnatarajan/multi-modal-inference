@@ -1,0 +1,101 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The blonde woman is seen looking down and speaking in the first moment.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The audio matches the spoken words of the blonde woman in the first moment.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The camera cuts to the brunette woman in the second moment, who is looking up and speaking.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The brunette woman is seen gesturing with her hands while talking in the second moment.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The audio matches the spoken words of the brunette woman in the second moment.\", \"correction\": null, \"claim_id\": \"c5\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 2, \"c4\": 2, \"c5\": 2}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The blonde woman is seen looking down and speaking in the first moment.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio matches the spoken words of the blonde woman in the first moment.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The camera cuts to the brunette woman in the second moment, who is looking up and speaking.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The brunette woman is seen gesturing with her hands while talking in the second moment.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio matches the spoken words of the brunette woman in the second moment.",
+        "correction": null,
+        "claim_id": "c5"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 2,
+        "c4": 2,
+        "c5": 2
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "face",
+          "text": "A blonde woman looks down and speaks."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Right, I know, I know. So it's just not a big deal."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 2,
+          "kind": "face",
+          "text": "The camera cuts to a brunette woman looking up and speaking with a concerned expression."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "body",
+          "text": "She gestures with her hands while talking."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "speech",
+          "text": "I don't think so."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 18.09320639865473
+}

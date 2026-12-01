@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_19_0",
+      "reply": "Thinking out loud: The woman's eyes being bright and lively could indicate genuine joy, especially since her facial expressions include raised eyebrows and open eyes, which are often associated with positive emotions. However, her arms are crossed, which can signal defensiveness or discomfort, and her forehead wrinkles might suggest tension. While the bright eyes could be interpreted as masking negative emotions, the overall context doesn't strongly support anger or disgust. The combination of open, expressive eyes and active facial muscles leans more toward genuine engagement or amusement rather than suppression.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are bright and lively.",
+      "inference_A": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "inference_B": "The brightness and liveliness of her eyes suggest that she is masking her true feelings of disgust and/or anger.",
+      "chosen_interpretation": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_19_0",
+      "reply": "Thinking out loud: The woman's eyes being bright and lively could indicate genuine joy, especially since her facial expressions include raised eyebrows and open eyes, which are often associated with positive emotions. However, her arms are crossed, which can signal defensiveness or discomfort, and her forehead wrinkles might suggest tension. While the bright eyes could be interpreted as masking negative emotions, the overall context doesn't strongly support anger or disgust. The combination of open, expressive eyes and active facial muscles leans more toward genuine engagement or amusement rather than suppression.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are bright and lively.",
+      "inference_A": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "inference_B": "The brightness and liveliness of her eyes suggest that she is masking her true feelings of disgust and/or anger.",
+      "chosen_interpretation": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 5.020035164896399
+}

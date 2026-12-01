@@ -1,0 +1,55 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Tell me something, Joey.\"\nFace and body: The woman's eyes are closed. Her mouth is open. Her arms are crossed. She uncrosses her arms and moves her legs. She moves her arms and hands.\nRest of the clip: A man sits on the couch next to the woman.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The woman says, “Tell me something, Joey.”"
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The woman's eyes are closed."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The woman's mouth is open."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The woman's arms are crossed."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The woman uncrosses her arms."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The woman moves her legs."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The woman moves her arms."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The woman moves her hands."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "A man sits on the couch next to the woman."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.9040890038013458e-06
+}

@@ -1,0 +1,19 @@
+{
+  "video": "video_299.mp4",
+  "k": 5,
+  "description": "Speech: \"The winner is...\"\nFace and body: The man's eyebrows are slightly furrowed. His eyes are looking down. His mouth is closed. He brings his right hand up to his mouth and covers it. He then lowers his hand and brings it back up to his mouth, covering it again.\nRest of the clip: The man remains seated in the black recliner chair. His hands are clasped in his lap. He brings his right hand up to his mouth and covers it. He then lowers his hand and brings it back up to his mouth, covering it again.",
+  "final_claims": "- The speaker says, “The winner is...”.  \n- The man's eyebrows are slightly furrowed.  \n- The man's eyes are looking down.  \n- The man's mouth is closed.  \n- The man brings his right hand up to his mouth and covers it.  \n- The man lowers his right hand.  \n- The man brings his right hand up to his mouth again and covers it.  \n- The man remains seated in a black recliner chair.  \n- The man's hands are clasped in his lap.  \n- The man brings his right hand up to his mouth and covers it.  \n- The man lowers his right hand.  \n- The man brings his right hand up to his mouth again and covers it.",
+  "predictions": [
+    {
+      "qid": "video_299_0",
+      "reply": "Thinking out loud: The furrowed brow and downward gaze are often associated with negative emotions like sadness or concern, but in this context, the repeated hand-to-mouth gesture and the dramatic pause before revealing a winner suggest anticipation or nervousness rather than sadness. The speaker’s overall demeanor seems more aligned with tension or suspense than with genuine sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is a furrowed brow and a downward gaze.",
+      "inference_A": "The facial expression indicates the speaker is feeling sadness.",
+      "inference_B": "The facial expression does not indicate that the speaker is feeling sadness.",
+      "chosen_interpretation": "The facial expression does not indicate that the speaker is feeling sadness.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

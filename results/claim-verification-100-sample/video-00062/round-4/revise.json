@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Just a bit of shopping. How've you been?\"\nFace and body: The man's eyebrows are slightly raised. His forehead is smooth. His eyes are open and looking forward. His nose is visible. His cheeks are neutral. His mouth is slightly open as he speaks, then closes. His lips move as he talks. His right hand is raised with the palm facing forward, then lowered. His left hand is near his waist. His torso is upright. His arms are at his sides.\nRest of the clip: A person walks past in the foreground. A woman pushes a shopping cart. A man in a red apron stands behind a counter.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The speaker says, \"Just a bit of shopping. How've you been?\""
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are slightly raised."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The speaker's forehead is smooth."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The speaker's eyes are open and looking forward."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The speaker's nose is visible."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The speaker's cheeks are neutral."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The speaker's mouth is slightly open as he speaks, then closes."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The speaker's lips move as he talks."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The speaker's right hand is raised with the palm facing forward, then lowered."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The speaker's left hand is near his waist."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "The speaker's torso is upright."
+      },
+      {
+        "claim_id": "r4_c12",
+        "action": "supported",
+        "text": "The speaker's arms are at his sides."
+      },
+      {
+        "claim_id": "r4_c13",
+        "action": "supported",
+        "text": "A person walks past in the foreground."
+      },
+      {
+        "claim_id": "r4_c14",
+        "action": "supported",
+        "text": "A woman pushes a shopping cart."
+      },
+      {
+        "claim_id": "r4_c15",
+        "action": "supported",
+        "text": "A man in a red apron stands behind a counter."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.6080015231855214e-06
+}

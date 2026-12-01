@@ -1,0 +1,72 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth is open and her facial expression matches the sentiment of the spoken words.\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"At the start of the speech, the woman's eyebrows are raised, indicating a positive or surprised expression.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are open and directed forward, consistent with looking at the person she is speaking to.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open, showing her teeth, as she speaks.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"After speaking, the woman's eyebrows lower, indicating a shift in emotion, possibly to thoughtfulness or disappointment.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"After speaking, the woman's eyes look down towards the flowers she is holding.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"After speaking, the woman's head tilts slightly downward, consistent with looking at the flowers.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman is holding a bouquet of white flowers in front of her torso.\", \"correction\": null, \"claim_id\": \"r5_c8\"}, {\"action\": \"supported\", \"evidence\": \"A man is partially visible on the right side of the frame.\", \"correction\": null, \"claim_id\": \"r5_c9\"}, {\"action\": \"supported\", \"evidence\": \"The man is facing the woman, indicating he is the recipient of her speech.\", \"correction\": null, \"claim_id\": \"r5_c10\"}, {\"action\": \"supported\", \"evidence\": \"The woman continues to hold the bouquet of flowers throughout the clip.\", \"correction\": null, \"claim_id\": \"r5_c11\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open and her facial expression matches the sentiment of the spoken words.",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "At the start of the speech, the woman's eyebrows are raised, indicating a positive or surprised expression.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are open and directed forward, consistent with looking at the person she is speaking to.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open, showing her teeth, as she speaks.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "After speaking, the woman's eyebrows lower, indicating a shift in emotion, possibly to thoughtfulness or disappointment.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "After speaking, the woman's eyes look down towards the flowers she is holding.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "After speaking, the woman's head tilts slightly downward, consistent with looking at the flowers.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is holding a bouquet of white flowers in front of her torso.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "A man is partially visible on the right side of the frame.",
+      "correction": null,
+      "claim_id": "r5_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is facing the woman, indicating he is the recipient of her speech.",
+      "correction": null,
+      "claim_id": "r5_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman continues to hold the bouquet of flowers throughout the clip.",
+      "correction": null,
+      "claim_id": "r5_c11"
+    }
+  ],
+  "seconds": 28.2585225738585
+}

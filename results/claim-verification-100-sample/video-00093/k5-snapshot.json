@@ -1,0 +1,63 @@
+{
+  "video": "video_398.mp4",
+  "k": 5,
+  "description": "Speech: \"It's not possible.\"\nFace and body: The woman's eyebrows are slightly raised. Her eyes are open and looking towards the man. Her mouth is slightly open as she speaks, then closes. Her right hand moves from her chest to her left arm, and her left hand rests on the man's shoulder. Her torso remains relatively still.\nRest of the clip: The man lies on his back, looking up at the woman. His mouth is slightly open. The woman is lying on her side, propped up on her left arm, with her right hand resting on her chest.",
+  "final_claims": "- The woman says, \"It's not possible.\"\n- The woman's eyebrows are slightly raised.\n- The woman's eyes are open and looking towards the man.\n- The woman's mouth is slightly open as she speaks, then closes.\n- The woman's right hand moves from her chest to her left arm.\n- The woman's left hand rests on the man's shoulder.\n- The woman's torso remains relatively still.\n- The man lies on his back, looking up at the woman.\n- The man's mouth is slightly open.\n- The woman is lying on her side, propped up on her left arm.\n- The woman's right hand rests on her chest.",
+  "predictions": [
+    {
+      "qid": "video_398_0",
+      "reply": "Thinking out loud: The woman's eyes are slightly squinted and her mouth is slightly open, which could suggest a smile, but her overall expression and the context of saying \"It's not possible\" imply skepticism or disbelief rather than happiness. Additionally, her hand gestures and posture suggest she is trying to convey a serious or firm message, making a smile less likely.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are slightly squinted, and her mouth is slightly open.",
+      "inference_A": "This indicates that she is smiling.",
+      "inference_B": "This does not indicate that she is smiling.",
+      "chosen_interpretation": "This does not indicate that she is smiling.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_398_1",
+      "reply": "Thinking out loud: The woman's smile, combined with her open eyes and direct gaze, suggests a positive emotional state rather than suppression. Her hand gestures—resting on the man's shoulder and moving from her chest to his arm—indicate warmth and connection, which aligns more with genuine joy than masking anger. The overall relaxed posture and physical closeness further support a happy and affectionate interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is smiling.",
+      "inference_A": "She is masking her anger with a smile.",
+      "inference_B": "Her facial expression appears to be joyful and happy.",
+      "chosen_interpretation": "Her facial expression appears to be joyful and happy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_2",
+      "reply": "Thinking out loud: The woman's smile, combined with her relaxed posture and gentle hand placement on the man's shoulder, suggests comfort and engagement rather than distress. Her eyes are open and directed at him, and her body language appears open and connected, which aligns more with enjoyment than masking fear.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is smiling.",
+      "inference_A": "She is trying to mask her fear with a smile.",
+      "inference_B": "She seems to be enjoying the conversation.",
+      "chosen_interpretation": "She seems to be enjoying the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_3",
+      "reply": "Thinking out loud: The woman's slight lean toward the man, combined with her hand resting on his shoulder and her direct eye contact, suggests a desire to maintain physical and emotional connection. These gestures, along with her open mouth and engaged posture, indicate comfort and intimacy rather than distance or disengagement. Therefore, the lean is best interpreted as a sign of closeness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a slight lean towards the man.",
+      "inference_A": "The slight lean does not indicate a sense of closeness and intimacy.",
+      "inference_B": "The slight lean indicates a sense of closeness and intimacy.",
+      "chosen_interpretation": "The slight lean indicates a sense of closeness and intimacy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_4",
+      "reply": "Thinking out loud: The woman's relaxed posture, combined with her gentle hand movements and direct eye contact, suggests she is at ease in the situation. Her physical closeness and touch, such as resting her hand on the man's shoulder, further reinforce a sense of comfort and emotional openness. Therefore, the relaxed posture likely reflects comfort rather than discomfort.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is lying on the bed with a relaxed posture.",
+      "inference_A": "Her relaxed posture indicates a sense of comfort and ease.",
+      "inference_B": "Her relaxed posture does not indicate a sense of comfort and ease.",
+      "chosen_interpretation": "Her relaxed posture indicates a sense of comfort and ease.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

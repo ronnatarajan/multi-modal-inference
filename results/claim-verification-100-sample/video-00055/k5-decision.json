@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_232_0",
+      "reply": "Thinking out loud: The speaker is clearly saying \"No touch, no touch,\" which directly indicates they are speaking. The open mouth aligns with this verbal communication, making it a natural part of their speech rather than a reaction unrelated to speaking. Therefore, interpretation A is consistent with the observed actions and context.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's mouth is open.",
+      "inference_A": "The open mouth suggests they are speaking or reacting to something.",
+      "inference_B": "The open mouth does not suggest that they are speaking or reacting to something.",
+      "chosen_interpretation": "The open mouth suggests they are speaking or reacting to something.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_232_1",
+      "reply": "Thinking out loud: The speaker's raised eyebrows, wide eyes, and open mouth suggest heightened alertness or urgency rather than sadness. The outward-facing palm and the firm stance with the hand on the door indicate a defensive or assertive posture, reinforcing the need to communicate a clear boundary. These cues align more closely with emphasizing a point or conveying urgency than expressing sadness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is gesturing with their hands.",
+      "inference_A": "The hand gestures indicate that the speaker is expressing their feelings of sadness or reflecting on a difficult experience.",
+      "inference_B": "The hand gestures suggest they are trying to emphasize their points or convey urgency.",
+      "chosen_interpretation": "The hand gestures suggest they are trying to emphasize their points or convey urgency.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_232_0",
+      "reply": "Thinking out loud: The speaker is clearly saying \"No touch, no touch,\" which directly indicates they are speaking. The open mouth aligns with this verbal communication, making it a natural part of their speech rather than a reaction unrelated to speaking. Therefore, interpretation A is consistent with the observed actions and context.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's mouth is open.",
+      "inference_A": "The open mouth suggests they are speaking or reacting to something.",
+      "inference_B": "The open mouth does not suggest that they are speaking or reacting to something.",
+      "chosen_interpretation": "The open mouth suggests they are speaking or reacting to something.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_232_1",
+      "reply": "Thinking out loud: The speaker's raised eyebrows, wide eyes, and open mouth suggest heightened alertness or urgency rather than sadness. The outward-facing palm and the firm stance with the hand on the door indicate a defensive or assertive posture, reinforcing the need to communicate a clear boundary. These cues align more closely with emphasizing a point or conveying urgency than expressing sadness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is gesturing with their hands.",
+      "inference_A": "The hand gestures indicate that the speaker is expressing their feelings of sadness or reflecting on a difficult experience.",
+      "inference_B": "The hand gestures suggest they are trying to emphasize their points or convey urgency.",
+      "chosen_interpretation": "The hand gestures suggest they are trying to emphasize their points or convey urgency.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.224396842997521
+}

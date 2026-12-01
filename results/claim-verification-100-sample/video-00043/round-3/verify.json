@@ -1,0 +1,78 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker says, 'I wrote that one as a joke for you.'\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are raised.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead is wrinkled.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are moving in front of her body.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's arms are bent at the elbows.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is slightly leaning forward.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker brings her hands together in front of her chest.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are clasped together.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's fingers are interlocked.\", \"correction\": null, \"claim_id\": \"r3_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are moving slightly.\", \"correction\": null, \"claim_id\": \"r3_c12\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker says, 'I wrote that one as a joke for you.'",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are raised.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead is wrinkled.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are moving in front of her body.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's arms are bent at the elbows.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is slightly leaning forward.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker brings her hands together in front of her chest.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are clasped together.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's fingers are interlocked.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are moving slightly.",
+      "correction": null,
+      "claim_id": "r3_c12"
+    }
+  ],
+  "seconds": 25.882334623020142
+}

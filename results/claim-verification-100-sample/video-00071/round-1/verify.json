@@ -1,0 +1,150 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the exact phrase spoken by the speaker.\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised at the beginning of the clip.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly lowered at the end of the clip.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead wrinkles are visible when they speak.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide open while speaking.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are narrowed when they speak.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open while speaking.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is closed at the end of the clip.\", \"correction\": null, \"claim_id\": \"r1_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips are pursed while speaking.\", \"correction\": null, \"claim_id\": \"r1_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips stretch while speaking.\", \"correction\": null, \"claim_id\": \"r1_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's arms extend forward as they gesture.\", \"correction\": null, \"claim_id\": \"r1_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's arms retract after gesturing.\", \"correction\": null, \"claim_id\": \"r1_c12\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands open as they gesture.\", \"correction\": null, \"claim_id\": \"r1_c13\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands close after gesturing.\", \"correction\": null, \"claim_id\": \"r1_c14\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso leans forward while speaking.\", \"correction\": null, \"claim_id\": \"r1_c15\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso straightens after leaning forward.\", \"correction\": null, \"claim_id\": \"r1_c16\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's legs shift position while speaking.\", \"correction\": null, \"claim_id\": \"r1_c17\"}, {\"action\": \"supported\", \"evidence\": \"A woman wearing a pink sweater is sitting on a green couch at the beginning of the clip.\", \"correction\": null, \"claim_id\": \"r1_c18\"}, {\"action\": \"supported\", \"evidence\": \"The woman in the pink sweater stands up from the couch.\", \"correction\": null, \"claim_id\": \"r1_c19\"}, {\"action\": \"supported\", \"evidence\": \"The woman in the pink sweater turns her body.\", \"correction\": null, \"claim_id\": \"r1_c20\"}, {\"action\": \"supported\", \"evidence\": \"The woman in the pink sweater faces the other woman.\", \"correction\": null, \"claim_id\": \"r1_c21\"}, {\"action\": \"supported\", \"evidence\": \"The other woman is wearing a black sweater and black pants.\", \"correction\": null, \"claim_id\": \"r1_c22\"}, {\"action\": \"supported\", \"evidence\": \"The other woman stands with her hands on her hips.\", \"correction\": null, \"claim_id\": \"r1_c23\"}, {\"action\": \"supported\", \"evidence\": \"The other woman gestures with her right hand.\", \"correction\": null, \"claim_id\": \"r1_c24\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the exact phrase spoken by the speaker.",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised at the beginning of the clip.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly lowered at the end of the clip.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead wrinkles are visible when they speak.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide open while speaking.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are narrowed when they speak.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open while speaking.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is closed at the end of the clip.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips are pursed while speaking.",
+      "correction": null,
+      "claim_id": "r1_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips stretch while speaking.",
+      "correction": null,
+      "claim_id": "r1_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's arms extend forward as they gesture.",
+      "correction": null,
+      "claim_id": "r1_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's arms retract after gesturing.",
+      "correction": null,
+      "claim_id": "r1_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands open as they gesture.",
+      "correction": null,
+      "claim_id": "r1_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands close after gesturing.",
+      "correction": null,
+      "claim_id": "r1_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso leans forward while speaking.",
+      "correction": null,
+      "claim_id": "r1_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso straightens after leaning forward.",
+      "correction": null,
+      "claim_id": "r1_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's legs shift position while speaking.",
+      "correction": null,
+      "claim_id": "r1_c17"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman wearing a pink sweater is sitting on a green couch at the beginning of the clip.",
+      "correction": null,
+      "claim_id": "r1_c18"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman in the pink sweater stands up from the couch.",
+      "correction": null,
+      "claim_id": "r1_c19"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman in the pink sweater turns her body.",
+      "correction": null,
+      "claim_id": "r1_c20"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman in the pink sweater faces the other woman.",
+      "correction": null,
+      "claim_id": "r1_c21"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other woman is wearing a black sweater and black pants.",
+      "correction": null,
+      "claim_id": "r1_c22"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other woman stands with her hands on her hips.",
+      "correction": null,
+      "claim_id": "r1_c23"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other woman gestures with her right hand.",
+      "correction": null,
+      "claim_id": "r1_c24"
+    }
+  ],
+  "seconds": 51.357111224904656
+}

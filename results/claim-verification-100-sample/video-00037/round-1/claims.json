@@ -1,0 +1,56 @@
+{
+  "raw": "{\n  \"r1_c1\": \"audio_visual\",\n  \"r1_c2\": \"visual\",\n  \"r1_c3\": \"visual\",\n  \"r1_c4\": \"visual\",\n  \"r1_c5\": \"visual\",\n  \"r1_c6\": \"visual\",\n  \"r1_c7\": \"visual\",\n  \"r1_c8\": \"visual\",\n  \"r1_c9\": \"visual\",\n  \"r1_c10\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "text": "The speaker says, \"I can do that.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r1_c2",
+      "text": "The speaker's eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c3",
+      "text": "The speaker's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c4",
+      "text": "The speaker's eyes are open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c5",
+      "text": "The speaker's mouth is open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c6",
+      "text": "The speaker's lips are parted.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c7",
+      "text": "The speaker's torso is upright.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c8",
+      "text": "The speaker's arms are at his sides.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c9",
+      "text": "The other person's hands are visible.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c10",
+      "text": "The other person's hands are gesturing.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 2.5914409500546753
+}

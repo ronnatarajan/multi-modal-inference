@@ -1,0 +1,96 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker's mouth moves in sync with the audio, uttering the exact words.\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised, especially at the start of the clip.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are drawn together, creating a furrowed brow.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead shows visible wrinkles, indicating a furrowed brow.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide open, conveying surprise or emphasis.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are directed forward, looking at the person they are addressing.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open as they are speaking.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips purse slightly at the end of the phrase.\", \"correction\": null, \"claim_id\": \"r5_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth opens again to continue speaking.\", \"correction\": null, \"claim_id\": \"r5_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand moves from holding the mug to gesturing.\", \"correction\": null, \"claim_id\": \"r5_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands return to holding the mug with both hands.\", \"correction\": null, \"claim_id\": \"r5_c11\"}, {\"action\": \"supported\", \"evidence\": \"A person with blonde hair is visible on the right side of the frame.\", \"correction\": null, \"claim_id\": \"r5_c12\"}, {\"action\": \"supported\", \"evidence\": \"The blonde-haired person is facing the speaker, indicating they are the listener.\", \"correction\": null, \"claim_id\": \"r5_c13\"}, {\"action\": \"supported\", \"evidence\": \"A person with short brown hair is visible on the left side of the frame.\", \"correction\": null, \"claim_id\": \"r5_c14\"}, {\"action\": \"supported\", \"evidence\": \"The short brown-haired person has their back to the camera.\", \"correction\": null, \"claim_id\": \"r5_c15\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth moves in sync with the audio, uttering the exact words.",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised, especially at the start of the clip.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are drawn together, creating a furrowed brow.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead shows visible wrinkles, indicating a furrowed brow.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide open, conveying surprise or emphasis.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are directed forward, looking at the person they are addressing.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open as they are speaking.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips purse slightly at the end of the phrase.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth opens again to continue speaking.",
+      "correction": null,
+      "claim_id": "r5_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand moves from holding the mug to gesturing.",
+      "correction": null,
+      "claim_id": "r5_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands return to holding the mug with both hands.",
+      "correction": null,
+      "claim_id": "r5_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "A person with blonde hair is visible on the right side of the frame.",
+      "correction": null,
+      "claim_id": "r5_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The blonde-haired person is facing the speaker, indicating they are the listener.",
+      "correction": null,
+      "claim_id": "r5_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "A person with short brown hair is visible on the left side of the frame.",
+      "correction": null,
+      "claim_id": "r5_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The short brown-haired person has their back to the camera.",
+      "correction": null,
+      "claim_id": "r5_c15"
+    }
+  ],
+  "seconds": 34.402247233003436
+}

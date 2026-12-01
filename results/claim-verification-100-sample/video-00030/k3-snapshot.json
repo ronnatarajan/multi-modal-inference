@@ -1,0 +1,41 @@
+{
+  "video": "video_92.mp4",
+  "k": 3,
+  "description": "Speech: \"I mean, I don't really like it when Ross goes out with anybody.\"\nFace and body: The speaker's eyebrows are raised. Her forehead is wrinkled. Her eyes are wide. Her mouth is open. Her arms are extended outwards with palms facing up. Her hands are open. Her torso is slightly leaning forward.\nRest of the clip: A person is bent over behind a table.",
+  "final_claims": "- The speaker says, \"I mean, I don't really like it when Ross goes out with anybody.\"\n- The speaker's eyebrows are raised.  \n- The speaker's forehead is wrinkled.  \n- The speaker's eyes are wide.  \n- The speaker's mouth is open.  \n- The speaker's arms are extended outwards with palms facing up.  \n- The speaker's hands are open.  \n- The speaker's torso is slightly leaning forward.  \n- A person is bent over behind a table.",
+  "predictions": [
+    {
+      "qid": "video_92_0",
+      "reply": "Thinking out loud: The furrowed eyebrows, combined with the wrinkled forehead and wide eyes, suggest tension and emotional intensity. These cues typically signal concern or frustration, especially when paired with the open, extended posture and forward lean, which indicate engagement and emotional investment. Therefore, the eyebrows are consistent with a serious and frustrated expression.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are furrowed.",
+      "inference_A": "The furrowed eyebrows do not contribute to a serious and somewhat frustrated expression on her face.",
+      "inference_B": "The furrowed eyebrows contribute to a serious and somewhat frustrated expression on her face.",
+      "chosen_interpretation": "The furrowed eyebrows contribute to a serious and somewhat frustrated expression on her face.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_92_1",
+      "reply": "Thinking out loud: The speaker's eyebrows are raised, forehead wrinkled, eyes wide, and torso leaning forward—these cues suggest emotional intensity rather than happiness. A slightly open mouth in this context aligns more with expressive speech than a smile, especially given the animated and engaged body language.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "The slightly open mouth suggests that she is smiling or expressing happiness.",
+      "inference_B": "The slightly open mouth indicates that she is speaking with intensity.",
+      "chosen_interpretation": "The slightly open mouth indicates that she is speaking with intensity.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_92_2",
+      "reply": "Thinking out loud: The speaker's raised eyebrows, wrinkled forehead, and wide eyes suggest tension or concern rather than happiness. Combined with her slightly forward-leaning torso and open mouth, her expression appears to convey emotional intensity, possibly frustration, rather than joy. The outstretched arms with palms up could signal helplessness or exasperation, aligning more with frustration than excitement.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her arms are outstretched.",
+      "inference_A": "Her body language with arms outstretched indicates that she is expressing frustration or annoyance.",
+      "inference_B": "Her body language with arms outstretched indicates that she is expressing joy or excitement.",
+      "chosen_interpretation": "Her body language with arms outstretched indicates that she is expressing frustration or annoyance.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

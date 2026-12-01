@@ -1,0 +1,59 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"had you said codependent or self-destructive?\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man has his brows furrowed and his mouth slightly open as he speaks.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"His hands are clasped in front of him on the table.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"He is sitting at a table next to a white refrigerator. A cup of instant noodles sits on the table beside him.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"After speaking, he turns his head to his right (viewer's left) and raises his eyebrows while pursing his lips into a skeptical expression.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"His hands remain clasped on the table.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The setting remains unchanged.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "had you said codependent or self-destructive?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man has his brows furrowed and his mouth slightly open as he speaks."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "His hands are clasped in front of him on the table."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "He is sitting at a table next to a white refrigerator. A cup of instant noodles sits on the table beside him."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "After speaking, he turns his head to his right (viewer's left) and raises his eyebrows while pursing his lips into a skeptical expression."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "His hands remain clasped on the table."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The setting remains unchanged."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 20.655977052636445
+}

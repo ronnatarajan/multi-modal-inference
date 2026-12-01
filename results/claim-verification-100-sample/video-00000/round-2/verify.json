@@ -1,0 +1,66 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r2_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth moves in sync with the spoken words.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are visibly raised at the start of her speech.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth opens to form the word 'no' as heard in the audio.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's right hand moves from her chest area to her left shoulder.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's left hand moves from her chest area to her right shoulder.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's head turns slightly to her right while speaking.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman continues to gesture with both hands towards her shoulders.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is standing directly behind the woman.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is looking forward, not at the woman.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's facial expression is neutral, with a slightly open mouth.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "action": "supported",
+      "evidence": "The woman's mouth moves in sync with the spoken words.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c2",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised at the start of her speech.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c3",
+      "action": "supported",
+      "evidence": "The woman's mouth opens to form the word 'no' as heard in the audio.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c4",
+      "action": "supported",
+      "evidence": "The woman's right hand moves from her chest area to her left shoulder.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c5",
+      "action": "supported",
+      "evidence": "The woman's left hand moves from her chest area to her right shoulder.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c6",
+      "action": "supported",
+      "evidence": "The woman's head turns slightly to her right while speaking.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c7",
+      "action": "supported",
+      "evidence": "The woman continues to gesture with both hands towards her shoulders.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c8",
+      "action": "supported",
+      "evidence": "The man is standing directly behind the woman.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c9",
+      "action": "supported",
+      "evidence": "The man is looking forward, not at the woman.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c10",
+      "action": "supported",
+      "evidence": "The man's facial expression is neutral, with a slightly open mouth.",
+      "correction": null
+    }
+  ],
+  "seconds": 30.663791419006884
+}

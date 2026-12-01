@@ -1,0 +1,66 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r1_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is seen speaking, and the audio confirms the line, \\\"They delivered it to the wrong address again.\\\"\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's eyebrows are visibly raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's forehead has visible wrinkles.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's eyes are wide open and directed forward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's mouth is slightly open as he speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"Both of the man's hands are resting on the table.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"One of the man's hands is positioned near the open box on the table.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's upper body is angled slightly forward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"A person in a black shirt enters the frame from the left and walks towards the right.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"As the person in the black shirt moves, they partially block the view of the man.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "action": "supported",
+      "evidence": "The man is seen speaking, and the audio confirms the line, \"They delivered it to the wrong address again.\"",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c2",
+      "action": "supported",
+      "evidence": "The man's eyebrows are visibly raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c3",
+      "action": "supported",
+      "evidence": "The man's forehead has visible wrinkles.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c4",
+      "action": "supported",
+      "evidence": "The man's eyes are wide open and directed forward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c5",
+      "action": "supported",
+      "evidence": "The man's mouth is slightly open as he speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c6",
+      "action": "supported",
+      "evidence": "Both of the man's hands are resting on the table.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c7",
+      "action": "supported",
+      "evidence": "One of the man's hands is positioned near the open box on the table.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c8",
+      "action": "supported",
+      "evidence": "The man's upper body is angled slightly forward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c9",
+      "action": "supported",
+      "evidence": "A person in a black shirt enters the frame from the left and walks towards the right.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c10",
+      "action": "supported",
+      "evidence": "As the person in the black shirt moves, they partially block the view of the man.",
+      "correction": null
+    }
+  ],
+  "seconds": 32.889024377800524
+}

@@ -1,0 +1,68 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"A woman with dark hair pulled back smiles warmly while looking down at a man lying next to her.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The woman rests her left arm behind her head and places her right hand gently over her chest.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"They are in bed, covered by blue sheets and pillows, with a wooden headboard behind them.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"It's not possible.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman maintains her smile but her expression shifts slightly as she speaks.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"Her right hand remains on her chest, fingers slightly curled.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman's smile softens into a more thoughtful expression as she listens.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She keeps her right hand resting on her chest.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with dark hair pulled back smiles warmly while looking down at a man lying next to her."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "The woman rests her left arm behind her head and places her right hand gently over her chest."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are in bed, covered by blue sheets and pillows, with a wooden headboard behind them."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "It's not possible."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman maintains her smile but her expression shifts slightly as she speaks."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "Her right hand remains on her chest, fingers slightly curled."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "face",
+        "text": "The woman's smile softens into a more thoughtful expression as she listens."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "body",
+        "text": "She keeps her right hand resting on her chest."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 22.04675742611289
+}

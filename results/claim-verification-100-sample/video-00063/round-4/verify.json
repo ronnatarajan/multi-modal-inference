@@ -1,0 +1,90 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker's mouth moves in sync with the audio, clearly forming the words 'I know it sounds crazy.'\", \"correction\": null, \"claim_id\": \"r4_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised at the start of the sentence, indicating surprise or emphasis.\", \"correction\": null, \"claim_id\": \"r4_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead shows visible creasing, consistent with the expression of speaking.\", \"correction\": null, \"claim_id\": \"r4_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are open and directed towards the other person, indicating focus.\", \"correction\": null, \"claim_id\": \"r4_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth opens as he begins to speak the sentence.\", \"correction\": null, \"claim_id\": \"r4_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips move in a way that clearly corresponds to the pronunciation of the words.\", \"correction\": null, \"claim_id\": \"r4_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand is raised to about chest level.\", \"correction\": null, \"claim_id\": \"r4_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand makes a small, subtle gesture while speaking.\", \"correction\": null, \"claim_id\": \"r4_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso remains mostly stationary, with no large movements.\", \"correction\": null, \"claim_id\": \"r4_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is oriented towards the other person, indicating direct engagement.\", \"correction\": null, \"claim_id\": \"r4_c10\"}, {\"action\": \"supported\", \"evidence\": \"The person the speaker is talking to remains mostly still, with only slight head movements.\", \"correction\": null, \"claim_id\": \"r4_c11\"}, {\"action\": \"supported\", \"evidence\": \"The person the speaker is talking to is seen from the back, with their head turned towards the speaker.\", \"correction\": null, \"claim_id\": \"r4_c12\"}, {\"action\": \"supported\", \"evidence\": \"A doorway is visible in the background to the left of the speaker.\", \"correction\": null, \"claim_id\": \"r4_c13\"}, {\"action\": \"supported\", \"evidence\": \"A framed poster with Cyrillic text is visible on the wall to the right of the speaker.\", \"correction\": null, \"claim_id\": \"r4_c14\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth moves in sync with the audio, clearly forming the words 'I know it sounds crazy.'",
+      "correction": null,
+      "claim_id": "r4_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised at the start of the sentence, indicating surprise or emphasis.",
+      "correction": null,
+      "claim_id": "r4_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead shows visible creasing, consistent with the expression of speaking.",
+      "correction": null,
+      "claim_id": "r4_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are open and directed towards the other person, indicating focus.",
+      "correction": null,
+      "claim_id": "r4_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth opens as he begins to speak the sentence.",
+      "correction": null,
+      "claim_id": "r4_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips move in a way that clearly corresponds to the pronunciation of the words.",
+      "correction": null,
+      "claim_id": "r4_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand is raised to about chest level.",
+      "correction": null,
+      "claim_id": "r4_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand makes a small, subtle gesture while speaking.",
+      "correction": null,
+      "claim_id": "r4_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso remains mostly stationary, with no large movements.",
+      "correction": null,
+      "claim_id": "r4_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is oriented towards the other person, indicating direct engagement.",
+      "correction": null,
+      "claim_id": "r4_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The person the speaker is talking to remains mostly still, with only slight head movements.",
+      "correction": null,
+      "claim_id": "r4_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The person the speaker is talking to is seen from the back, with their head turned towards the speaker.",
+      "correction": null,
+      "claim_id": "r4_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "A doorway is visible in the background to the left of the speaker.",
+      "correction": null,
+      "claim_id": "r4_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "A framed poster with Cyrillic text is visible on the wall to the right of the speaker.",
+      "correction": null,
+      "claim_id": "r4_c14"
+    }
+  ],
+  "seconds": 32.44475841475651
+}

@@ -1,0 +1,87 @@
+{
+  "video": "video_428.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I feel a spreading warmth through my extremities."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with short brown hair and glasses speaks while looking forward."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The same woman sits at a table with her hands resting on its surface."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, a bartender pours a drink into two shot glasses placed on red napkins."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The blonde woman reaches forward and takes one of the filled shot glasses from the table."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman with glasses watches the other woman take the glass."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The bartender finishes pouring and places the bottle down."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"I feel a spreading warmth through my extremities.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with short brown hair and glasses speaks while looking forward.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The same woman sits at a table with her hands resting on its surface.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, a bartender pours a drink into two shot glasses placed on red napkins.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The blonde woman reaches forward and takes one of the filled shot glasses from the table.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The woman with glasses watches the other woman take the glass.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The bartender finishes pouring and places the bottle down.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: I feel a spreading warmth through my extremities.\n- Moment 1: A woman with short brown hair and glasses speaks while looking forward.\n- Moment 1: The same woman sits at a table with her hands resting on its surface.\n- Moment 1: In the background, a bartender pours a drink into two shot glasses placed on red napkins.\n- Moment 2: The blonde woman reaches forward and takes one of the filled shot glasses from the table.\n- Moment 2: The woman with glasses watches the other woman take the glass.\n- Moment 2: The bartender finishes pouring and places the bottle down.",
+  "predictions": [
+    {
+      "qid": "video_428_0",
+      "reply": "Thinking out loud: The woman with glasses maintains eye contact and appears engaged as the other woman takes a shot glass, indicating active participation rather than a sudden emotional reaction. Her animated gestures likely reflect involvement in the dialogue rather than surprise or excitement, especially since the context seems casual and social.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman exhibits animated body language.",
+      "inference_A": "Her animated body language suggests she is expressing surprise or excitement about the topic being discussed.",
+      "inference_B": "Her animated body language suggests she is actively involved in the conversation.",
+      "chosen_interpretation": "Her animated body language suggests she is actively involved in the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_428_1",
+      "reply": "Thinking out loud: The speaker's gestures being firm and deliberate could indicate confidence or emphasis, especially since she is calmly observing the other woman take a shot glass without any signs of tension or aggression. Given the context of a relaxed social setting with a bartender serving drinks, the gestures are more likely meant to convey clarity or assertiveness rather than anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's gestures are firm and deliberate.",
+      "inference_A": "The firm and deliberate gestures further suggest anger.",
+      "inference_B": "The firm and deliberate gestures do not suggest anger.",
+      "chosen_interpretation": "The firm and deliberate gestures do not suggest anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

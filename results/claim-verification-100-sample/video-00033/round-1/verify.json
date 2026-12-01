@@ -1,0 +1,96 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker says the line, and the audio matches the visual of the man in the red shirt speaking.\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are raised while speaking.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows lower after being raised.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead wrinkles while speaking.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes widen while speaking.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes narrow after being wide.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth opens while speaking.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth closes after being open.\", \"correction\": null, \"claim_id\": \"r1_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker extends his right arm forward with his palm facing up.\", \"correction\": null, \"claim_id\": \"r1_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's left arm rests on the counter.\", \"correction\": null, \"claim_id\": \"r1_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso turns slightly to the left.\", \"correction\": null, \"claim_id\": \"r1_c11\"}, {\"action\": \"supported\", \"evidence\": \"A man in a blue shirt and green pants is standing in the background.\", \"correction\": null, \"claim_id\": \"r1_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man in the blue shirt and green pants looks down.\", \"correction\": null, \"claim_id\": \"r1_c13\"}, {\"action\": \"supported\", \"evidence\": \"The man in the blue shirt and green pants looks up.\", \"correction\": null, \"claim_id\": \"r1_c14\"}, {\"action\": \"supported\", \"evidence\": \"The man in the red shirt turns his head to the left.\", \"correction\": null, \"claim_id\": \"r1_c15\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker says the line, and the audio matches the visual of the man in the red shirt speaking.",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are raised while speaking.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows lower after being raised.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead wrinkles while speaking.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes widen while speaking.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes narrow after being wide.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth opens while speaking.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth closes after being open.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker extends his right arm forward with his palm facing up.",
+      "correction": null,
+      "claim_id": "r1_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's left arm rests on the counter.",
+      "correction": null,
+      "claim_id": "r1_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso turns slightly to the left.",
+      "correction": null,
+      "claim_id": "r1_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "A man in a blue shirt and green pants is standing in the background.",
+      "correction": null,
+      "claim_id": "r1_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man in the blue shirt and green pants looks down.",
+      "correction": null,
+      "claim_id": "r1_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man in the blue shirt and green pants looks up.",
+      "correction": null,
+      "claim_id": "r1_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man in the red shirt turns his head to the left.",
+      "correction": null,
+      "claim_id": "r1_c15"
+    }
+  ],
+  "seconds": 34.662698671003454
+}

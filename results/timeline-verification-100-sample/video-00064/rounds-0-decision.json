@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_267_0",
+      "reply": "Thinking out loud: The speaker is smiling and laughing while gesturing with open hands, which typically indicates openness and positive emotion. Open hand gestures combined with a smile and laughter strongly suggest the speaker is feeling joy.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is gesturing with open hands.",
+      "inference_A": "The open hand gestures do not suggest the speaker is feeling joy.",
+      "inference_B": "The open hand gestures suggest the speaker is feeling joy.",
+      "chosen_interpretation": "The open hand gestures suggest the speaker is feeling joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_267_0",
+      "reply": "Thinking out loud: The speaker is smiling and laughing while gesturing with open hands, which typically indicates openness and positive emotion. Open hand gestures combined with a smile and laughter strongly suggest the speaker is feeling joy.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is gesturing with open hands.",
+      "inference_A": "The open hand gestures do not suggest the speaker is feeling joy.",
+      "inference_B": "The open hand gestures suggest the speaker is feeling joy.",
+      "chosen_interpretation": "The open hand gestures suggest the speaker is feeling joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 2.341927937231958
+}

@@ -1,0 +1,61 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Well, at least we got these little guys out."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A man with brown hair looks down at a small white chick held in his cupped hands. His expression is gentle and he speaks softly while looking at the chick."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The man sits cross-legged on a rug, holding the chick carefully in both of his hands."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "In the background, there is a large black leather recliner chair. The setting appears to be a living room with wooden floors and a patterned rug."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "speech",
+      "text": "Yeah."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "face",
+      "text": "Another man with dark hair, wearing a blue shirt, looks down at a small yellow duckling he is holding. He listens to the first man speak and then responds with a simple affirmation."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "body",
+      "text": "This second man also sits on the floor, cradling the duckling gently in his hands."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The camera angle shifts slightly, showing more of the two men sitting side-by-side on the floor. A light-colored wall with a door frame and an electrical outlet are now visible behind them."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

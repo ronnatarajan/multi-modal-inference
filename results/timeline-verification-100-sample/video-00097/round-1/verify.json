@@ -1,0 +1,101 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a male voice saying, 'Scared happy.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man in the red shirt is visibly smiling at the person he is talking to.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man in the red shirt raises his right hand and opens his palm in a gesture.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The man in the red shirt continues to smile and holds his right hand open, palm up.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man in the red shirt lowers his right hand from the open-palmed gesture.\", \"correction\": null, \"claim_id\": \"c5\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains a male voice saying, 'Scared happy.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the red shirt is visibly smiling at the person he is talking to.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the red shirt raises his right hand and opens his palm in a gesture.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the red shirt continues to smile and holds his right hand open, palm up.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the red shirt lowers his right hand from the open-palmed gesture.",
+        "correction": null,
+        "claim_id": "c5"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Scared happy."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A man in a red shirt smiles while looking at someone off-screen."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The same man raises his right hand in a gesture of explanation or uncertainty."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man in the red shirt maintains his smile and continues gesturing with his open palm facing upwards."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "body",
+          "text": "He then brings his right hand down from its raised position."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 18.276411099825054
+}

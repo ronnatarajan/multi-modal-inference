@@ -1,0 +1,117 @@
+{
+  "raw": [
+    {
+      "qid": "video_48_0",
+      "reply": "Thinking out loud: The man's slightly open mouth, combined with his open-handed gestures and the context of shared shock with the other man, suggests a reaction to something unexpected rather than sadness or annoyance. His expression aligns more with surprise or disbelief, which is consistent with the group's collective reaction in the scene. Therefore, the interpretation related to emotional overwhelm due to sadness seems less likely given the context.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "The slightly open mouth indicates that he is feeling vulnerable or overwhelmed with sadness.",
+      "inference_B": "The slightly open mouth indicates that he is likely feeling annoyed or upset.",
+      "chosen_interpretation": "The slightly open mouth indicates that he is likely feeling annoyed or upset.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_48_1",
+      "reply": "Thinking out loud: The man's tense facial expression, combined with his open-handed gestures and surprised reaction, aligns more closely with a state of shock or disbelief rather than anger or deep sadness. His body language appears reactive and questioning, indicating he is processing something unexpected, which is more consistent with being overwhelmed by a surprising event than expressing anger or sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression suggests he is feeling anger.",
+      "inference_B": "The tense facial expression suggests he is feeling overwhelmed by sadness.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling overwhelmed by sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_48_2",
+      "reply": "Thinking out loud: The man's tense facial expression, combined with his open-handed gestures and the context of shared shock with the other man, suggests a reaction to something unexpected or distressing. While frustration could be a possibility, the synchronized expressions of disbelief and questioning gestures point more toward a state of being overwhelmed or anxious rather than irritation. Sadness is less likely given the immediate, reactive nature of the expressions and the lack of cues like downturned eyes or a heavy posture.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression suggests he is speaking with a sense of frustration or irritation.",
+      "inference_B": "The tense facial expression suggests he is feeling overwhelmed or anxious due to sadness.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling overwhelmed or anxious due to sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_48_3",
+      "reply": "Thinking out loud: The man's hand gestures, such as open palms and forward-facing movements, are more consistent with expressing confusion or disbelief rather than sadness or seeking comfort. His gestures occur in reaction to a surprising situation, aligning more with active engagement or questioning than with emotional vulnerability. Therefore, the interpretation involving passion or frustration is more contextually fitting given the scene's tone.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man frequently gestures with his hands.",
+      "inference_A": "His hand gestures indicate that he is passionate and possibly frustrated or agitated.",
+      "inference_B": "His hand gestures may indicate that he is trying to express his feelings of sadness or seek comfort.",
+      "chosen_interpretation": "His hand gestures indicate that he is passionate and possibly frustrated or agitated.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_48_4",
+      "reply": "Thinking out loud: The man's open-handed gestures and surprised expression, combined with the context of both men reacting with shock, suggest a strong emotional response to something unexpected. While intensity can signal anger, the lack of aggressive body language and the shared disbelief with the other man point more toward astonishment or disbelief rather than anger or sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He appears to be speaking with intensity.",
+      "inference_A": "Speaking with intensity may indicate a deep emotional struggle or a desire to convey the weight of his sadness.",
+      "inference_B": "Speaking with intensity is a typical indicator of anger.",
+      "chosen_interpretation": "Speaking with intensity is a typical indicator of anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_48_0",
+      "reply": "Thinking out loud: The man's slightly open mouth, combined with his open-handed gestures and the context of shared shock with the other man, suggests a reaction to something unexpected rather than sadness or annoyance. His expression aligns more with surprise or disbelief, which is consistent with the group's collective reaction in the scene. Therefore, the interpretation related to emotional overwhelm due to sadness seems less likely given the context.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "The slightly open mouth indicates that he is feeling vulnerable or overwhelmed with sadness.",
+      "inference_B": "The slightly open mouth indicates that he is likely feeling annoyed or upset.",
+      "chosen_interpretation": "The slightly open mouth indicates that he is likely feeling annoyed or upset.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_48_1",
+      "reply": "Thinking out loud: The man's tense facial expression, combined with his open-handed gestures and surprised reaction, aligns more closely with a state of shock or disbelief rather than anger or deep sadness. His body language appears reactive and questioning, indicating he is processing something unexpected, which is more consistent with being overwhelmed by a surprising event than expressing anger or sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression suggests he is feeling anger.",
+      "inference_B": "The tense facial expression suggests he is feeling overwhelmed by sadness.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling overwhelmed by sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_48_2",
+      "reply": "Thinking out loud: The man's tense facial expression, combined with his open-handed gestures and the context of shared shock with the other man, suggests a reaction to something unexpected or distressing. While frustration could be a possibility, the synchronized expressions of disbelief and questioning gestures point more toward a state of being overwhelmed or anxious rather than irritation. Sadness is less likely given the immediate, reactive nature of the expressions and the lack of cues like downturned eyes or a heavy posture.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression suggests he is speaking with a sense of frustration or irritation.",
+      "inference_B": "The tense facial expression suggests he is feeling overwhelmed or anxious due to sadness.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling overwhelmed or anxious due to sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_48_3",
+      "reply": "Thinking out loud: The man's hand gestures, such as open palms and forward-facing movements, are more consistent with expressing confusion or disbelief rather than sadness or seeking comfort. His gestures occur in reaction to a surprising situation, aligning more with active engagement or questioning than with emotional vulnerability. Therefore, the interpretation involving passion or frustration is more contextually fitting given the scene's tone.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man frequently gestures with his hands.",
+      "inference_A": "His hand gestures indicate that he is passionate and possibly frustrated or agitated.",
+      "inference_B": "His hand gestures may indicate that he is trying to express his feelings of sadness or seek comfort.",
+      "chosen_interpretation": "His hand gestures indicate that he is passionate and possibly frustrated or agitated.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_48_4",
+      "reply": "Thinking out loud: The man's open-handed gestures and surprised expression, combined with the context of both men reacting with shock, suggest a strong emotional response to something unexpected. While intensity can signal anger, the lack of aggressive body language and the shared disbelief with the other man point more toward astonishment or disbelief rather than anger or sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He appears to be speaking with intensity.",
+      "inference_A": "Speaking with intensity may indicate a deep emotional struggle or a desire to convey the weight of his sadness.",
+      "inference_B": "Speaking with intensity is a typical indicator of anger.",
+      "chosen_interpretation": "Speaking with intensity is a typical indicator of anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 6.768466833047569
+}

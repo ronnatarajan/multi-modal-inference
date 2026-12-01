@@ -1,0 +1,55 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Oh, thank God.\"\nFace and body: The speaker's head is slightly tilted forward. Her eyes are open and looking down and to the right. Her mouth is slightly open, then closes, then opens again as she speaks. Her eyebrows are raised slightly. Her torso is upright and her arms are at her sides.\nRest of the clip: The speaker remains in the same position throughout the clip.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The speaker says, “Oh, thank God.”"
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The speaker’s head is slightly tilted forward."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The speaker’s eyes are open."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The speaker’s eyes are looking down and to the right."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The speaker’s mouth is slightly open, then closes, then opens again as she speaks."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The speaker’s eyebrows are raised slightly."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The speaker’s torso is upright."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The speaker’s arms are at her sides."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "The speaker remains in the same position throughout the clip."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.255663275718689e-06
+}

@@ -1,0 +1,106 @@
+{
+  "video": "video_273.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Why not?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man on the right has his mouth open as he speaks."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man on the left gestures with his hand while speaking to the other man."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man on the right listens intently, looking towards the other man."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man on the left extends his hand forward, palm up, continuing to speak."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "body",
+        "text": "The man on the right puts his hands into his coat pockets."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Why not?\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man on the right has his mouth open as he speaks.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man on the left gestures with his hand while speaking to the other man.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man on the right listens intently, looking towards the other man.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man on the left extends his hand forward, palm up, continuing to speak.\"}, {\"claim_id\": \"c6\", \"moment\": 3, \"kind\": \"body\", \"text\": \"The man on the right puts his hands into his coat pockets.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: Why not?\n- Moment 1: The man on the right has his mouth open as he speaks.\n- Moment 1: The man on the left gestures with his hand while speaking to the other man.\n- Moment 2: The man on the right listens intently, looking towards the other man.\n- Moment 2: The man on the left extends his hand forward, palm up, continuing to speak.\n- Moment 3: The man on the right puts his hands into his coat pockets.",
+  "predictions": [
+    {
+      "qid": "video_273_0",
+      "reply": "Thinking out loud: The speaker's serious expression, combined with active gestures like extending his hand palm-up and maintaining engagement, suggests confidence and intent rather than sadness. His body language appears assertive and focused, aligning more with determination than emotional reflection.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a serious expression on his face.",
+      "inference_A": "The serious expression suggests that the speaker might be feeling a mix of determination and intensity.",
+      "inference_B": "The serious expression indicates that the speaker is feeling sadness and is possibly reflecting on a difficult situation.",
+      "chosen_interpretation": "The serious expression suggests that the speaker might be feeling a mix of determination and intensity.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_273_1",
+      "reply": "Thinking out loud: The furrow in the brow, combined with the man's attentive listening and lack of aggressive gestures, suggests he is processing information or feeling some concern rather than displaying anger. His body language remains relatively open and engaged, which is less consistent with frustration or anger.  \nAnswer: A",
+      "pred": "A",
+      "fact": "There is a slight furrow in his brow.",
+      "inference_A": "The slight furrow in his brow indicates that he might be feeling a sense of worry or concern.",
+      "inference_B": "The slight furrow in his brow indicates that he might be feeling a bit of anger or frustration.",
+      "chosen_interpretation": "The slight furrow in his brow indicates that he might be feeling a sense of worry or concern.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_273_2",
+      "reply": "Thinking out loud: The man's intense gaze, combined with his posture of putting hands in his pockets, suggests a guarded or defensive stance. This, along with the context of active conversation and gestures from the other person, points more toward emotional tension rather than sadness. His body language seems to reflect resistance or frustration rather than vulnerability.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is intensity in his gaze.",
+      "inference_A": "The intensity in his gaze reflects his deep sadness and emotional pain.",
+      "inference_B": "The intensity in his gaze indicates that he might be feeling a bit of anger or frustration.",
+      "chosen_interpretation": "The intensity in his gaze indicates that he might be feeling a bit of anger or frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_273_3",
+      "reply": "Thinking out loud: The open mouth and active hand gestures suggest the speaker is engaged in making a strong point or argument, especially as he extends his hand forward in a presentational manner. This behavior aligns more with emphasis and emotional expression in a persuasive or explanatory context rather than sadness or vulnerability, which typically involve more subdued or closed-off body language.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's open mouth and gesturing hands.",
+      "inference_A": "The open mouth and gesturing hands indicate that he is trying to emphasize his points and convey his emotions strongly.",
+      "inference_B": "The open mouth and gesturing hands indicate that he is expressing his feelings of sadness and vulnerability.",
+      "chosen_interpretation": "The open mouth and gesturing hands indicate that he is trying to emphasize his points and convey his emotions strongly.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

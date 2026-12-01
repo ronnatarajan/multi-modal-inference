@@ -1,0 +1,59 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I'm sorry, I can't do this. I'm just not an actor.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman looks distressed, her brow is furrowed, and she speaks with a pleading expression.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She holds the man's hand with both of hers, gripping it tightly.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"They are standing in what appears to be a hospital corridor with green tiled walls. Medical supplies are stored on shelves in the background.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman's expression shifts from distress to surprise and then to a more confident, slightly smiling demeanor as she begins to speak again.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She releases his right hand but keeps holding his left hand with her right hand while gesturing with her free hand.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The setting remains unchanged: a hospital corridor with green tiled walls and medical supplies on shelves.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I'm sorry, I can't do this. I'm just not an actor."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman looks distressed, her brow is furrowed, and she speaks with a pleading expression."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She holds the man's hand with both of hers, gripping it tightly."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are standing in what appears to be a hospital corridor with green tiled walls. Medical supplies are stored on shelves in the background."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman's expression shifts from distress to surprise and then to a more confident, slightly smiling demeanor as she begins to speak again."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She releases his right hand but keeps holding his left hand with her right hand while gesturing with her free hand."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The setting remains unchanged: a hospital corridor with green tiled walls and medical supplies on shelves."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 21.773017309009447
+}

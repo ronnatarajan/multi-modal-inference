@@ -1,0 +1,84 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth moves and her facial expression matches the intonation of the question.\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised during the interaction.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's forehead shows visible wrinkles, indicating a concerned or questioning expression.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are open wider than a neutral expression, consistent with speaking.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's gaze is directed towards the man throughout the clip.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open while she is speaking.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The movement of the woman's lips is synchronized with the spoken words.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands are open and gesturing as she speaks.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands move outward from her body in a gesturing motion.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's upper body is angled slightly forward towards the man.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a grey shirt.\", \"correction\": null, \"claim_id\": \"r3_c11\"}, {\"action\": \"supported\", \"evidence\": \"A pink hooded garment is visible underneath the man's grey shirt.\", \"correction\": null, \"claim_id\": \"r3_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man turns his head to face the woman as she speaks.\", \"correction\": null, \"claim_id\": \"r3_c13\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth moves and her facial expression matches the intonation of the question.",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised during the interaction.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's forehead shows visible wrinkles, indicating a concerned or questioning expression.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are open wider than a neutral expression, consistent with speaking.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's gaze is directed towards the man throughout the clip.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open while she is speaking.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The movement of the woman's lips is synchronized with the spoken words.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands are open and gesturing as she speaks.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands move outward from her body in a gesturing motion.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's upper body is angled slightly forward towards the man.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is wearing a grey shirt.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "A pink hooded garment is visible underneath the man's grey shirt.",
+      "correction": null,
+      "claim_id": "r3_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man turns his head to face the woman as she speaks.",
+      "correction": null,
+      "claim_id": "r3_c13"
+    }
+  ],
+  "seconds": 29.88473146299657
+}

@@ -1,0 +1,96 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker's mouth moves in sync with the audio, uttering the exact phrase.\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised, indicating surprise or emphasis.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are drawn together, creating a furrowed brow.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead shows visible wrinkles, consistent with a furrowed brow.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide open, conveying a sense of surprise or disbelief.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are directed forward, looking at the person they are addressing.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open, forming the words as they speak.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips purse together, a common expression of thought or disapproval.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth opens again, continuing to articulate words.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands move from holding the mug with both hands to gesturing with the right hand.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands move back to holding the mug with both hands.\", \"correction\": null, \"claim_id\": \"r3_c11\"}, {\"action\": \"supported\", \"evidence\": \"A person with blonde hair is visible on the right side of the frame.\", \"correction\": null, \"claim_id\": \"r3_c12\"}, {\"action\": \"supported\", \"evidence\": \"The blonde-haired person is facing the speaker, indicating they are engaged in the conversation.\", \"correction\": null, \"claim_id\": \"r3_c13\"}, {\"action\": \"supported\", \"evidence\": \"A person with short brown hair is visible on the left side of the frame.\", \"correction\": null, \"claim_id\": \"r3_c14\"}, {\"action\": \"supported\", \"evidence\": \"The short brown-haired person has their back to the camera, facing away from the speaker.\", \"correction\": null, \"claim_id\": \"r3_c15\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth moves in sync with the audio, uttering the exact phrase.",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised, indicating surprise or emphasis.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are drawn together, creating a furrowed brow.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead shows visible wrinkles, consistent with a furrowed brow.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide open, conveying a sense of surprise or disbelief.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are directed forward, looking at the person they are addressing.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open, forming the words as they speak.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips purse together, a common expression of thought or disapproval.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth opens again, continuing to articulate words.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands move from holding the mug with both hands to gesturing with the right hand.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands move back to holding the mug with both hands.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "A person with blonde hair is visible on the right side of the frame.",
+      "correction": null,
+      "claim_id": "r3_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The blonde-haired person is facing the speaker, indicating they are engaged in the conversation.",
+      "correction": null,
+      "claim_id": "r3_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "A person with short brown hair is visible on the left side of the frame.",
+      "correction": null,
+      "claim_id": "r3_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The short brown-haired person has their back to the camera, facing away from the speaker.",
+      "correction": null,
+      "claim_id": "r3_c15"
+    }
+  ],
+  "seconds": 35.56114322099893
+}

@@ -1,0 +1,114 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker says the line while looking down at the chick in his hands.\", \"correction\": null, \"claim_id\": \"r4_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are raised while speaking.\", \"correction\": null, \"claim_id\": \"r4_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead has visible horizontal lines, indicating it is wrinkled.\", \"correction\": null, \"claim_id\": \"r4_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are open and looking down.\", \"correction\": null, \"claim_id\": \"r4_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's gaze is directed downwards towards the chick.\", \"correction\": null, \"claim_id\": \"r4_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's nose is clearly visible.\", \"correction\": null, \"claim_id\": \"r4_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's cheeks are raised, consistent with a slight smile or a look of affection.\", \"correction\": null, \"claim_id\": \"r4_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open as he speaks.\", \"correction\": null, \"claim_id\": \"r4_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips are closed, forming a slight smile.\", \"correction\": null, \"claim_id\": \"r4_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are open and cupped to hold the chick.\", \"correction\": null, \"claim_id\": \"r4_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's arms are bent at the elbows to bring his hands to his lap.\", \"correction\": null, \"claim_id\": \"r4_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is upright as he sits on the floor.\", \"correction\": null, \"claim_id\": \"r4_c12\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's legs are not visible in the frame.\", \"correction\": null, \"claim_id\": \"r4_c13\"}, {\"action\": \"supported\", \"evidence\": \"Another person is sitting to the right of the speaker.\", \"correction\": null, \"claim_id\": \"r4_c14\"}, {\"action\": \"supported\", \"evidence\": \"The other person is holding a small yellow duckling.\", \"correction\": null, \"claim_id\": \"r4_c15\"}, {\"action\": \"supported\", \"evidence\": \"The speaker is holding a small white chick in his hands.\", \"correction\": null, \"claim_id\": \"r4_c16\"}, {\"action\": \"supported\", \"evidence\": \"The other person is looking down at the duckling in their hands.\", \"correction\": null, \"claim_id\": \"r4_c17\"}, {\"action\": \"supported\", \"evidence\": \"The speaker is looking down at the chick in his hands.\", \"correction\": null, \"claim_id\": \"r4_c18\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker says the line while looking down at the chick in his hands.",
+      "correction": null,
+      "claim_id": "r4_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are raised while speaking.",
+      "correction": null,
+      "claim_id": "r4_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead has visible horizontal lines, indicating it is wrinkled.",
+      "correction": null,
+      "claim_id": "r4_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are open and looking down.",
+      "correction": null,
+      "claim_id": "r4_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's gaze is directed downwards towards the chick.",
+      "correction": null,
+      "claim_id": "r4_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's nose is clearly visible.",
+      "correction": null,
+      "claim_id": "r4_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's cheeks are raised, consistent with a slight smile or a look of affection.",
+      "correction": null,
+      "claim_id": "r4_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open as he speaks.",
+      "correction": null,
+      "claim_id": "r4_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips are closed, forming a slight smile.",
+      "correction": null,
+      "claim_id": "r4_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are open and cupped to hold the chick.",
+      "correction": null,
+      "claim_id": "r4_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's arms are bent at the elbows to bring his hands to his lap.",
+      "correction": null,
+      "claim_id": "r4_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is upright as he sits on the floor.",
+      "correction": null,
+      "claim_id": "r4_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's legs are not visible in the frame.",
+      "correction": null,
+      "claim_id": "r4_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "Another person is sitting to the right of the speaker.",
+      "correction": null,
+      "claim_id": "r4_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person is holding a small yellow duckling.",
+      "correction": null,
+      "claim_id": "r4_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker is holding a small white chick in his hands.",
+      "correction": null,
+      "claim_id": "r4_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person is looking down at the duckling in their hands.",
+      "correction": null,
+      "claim_id": "r4_c17"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker is looking down at the chick in his hands.",
+      "correction": null,
+      "claim_id": "r4_c18"
+    }
+  ],
+  "seconds": 38.629103641993424
+}

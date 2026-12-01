@@ -1,0 +1,122 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man has his eyes closed.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He is sitting upright in a large black recliner chair.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"In the background, there is a wooden bookshelf filled with books.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"A male voice asks, 'Are you sure?'\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"His eyes open slightly, looking down and to his right with a questioning expression.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He remains seated in the recliner.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The setting appears to be indoors, likely a living room.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"He turns his head further to his right, maintaining a pensive and slightly skeptical expression with raised eyebrows and pursed lips.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He stays seated in the same position.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The bookshelf and other furniture are still visible in the background.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"His expression shifts to one of mild confusion or disbelief, with furrowed brows and a slight frown.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He continues to sit in the recliner, turning his head towards the right.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The indoor environment with the bookshelf remains unchanged.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"He looks more directly forward but still angled to his right, his brow remaining furrowed in thought or skepticism.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He maintains his seated posture in the recliner.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene cuts to a different location where he is now standing behind a counter.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man has his eyes closed."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "He is sitting upright in a large black recliner chair."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a wooden bookshelf filled with books."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "A male voice asks, 'Are you sure?'"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "His eyes open slightly, looking down and to his right with a questioning expression."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He remains seated in the recliner."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The setting appears to be indoors, likely a living room."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "He turns his head further to his right, maintaining a pensive and slightly skeptical expression with raised eyebrows and pursed lips."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "He stays seated in the same position."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The bookshelf and other furniture are still visible in the background."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "face",
+        "text": "His expression shifts to one of mild confusion or disbelief, with furrowed brows and a slight frown."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "He continues to sit in the recliner, turning his head towards the right."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 4,
+        "kind": "surroundings",
+        "text": "The indoor environment with the bookshelf remains unchanged."
+      },
+      {
+        "claim_id": "c14",
+        "moment": 5,
+        "kind": "face",
+        "text": "He looks more directly forward but still angled to his right, his brow remaining furrowed in thought or skepticism."
+      },
+      {
+        "claim_id": "c15",
+        "moment": 5,
+        "kind": "body",
+        "text": "He maintains his seated posture in the recliner."
+      },
+      {
+        "claim_id": "c16",
+        "moment": 5,
+        "kind": "surroundings",
+        "text": "The scene cuts to a different location where he is now standing behind a counter."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 35.85804556123912
+}

@@ -1,0 +1,60 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r5_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The audio contains the speaker saying, 'Had you said codependent or self-destructive?'\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyebrows are visibly raised and furrowed.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's forehead is wrinkled.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyes are wide and looking slightly to his right.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's mouth is open as he speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's mouth then closes and forms a slight frown.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's head turns slightly to his right.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's hands are clasped in front of him on a surface.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"A white cup with a straw and some food is visible on the surface to the speaker's left.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "action": "supported",
+      "evidence": "The audio contains the speaker saying, 'Had you said codependent or self-destructive?'",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c2",
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised and furrowed.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c3",
+      "action": "supported",
+      "evidence": "The speaker's forehead is wrinkled.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c4",
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide and looking slightly to his right.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c5",
+      "action": "supported",
+      "evidence": "The speaker's mouth is open as he speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c6",
+      "action": "supported",
+      "evidence": "The speaker's mouth then closes and forms a slight frown.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c7",
+      "action": "supported",
+      "evidence": "The speaker's head turns slightly to his right.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c8",
+      "action": "supported",
+      "evidence": "The speaker's hands are clasped in front of him on a surface.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c9",
+      "action": "supported",
+      "evidence": "A white cup with a straw and some food is visible on the surface to the speaker's left.",
+      "correction": null
+    }
+  ],
+  "seconds": 27.926107567269355
+}

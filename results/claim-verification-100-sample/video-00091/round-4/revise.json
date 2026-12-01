@@ -1,0 +1,75 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I just thought it would be fun.\"\nFace and body: The woman's eyebrows are slightly raised. Her forehead is smooth. Her eyes are open and looking towards the man. Her nose is visible. Her cheeks are slightly raised. Her mouth is slightly open and her lips are parted. Her head is tilted slightly to the side. Her shoulders are relaxed. Her arms are down by her sides.\nRest of the clip: The man turns his head to look at the woman.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The woman says, “I just thought it would be fun.”"
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows are slightly raised."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The woman's forehead is smooth."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The woman's eyes are open."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The woman's eyes are looking towards the man."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The woman's nose is visible."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The woman's cheeks are slightly raised."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The woman's mouth is slightly open."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The woman's lips are parted."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The woman's head is tilted slightly to the side."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "The woman's shoulders are relaxed."
+      },
+      {
+        "claim_id": "r4_c12",
+        "action": "supported",
+        "text": "The woman's arms are down by her sides."
+      },
+      {
+        "claim_id": "r4_c13",
+        "action": "supported",
+        "text": "The man turns his head to look at the woman."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.7122365534305573e-06
+}

@@ -1,0 +1,117 @@
+{
+  "raw": [
+    {
+      "qid": "video_48_0",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and forward-leaning posture suggest heightened emotional arousal, but the context of asking \"So what do we do?\" implies a reactive or questioning state rather than sadness. The open mouth, combined with active hand and arm movements, aligns more with frustration or annoyance than vulnerability.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "The slightly open mouth indicates that he is feeling vulnerable or overwhelmed with sadness.",
+      "inference_B": "The slightly open mouth indicates that he is likely feeling annoyed or upset.",
+      "chosen_interpretation": "The slightly open mouth indicates that he is likely feeling annoyed or upset.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_48_1",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and wrinkled forehead indicate a state of high arousal, which is more consistent with anxiety or distress than with anger. While anger can involve tension, it is typically accompanied by other cues like furrowed brows or clenched jaw, which are not present here. The open hands and forward lean suggest a plea for help or confusion, aligning more with feeling overwhelmed than expressing anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression suggests he is feeling anger.",
+      "inference_B": "The tense facial expression suggests he is feeling overwhelmed by sadness.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling overwhelmed by sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_48_2",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and wrinkled forehead indicate heightened arousal, which is more consistent with anxiety or overwhelm than frustration. While frustration can also cause tension, the open hands and forward lean suggest a plea for help or uncertainty rather than anger. The other person's contemplative posture further supports that the speaker is seeking guidance, aligning more with feeling overwhelmed than expressing irritation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression suggests he is speaking with a sense of frustration or irritation.",
+      "inference_B": "The tense facial expression suggests he is feeling overwhelmed or anxious due to sadness.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling overwhelmed or anxious due to sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_48_3",
+      "reply": "Thinking out loud: The speaker's raised eyebrows, wide eyes, and forward-leaning posture suggest heightened emotional arousal, possibly indicating frustration or urgency rather than sadness. His frequent, active hand and arm movements align more with passionate or agitated expression than with seeking comfort, especially since he is actively engaging with another person who appears to be listening thoughtfully.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man frequently gestures with his hands.",
+      "inference_A": "His hand gestures indicate that he is passionate and possibly frustrated or agitated.",
+      "inference_B": "His hand gestures may indicate that he is trying to express his feelings of sadness or seek comfort.",
+      "chosen_interpretation": "His hand gestures indicate that he is passionate and possibly frustrated or agitated.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_48_4",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and forward-leaning posture suggest heightened arousal, but the open hands and lack of aggressive gestures make anger less likely. Instead, these cues align more closely with urgency or distress, possibly indicating emotional struggle rather than anger.  \nAnswer: A",
+      "pred": "A",
+      "fact": "He appears to be speaking with intensity.",
+      "inference_A": "Speaking with intensity may indicate a deep emotional struggle or a desire to convey the weight of his sadness.",
+      "inference_B": "Speaking with intensity is a typical indicator of anger.",
+      "chosen_interpretation": "Speaking with intensity may indicate a deep emotional struggle or a desire to convey the weight of his sadness.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_48_0",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and forward-leaning posture suggest heightened emotional arousal, but the context of asking \"So what do we do?\" implies a reactive or questioning state rather than sadness. The open mouth, combined with active hand and arm movements, aligns more with frustration or annoyance than vulnerability.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "The slightly open mouth indicates that he is feeling vulnerable or overwhelmed with sadness.",
+      "inference_B": "The slightly open mouth indicates that he is likely feeling annoyed or upset.",
+      "chosen_interpretation": "The slightly open mouth indicates that he is likely feeling annoyed or upset.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_48_1",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and wrinkled forehead indicate a state of high arousal, which is more consistent with anxiety or distress than with anger. While anger can involve tension, it is typically accompanied by other cues like furrowed brows or clenched jaw, which are not present here. The open hands and forward lean suggest a plea for help or confusion, aligning more with feeling overwhelmed than expressing anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression suggests he is feeling anger.",
+      "inference_B": "The tense facial expression suggests he is feeling overwhelmed by sadness.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling overwhelmed by sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_48_2",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and wrinkled forehead indicate heightened arousal, which is more consistent with anxiety or overwhelm than frustration. While frustration can also cause tension, the open hands and forward lean suggest a plea for help or uncertainty rather than anger. The other person's contemplative posture further supports that the speaker is seeking guidance, aligning more with feeling overwhelmed than expressing irritation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression suggests he is speaking with a sense of frustration or irritation.",
+      "inference_B": "The tense facial expression suggests he is feeling overwhelmed or anxious due to sadness.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling overwhelmed or anxious due to sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_48_3",
+      "reply": "Thinking out loud: The speaker's raised eyebrows, wide eyes, and forward-leaning posture suggest heightened emotional arousal, possibly indicating frustration or urgency rather than sadness. His frequent, active hand and arm movements align more with passionate or agitated expression than with seeking comfort, especially since he is actively engaging with another person who appears to be listening thoughtfully.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man frequently gestures with his hands.",
+      "inference_A": "His hand gestures indicate that he is passionate and possibly frustrated or agitated.",
+      "inference_B": "His hand gestures may indicate that he is trying to express his feelings of sadness or seek comfort.",
+      "chosen_interpretation": "His hand gestures indicate that he is passionate and possibly frustrated or agitated.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_48_4",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and forward-leaning posture suggest heightened arousal, but the open hands and lack of aggressive gestures make anger less likely. Instead, these cues align more closely with urgency or distress, possibly indicating emotional struggle rather than anger.  \nAnswer: A",
+      "pred": "A",
+      "fact": "He appears to be speaking with intensity.",
+      "inference_A": "Speaking with intensity may indicate a deep emotional struggle or a desire to convey the weight of his sadness.",
+      "inference_B": "Speaking with intensity is a typical indicator of anger.",
+      "chosen_interpretation": "Speaking with intensity may indicate a deep emotional struggle or a desire to convey the weight of his sadness.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 6.661055927164853
+}

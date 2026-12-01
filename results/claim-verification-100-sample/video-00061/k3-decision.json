@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_249_0",
+      "reply": "Thinking out loud: The man's smile, combined with his open and focused eyes, forward-leaning posture, and gentle touch, suggests warmth and engagement rather than concealed anger. His body language overall conveys care and concern, especially given his question, \"You okay? What's wrong?\" which aligns more with genuine interest than hostility.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "His smile indicates that he is enjoying the interaction with the woman.",
+      "inference_B": "His smile is a facade to mask his anger.",
+      "chosen_interpretation": "His smile indicates that he is enjoying the interaction with the woman.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_249_1",
+      "reply": "Thinking out loud: The man's smile, combined with his concerned facial expressions (raised eyebrows, wrinkled forehead) and attentive body language (leaning forward, focused eyes, gentle touch), indicates a mix of care and affection rather than pure joy. Given the context of him asking, \"You okay? What's wrong?\" his smile likely reflects warmth and reassurance rather than happiness. Therefore, interpretation A is more consistent with the overall emotional tone of the interaction.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "His smile does not suggest that he is feeling joy.",
+      "inference_B": "His smile suggests that he is feeling joy.",
+      "chosen_interpretation": "His smile does not suggest that he is feeling joy.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_249_2",
+      "reply": "Thinking out loud: The man's forward-leaning posture, combined with his head tilt and focused gaze, signals engagement and emotional investment in the interaction. This physical closeness, especially when paired with his arms wrapped around the woman, strongly suggests a desire to connect and offer comfort. Therefore, the interpretation that this indicates closeness and intimacy is more accurate.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is leaning towards the woman, with his body angled towards her.",
+      "inference_A": "This indicates a sense of closeness and intimacy.",
+      "inference_B": "This does not indicate a sense of closeness and intimacy.",
+      "chosen_interpretation": "This indicates a sense of closeness and intimacy.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_249_3",
+      "reply": "Thinking out loud: The man's relaxed posture, combined with his gentle touch, forward lean, and concerned facial expression, indicates care and attentiveness rather than happiness or contentment. His body language aligns more with empathy and support, especially given his question, \"You okay? What's wrong?\" which suggests he is responding to the woman's distress. Therefore, the relaxed posture likely reflects comfort in the moment rather than a state of happiness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has a relaxed posture.",
+      "inference_A": "His relaxed posture suggests that he is in a happy and content state.",
+      "inference_B": "His relaxed posture does not suggest that he is in a happy and content state.",
+      "chosen_interpretation": "His relaxed posture does not suggest that he is in a happy and content state.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_249_0",
+      "reply": "Thinking out loud: The man's smile, combined with his open and focused eyes, forward-leaning posture, and gentle touch, suggests warmth and engagement rather than concealed anger. His body language overall conveys care and concern, especially given his question, \"You okay? What's wrong?\" which aligns more with genuine interest than hostility.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "His smile indicates that he is enjoying the interaction with the woman.",
+      "inference_B": "His smile is a facade to mask his anger.",
+      "chosen_interpretation": "His smile indicates that he is enjoying the interaction with the woman.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_249_1",
+      "reply": "Thinking out loud: The man's smile, combined with his concerned facial expressions (raised eyebrows, wrinkled forehead) and attentive body language (leaning forward, focused eyes, gentle touch), indicates a mix of care and affection rather than pure joy. Given the context of him asking, \"You okay? What's wrong?\" his smile likely reflects warmth and reassurance rather than happiness. Therefore, interpretation A is more consistent with the overall emotional tone of the interaction.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "His smile does not suggest that he is feeling joy.",
+      "inference_B": "His smile suggests that he is feeling joy.",
+      "chosen_interpretation": "His smile does not suggest that he is feeling joy.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_249_2",
+      "reply": "Thinking out loud: The man's forward-leaning posture, combined with his head tilt and focused gaze, signals engagement and emotional investment in the interaction. This physical closeness, especially when paired with his arms wrapped around the woman, strongly suggests a desire to connect and offer comfort. Therefore, the interpretation that this indicates closeness and intimacy is more accurate.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is leaning towards the woman, with his body angled towards her.",
+      "inference_A": "This indicates a sense of closeness and intimacy.",
+      "inference_B": "This does not indicate a sense of closeness and intimacy.",
+      "chosen_interpretation": "This indicates a sense of closeness and intimacy.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_249_3",
+      "reply": "Thinking out loud: The man's relaxed posture, combined with his gentle touch, forward lean, and concerned facial expression, indicates care and attentiveness rather than happiness or contentment. His body language aligns more with empathy and support, especially given his question, \"You okay? What's wrong?\" which suggests he is responding to the woman's distress. Therefore, the relaxed posture likely reflects comfort in the moment rather than a state of happiness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has a relaxed posture.",
+      "inference_A": "His relaxed posture suggests that he is in a happy and content state.",
+      "inference_B": "His relaxed posture does not suggest that he is in a happy and content state.",
+      "chosen_interpretation": "His relaxed posture does not suggest that he is in a happy and content state.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 7.553688306827098
+}

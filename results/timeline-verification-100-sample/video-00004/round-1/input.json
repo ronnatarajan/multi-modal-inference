@@ -1,0 +1,58 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Now you hate me too."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman with blonde hair and glasses cries, her mouth open wide in distress."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "A man sits beside her, looking at her with concern."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "face",
+      "text": "The crying woman closes her eyes tightly and then opens them, still crying but beginning to smile through her tears."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "body",
+      "text": "The man turns his head slightly towards her while continuing to watch her."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 3,
+      "kind": "face",
+      "text": "The woman stops crying and smiles broadly at the man."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 3,
+      "kind": "body",
+      "text": "The man looks back at her and begins to speak, gesturing with his right hand."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "timing_status": "proposed"
+}

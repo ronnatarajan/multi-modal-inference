@@ -1,0 +1,58 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "The scene takes place indoors, likely in a living room or apartment common area, featuring a couch, a lamp, bookshelves, and kitchen elements like cabinets and a sink."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "body",
+      "text": "A woman sits on a couch holding an open photo album. A man sits beside her, looking down at the album with his arm resting along the back of the couch."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 2,
+      "kind": "speech",
+      "text": "Did you break up with her?"
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "face",
+      "text": "The woman looks up from the photo album towards the man while speaking."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "body",
+      "text": "The man turns his head slightly to listen to the woman."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 3,
+      "kind": "face",
+      "text": "The man smiles faintly and nods his head in response to the woman."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 3,
+      "kind": "body",
+      "text": "The man keeps his gaze directed downwards at the photo album."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "timing_status": "proposed"
+}

@@ -1,0 +1,108 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r4_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman is audibly heard saying, \\\"Now you hate me too.\\\"\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are visibly raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are visibly drawn together.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's forehead is visibly wrinkled.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes are visibly squeezed shut.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes open slightly.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's nose is visibly wrinkled.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's cheeks are visibly raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth is visibly open wide.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth closes slightly.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth opens again.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's head is visibly tilted back.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c13\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's right hand moves from her chest to her shoulder.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c14\",\n    \"action\": \"supported\",\n    \"evidence\": \"A man is sitting next to the woman.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c15\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is looking at the woman.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c16\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man raises his right hand.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c17\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man gestures towards the woman's shoulder.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "action": "supported",
+      "evidence": "The woman is audibly heard saying, \"Now you hate me too.\"",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c2",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c3",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly drawn together.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c4",
+      "action": "supported",
+      "evidence": "The woman's forehead is visibly wrinkled.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c5",
+      "action": "supported",
+      "evidence": "The woman's eyes are visibly squeezed shut.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c6",
+      "action": "supported",
+      "evidence": "The woman's eyes open slightly.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c7",
+      "action": "supported",
+      "evidence": "The woman's nose is visibly wrinkled.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c8",
+      "action": "supported",
+      "evidence": "The woman's cheeks are visibly raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c9",
+      "action": "supported",
+      "evidence": "The woman's mouth is visibly open wide.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c10",
+      "action": "supported",
+      "evidence": "The woman's mouth closes slightly.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c11",
+      "action": "supported",
+      "evidence": "The woman's mouth opens again.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c12",
+      "action": "supported",
+      "evidence": "The woman's head is visibly tilted back.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c13",
+      "action": "supported",
+      "evidence": "The woman's right hand moves from her chest to her shoulder.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c14",
+      "action": "supported",
+      "evidence": "A man is sitting next to the woman.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c15",
+      "action": "supported",
+      "evidence": "The man is looking at the woman.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c16",
+      "action": "supported",
+      "evidence": "The man raises his right hand.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c17",
+      "action": "supported",
+      "evidence": "The man gestures towards the woman's shoulder.",
+      "correction": null
+    }
+  ],
+  "seconds": 45.038137644995004
+}

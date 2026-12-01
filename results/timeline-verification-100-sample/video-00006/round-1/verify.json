@@ -1,0 +1,197 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth is moving in sync with the audio, and her facial expressions match the tone of the line.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are wide and her mouth is slightly agape, indicating surprise.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man is standing still, facing the woman, and his head is turned towards her.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's expression changes from surprise to confusion and then to a slight smile, consistent with the audio.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms are clearly crossed over her chest.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open in a wide smile, and her eyes are crinkled, indicating happiness.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms remain crossed throughout the sequence.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's brow is furrowed, and her lips are pursed, indicating disbelief.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms remain crossed.\", \"correction\": null, \"claim_id\": \"c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's expression softens into a gentle smile, and she looks at the man.\", \"correction\": null, \"claim_id\": \"c10\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms remain crossed.\", \"correction\": null, \"claim_id\": \"c11\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3], [4], [5]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 3, \"c7\": 3, \"c8\": 4, \"c9\": 4, \"c10\": 5, \"c11\": 5}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The woman's mouth is moving in sync with the audio, and her facial expressions match the tone of the line.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's eyes are wide and her mouth is slightly agape, indicating surprise.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is standing still, facing the woman, and his head is turned towards her.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's expression changes from surprise to confusion and then to a slight smile, consistent with the audio.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's arms are clearly crossed over her chest.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's mouth is open in a wide smile, and her eyes are crinkled, indicating happiness.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's arms remain crossed throughout the sequence.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's brow is furrowed, and her lips are pursed, indicating disbelief.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's arms remain crossed.",
+        "correction": null,
+        "claim_id": "c9"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's expression softens into a gentle smile, and she looks at the man.",
+        "correction": null,
+        "claim_id": "c10"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's arms remain crossed.",
+        "correction": null,
+        "claim_id": "c11"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 3,
+        "c7": 3,
+        "c8": 4,
+        "c9": 4,
+        "c10": 5,
+        "c11": 5
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "And our butts not hanging out."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "The woman's face shows surprise and concern, her mouth slightly open."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man stands still, looking towards the woman."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "face",
+          "text": "The woman's expression shifts from surprise to confusion, then to a slight smile as she looks down and away."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "body",
+          "text": "She crosses her arms over her chest."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 3,
+          "kind": "face",
+          "text": "The woman's expression becomes more animated as she speaks, smiling widely."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "body",
+          "text": "Her arms remain crossed."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 4,
+          "kind": "face",
+          "text": "The woman's expression turns back to one of questioning disbelief, her brow furrowed and lips pursed."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 4,
+          "kind": "body",
+          "text": "Her arms are still crossed."
+        },
+        {
+          "claim_id": "c10",
+          "moment": 5,
+          "kind": "face",
+          "text": "The woman's expression softens into a gentle, knowing smile as she looks at the man."
+        },
+        {
+          "claim_id": "c11",
+          "moment": 5,
+          "kind": "body",
+          "text": "Her arms remain crossed."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 32.40240947669372
+}

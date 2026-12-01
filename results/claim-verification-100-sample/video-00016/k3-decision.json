@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_45_0",
+      "reply": "Thinking out loud: The woman's arms are crossed, which can suggest defensiveness or contemplation, but her subsequent uncrossing of arms and active hand and leg movements indicate a shift toward openness and engagement. Given that she is speaking directly to someone and her body language becomes more animated, the defensive or contemplative interpretation is more consistent with the initial posture.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her arms are crossed.",
+      "inference_A": "The crossed arms often signify defensiveness or contemplation.",
+      "inference_B": "The crossed arms may indicate a feeling of sadness or a desire for comfort.",
+      "chosen_interpretation": "The crossed arms often signify defensiveness or contemplation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_45_1",
+      "reply": "Thinking out loud: The woman's arms are crossed initially, but she uncrosses them shortly after, which suggests a temporary or situational posture rather than a consistent emotional state. Additionally, her eyes are closed and her mouth is open, indicating receptiveness or vulnerability rather than hostility. These cues, combined with her subsequent movement of arms and legs, suggest openness rather than anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language includes crossed arms.",
+      "inference_A": "The crossed arms indicate that she is feeling anger.",
+      "inference_B": "The crossed arms do not indicate that she is feeling anger.",
+      "chosen_interpretation": "The crossed arms do not indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_45_0",
+      "reply": "Thinking out loud: The woman's arms are crossed, which can suggest defensiveness or contemplation, but her subsequent uncrossing of arms and active hand and leg movements indicate a shift toward openness and engagement. Given that she is speaking directly to someone and her body language becomes more animated, the defensive or contemplative interpretation is more consistent with the initial posture.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her arms are crossed.",
+      "inference_A": "The crossed arms often signify defensiveness or contemplation.",
+      "inference_B": "The crossed arms may indicate a feeling of sadness or a desire for comfort.",
+      "chosen_interpretation": "The crossed arms often signify defensiveness or contemplation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_45_1",
+      "reply": "Thinking out loud: The woman's arms are crossed initially, but she uncrosses them shortly after, which suggests a temporary or situational posture rather than a consistent emotional state. Additionally, her eyes are closed and her mouth is open, indicating receptiveness or vulnerability rather than hostility. These cues, combined with her subsequent movement of arms and legs, suggest openness rather than anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language includes crossed arms.",
+      "inference_A": "The crossed arms indicate that she is feeling anger.",
+      "inference_B": "The crossed arms do not indicate that she is feeling anger.",
+      "chosen_interpretation": "The crossed arms do not indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.644582783803344
+}

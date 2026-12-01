@@ -1,0 +1,41 @@
+{
+  "video": "video_148.mp4",
+  "k": 5,
+  "description": "Speech: \"Did you help me out or not?\"\nFace and body: The woman's eyebrows are raised and her forehead is wrinkled. Her eyes are wide and focused on the man. Her mouth is open as she speaks, and her lips move with the words. Her hands are open and gesturing outward as she talks. Her torso is slightly leaning forward.\nRest of the clip: The man, wearing a grey shirt with a pink hoodie underneath, turns his head to face the woman as she speaks.",
+  "final_claims": "- The woman says, \"Did you help me out or not?\"  \n- The woman's eyebrows are raised.  \n- The woman's forehead is wrinkled.  \n- The woman's eyes are wide.  \n- The woman's eyes are focused on the man.  \n- The woman's mouth is open as she speaks.  \n- The woman's lips move with the words.  \n- The woman's hands are open.  \n- The woman's hands are gesturing outward as she talks.  \n- The woman's torso is slightly leaning forward.  \n- The man is wearing a grey shirt.  \n- The man is wearing a pink hoodie underneath the shirt.  \n- The man turns his head to face the woman as she speaks.",
+  "predictions": [
+    {
+      "qid": "video_148_0",
+      "reply": "Thinking out loud: The woman's outward gesturing, combined with her wide eyes, raised eyebrows, and forward-leaning posture, suggests urgency and emotional intensity rather than sadness. Sadness typically involves more closed-off or downward body language, whereas her expansive gestures and direct focus indicate a heightened emotional state, possibly frustration or demand for clarification.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her gestures.",
+      "inference_A": "Her gestures indicate a strong emotional response.",
+      "inference_B": "Her gestures reflect her feelings of sadness.",
+      "chosen_interpretation": "Her gestures indicate a strong emotional response.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_148_1",
+      "reply": "Thinking out loud: The woman's raised eyebrows, wrinkled forehead, wide eyes, and forward-leaning posture all point to heightened emotional arousal, which is more consistent with frustration than sadness. While sadness can involve intensity, it typically includes softer expressions like downturned lips or a slower pace, which are not present here. Her outward hand gestures and direct eye contact further support that she is confronting or challenging the man, aligning more with frustration than sadness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth movements indicate that she is speaking with intensity.",
+      "inference_A": "The mouth movements suggest she is expressing her sadness with intensity.",
+      "inference_B": "The mouth movements suggest she is possibly feeling frustration.",
+      "chosen_interpretation": "The mouth movements suggest she is possibly feeling frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_148_2",
+      "reply": "Thinking out loud: The woman's raised eyebrows, wrinkled forehead, wide eyes, and forward-leaning posture indicate heightened emotional arousal, which is more consistent with frustration or upset than sadness. Additionally, her outward hand gestures and direct eye contact suggest she is actively confronting or pressing for an answer, reinforcing the interpretation of frustration rather than sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is standing in the kitchen with her hands gesturing while speaking.",
+      "inference_A": "Her facial expressions and body language suggest that she is feeling sad.",
+      "inference_B": "Her facial expressions and body language suggest that she is feeling frustrated or upset.",
+      "chosen_interpretation": "Her facial expressions and body language suggest that she is feeling frustrated or upset.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "video": "video_244.mp4",
+  "k": 5,
+  "description": "Speech: \"That would be great.\"\nFace and body: The speaker's eyebrows are raised. Her forehead is wrinkled. Her eyes are open and looking forward. Her mouth is slightly open. Her head is tilted slightly to the right. Her arms are down at her sides. Her hands are holding a clear bowl.\nRest of the clip: The speaker's eyebrows are lowered. Her forehead is wrinkled. Her eyes are closed. Her mouth is slightly open. Her head is tilted slightly to the right. Her arms are down at her sides. Her hands are holding a clear bowl.",
+  "final_claims": "- The speaker says, “That would be great.”  \n- The speaker’s eyebrows are raised.  \n- The speaker’s forehead is wrinkled.  \n- The speaker’s eyes are open and looking forward.  \n- The speaker’s mouth is slightly open.  \n- The speaker’s head is tilted slightly to the right.  \n- The speaker’s arms are down at her sides.  \n- The speaker’s hands are holding a clear bowl.  \n- Later in the clip, the speaker’s eyebrows are lowered.  \n- Later in the clip, the speaker’s forehead is wrinkled.  \n- Later in the clip, the speaker’s eyes are closed.  \n- Later in the clip, the speaker’s mouth is slightly open.  \n- Later in the clip, the speaker’s head is tilted slightly to the right.  \n- Later in the clip, the speaker’s arms are down at her sides.  \n- Later in the clip, the speaker’s hands are holding a clear bowl.",
+  "predictions": [
+    {
+      "qid": "video_244_0",
+      "reply": "Thinking out loud: The raised eyebrows and slightly open mouth are classic indicators of surprise or confusion, especially when paired with forward-looking eyes and a neutral head tilt. While vulnerability or distress can involve similar cues, the absence of tears, furrowed brows (beyond mild wrinkling), or defensive posture makes A a more fitting interpretation. The context of her saying “That would be great” also suggests a positive or neutral reaction rather than distress.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyebrows are raised and mouth slightly open.",
+      "inference_A": "This indicates she appears to be surprised or confused.",
+      "inference_B": "This indicates she is feeling vulnerable or distressed.",
+      "chosen_interpretation": "This indicates she appears to be surprised or confused.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

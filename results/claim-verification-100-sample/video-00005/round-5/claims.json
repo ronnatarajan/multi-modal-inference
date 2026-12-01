@@ -1,0 +1,81 @@
+{
+  "raw": "{\n  \"r5_c1\": \"audio_visual\",\n  \"r5_c2\": \"visual\",\n  \"r5_c3\": \"visual\",\n  \"r5_c4\": \"visual\",\n  \"r5_c5\": \"visual\",\n  \"r5_c6\": \"visual\",\n  \"r5_c7\": \"visual\",\n  \"r5_c8\": \"visual\",\n  \"r5_c9\": \"visual\",\n  \"r5_c10\": \"visual\",\n  \"r5_c11\": \"visual\",\n  \"r5_c12\": \"visual\",\n  \"r5_c13\": \"visual\",\n  \"r5_c14\": \"visual\",\n  \"r5_c15\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "text": "The woman says, \"Look, if I wanted to see a fireman, I would date one, okay?\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r5_c2",
+      "text": "The woman's eyebrows raise.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c3",
+      "text": "The woman's eyebrows lower.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c4",
+      "text": "The woman's forehead wrinkles slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c5",
+      "text": "The woman's eyes look forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c6",
+      "text": "The woman's eyes shift to the side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c7",
+      "text": "The woman's mouth opens as she speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c8",
+      "text": "The woman's mouth closes as she speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c9",
+      "text": "The woman's head turns slightly to the side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c10",
+      "text": "The woman's right hand holds a cup with a spoon in it.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c11",
+      "text": "The woman's left hand moves slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c12",
+      "text": "A man in a light blue shirt stands next to the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c13",
+      "text": "The man turns his head to look at the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c14",
+      "text": "The man reaches out with his right hand.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c15",
+      "text": "The man takes the cup from the woman's left hand.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.968234778381884
+}

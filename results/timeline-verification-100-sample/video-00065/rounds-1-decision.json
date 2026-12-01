@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_269_0",
+      "reply": "Thinking out loud: Bright and focused eyes typically signal engagement and attention, especially when paired with a smile and active conversation. Given that she is on the phone and maintaining eye focus, it suggests she is actively listening and interested in the conversation. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are bright and focused.",
+      "inference_A": "Her eyes being bright and focused do not indicate attentiveness and interest.",
+      "inference_B": "Her eyes being bright and focused indicate attentiveness and interest.",
+      "chosen_interpretation": "Her eyes being bright and focused indicate attentiveness and interest.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_269_1",
+      "reply": "Thinking out loud: The woman's smile widens slightly as she says, \"Now I'm the idiot,\" which suggests a self-deprecating or ironic tone rather than genuine happiness. Given the context of her statement and the relaxed, private setting, the smile likely reflects amusement or lightheartedness rather than deep contentment.  \nAnswer: A",
+      "pred": "A",
+      "fact": "There is a smile on the speaker's face.",
+      "inference_A": "The smile and facial expression do not indicate happiness and contentment.",
+      "inference_B": "The smile and facial expression indicate happiness and contentment.",
+      "chosen_interpretation": "The smile and facial expression do not indicate happiness and contentment.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_269_2",
+      "reply": "Thinking out loud: The woman's smile widens slightly as she says, \"Now I'm the idiot,\" which suggests a self-deprecating or ironic tone rather than genuine joy. Given the context of her statement and the relaxed, private setting, the smile likely reflects amusement at her own situation rather than happiness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is a smile on the speaker's face.",
+      "inference_A": "The smile suggests she is experiencing joy.",
+      "inference_B": "The smile does not suggest she is experiencing joy.",
+      "chosen_interpretation": "The smile does not suggest she is experiencing joy.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_269_3",
+      "reply": "Thinking out loud: The woman's relaxed posture, combined with her smiling and casual hand placement, aligns more closely with comfort and ease rather than anxiety. Her smile widens as she speaks, indicating genuine amusement or contentment, and there are no signs of tension or guardedness that would suggest she is masking fear. Therefore, the interpretation that her posture reflects happiness is more consistent with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has a relaxed posture.",
+      "inference_A": "The relaxed posture suggests she is feeling happy and content.",
+      "inference_B": "The relaxed posture may be a coping mechanism to mask her fear.",
+      "chosen_interpretation": "The relaxed posture suggests she is feeling happy and content.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_269_0",
+      "reply": "Thinking out loud: Bright and focused eyes typically signal engagement and attention, especially when paired with a smile and active conversation. Given that she is on the phone and maintaining eye focus, it suggests she is actively listening and interested in the conversation. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are bright and focused.",
+      "inference_A": "Her eyes being bright and focused do not indicate attentiveness and interest.",
+      "inference_B": "Her eyes being bright and focused indicate attentiveness and interest.",
+      "chosen_interpretation": "Her eyes being bright and focused indicate attentiveness and interest.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_269_1",
+      "reply": "Thinking out loud: The woman's smile widens slightly as she says, \"Now I'm the idiot,\" which suggests a self-deprecating or ironic tone rather than genuine happiness. Given the context of her statement and the relaxed, private setting, the smile likely reflects amusement or lightheartedness rather than deep contentment.  \nAnswer: A",
+      "pred": "A",
+      "fact": "There is a smile on the speaker's face.",
+      "inference_A": "The smile and facial expression do not indicate happiness and contentment.",
+      "inference_B": "The smile and facial expression indicate happiness and contentment.",
+      "chosen_interpretation": "The smile and facial expression do not indicate happiness and contentment.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_269_2",
+      "reply": "Thinking out loud: The woman's smile widens slightly as she says, \"Now I'm the idiot,\" which suggests a self-deprecating or ironic tone rather than genuine joy. Given the context of her statement and the relaxed, private setting, the smile likely reflects amusement at her own situation rather than happiness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is a smile on the speaker's face.",
+      "inference_A": "The smile suggests she is experiencing joy.",
+      "inference_B": "The smile does not suggest she is experiencing joy.",
+      "chosen_interpretation": "The smile does not suggest she is experiencing joy.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_269_3",
+      "reply": "Thinking out loud: The woman's relaxed posture, combined with her smiling and casual hand placement, aligns more closely with comfort and ease rather than anxiety. Her smile widens as she speaks, indicating genuine amusement or contentment, and there are no signs of tension or guardedness that would suggest she is masking fear. Therefore, the interpretation that her posture reflects happiness is more consistent with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has a relaxed posture.",
+      "inference_A": "The relaxed posture suggests she is feeling happy and content.",
+      "inference_B": "The relaxed posture may be a coping mechanism to mask her fear.",
+      "chosen_interpretation": "The relaxed posture suggests she is feeling happy and content.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 6.4707172800117405
+}

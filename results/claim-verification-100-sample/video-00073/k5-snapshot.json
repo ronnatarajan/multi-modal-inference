@@ -1,0 +1,41 @@
+{
+  "video": "video_294.mp4",
+  "k": 5,
+  "description": "Speech: \"Let's also get a hot plate.\"\nFace and body: The man's eyebrows raise slightly as he speaks. His mouth opens to form the words, and his lips move accordingly. His eyes remain focused on the woman. His right arm is extended towards her, with his hand resting on her shoulder. His left arm is bent, holding a folder on his lap.\nRest of the clip: The woman, wearing a red top, listens to the man. Her head is slightly tilted towards him. She then smiles and nods in response to what he has said.",
+  "final_claims": "- The man says, \"Let's also get a hot plate.\"\n- The man's eyebrows raise slightly as he speaks.\n- The man's mouth opens to form the words.\n- The man's lips move accordingly.\n- The man's eyes remain focused on the woman.\n- The man's right arm is extended towards the woman.\n- The man's right hand rests on the woman's shoulder.\n- The man's left arm is bent.\n- The man's left hand holds a folder on his lap.\n- The woman is wearing a red top.\n- The woman listens to the man.\n- The woman's head is slightly tilted towards the man.\n- The woman smiles.\n- The woman nods in response to what the man said.",
+  "predictions": [
+    {
+      "qid": "video_294_0",
+      "reply": "Thinking out loud: The man's eyes are wide and focused, and he is speaking directly to the woman while maintaining physical contact by resting his hand on her shoulder. This combination of direct gaze, physical touch, and engaged posture suggests he is trying to connect with her and emphasize his point. Interpretation A, linking the eye expression to sadness, doesn't align with the supportive and engaged tone conveyed by his body language and the woman's positive response.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man's eyes are wide and focused.",
+      "inference_A": "The wide and focused eyes suggest that he is deeply reflecting on something that causes him sadness.",
+      "inference_B": "The wide and focused eyes could imply that he is earnestly trying to convey his message.",
+      "chosen_interpretation": "The wide and focused eyes could imply that he is earnestly trying to convey his message.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_294_1",
+      "reply": "Thinking out loud: The man's serious expression, combined with his direct eye contact, physical touch on the woman's shoulder, and the context of making a practical suggestion (\"Let's also get a hot plate\"), suggests he is genuinely engaged and earnest in his communication. There are no signs of sadness such as downturned lips or a slumped posture; instead, his body language conveys confidence and involvement. Therefore, interpretation A aligns better with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He has a serious expression.",
+      "inference_A": "He appears to be speaking earnestly and with a serious expression.",
+      "inference_B": "He is likely feeling sad and is reflecting that emotion through his serious expression.",
+      "chosen_interpretation": "He appears to be speaking earnestly and with a serious expression.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_294_2",
+      "reply": "Thinking out loud: The man's intense and stern expression is paired with a direct gaze and physical touch (hand on shoulder), which indicates engagement and intent rather than anger. His tone and the woman's positive response (smiling, nodding) suggest a constructive interaction, making it more likely that his expression reflects focus and determination rather than anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He has an intense and somewhat stern facial expression.",
+      "inference_A": "His intense and somewhat stern facial expression suggests that he is feeling anger.",
+      "inference_B": "His intense and somewhat stern facial expression suggests that he is focused and determined, despite feeling joy.",
+      "chosen_interpretation": "His intense and somewhat stern facial expression suggests that he is focused and determined, despite feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

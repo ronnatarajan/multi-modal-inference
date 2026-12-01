@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I'm sorry, I can't do this. I'm just not an actor.\"\nFace and body: The woman's eyebrows raise slightly as she begins speaking. Her forehead shows a slight furrow. Her eyes remain open and focused on the man. Her mouth opens as she speaks, and her lips move to form the words. Her head tilts slightly forward. Her hands are clasped in front of her, and she maintains this position throughout the clip.\nRest of the clip: The man, wearing a blue striped shirt, stands facing the woman. He keeps his hands clasped in front of him and looks at her. The background consists of green tiled walls and shelves with medical supplies.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The woman says, \"I'm sorry, I can't do this. I'm just not an actor.\""
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows raise slightly as she begins speaking."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The woman's forehead shows a slight furrow."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The woman's eyes remain open and focused on the man."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The woman's mouth opens as she speaks."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The woman's lips move to form the words."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The woman's head tilts slightly forward."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The woman's hands are clasped in front of her."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "The woman maintains this hand position throughout the clip."
+      },
+      {
+        "claim_id": "r1_c10",
+        "action": "supported",
+        "text": "The man is wearing a blue striped shirt."
+      },
+      {
+        "claim_id": "r1_c11",
+        "action": "supported",
+        "text": "The man stands facing the woman."
+      },
+      {
+        "claim_id": "r1_c12",
+        "action": "supported",
+        "text": "The man keeps his hands clasped in front of him."
+      },
+      {
+        "claim_id": "r1_c13",
+        "action": "supported",
+        "text": "The man looks at the woman."
+      },
+      {
+        "claim_id": "r1_c14",
+        "action": "supported",
+        "text": "The background consists of green tiled walls."
+      },
+      {
+        "claim_id": "r1_c15",
+        "action": "supported",
+        "text": "The background includes shelves with medical supplies."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.1439045667648315e-06
+}

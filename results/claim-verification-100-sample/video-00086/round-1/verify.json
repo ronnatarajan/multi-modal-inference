@@ -1,0 +1,90 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth moves in sync with the spoken words.\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised during her speech.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's forehead shows visible wrinkles, indicating concern.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are open wider than a neutral expression, conveying distress.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's gaze shifts from looking down to making direct eye contact with the man.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open while she is speaking.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The movement of the woman's lips corresponds to the words being spoken.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's head tilts slightly as she looks up at the man.\", \"correction\": null, \"claim_id\": \"r1_c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms are positioned alongside her body.\", \"correction\": null, \"claim_id\": \"r1_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands are held close to her body with fingers slightly curled.\", \"correction\": null, \"claim_id\": \"r1_c10\"}, {\"action\": \"supported\", \"evidence\": \"The man's head is tilted downwards, looking at the woman.\", \"correction\": null, \"claim_id\": \"r1_c11\"}, {\"action\": \"supported\", \"evidence\": \"The man's line of sight is directed downwards towards the woman.\", \"correction\": null, \"claim_id\": \"r1_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man remains in a relatively static position throughout the clip.\", \"correction\": null, \"claim_id\": \"r1_c13\"}, {\"action\": \"supported\", \"evidence\": \"The man's arms are hanging loosely at his sides.\", \"correction\": null, \"claim_id\": \"r1_c14\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth moves in sync with the spoken words.",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised during her speech.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's forehead shows visible wrinkles, indicating concern.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are open wider than a neutral expression, conveying distress.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's gaze shifts from looking down to making direct eye contact with the man.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open while she is speaking.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The movement of the woman's lips corresponds to the words being spoken.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's head tilts slightly as she looks up at the man.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's arms are positioned alongside her body.",
+      "correction": null,
+      "claim_id": "r1_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands are held close to her body with fingers slightly curled.",
+      "correction": null,
+      "claim_id": "r1_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head is tilted downwards, looking at the woman.",
+      "correction": null,
+      "claim_id": "r1_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's line of sight is directed downwards towards the woman.",
+      "correction": null,
+      "claim_id": "r1_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man remains in a relatively static position throughout the clip.",
+      "correction": null,
+      "claim_id": "r1_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's arms are hanging loosely at his sides.",
+      "correction": null,
+      "claim_id": "r1_c14"
+    }
+  ],
+  "seconds": 34.03453239100054
+}

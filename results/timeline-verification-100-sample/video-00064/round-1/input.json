@@ -1,0 +1,64 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "So she comes to the wedding."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A man with short brown hair wearing a red sweater looks surprised, his mouth slightly open."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "The scene opens in a living room with purple walls. A poster reading 'AUX BUTTON' is on the wall behind the man."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "body",
+      "text": "After the cut, a woman in a pink shirt stands by a kitchen table, gesturing with her right hand while talking to a man in a red sweater standing near a refrigerator."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The setting is now a combined kitchen and living area. The kitchen features blue cabinets and a white refrigerator covered in magnets and papers. The man turns from the refrigerator towards the woman."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 3,
+      "kind": "face",
+      "text": "While speaking, the woman smiles and then laughs, looking down briefly before looking back up at the man."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 3,
+      "kind": "body",
+      "text": "The man listens attentively, turning his full attention to the woman as she speaks."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 3,
+      "kind": "surroundings",
+      "text": "The cluttered kitchen table holds plates, cups, and a bottle of wine. In the foreground, part of a white couch with colorful pillows is visible."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "timing_status": "proposed"
+}

@@ -1,0 +1,97 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "They delivered it to the wrong address again."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A man wearing glasses looks surprised and speaks directly forward."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The man sits at a wooden table with his left hand resting on the table and his right hand open, gesturing outward."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "The scene takes place indoors, likely in a kitchen or dining area. A refrigerator with children's drawings is visible behind the man. An open cardboard box containing a round cake rests on the table in front of him."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "The man turns his head slightly to his left (screen right) while continuing to speak."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "His right hand remains open and gesturing towards the side he is looking at."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The background shows a living room area with couches and chairs. The lighting appears warm and artificial."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 3,
+      "kind": "face",
+      "text": "The man turns back to face forward, then briefly glances down at the cake before looking up again."
+    },
+    {
+      "claim_id": "c9",
+      "moment": 3,
+      "kind": "body",
+      "text": "He places both hands flat on the table near the cake box."
+    },
+    {
+      "claim_id": "c10",
+      "moment": 3,
+      "kind": "surroundings",
+      "text": "The camera angle shifts slightly, revealing more of the dark silhouette of another person sitting opposite him."
+    },
+    {
+      "claim_id": "c11",
+      "moment": 4,
+      "kind": "face",
+      "text": "The man looks from the other person to the cake and back, speaking with a questioning expression."
+    },
+    {
+      "claim_id": "c12",
+      "moment": 4,
+      "kind": "body",
+      "text": "He keeps his hands on the table by the cake box."
+    },
+    {
+      "claim_id": "c13",
+      "moment": 4,
+      "kind": "surroundings",
+      "text": "The dark silhouette of the other person remains prominent in the foreground on the left."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ]
+  ],
+  "timing_status": "proposed"
+}

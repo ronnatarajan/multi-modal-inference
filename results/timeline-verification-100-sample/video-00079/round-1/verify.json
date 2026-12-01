@@ -1,0 +1,140 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a female voice saying 'Yes.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman in the video is looking towards her right with a surprised expression, then turns forward and begins speaking.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman is standing still, facing forward but turned slightly towards the man.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"A bulletin board with photos of clothing and fabric swatches is visible in the background.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The audio contains a female voice saying 'Hell yes.'\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's expression becomes more emphatic and animated as she speaks.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"She remains standing in place, continuing to speak directly to the man next to her.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The scene remains unchanged from the previous moment.\", \"correction\": null, \"claim_id\": \"c8\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1, \"c5\": 2, \"c6\": 2, \"c7\": 2, \"c8\": 2}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains a female voice saying 'Yes.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman in the video is looking towards her right with a surprised expression, then turns forward and begins speaking.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman is standing still, facing forward but turned slightly towards the man.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "A bulletin board with photos of clothing and fabric swatches is visible in the background.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio contains a female voice saying 'Hell yes.'",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's expression becomes more emphatic and animated as she speaks.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "She remains standing in place, continuing to speak directly to the man next to her.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The scene remains unchanged from the previous moment.",
+        "correction": null,
+        "claim_id": "c8"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 2
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Yes."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A woman with long blonde hair looks towards her right with a slightly surprised expression, then begins speaking while looking forward."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The woman stands still, facing mostly forward but turned slightly toward the man beside her."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "In the background, there is a large bulletin board covered with photos of clothing and fabric swatches, suggesting a fashion design studio."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "speech",
+          "text": "Hell yes."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "face",
+          "text": "The woman's expression becomes more emphatic and animated as she speaks, raising her eyebrows and widening her eyes."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "body",
+          "text": "She remains standing in place, continuing to speak directly to the man next to her."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "The scene remains unchanged from the previous moment."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 23.41636260971427
+}

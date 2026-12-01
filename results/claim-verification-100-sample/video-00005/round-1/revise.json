@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Look, if I wanted to see a fireman, I would date one, okay?\"\nFace and body: The woman's eyebrows raise and lower. Her forehead wrinkles slightly. Her eyes look forward and then shift to the side. Her mouth opens and closes as she speaks. Her head turns slightly to the side. Her right hand holds a cup with a spoon in it. Her left hand moves slightly.\nRest of the clip: A man in a light blue shirt stands next to the woman. He turns his head to look at her. He reaches out with his right hand and takes the cup from her left hand.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The woman says, \"Look, if I wanted to see a fireman, I would date one, okay?\""
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows raise."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The woman's eyebrows lower."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The woman's forehead wrinkles slightly."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The woman's eyes look forward."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The woman's eyes shift to the side."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The woman's mouth opens as she speaks."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The woman's mouth closes as she speaks."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "The woman's head turns slightly to the side."
+      },
+      {
+        "claim_id": "r1_c10",
+        "action": "supported",
+        "text": "The woman's right hand holds a cup with a spoon in it."
+      },
+      {
+        "claim_id": "r1_c11",
+        "action": "supported",
+        "text": "The woman's left hand moves slightly."
+      },
+      {
+        "claim_id": "r1_c12",
+        "action": "supported",
+        "text": "A man wearing a light blue shirt stands next to the woman."
+      },
+      {
+        "claim_id": "r1_c13",
+        "action": "supported",
+        "text": "The man turns his head to look at the woman."
+      },
+      {
+        "claim_id": "r1_c14",
+        "action": "supported",
+        "text": "The man reaches out with his right hand."
+      },
+      {
+        "claim_id": "r1_c15",
+        "action": "supported",
+        "text": "The man takes the cup from the woman's left hand."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.4882534742355347e-06
+}

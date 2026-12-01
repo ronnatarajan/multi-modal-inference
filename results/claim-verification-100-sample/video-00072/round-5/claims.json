@@ -1,0 +1,51 @@
+{
+  "raw": "{\n  \"r5_c1\": \"audio_visual\",\n  \"r5_c2\": \"visual\",\n  \"r5_c3\": \"visual\",\n  \"r5_c4\": \"visual\",\n  \"r5_c5\": \"visual\",\n  \"r5_c6\": \"visual\",\n  \"r5_c7\": \"visual\",\n  \"r5_c8\": \"visual\",\n  \"r5_c9\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "text": "The woman says, “Alright, I’ll give you a hint.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r5_c2",
+      "text": "The woman’s eyebrows raise slightly as she begins to speak.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c3",
+      "text": "The woman’s mouth opens to form the words.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c4",
+      "text": "After speaking, the woman’s head tilts back slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c5",
+      "text": "The woman’s mouth opens wider as she continues to talk.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c6",
+      "text": "The woman’s eyes look upward and to the side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c7",
+      "text": "The woman’s hands move from her lap to her sides as she shifts her body.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c8",
+      "text": "The man sitting next to her turns his head to look at her.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c9",
+      "text": "The man has a neutral expression on his face.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.7018935320011224
+}

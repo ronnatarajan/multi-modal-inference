@@ -1,0 +1,60 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Richard used to do it, didn't he?\"\nFace and body: The man's eyebrows raise slightly as he speaks. His forehead shows a slight furrow. His eyes look towards the woman. His mouth opens to speak and then closes. His head turns slightly towards her. His torso remains mostly still.\nRest of the clip: The woman stands with her arms crossed, looking at the man. She shifts her weight slightly.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The man says, \"Richard used to do it, didn't he?\""
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The man's eyebrows raise slightly as he speaks."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The man's forehead shows a slight furrow."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The man's eyes look towards the woman."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The man's mouth opens to speak and then closes."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The man's head turns slightly towards the woman."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The man's torso remains mostly still."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The woman stands with her arms crossed."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "The woman looks at the man."
+      },
+      {
+        "claim_id": "r1_c10",
+        "action": "supported",
+        "text": "The woman shifts her weight slightly."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.6319972928613424e-06
+}

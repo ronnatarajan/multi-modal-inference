@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_28_0",
+      "reply": "Thinking out loud: The man's eyebrows are raised, forehead wrinkled, eyes wide, and torso leaning forward—these are all signs of heightened emotional engagement. Although his hands are on the table and near a box, the fact that he is gesturing suggests active involvement in the conversation. These cues collectively point toward animation rather than passivity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "His body language does not suggest that he is animated or possibly excited or enthusiastic about what he is saying.",
+      "inference_B": "His body language suggests that he is animated and possibly excited or enthusiastic about what he is saying.",
+      "chosen_interpretation": "His body language suggests that he is animated and possibly excited or enthusiastic about what he is saying.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_28_0",
+      "reply": "Thinking out loud: The man's eyebrows are raised, forehead wrinkled, eyes wide, and torso leaning forward—these are all signs of heightened emotional engagement. Although his hands are on the table and near a box, the fact that he is gesturing suggests active involvement in the conversation. These cues collectively point toward animation rather than passivity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "His body language does not suggest that he is animated or possibly excited or enthusiastic about what he is saying.",
+      "inference_B": "His body language suggests that he is animated and possibly excited or enthusiastic about what he is saying.",
+      "chosen_interpretation": "His body language suggests that he is animated and possibly excited or enthusiastic about what he is saying.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 3.4164546276442707
+}

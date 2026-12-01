@@ -1,0 +1,91 @@
+{
+  "raw": "```json\n{\n  \"r5_c1\": \"audio_visual\",\n  \"r5_c2\": \"visual\",\n  \"r5_c3\": \"visual\",\n  \"r5_c4\": \"visual\",\n  \"r5_c5\": \"visual\",\n  \"r5_c6\": \"visual\",\n  \"r5_c7\": \"visual\",\n  \"r5_c8\": \"visual\",\n  \"r5_c9\": \"visual\",\n  \"r5_c10\": \"visual\",\n  \"r5_c11\": \"visual\",\n  \"r5_c12\": \"visual\",\n  \"r5_c13\": \"visual\",\n  \"r5_c14\": \"visual\",\n  \"r5_c15\": \"visual\",\n  \"r5_c16\": \"visual\",\n  \"r5_c17\": \"visual\"\n}\n```",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "text": "The speaker says, \"You were with Kenny today, weren't you?\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r5_c2",
+      "text": "The speaker's eyebrows are slightly raised and drawn together.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c3",
+      "text": "The speaker's forehead is smooth.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c4",
+      "text": "The speaker's eyes are open and directed towards the person she is speaking to.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c5",
+      "text": "The speaker's nose is visible and remains still.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c6",
+      "text": "The speaker's cheeks are slightly elevated.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c7",
+      "text": "The speaker's mouth is slightly open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c8",
+      "text": "The speaker's lips are parted.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c9",
+      "text": "The speaker's head is tilted slightly to the side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c10",
+      "text": "The speaker's torso is upright.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c11",
+      "text": "The speaker's arms are resting on her lap.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c12",
+      "text": "The person she is speaking to is wearing a purple shirt.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c13",
+      "text": "The person she is speaking to has blonde hair.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c14",
+      "text": "The person she is speaking to is sitting across from her.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c15",
+      "text": "A man in a black shirt is sitting to the left of the speaker.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c16",
+      "text": "A bar is visible in the background.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c17",
+      "text": "The bar contains various bottles and glasses.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 8.430311297997832
+}

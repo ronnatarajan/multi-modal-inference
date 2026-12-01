@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_168_0",
+      "reply": "Thinking out loud: The woman is actively speaking during the clip, as evidenced by her dialogue and the on-screen text appearing in sync with her speech. A slightly open mouth is consistent with ongoing speech, especially when delivering lines in a conversational or narrative context. Interpretation B, suggesting sadness or deep reflection, does not align with her engaged posture and the context of delivering credits in what appears to be a lighthearted or comedic scene.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open suggests she is speaking or about to speak.",
+      "inference_B": "Her mouth being slightly open indicates she is lost in thought or reflecting on something sad.",
+      "chosen_interpretation": "Her mouth being slightly open suggests she is speaking or about to speak.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_168_1",
+      "reply": "Thinking out loud: The woman's posture—hands on hips initially, then moving to her thighs—suggests confidence or assertiveness rather than tension or distress. Her facial expression, though not described in detail, seems aligned with a performative or playful tone given the context of on-screen credits and her casual delivery. This context implies she is likely not in a genuine disagreement or challenging situation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The way she stands and the expression on her face.",
+      "inference_A": "The way she stands and the expression on her face indicate that she is likely expressing a strong emotion, possibly related to a disagreement or a challenging situation.",
+      "inference_B": "The way she stands and the expression on her face do not indicate that she is likely expressing a strong emotion, possibly related to a disagreement or a challenging situation.",
+      "chosen_interpretation": "The way she stands and the expression on her face do not indicate that she is likely expressing a strong emotion, possibly related to a disagreement or a challenging situation.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_168_2",
+      "reply": "Thinking out loud: The woman's hands-on-hips stance is often interpreted as a sign of impatience or assertiveness, but in this context, she is delivering a lighthearted, almost playful line about a \"special appearance\" with a neutral to slightly amused tone. Her facial expression and the comedic nature of the dialogue suggest this is a casual, humorous moment rather than one of genuine anger or frustration. Therefore, the posture likely reflects confidence or playful emphasis rather than negative emotion.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is standing with her hands on her hips.",
+      "inference_A": "This posture is not associated with anger or frustration.",
+      "inference_B": "This posture is associated with anger or frustration.",
+      "chosen_interpretation": "This posture is not associated with anger or frustration.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_168_0",
+      "reply": "Thinking out loud: The woman is actively speaking during the clip, as evidenced by her dialogue and the on-screen text appearing in sync with her speech. A slightly open mouth is consistent with ongoing speech, especially when delivering lines in a conversational or narrative context. Interpretation B, suggesting sadness or deep reflection, does not align with her engaged posture and the context of delivering credits in what appears to be a lighthearted or comedic scene.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open suggests she is speaking or about to speak.",
+      "inference_B": "Her mouth being slightly open indicates she is lost in thought or reflecting on something sad.",
+      "chosen_interpretation": "Her mouth being slightly open suggests she is speaking or about to speak.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_168_1",
+      "reply": "Thinking out loud: The woman's posture—hands on hips initially, then moving to her thighs—suggests confidence or assertiveness rather than tension or distress. Her facial expression, though not described in detail, seems aligned with a performative or playful tone given the context of on-screen credits and her casual delivery. This context implies she is likely not in a genuine disagreement or challenging situation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The way she stands and the expression on her face.",
+      "inference_A": "The way she stands and the expression on her face indicate that she is likely expressing a strong emotion, possibly related to a disagreement or a challenging situation.",
+      "inference_B": "The way she stands and the expression on her face do not indicate that she is likely expressing a strong emotion, possibly related to a disagreement or a challenging situation.",
+      "chosen_interpretation": "The way she stands and the expression on her face do not indicate that she is likely expressing a strong emotion, possibly related to a disagreement or a challenging situation.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_168_2",
+      "reply": "Thinking out loud: The woman's hands-on-hips stance is often interpreted as a sign of impatience or assertiveness, but in this context, she is delivering a lighthearted, almost playful line about a \"special appearance\" with a neutral to slightly amused tone. Her facial expression and the comedic nature of the dialogue suggest this is a casual, humorous moment rather than one of genuine anger or frustration. Therefore, the posture likely reflects confidence or playful emphasis rather than negative emotion.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is standing with her hands on her hips.",
+      "inference_A": "This posture is not associated with anger or frustration.",
+      "inference_B": "This posture is associated with anger or frustration.",
+      "chosen_interpretation": "This posture is not associated with anger or frustration.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 6.982953602913767
+}

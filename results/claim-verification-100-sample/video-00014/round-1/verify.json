@@ -1,0 +1,78 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r1_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's lips are moving in sync with the audio, and the words spoken match the transcript.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyebrows are visibly raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyebrows are drawn together, creating a furrowed look.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's forehead has visible horizontal wrinkles.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyes are open wide.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyes are directed towards the left side of the frame.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's mouth is open while speaking.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's lips are pursed.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's right hand is placed on her chest.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's left hand is on her stomach.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's right hand moves slightly while speaking.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"A hand enters the frame from the bottom left.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "action": "supported",
+      "evidence": "The speaker's lips are moving in sync with the audio, and the words spoken match the transcript.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c2",
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c3",
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are drawn together, creating a furrowed look.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c4",
+      "action": "supported",
+      "evidence": "The speaker's forehead has visible horizontal wrinkles.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c5",
+      "action": "supported",
+      "evidence": "The speaker's eyes are open wide.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c6",
+      "action": "supported",
+      "evidence": "The speaker's eyes are directed towards the left side of the frame.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c7",
+      "action": "supported",
+      "evidence": "The speaker's mouth is open while speaking.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c8",
+      "action": "supported",
+      "evidence": "The speaker's lips are pursed.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c9",
+      "action": "supported",
+      "evidence": "The speaker's right hand is placed on her chest.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c10",
+      "action": "supported",
+      "evidence": "The speaker's left hand is on her stomach.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c11",
+      "action": "supported",
+      "evidence": "The speaker's right hand moves slightly while speaking.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c12",
+      "action": "supported",
+      "evidence": "A hand enters the frame from the bottom left.",
+      "correction": null
+    }
+  ],
+  "seconds": 37.27955113630742
+}

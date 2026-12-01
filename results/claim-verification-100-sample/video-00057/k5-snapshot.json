@@ -1,0 +1,41 @@
+{
+  "video": "video_236.mp4",
+  "k": 5,
+  "description": "Speech: \"Yeah, I don't think you should say that even when\"\nFace and body: The speaker's head turns slightly to the right. His eyebrows are raised and his eyes look towards the right. His mouth is open as he speaks, and his lips move. His torso is angled slightly to the right.\nRest of the clip: The scene remains static with the speaker seated.",
+  "final_claims": "- The speaker says, \"Yeah, I don't think you should say that even when\".  \n- The speaker's head turns slightly to the right.  \n- The speaker's eyebrows are raised.  \n- The speaker's eyes look towards the right.  \n- The speaker's mouth is open as he speaks.  \n- The speaker's lips move.  \n- The speaker's torso is angled slightly to the right.  \n- The scene remains static with the speaker seated.",
+  "predictions": [
+    {
+      "qid": "video_236_0",
+      "reply": "Thinking out loud: The speaker's head, eyes, and torso are all oriented toward the right, indicating attention or focus on someone or something off-camera in that direction. While the slight smile could suggest amusement, the context of his statement (\"Yeah, I don't think you should say that even when\") implies he is expressing mild disagreement or caution rather than happiness. Therefore, the smile is more likely a sign of polite or thoughtful engagement rather than genuine amusement.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on his face.",
+      "inference_A": "The slight smile suggests that he is feeling happy or amused.",
+      "inference_B": "The slight smile does not suggest that he is feeling happy or amused.",
+      "chosen_interpretation": "The slight smile does not suggest that he is feeling happy or amused.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_236_1",
+      "reply": "Thinking out loud: The speaker's head, eyes, and torso are all oriented toward the right, suggesting their attention is directed at someone or something off-camera in that direction. While the slight smile might typically indicate happiness, in this context—combined with the raised eyebrows and the hesitant phrasing (\"Yeah, I don't think you should say that even when\")—it may instead reflect uncertainty, skepticism, or a polite but cautious response rather than genuine happiness. Therefore, the smile likely serves a social function rather than expressing true positive emotion.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the speaker's face.",
+      "inference_A": "The slight smile indicates a positive and happy emotion.",
+      "inference_B": "The slight smile does not indicate a positive and happy emotion.",
+      "chosen_interpretation": "The slight smile does not indicate a positive and happy emotion.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_236_2",
+      "reply": "Thinking out loud: The slight smile, combined with raised eyebrows and a relaxed torso orientation, typically indicates a positive or agreeable emotional state. Since the speaker is engaged in conversation and not showing signs of tension, the smile likely reflects comfort and openness rather than a lack of emotion.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the speaker's face.",
+      "inference_A": "The slight smile does not suggest a relaxed and content expression.",
+      "inference_B": "The slight smile suggests a relaxed and content expression.",
+      "chosen_interpretation": "The slight smile suggests a relaxed and content expression.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

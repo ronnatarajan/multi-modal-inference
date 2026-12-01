@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_299_0",
+      "reply": "Thinking out loud: The furrowed brow and downward gaze are often associated with negative emotions like sadness or concern, but in this context, the repeated hand-to-mouth gesture and the dramatic pause before revealing a winner suggest anticipation or nervousness rather than sadness. The speaker’s overall demeanor seems more aligned with tension or suspense than with genuine sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is a furrowed brow and a downward gaze.",
+      "inference_A": "The facial expression indicates the speaker is feeling sadness.",
+      "inference_B": "The facial expression does not indicate that the speaker is feeling sadness.",
+      "chosen_interpretation": "The facial expression does not indicate that the speaker is feeling sadness.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_299_0",
+      "reply": "Thinking out loud: The furrowed brow and downward gaze are often associated with negative emotions like sadness or concern, but in this context, the repeated hand-to-mouth gesture and the dramatic pause before revealing a winner suggest anticipation or nervousness rather than sadness. The speaker’s overall demeanor seems more aligned with tension or suspense than with genuine sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is a furrowed brow and a downward gaze.",
+      "inference_A": "The facial expression indicates the speaker is feeling sadness.",
+      "inference_B": "The facial expression does not indicate that the speaker is feeling sadness.",
+      "chosen_interpretation": "The facial expression does not indicate that the speaker is feeling sadness.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 3.389687441289425
+}

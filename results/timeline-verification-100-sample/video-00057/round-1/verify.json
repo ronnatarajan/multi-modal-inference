@@ -1,0 +1,127 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a male voice saying, 'Yeah, I don't think you should say that even when...'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man in the video is looking down and to his right with a slight smile.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man is leaning forward on a wooden table.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"A brown leather recliner is visible to the left and a green potted plant to the right.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man turns his head to the right and speaks with his mouth open.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man remains seated, turned to the right.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The background elements are unchanged.\", \"correction\": null, \"claim_id\": \"c7\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1, \"c5\": 2, \"c6\": 2, \"c7\": 2}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains a male voice saying, 'Yeah, I don't think you should say that even when...'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the video is looking down and to his right with a slight smile.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is leaning forward on a wooden table.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "A brown leather recliner is visible to the left and a green potted plant to the right.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man turns his head to the right and speaks with his mouth open.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man remains seated, turned to the right.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The background elements are unchanged.",
+        "correction": null,
+        "claim_id": "c7"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Yeah, I don't think you should say that even when"
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A man with dark hair and light skin looks down and to his right with a slight smile."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man sits forward slightly, leaning on what appears to be a wooden table."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "In the background, there is a large brown leather recliner chair to the left and a tall green potted plant to the right."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man turns his head further to his right, looking off-camera while speaking with his mouth open."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "He remains seated, his upper body turned towards the right side of the frame."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "The scene remains unchanged from the previous moment."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 22.07387869800732
+}

@@ -1,0 +1,85 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Well, here we are."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman smiles while looking at a man."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The man holds a green cocktail glass and looks at the woman."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "They are sitting at a table in what appears to be a restaurant."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "The woman laughs, tilting her head back slightly."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "She rests her chin on her hand."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "On the table are two glasses of alcohol, salt and pepper shakers, and a menu stand."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 3,
+      "kind": "face",
+      "text": "The woman closes her eyes briefly while smiling."
+    },
+    {
+      "claim_id": "c9",
+      "moment": 3,
+      "kind": "body",
+      "text": "The man maintains his gaze on the woman."
+    },
+    {
+      "claim_id": "c10",
+      "moment": 4,
+      "kind": "face",
+      "text": "The woman opens her eyes and continues to smile at the man."
+    },
+    {
+      "claim_id": "c11",
+      "moment": 4,
+      "kind": "body",
+      "text": "The man keeps holding his drink and looking at her."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ]
+  ],
+  "timing_status": "proposed"
+}

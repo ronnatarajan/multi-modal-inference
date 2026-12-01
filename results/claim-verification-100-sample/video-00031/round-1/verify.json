@@ -1,0 +1,72 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open and the words 'I'm turning it on' are spoken.\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open wide while speaking.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are raised while speaking.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide open while speaking.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's head turns slightly to the side as she looks at the other person.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands move from the other person's leg to the floor.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's body shifts forward as she leans in.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The other person is lying on the floor.\", \"correction\": null, \"claim_id\": \"r1_c8\"}, {\"action\": \"supported\", \"evidence\": \"The other person moves their arms and legs.\", \"correction\": null, \"claim_id\": \"r1_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker kneels beside the other person.\", \"correction\": null, \"claim_id\": \"r1_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker holds a small object in her hand.\", \"correction\": null, \"claim_id\": \"r1_c11\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open and the words 'I'm turning it on' are spoken.",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open wide while speaking.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are raised while speaking.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide open while speaking.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's head turns slightly to the side as she looks at the other person.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands move from the other person's leg to the floor.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's body shifts forward as she leans in.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person is lying on the floor.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person moves their arms and legs.",
+      "correction": null,
+      "claim_id": "r1_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker kneels beside the other person.",
+      "correction": null,
+      "claim_id": "r1_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker holds a small object in her hand.",
+      "correction": null,
+      "claim_id": "r1_c11"
+    }
+  ],
+  "seconds": 27.29718863299786
+}

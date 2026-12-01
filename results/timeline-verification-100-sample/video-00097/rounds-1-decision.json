@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_419_0",
+      "reply": "Thinking out loud: Raised eyebrows are commonly associated with engagement, surprise, or enthusiasm, especially when paired with a smile and open hand gestures. Given that the man is smiling and using expressive hand movements, his raised eyebrows likely indicate active involvement and positive emotion rather than disengagement.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His eyebrows are raised.",
+      "inference_A": "His raised eyebrows do not suggest that he is engaged or possibly excited or enthusiastic about the topic of discussion.",
+      "inference_B": "His raised eyebrows suggest that he is engaged and possibly excited or enthusiastic about the topic of discussion.",
+      "chosen_interpretation": "His raised eyebrows suggest that he is engaged and possibly excited or enthusiastic about the topic of discussion.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_419_1",
+      "reply": "Thinking out loud: The man is smiling and using open, explanatory hand gestures, which suggests a positive or engaged emotional state. While wide eyes can signal fear, in this context they align more with surprise or interest, especially since he appears relaxed and not tense.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are wide open.",
+      "inference_A": "His wide-open eyes could indicate surprise or interest.",
+      "inference_B": "His wide-open eyes indicate fear or anxiety.",
+      "chosen_interpretation": "His wide-open eyes could indicate surprise or interest.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_419_0",
+      "reply": "Thinking out loud: Raised eyebrows are commonly associated with engagement, surprise, or enthusiasm, especially when paired with a smile and open hand gestures. Given that the man is smiling and using expressive hand movements, his raised eyebrows likely indicate active involvement and positive emotion rather than disengagement.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His eyebrows are raised.",
+      "inference_A": "His raised eyebrows do not suggest that he is engaged or possibly excited or enthusiastic about the topic of discussion.",
+      "inference_B": "His raised eyebrows suggest that he is engaged and possibly excited or enthusiastic about the topic of discussion.",
+      "chosen_interpretation": "His raised eyebrows suggest that he is engaged and possibly excited or enthusiastic about the topic of discussion.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_419_1",
+      "reply": "Thinking out loud: The man is smiling and using open, explanatory hand gestures, which suggests a positive or engaged emotional state. While wide eyes can signal fear, in this context they align more with surprise or interest, especially since he appears relaxed and not tense.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are wide open.",
+      "inference_A": "His wide-open eyes could indicate surprise or interest.",
+      "inference_B": "His wide-open eyes indicate fear or anxiety.",
+      "chosen_interpretation": "His wide-open eyes could indicate surprise or interest.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.4091034941375256
+}

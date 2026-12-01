@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_23_0",
+      "reply": "Thinking out loud: The woman's hands-on-hips posture, combined with her wide eyes, raised eyebrows, and forward-leaning torso, indicates a heightened emotional state. While this stance can sometimes signal defensiveness, the overall expression and body language suggest assertiveness and intensity rather than vulnerability. Given the context of her saying \"Hey, I just realized...\" and her engaged, forward-leaning posture, the gesture more strongly aligns with a display of strong emotion like anger rather than defensiveness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has her hands on her hips.",
+      "inference_A": "Her hands on her hips suggest that she is feeling defensive or vulnerable.",
+      "inference_B": "Her hands on her hips suggest that she is feeling anger.",
+      "chosen_interpretation": "Her hands on her hips suggest that she is feeling anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_23_0",
+      "reply": "Thinking out loud: The woman's hands-on-hips posture, combined with her wide eyes, raised eyebrows, and forward-leaning torso, indicates a heightened emotional state. While this stance can sometimes signal defensiveness, the overall expression and body language suggest assertiveness and intensity rather than vulnerability. Given the context of her saying \"Hey, I just realized...\" and her engaged, forward-leaning posture, the gesture more strongly aligns with a display of strong emotion like anger rather than defensiveness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has her hands on her hips.",
+      "inference_A": "Her hands on her hips suggest that she is feeling defensive or vulnerable.",
+      "inference_B": "Her hands on her hips suggest that she is feeling anger.",
+      "chosen_interpretation": "Her hands on her hips suggest that she is feeling anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.695692324079573
+}

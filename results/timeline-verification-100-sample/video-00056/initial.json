@@ -1,0 +1,38 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"You know that wasn't part of it.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A woman looks up at a man with her mouth open in surprise.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man holds the woman in his arms while they stand by a green door.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"They are standing outside apartment number 20.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "You know that wasn't part of it."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman looks up at a man with her mouth open in surprise."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man holds the woman in his arms while they stand by a green door."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are standing outside apartment number 20."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 14.523475281894207
+}

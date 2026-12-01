@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_244_0",
+      "reply": "Thinking out loud: The raised eyebrows and slightly open mouth are classic indicators of surprise or confusion, especially when paired with her wide eyes and the context of her shifting from surprise to a pensive look. While vulnerability or distress could involve similar expressions, the lack of other cues like trembling or avoidance suggests a more cognitive reaction like surprise or confusion.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyebrows are raised and mouth slightly open.",
+      "inference_A": "This indicates she appears to be surprised or confused.",
+      "inference_B": "This indicates she is feeling vulnerable or distressed.",
+      "chosen_interpretation": "This indicates she appears to be surprised or confused.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_244_0",
+      "reply": "Thinking out loud: The raised eyebrows and slightly open mouth are classic indicators of surprise or confusion, especially when paired with her wide eyes and the context of her shifting from surprise to a pensive look. While vulnerability or distress could involve similar expressions, the lack of other cues like trembling or avoidance suggests a more cognitive reaction like surprise or confusion.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyebrows are raised and mouth slightly open.",
+      "inference_A": "This indicates she appears to be surprised or confused.",
+      "inference_B": "This indicates she is feeling vulnerable or distressed.",
+      "chosen_interpretation": "This indicates she appears to be surprised or confused.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.471017378848046
+}

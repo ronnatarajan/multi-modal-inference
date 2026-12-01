@@ -1,0 +1,4 @@
+{
+  "description": "Speech: \"And our butts not hanging out.\"\nFace and body: The woman's eyebrows raise and lower. Her forehead wrinkles. Her eyes open and close. Her mouth opens and closes. Her cheeks move. Her arms are crossed.\nRest of the clip: The man stands still, facing the woman.",
+  "assertions": "- The woman says, “And our butts not hanging out.”  \n- The woman's eyebrows raise.  \n- The woman's eyebrows lower.  \n- The woman's forehead wrinkles.  \n- The woman's eyes open.  \n- The woman's eyes close.  \n- The woman's mouth opens.  \n- The woman's mouth closes.  \n- The woman's cheeks move.  \n- The woman's arms are crossed.  \n- The man stands still.  \n- The man is facing the woman."
+}

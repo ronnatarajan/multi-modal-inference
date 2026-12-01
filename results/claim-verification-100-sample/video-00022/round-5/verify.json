@@ -1,0 +1,60 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth is open and her facial expression matches the intonation of the spoken words.\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised, indicating a questioning or emphatic expression.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are open and looking towards the man she is speaking to.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open in a way consistent with speaking the words.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands are open and facing upwards, a gesture often used when explaining or questioning.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms are extended outwards from her body, parallel to the ground.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man is standing with his back to the camera, showing the back of his blue sweatshirt.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"The man is turned towards the woman, facing her as they interact.\", \"correction\": null, \"claim_id\": \"r5_c8\"}, {\"action\": \"supported\", \"evidence\": \"In the background, a man is visible pushing a child on a swing set.\", \"correction\": null, \"claim_id\": \"r5_c9\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open and her facial expression matches the intonation of the spoken words.",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised, indicating a questioning or emphatic expression.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are open and looking towards the man she is speaking to.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open in a way consistent with speaking the words.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands are open and facing upwards, a gesture often used when explaining or questioning.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's arms are extended outwards from her body, parallel to the ground.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is standing with his back to the camera, showing the back of his blue sweatshirt.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is turned towards the woman, facing her as they interact.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "In the background, a man is visible pushing a child on a swing set.",
+      "correction": null,
+      "claim_id": "r5_c9"
+    }
+  ],
+  "seconds": 23.605799609002133
+}

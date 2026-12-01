@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_428_0",
+      "reply": "Thinking out loud: The woman with glasses maintains eye contact and appears engaged as the other woman takes a shot glass, indicating active participation rather than a sudden emotional reaction. Her animated gestures likely reflect involvement in the dialogue rather than surprise or excitement, especially since the context seems casual and social.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman exhibits animated body language.",
+      "inference_A": "Her animated body language suggests she is expressing surprise or excitement about the topic being discussed.",
+      "inference_B": "Her animated body language suggests she is actively involved in the conversation.",
+      "chosen_interpretation": "Her animated body language suggests she is actively involved in the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_428_1",
+      "reply": "Thinking out loud: The speaker's gestures being firm and deliberate could indicate confidence or emphasis, especially since she is calmly observing the other woman take a shot glass without any signs of tension or aggression. Given the context of a relaxed social setting with a bartender serving drinks, the gestures are more likely meant to convey clarity or assertiveness rather than anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's gestures are firm and deliberate.",
+      "inference_A": "The firm and deliberate gestures further suggest anger.",
+      "inference_B": "The firm and deliberate gestures do not suggest anger.",
+      "chosen_interpretation": "The firm and deliberate gestures do not suggest anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_428_0",
+      "reply": "Thinking out loud: The woman with glasses maintains eye contact and appears engaged as the other woman takes a shot glass, indicating active participation rather than a sudden emotional reaction. Her animated gestures likely reflect involvement in the dialogue rather than surprise or excitement, especially since the context seems casual and social.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman exhibits animated body language.",
+      "inference_A": "Her animated body language suggests she is expressing surprise or excitement about the topic being discussed.",
+      "inference_B": "Her animated body language suggests she is actively involved in the conversation.",
+      "chosen_interpretation": "Her animated body language suggests she is actively involved in the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_428_1",
+      "reply": "Thinking out loud: The speaker's gestures being firm and deliberate could indicate confidence or emphasis, especially since she is calmly observing the other woman take a shot glass without any signs of tension or aggression. Given the context of a relaxed social setting with a bartender serving drinks, the gestures are more likely meant to convey clarity or assertiveness rather than anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's gestures are firm and deliberate.",
+      "inference_A": "The firm and deliberate gestures further suggest anger.",
+      "inference_B": "The firm and deliberate gestures do not suggest anger.",
+      "chosen_interpretation": "The firm and deliberate gestures do not suggest anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.055679732002318
+}

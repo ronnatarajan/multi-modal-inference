@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_177_0",
+      "reply": "Thinking out loud: The raised eyebrows occur in conjunction with a widening smile and sustained eye contact, which are typically associated with positive engagement. Given that Ross is speaking warmly to Rachel and maintaining a friendly demeanor, the raised eyebrows are more likely signaling interest rather than surprise.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often raised.",
+      "inference_A": "The raised eyebrows indicate surprise or interest.",
+      "inference_B": "The raised eyebrows do not indicate surprise or interest.",
+      "chosen_interpretation": "The raised eyebrows indicate surprise or interest.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_177_0",
+      "reply": "Thinking out loud: The raised eyebrows occur in conjunction with a widening smile and sustained eye contact, which are typically associated with positive engagement. Given that Ross is speaking warmly to Rachel and maintaining a friendly demeanor, the raised eyebrows are more likely signaling interest rather than surprise.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often raised.",
+      "inference_A": "The raised eyebrows indicate surprise or interest.",
+      "inference_B": "The raised eyebrows do not indicate surprise or interest.",
+      "chosen_interpretation": "The raised eyebrows indicate surprise or interest.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 2.796729946974665
+}

@@ -1,0 +1,75 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I feel a spreading warmth through my extremities.\"\nFace and body: The woman with glasses has her mouth open as she speaks. Her eyebrows are slightly raised. Her head is tilted forward. Her hands are resting on the table. The woman in the floral shirt turns her head towards the woman with glasses. Her hands are clasped together on the table.\nRest of the clip: A person's arm enters the frame from the right, holding a bottle and pouring a liquid into a shot glass. The woman in the floral shirt reaches forward and takes the shot glass. The person's arm then moves out of the frame.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The speaker says, “I feel a spreading warmth through my extremities.”"
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The speaker is a woman wearing glasses."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The woman's mouth is open as she speaks."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The woman's eyebrows are slightly raised."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The woman's head is tilted forward."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The woman's hands are resting on the table."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "A woman wearing a floral shirt turns her head toward the woman with glasses."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The woman in the floral shirt has her hands clasped together on the table."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "A person's arm enters the frame from the right."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The arm is holding a bottle."
+      },
+      {
+        "claim_id": "r3_c11",
+        "action": "supported",
+        "text": "The person pours a liquid from the bottle into a shot glass."
+      },
+      {
+        "claim_id": "r3_c12",
+        "action": "supported",
+        "text": "The woman in the floral shirt reaches forward and takes the shot glass."
+      },
+      {
+        "claim_id": "r3_c13",
+        "action": "supported",
+        "text": "The person's arm moves out of the frame."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 3.0559967854060233e-06
+}

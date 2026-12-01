@@ -1,0 +1,84 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The man says, 'No, no, no, no, we are done here.'\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows raise as he speaks.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's forehead furrows as he speaks.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes widen slightly as he speaks.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth opens as he begins to speak.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth closes as he finishes speaking.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's torso remains upright while he stands.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The man's arms are extended forward while he holds a tray.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman on the couch leans back.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman on the couch then stands up.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"The woman looks up at the man.\", \"correction\": null, \"claim_id\": \"r3_c11\"}, {\"action\": \"supported\", \"evidence\": \"The man turns away from the couch.\", \"correction\": null, \"claim_id\": \"r3_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man walks away from the couch while still holding the tray.\", \"correction\": null, \"claim_id\": \"r3_c13\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The man says, 'No, no, no, no, we are done here.'",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows raise as he speaks.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's forehead furrows as he speaks.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes widen slightly as he speaks.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth opens as he begins to speak.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth closes as he finishes speaking.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's torso remains upright while he stands.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's arms are extended forward while he holds a tray.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman on the couch leans back.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman on the couch then stands up.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman looks up at the man.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man turns away from the couch.",
+      "correction": null,
+      "claim_id": "r3_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man walks away from the couch while still holding the tray.",
+      "correction": null,
+      "claim_id": "r3_c13"
+    }
+  ],
+  "seconds": 28.581999708432704
+}

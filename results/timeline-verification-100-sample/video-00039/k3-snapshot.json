@@ -1,0 +1,77 @@
+{
+  "video": "video_150.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "You're gonna slice 'em up real nice."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with thinning hair, wearing a brown suit jacket over a red and white plaid shirt and a green polka-dot tie, looks slightly off-camera to his right with his mouth open mid-speech."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man sits with his hands clasped in front of him."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a chalkboard listing 'TODAY'S PRICES' including items like SCAMP, LOBSTER, HALIBUT, SALMON, TROUT. To the right is a refrigerator with various papers taped to its side."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"You're gonna slice 'em up real nice.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man with thinning hair, wearing a brown suit jacket over a red and white plaid shirt and a green polka-dot tie, looks slightly off-camera to his right with his mouth open mid-speech.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man sits with his hands clasped in front of him.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, there is a chalkboard listing 'TODAY'S PRICES' including items like SCAMP, LOBSTER, HALIBUT, SALMON, TROUT. To the right is a refrigerator with various papers taped to its side.\"}], \"groups\": [[1]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: You're gonna slice 'em up real nice.\n- Moment 1: A man with thinning hair, wearing a brown suit jacket over a red and white plaid shirt and a green polka-dot tie, looks slightly off-camera to his right with his mouth open mid-speech.\n- Moment 1: The man sits with his hands clasped in front of him.\n- Moment 1: In the background, there is a chalkboard listing 'TODAY'S PRICES' including items like SCAMP, LOBSTER, HALIBUT, SALMON, TROUT. To the right is a refrigerator with various papers taped to its side.",
+  "predictions": [
+    {
+      "qid": "video_150_0",
+      "reply": "Thinking out loud: The speaker's hands are clasped in front of him, and his body appears loose rather than tense, which aligns with a relaxed posture. This physical ease, combined with his engaged facial expression and conversational tone, supports the idea that he feels comfortable and at ease. Therefore, the relaxed posture is more likely indicative of a positive and content demeanor.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture suggests a positive and content demeanor.",
+      "inference_B": "The relaxed posture does not suggest a positive and content demeanor.",
+      "chosen_interpretation": "The relaxed posture suggests a positive and content demeanor.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_150_1",
+      "reply": "Thinking out loud: The speaker's slight smile, combined with his open mouth mid-speech and clasped hands, suggests a calm and engaged demeanor. Given the context of discussing food items on a chalkboard, the smile likely reflects comfort and ease in the setting rather than tension or discomfort. Therefore, the smile appears to indicate a relaxed and content state.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the speaker's face.",
+      "inference_A": "The slight smile does not indicate a relaxed and content expression.",
+      "inference_B": "The slight smile indicates a relaxed and content expression.",
+      "chosen_interpretation": "The slight smile indicates a relaxed and content expression.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_150_2",
+      "reply": "Thinking out loud: Crinkled eyes, especially around the corners, are a key indicator of a Duchenne smile, which is associated with genuine positive emotion. Given that the man is speaking in a friendly, conversational tone and his body language appears relaxed, the crinkling likely reflects authentic warmth rather than a forced or insincere expression.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are slightly crinkled.",
+      "inference_A": "The crinkled eyes do not indicate a genuine smile.",
+      "inference_B": "The crinkled eyes indicate a genuine smile.",
+      "chosen_interpretation": "The crinkled eyes indicate a genuine smile.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

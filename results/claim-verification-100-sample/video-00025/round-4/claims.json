@@ -1,0 +1,81 @@
+{
+  "raw": "{\n  \"r4_c1\": \"audio_visual\",\n  \"r4_c2\": \"visual\",\n  \"r4_c3\": \"visual\",\n  \"r4_c4\": \"visual\",\n  \"r4_c5\": \"visual\",\n  \"r4_c6\": \"visual\",\n  \"r4_c7\": \"visual\",\n  \"r4_c8\": \"visual\",\n  \"r4_c9\": \"visual\",\n  \"r4_c10\": \"visual\",\n  \"r4_c11\": \"visual\",\n  \"r4_c12\": \"visual\",\n  \"r4_c13\": \"visual\",\n  \"r4_c14\": \"visual\",\n  \"r4_c15\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "text": "The speaker says, \"I need a good lie.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r4_c2",
+      "text": "The speaker's eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c3",
+      "text": "The speaker's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c4",
+      "text": "The speaker's eyes are wide.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c5",
+      "text": "The speaker's mouth is slightly open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c6",
+      "text": "The speaker's lips are parted.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c7",
+      "text": "The speaker's arms are extended forward with hands open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c8",
+      "text": "The speaker's torso is leaning forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c9",
+      "text": "A woman in a red top and brown skirt stands in the foreground, looking towards the right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c10",
+      "text": "A man in a black shirt stands in the background, looking towards the right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c11",
+      "text": "A man in a red shirt enters from the right, holding a cardboard box.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c12",
+      "text": "The man in the red shirt turns to face the man in the black shirt.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c13",
+      "text": "The woman in the red top turns her head to look at the man in the red shirt.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c14",
+      "text": "The man in the black shirt gestures with his right hand.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c15",
+      "text": "The man in the red shirt gestures with his hands.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 2.1945990739986883
+}

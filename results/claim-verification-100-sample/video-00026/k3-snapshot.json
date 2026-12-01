@@ -1,0 +1,19 @@
+{
+  "video": "video_77.mp4",
+  "k": 3,
+  "description": "Speech: \"You wouldn't return my calls, you sent back my letters.\"\nFace and body: The man's eyebrows are slightly raised and his forehead is wrinkled. His eyes are open and looking towards the woman. His mouth is open as he speaks, and his lips move with the words. His head is tilted slightly forward. His torso is facing the woman, and his arms are down at his sides.\nRest of the clip: A woman with long blonde hair, wearing a floral shirt, stands with her back mostly to the camera, facing the man. She is holding a bouquet of flowers.",
+  "final_claims": "- The man says, \"You wouldn't return my calls, you sent back my letters.\"\n- The man's eyebrows are slightly raised.\n- The man's forehead is wrinkled.\n- The man's eyes are open.\n- The man's eyes are looking towards the woman.\n- The man's mouth is open as he speaks.\n- The man's lips move with the words.\n- The man's head is tilted slightly forward.\n- The man's torso is facing the woman.\n- The man's arms are down at his sides.\n- A woman with long blonde hair stands with her back mostly to the camera.\n- The woman is facing the man.\n- The woman is wearing a floral shirt.\n- The woman is holding a bouquet of flowers.",
+  "predictions": [
+    {
+      "qid": "video_77_0",
+      "reply": "Thinking out loud: The man's direct gaze, combined with his raised eyebrows, wrinkled forehead, and forward head tilt, indicates emotional engagement and emphasis. These cues suggest he is trying to convey something meaningful or emotionally charged, especially given the context of his words about being ignored. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He frequently looks directly at the woman he is speaking to.",
+      "inference_A": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "inference_B": "Looking directly at the woman does not suggest that he is trying to convey something important or emotional.",
+      "chosen_interpretation": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

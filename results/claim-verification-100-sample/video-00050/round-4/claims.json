@@ -1,0 +1,56 @@
+{
+  "raw": "{\n  \"r4_c1\": \"audio_visual\",\n  \"r4_c2\": \"visual\",\n  \"r4_c3\": \"visual\",\n  \"r4_c4\": \"visual\",\n  \"r4_c5\": \"visual\",\n  \"r4_c6\": \"visual\",\n  \"r4_c7\": \"visual\",\n  \"r4_c8\": \"visual\",\n  \"r4_c9\": \"visual\",\n  \"r4_c10\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "text": "The woman says, \"What are you talking about? These aren't mine.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r4_c2",
+      "text": "The woman's eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c3",
+      "text": "The woman's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c4",
+      "text": "The woman's eyes are wide.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c5",
+      "text": "The woman's mouth is open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c6",
+      "text": "The woman's lips are parted.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c7",
+      "text": "The woman's head is tilted.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c8",
+      "text": "The woman's right hand is raised and holding a black object.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c9",
+      "text": "The woman's left hand is resting on her right arm.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c10",
+      "text": "A man in a blue sweater stands with his back to the camera, facing the woman.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.3335778370019398
+}

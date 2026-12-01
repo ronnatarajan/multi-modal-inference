@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_323_0",
+      "reply": "Thinking out loud: The slight smile, despite the man's raised eyebrows and forehead wrinkles, could indicate a mix of emotions. However, the presence of a smile typically signals some level of positivity or amusement, even in tense situations. Given that he exclaims, “Holy moly, are we in a pickle now?”—a phrase often used humorously—the smile likely reflects a lighthearted or amused reaction rather than pure distress.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "He has a slight smile on his face.",
+      "inference_A": "The slight smile does not suggest a positive and happy emotion.",
+      "inference_B": "The slight smile suggests a positive and happy emotion.",
+      "chosen_interpretation": "The slight smile suggests a positive and happy emotion.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_323_1",
+      "reply": "Thinking out loud: The speaker's mouth movements are synchronized with his speech, and his facial expressions—such as raised and lowered eyebrows, forehead wrinkles, and shifting gaze—suggest he is processing a surprising or stressful situation. These cues align more closely with someone earnestly conveying concern or disbelief rather than expressing frustration or agitation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's mouth movements are active and consistent.",
+      "inference_A": "The active and consistent mouth movements indicate that he is expressing frustration or agitation.",
+      "inference_B": "The active and consistent mouth movements indicate that he is speaking earnestly.",
+      "chosen_interpretation": "The active and consistent mouth movements indicate that he is speaking earnestly.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_323_0",
+      "reply": "Thinking out loud: The slight smile, despite the man's raised eyebrows and forehead wrinkles, could indicate a mix of emotions. However, the presence of a smile typically signals some level of positivity or amusement, even in tense situations. Given that he exclaims, “Holy moly, are we in a pickle now?”—a phrase often used humorously—the smile likely reflects a lighthearted or amused reaction rather than pure distress.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "He has a slight smile on his face.",
+      "inference_A": "The slight smile does not suggest a positive and happy emotion.",
+      "inference_B": "The slight smile suggests a positive and happy emotion.",
+      "chosen_interpretation": "The slight smile suggests a positive and happy emotion.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_323_1",
+      "reply": "Thinking out loud: The speaker's mouth movements are synchronized with his speech, and his facial expressions—such as raised and lowered eyebrows, forehead wrinkles, and shifting gaze—suggest he is processing a surprising or stressful situation. These cues align more closely with someone earnestly conveying concern or disbelief rather than expressing frustration or agitation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's mouth movements are active and consistent.",
+      "inference_A": "The active and consistent mouth movements indicate that he is expressing frustration or agitation.",
+      "inference_B": "The active and consistent mouth movements indicate that he is speaking earnestly.",
+      "chosen_interpretation": "The active and consistent mouth movements indicate that he is speaking earnestly.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.9111435579980025
+}

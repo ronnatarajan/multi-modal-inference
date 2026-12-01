@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_9_0",
+      "reply": "Thinking out loud: The man is smiling broadly and pointing at the photograph with a warm, engaged expression, which suggests genuine happiness. There are no signs of irony or tension in his facial expression or body language, and the context of the photo (showing a person named 'JOEY TRIBIANI') implies a personal or nostalgic connection rather than mockery.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker is holding a photograph and smiling.",
+      "inference_A": "He appears to be happy and content while looking at the photograph.",
+      "inference_B": "He is smiling in a sarcastic or mocking way while holding the photograph.",
+      "chosen_interpretation": "He appears to be happy and content while looking at the photograph.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_9_1",
+      "reply": "Thinking out loud: The man is smiling broadly and pointing at the photograph with a warm, engaged expression, which indicates positive emotions. Holding a photo with a joyful demeanor typically reflects fondness or happiness, not repulsion. Therefore, the interpretation that he is reminiscing about a happy memory fits the observed body language better.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is holding a photograph.",
+      "inference_A": "The way he is holding the photograph suggests that he is repulsed by the memory associated with it.",
+      "inference_B": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "chosen_interpretation": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_9_0",
+      "reply": "Thinking out loud: The man is smiling broadly and pointing at the photograph with a warm, engaged expression, which suggests genuine happiness. There are no signs of irony or tension in his facial expression or body language, and the context of the photo (showing a person named 'JOEY TRIBIANI') implies a personal or nostalgic connection rather than mockery.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker is holding a photograph and smiling.",
+      "inference_A": "He appears to be happy and content while looking at the photograph.",
+      "inference_B": "He is smiling in a sarcastic or mocking way while holding the photograph.",
+      "chosen_interpretation": "He appears to be happy and content while looking at the photograph.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_9_1",
+      "reply": "Thinking out loud: The man is smiling broadly and pointing at the photograph with a warm, engaged expression, which indicates positive emotions. Holding a photo with a joyful demeanor typically reflects fondness or happiness, not repulsion. Therefore, the interpretation that he is reminiscing about a happy memory fits the observed body language better.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is holding a photograph.",
+      "inference_A": "The way he is holding the photograph suggests that he is repulsed by the memory associated with it.",
+      "inference_B": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "chosen_interpretation": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.20705467928201
+}

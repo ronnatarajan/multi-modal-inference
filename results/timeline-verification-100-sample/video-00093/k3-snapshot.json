@@ -1,0 +1,129 @@
+{
+  "video": "video_398.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with dark hair pulled back smiles warmly while looking down at a man lying next to her."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "The woman rests her left arm behind her head and places her right hand gently over her chest."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are in bed, covered by blue sheets and pillows, with a wooden headboard behind them."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "It's not possible."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman maintains her smile but her expression shifts slightly as she speaks."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "Her right hand remains on her chest, fingers slightly curled."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "face",
+        "text": "The woman's smile softens into a more thoughtful expression as she listens."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "body",
+        "text": "She keeps her right hand resting on her chest."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with dark hair pulled back smiles warmly while looking down at a man lying next to her.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The woman rests her left arm behind her head and places her right hand gently over her chest.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"They are in bed, covered by blue sheets and pillows, with a wooden headboard behind them.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"It's not possible.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The woman maintains her smile but her expression shifts slightly as she speaks.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"Her right hand remains on her chest, fingers slightly curled.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The woman's smile softens into a more thoughtful expression as she listens.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"body\", \"text\": \"She keeps her right hand resting on her chest.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: A woman with dark hair pulled back smiles warmly while looking down at a man lying next to her.\n- Moment 1: The woman rests her left arm behind her head and places her right hand gently over her chest.\n- Moment 1: They are in bed, covered by blue sheets and pillows, with a wooden headboard behind them.\n- Moment 2: It's not possible.\n- Moment 2: The woman maintains her smile but her expression shifts slightly as she speaks.\n- Moment 2: Her right hand remains on her chest, fingers slightly curled.\n- Moment 3: The woman's smile softens into a more thoughtful expression as she listens.\n- Moment 3: She keeps her right hand resting on her chest.",
+  "predictions": [
+    {
+      "qid": "video_398_0",
+      "reply": "Thinking out loud: The woman's eyes are slightly squinted and her mouth is slightly open, which are consistent with a genuine smile, especially when combined with her warm and relaxed demeanor. Given that she is smiling in the first moment and maintains a soft, engaged expression throughout, these subtle facial cues likely reflect a genuine smile rather than a lack of one.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are slightly squinted, and her mouth is slightly open.",
+      "inference_A": "This indicates that she is smiling.",
+      "inference_B": "This does not indicate that she is smiling.",
+      "chosen_interpretation": "This indicates that she is smiling.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_398_1",
+      "reply": "Thinking out loud: The woman's warm smile, relaxed posture, and gentle hand placement on her chest suggest comfort and affection rather than concealed anger. Her expression remains soft and engaged throughout, aligning more closely with genuine happiness than emotional suppression.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is smiling.",
+      "inference_A": "She is masking her anger with a smile.",
+      "inference_B": "Her facial expression appears to be joyful and happy.",
+      "chosen_interpretation": "Her facial expression appears to be joyful and happy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_2",
+      "reply": "Thinking out loud: The woman's warm smile, relaxed posture, and gentle hand placement on her chest suggest comfort and emotional openness rather than distress. Her consistent smile and thoughtful expression while listening indicate genuine engagement and enjoyment in the interaction.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is smiling.",
+      "inference_A": "She is trying to mask her fear with a smile.",
+      "inference_B": "She seems to be enjoying the conversation.",
+      "chosen_interpretation": "She seems to be enjoying the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_3",
+      "reply": "Thinking out loud: The woman's warm smile, gentle hand placement on her chest, and relaxed posture in a private setting like bed all suggest comfort and emotional openness. Combined with the slight lean toward the man, which typically signals connection and attentiveness, this behavior aligns more closely with intimacy than detachment.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a slight lean towards the man.",
+      "inference_A": "The slight lean does not indicate a sense of closeness and intimacy.",
+      "inference_B": "The slight lean indicates a sense of closeness and intimacy.",
+      "chosen_interpretation": "The slight lean indicates a sense of closeness and intimacy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_4",
+      "reply": "Thinking out loud: The woman's relaxed posture, combined with her warm smile and gentle hand placement, suggests she feels at ease in the moment. Her body language conveys intimacy and comfort, especially in the context of being close to someone in a private, cozy setting like bed. Therefore, the relaxed posture is consistent with a sense of comfort and ease.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is lying on the bed with a relaxed posture.",
+      "inference_A": "Her relaxed posture indicates a sense of comfort and ease.",
+      "inference_B": "Her relaxed posture does not indicate a sense of comfort and ease.",
+      "chosen_interpretation": "Her relaxed posture indicates a sense of comfort and ease.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

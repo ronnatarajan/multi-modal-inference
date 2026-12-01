@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"How do you know so much about this?\"\nFace and body: The man's eyebrows are raised and drawn together. His forehead is wrinkled. His eyes are open and looking towards the woman. His mouth is slightly open as he speaks, and his lips move with the words. His head is tilted slightly to his right. His torso is angled towards the woman, and his arms are down at his sides.\nRest of the clip: A woman in a red top stands facing the man, her head tilted as she speaks. Another man in a dark suit is partially visible in the background, standing with his back to the camera.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The man says, \"How do you know so much about this?\""
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The man's eyebrows are raised."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The man's eyebrows are drawn together."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The man's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The man's eyes are open."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The man's eyes are looking towards the woman."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The man's mouth is slightly open as he speaks."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The man's lips move with the words."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The man's head is tilted slightly to his right."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The man's torso is angled towards the woman."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "The man's arms are down at his sides."
+      },
+      {
+        "claim_id": "r4_c12",
+        "action": "supported",
+        "text": "A woman in a red top stands facing the man."
+      },
+      {
+        "claim_id": "r4_c13",
+        "action": "supported",
+        "text": "The woman's head is tilted as she speaks."
+      },
+      {
+        "claim_id": "r4_c14",
+        "action": "supported",
+        "text": "Another man in a dark suit is partially visible in the background."
+      },
+      {
+        "claim_id": "r4_c15",
+        "action": "supported",
+        "text": "The second man is standing with his back to the camera."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.855660229921341e-06
+}

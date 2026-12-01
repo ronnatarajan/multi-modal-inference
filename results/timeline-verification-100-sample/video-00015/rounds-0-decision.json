@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_37_0",
+      "reply": "Thinking out loud: The man's eyes being focused and engaged, combined with his furrowed brows and slightly open mouth during speech, indicate active cognitive processing and attention. His subsequent skeptical expression and head turn suggest he is processing what was said and responding thoughtfully, which aligns more with attentive listening than disengagement. Therefore, the focused and engaged eyes are consistent with him listening intently.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His eyes being focused and engaged do not suggest that he is listening intently to the other person.",
+      "inference_B": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "chosen_interpretation": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_37_0",
+      "reply": "Thinking out loud: The man's eyes being focused and engaged, combined with his furrowed brows and slightly open mouth during speech, indicate active cognitive processing and attention. His subsequent skeptical expression and head turn suggest he is processing what was said and responding thoughtfully, which aligns more with attentive listening than disengagement. Therefore, the focused and engaged eyes are consistent with him listening intently.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His eyes being focused and engaged do not suggest that he is listening intently to the other person.",
+      "inference_B": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "chosen_interpretation": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 3.923734695650637
+}

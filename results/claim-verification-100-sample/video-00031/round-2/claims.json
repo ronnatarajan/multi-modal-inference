@@ -1,0 +1,61 @@
+{
+  "raw": "{\n  \"r2_c1\": \"audio_visual\",\n  \"r2_c2\": \"visual\",\n  \"r2_c3\": \"visual\",\n  \"r2_c4\": \"visual\",\n  \"r2_c5\": \"visual\",\n  \"r2_c6\": \"visual\",\n  \"r2_c7\": \"visual\",\n  \"r2_c8\": \"visual\",\n  \"r2_c9\": \"visual\",\n  \"r2_c10\": \"visual\",\n  \"r2_c11\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "text": "The speaker says, \"I'm turning it on.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r2_c2",
+      "text": "The speaker's mouth opens wide as she speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c3",
+      "text": "The speaker's eyebrows raise.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c4",
+      "text": "The speaker's eyes widen.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c5",
+      "text": "The speaker's head turns slightly to the side as she looks at the other person.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c6",
+      "text": "The speaker's hands move from the other person's leg to the floor.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c7",
+      "text": "The speaker's body shifts forward as she leans in.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c8",
+      "text": "The other person is lying on the floor.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c9",
+      "text": "The other person moves their arms and legs.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c10",
+      "text": "The speaker kneels beside the other person.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c11",
+      "text": "The speaker holds a small object in her hand.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 4.764294952998171
+}

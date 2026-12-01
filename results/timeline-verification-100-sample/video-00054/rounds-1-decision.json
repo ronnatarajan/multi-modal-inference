@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_227_0",
+      "reply": "Thinking out loud: The man's raised hands and animated gestures, combined with his defensive statements like \"No, that's not true\" and \"I don't know what you're talking about,\" suggest he is trying to emphasize or defend his point rather than express joy. His gestures seem purposeful and tied to the content of his speech, indicating emotional investment in the topic. Therefore, interpretation B is more consistent with the context and tone of his communication.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His hands are raised and he is making animated gestures.",
+      "inference_A": "His raised hands and animated gestures indicate that he is expressing joy and enthusiasm.",
+      "inference_B": "His raised hands and animated gestures indicate that he is passionate about the topic he is discussing.",
+      "chosen_interpretation": "His raised hands and animated gestures indicate that he is passionate about the topic he is discussing.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_227_0",
+      "reply": "Thinking out loud: The man's raised hands and animated gestures, combined with his defensive statements like \"No, that's not true\" and \"I don't know what you're talking about,\" suggest he is trying to emphasize or defend his point rather than express joy. His gestures seem purposeful and tied to the content of his speech, indicating emotional investment in the topic. Therefore, interpretation B is more consistent with the context and tone of his communication.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His hands are raised and he is making animated gestures.",
+      "inference_A": "His raised hands and animated gestures indicate that he is expressing joy and enthusiasm.",
+      "inference_B": "His raised hands and animated gestures indicate that he is passionate about the topic he is discussing.",
+      "chosen_interpretation": "His raised hands and animated gestures indicate that he is passionate about the topic he is discussing.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.401621666736901
+}

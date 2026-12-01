@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_351_0",
+      "reply": "Thinking out loud: The woman's wide eyes and slightly open mouth, combined with her anxious expression and the context of her dialogue (\"What are we going to do?\"), strongly indicate a state of emotional distress that includes both surprise and concern. This interpretation aligns with her overall body language, which conveys worry and uncertainty. Therefore, interpretation A is more consistent with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her wide eyes and slightly open mouth.",
+      "inference_A": "Her facial expression suggests a combination of surprise and concern.",
+      "inference_B": "Her facial expression does not suggest a combination of surprise and concern.",
+      "chosen_interpretation": "Her facial expression suggests a combination of surprise and concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_351_1",
+      "reply": "Thinking out loud: The woman's wide eyes and slightly open mouth, combined with her anxious expression and furrowed brow, suggest a reaction to something surprising or troubling. Given her repeated questioning and worried demeanor throughout the clip, this body language aligns more closely with concern than with a lack of reaction.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her wide eyes and slightly open mouth.",
+      "inference_A": "She does not seem to be reacting to something unexpected or concerning.",
+      "inference_B": "She seems to be reacting to something unexpected or concerning.",
+      "chosen_interpretation": "She seems to be reacting to something unexpected or concerning.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_351_2",
+      "reply": "Thinking out loud: The woman's clasped hands, worried expression, and anxious tone throughout the clip indicate a high level of emotional distress. Her repeated questioning and maintained eye contact further emphasize her emotional engagement and concern. Therefore, her posture and tone clearly suggest a strong emotional reaction.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her posture and tone.",
+      "inference_A": "Her posture and tone suggest a strong emotional reaction.",
+      "inference_B": "Her posture and tone do not suggest a strong emotional reaction.",
+      "chosen_interpretation": "Her posture and tone suggest a strong emotional reaction.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_351_0",
+      "reply": "Thinking out loud: The woman's wide eyes and slightly open mouth, combined with her anxious expression and the context of her dialogue (\"What are we going to do?\"), strongly indicate a state of emotional distress that includes both surprise and concern. This interpretation aligns with her overall body language, which conveys worry and uncertainty. Therefore, interpretation A is more consistent with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her wide eyes and slightly open mouth.",
+      "inference_A": "Her facial expression suggests a combination of surprise and concern.",
+      "inference_B": "Her facial expression does not suggest a combination of surprise and concern.",
+      "chosen_interpretation": "Her facial expression suggests a combination of surprise and concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_351_1",
+      "reply": "Thinking out loud: The woman's wide eyes and slightly open mouth, combined with her anxious expression and furrowed brow, suggest a reaction to something surprising or troubling. Given her repeated questioning and worried demeanor throughout the clip, this body language aligns more closely with concern than with a lack of reaction.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her wide eyes and slightly open mouth.",
+      "inference_A": "She does not seem to be reacting to something unexpected or concerning.",
+      "inference_B": "She seems to be reacting to something unexpected or concerning.",
+      "chosen_interpretation": "She seems to be reacting to something unexpected or concerning.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_351_2",
+      "reply": "Thinking out loud: The woman's clasped hands, worried expression, and anxious tone throughout the clip indicate a high level of emotional distress. Her repeated questioning and maintained eye contact further emphasize her emotional engagement and concern. Therefore, her posture and tone clearly suggest a strong emotional reaction.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her posture and tone.",
+      "inference_A": "Her posture and tone suggest a strong emotional reaction.",
+      "inference_B": "Her posture and tone do not suggest a strong emotional reaction.",
+      "chosen_interpretation": "Her posture and tone suggest a strong emotional reaction.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 5.298458648845553
+}

@@ -1,0 +1,19 @@
+{
+  "video": "video_76.mp4",
+  "k": 3,
+  "description": "Speech: \"I need a good lie.\"\nFace and body: The speaker's eyebrows are raised. The forehead is wrinkled. The eyes are wide. The mouth is slightly open. The lips are parted. The arms are extended forward with hands open. The torso is leaning forward.\nRest of the clip: A woman in a red top and brown skirt stands in the foreground, looking towards the right. A man in a black shirt stands in the background, looking towards the right. Another man in a red shirt enters from the right, holding a cardboard box. He turns to face the man in the black shirt. The woman in the red top turns her head to look at the man in the red shirt. The man in the black shirt gestures with his right hand. The man in the red shirt gestures with his hands.",
+  "final_claims": "- The speaker says, \"I need a good lie.\"\n- The speaker's eyebrows are raised.\n- The speaker's forehead is wrinkled.\n- The speaker's eyes are wide.\n- The speaker's mouth is slightly open.\n- The speaker's lips are parted.\n- The speaker's arms are extended forward with hands open.\n- The speaker's torso is leaning forward.\n- A woman in a red top and brown skirt stands in the foreground, looking towards the right.\n- A man in a black shirt stands in the background, looking towards the right.\n- A man in a red shirt enters from the right, holding a cardboard box.\n- The man in the red shirt turns to face the man in the black shirt.\n- The woman in the red top turns her head to look at the man in the red shirt.\n- The man in the black shirt gestures with his right hand.\n- The man in the red shirt gestures with his hands.",
+  "predictions": [
+    {
+      "qid": "video_76_0",
+      "reply": "Thinking out loud: The man's hand gestures, combined with his forward-leaning posture and open arms, indicate active involvement in the conversation. These cues typically signal enthusiasm and engagement rather than disinterest. Therefore, interpretation B aligns better with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "The gesturing does not suggest he is engaged and passionate about what he is saying.",
+      "inference_B": "The gesturing suggests he is engaged and passionate about what he is saying.",
+      "chosen_interpretation": "The gesturing suggests he is engaged and passionate about what he is saying.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

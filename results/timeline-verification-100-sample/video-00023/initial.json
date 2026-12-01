@@ -1,0 +1,59 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Let me know about that coconut phone. It might be good for the boat.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man in the captain's hat looks up and speaks with his mouth open.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He gestures with both hands, palms facing upwards.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"They are inside a room with large windows showing buildings outside.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man in the red shirt has a surprised expression with raised eyebrows and an open mouth.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He stands still, holding a small object in his right hand.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"A purple door with a gold frame is behind him.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Let me know about that coconut phone. It might be good for the boat."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man in the captain's hat looks up and speaks with his mouth open."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "He gestures with both hands, palms facing upwards."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are inside a room with large windows showing buildings outside."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man in the red shirt has a surprised expression with raised eyebrows and an open mouth."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He stands still, holding a small object in his right hand."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "A purple door with a gold frame is behind him."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 20.43715895805508
+}

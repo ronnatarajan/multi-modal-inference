@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_87_0",
+      "reply": "Thinking out loud: The man's strong, animated hand gestures combined with wide eyes, raised eyebrows, and a wrinkled forehead suggest heightened emotional arousal. While these cues could indicate frustration, they are equally consistent with passionate or emphatic communication, especially given his focused gaze and the context of his statement. The gestures appear purposeful and engaged rather than aggressive or defeated, which makes interpretation A less certain than B.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is making strong gestures with his hands.",
+      "inference_A": "His gestures suggest that he is upset or frustrated.",
+      "inference_B": "His gestures do not suggest that he is upset or frustrated.",
+      "chosen_interpretation": "His gestures do not suggest that he is upset or frustrated.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_87_0",
+      "reply": "Thinking out loud: The man's strong, animated hand gestures combined with wide eyes, raised eyebrows, and a wrinkled forehead suggest heightened emotional arousal. While these cues could indicate frustration, they are equally consistent with passionate or emphatic communication, especially given his focused gaze and the context of his statement. The gestures appear purposeful and engaged rather than aggressive or defeated, which makes interpretation A less certain than B.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is making strong gestures with his hands.",
+      "inference_A": "His gestures suggest that he is upset or frustrated.",
+      "inference_B": "His gestures do not suggest that he is upset or frustrated.",
+      "chosen_interpretation": "His gestures do not suggest that he is upset or frustrated.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.078739525000856
+}

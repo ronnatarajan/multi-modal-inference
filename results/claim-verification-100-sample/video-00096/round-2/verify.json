@@ -1,0 +1,66 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker says, 'Right, I know, I know. So it's it's just not a big deal.'\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are raised.\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead is wrinkled.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are looking upward.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is slightly open.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are raised.\", \"correction\": null, \"claim_id\": \"r2_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are moving in front of her body.\", \"correction\": null, \"claim_id\": \"r2_c8\"}, {\"action\": \"supported\", \"evidence\": \"A woman with blonde hair is visible from the back.\", \"correction\": null, \"claim_id\": \"r2_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman is wearing a floral top.\", \"correction\": null, \"claim_id\": \"r2_c10\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker says, 'Right, I know, I know. So it's it's just not a big deal.'",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are raised.",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead is wrinkled.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are looking upward.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is slightly open.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are raised.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are moving in front of her body.",
+      "correction": null,
+      "claim_id": "r2_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with blonde hair is visible from the back.",
+      "correction": null,
+      "claim_id": "r2_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is wearing a floral top.",
+      "correction": null,
+      "claim_id": "r2_c10"
+    }
+  ],
+  "seconds": 22.24353281599906
+}

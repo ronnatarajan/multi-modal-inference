@@ -1,0 +1,64 @@
+{
+  "video": "video_299.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "The winner is..."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man sits in a black recliner chair, looking down with his hands clasped."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "He brings his right hand up to cover his mouth, then lowers it back into his lap."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "He raises his left hand to touch his chin and neck area, then brings both hands up to cover his mouth."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "He keeps his hands over his mouth for several seconds before lowering them back into his lap."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"The winner is...\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man sits in a black recliner chair, looking down with his hands clasped.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"He brings his right hand up to cover his mouth, then lowers it back into his lap.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"He raises his left hand to touch his chin and neck area, then brings both hands up to cover his mouth.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He keeps his hands over his mouth for several seconds before lowering them back into his lap.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: The winner is...\n- Moment 1: A man sits in a black recliner chair, looking down with his hands clasped.\n- Moment 1: He brings his right hand up to cover his mouth, then lowers it back into his lap.\n- Moment 2: He raises his left hand to touch his chin and neck area, then brings both hands up to cover his mouth.\n- Moment 2: He keeps his hands over his mouth for several seconds before lowering them back into his lap.",
+  "predictions": [
+    {
+      "qid": "video_299_0",
+      "reply": "Thinking out loud: The furrowed brow and downward gaze are classic indicators of negative emotions such as sadness or distress. Combined with the hand covering the mouth—a gesture often associated with suppressing emotion—these cues strongly suggest the speaker is experiencing sadness rather than a neutral or positive state. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "There is a furrowed brow and a downward gaze.",
+      "inference_A": "The facial expression indicates the speaker is feeling sadness.",
+      "inference_B": "The facial expression does not indicate that the speaker is feeling sadness.",
+      "chosen_interpretation": "The facial expression indicates the speaker is feeling sadness.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

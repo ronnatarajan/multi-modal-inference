@@ -1,0 +1,30 @@
+{
+  "video": "video_52.mp4",
+  "k": 3,
+  "description": "Speech: \"Fine. We don't have to have a roommate agreement meeting if you don't want to.\"\nFace and body: The man's eyebrows are raised. His forehead is wrinkled. His eyes are open wide. His mouth is open. His head is tilted slightly to the right. His arms are at his sides. His hands are open. His torso is facing forward. His legs are together.\nRest of the clip: The scene cuts to a different man standing in a room. He is wearing a blue t-shirt with a Green Arrow logo. He is looking to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to",
+  "final_claims": "- The speaker says, “Fine. We don't have to have a roommate agreement meeting if you don't want to.”  \n- The man's eyebrows are raised.  \n- The man's forehead is wrinkled.  \n- The man's eyes are open wide.  \n- The man's mouth is open.  \n- The man's head is tilted slightly to the right.  \n- The man's arms are at his sides.  \n- The man's hands are open.  \n- The man's torso is facing forward.  \n- The man's legs are together.  \n- A different man is standing in a room.  \n- The second man is wearing a blue t‑shirt with a Green Arrow logo.  \n- The second man looks to his left.  \n- The second man turns his head to look forward.  \n- The second man turns his head to look to his right.  \n- The second man turns his head to look to his left.",
+  "predictions": [
+    {
+      "qid": "video_52_0",
+      "reply": "Thinking out loud: The speaker's initial facial expressions—raised eyebrows, wrinkled forehead, wide eyes—suggest tension or frustration. However, the shift to a neutral expression with a slight smile could indicate an attempt to de-escalate or appear agreeable despite underlying discomfort. Given the context of the dialogue (\"Fine. We don't have to...\"), the speaker may be suppressing irritation to avoid conflict, making interpretation B more plausible.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's expression becomes more neutral, with a slight smile.",
+      "inference_A": "The neutral expression with a slight smile suggests a sense of contentment or satisfaction with the conversation.",
+      "inference_B": "The neutral expression with a slight smile indicates that the speaker is masking their true feelings of disgust or anger.",
+      "chosen_interpretation": "The neutral expression with a slight smile indicates that the speaker is masking their true feelings of disgust or anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_52_1",
+      "reply": "Thinking out loud: The speaker's mouth is open along with raised eyebrows, a wrinkled forehead, and wide eyes, which are more consistent with expressions of frustration or annoyance rather than joy. The context of the statement, which sounds dismissive or sarcastic, supports the interpretation that the speaker is expressing negative emotions like anger or disgust. Therefore, interpretation B aligns better with the observed body language and tone.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's mouth is open.",
+      "inference_A": "The open mouth and facial expression appearing neutral or slightly positive indicate that they are likely feeling joy or contentment.",
+      "inference_B": "The open mouth and facial expression indicate that the speaker is likely expressing disgust or anger.",
+      "chosen_interpretation": "The open mouth and facial expression indicate that the speaker is likely expressing disgust or anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

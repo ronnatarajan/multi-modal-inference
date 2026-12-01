@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_26_0",
+      "reply": "Thinking out loud: The speaker's eyebrows raise and lower, forehead wrinkles, and eyes look upward and to the right—these are often associated with cognitive effort or constructing a narrative, not genuine happiness. Additionally, the hands move from being clasped to gesturing outward and upward, which may indicate emphasis or frustration rather than joy. The smile, in this context, seems more forced or strained, aligning better with sarcasm or mockery than genuine amusement.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker appears to be smiling.",
+      "inference_A": "The smile suggests happiness or amusement.",
+      "inference_B": "The smile is a sarcastic or mocking expression, indicating the speaker's disgust or anger.",
+      "chosen_interpretation": "The smile is a sarcastic or mocking expression, indicating the speaker's disgust or anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_26_1",
+      "reply": "Thinking out loud: The speaker’s hand gestures are dynamic and synchronized with their speech, including outward and upward movements, which often accompany emphasis in communication. While both interpretations could apply, the variety and timing of the gestures suggest they are used to underscore key ideas rather than solely expressing emotion. Therefore, interpretation A aligns more closely with the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker frequently uses hand gestures.",
+      "inference_A": "The hand gestures emphasize their points.",
+      "inference_B": "The hand gestures reflect the speaker's enthusiasm and engagement.",
+      "chosen_interpretation": "The hand gestures emphasize their points.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_26_0",
+      "reply": "Thinking out loud: The speaker's eyebrows raise and lower, forehead wrinkles, and eyes look upward and to the right—these are often associated with cognitive effort or constructing a narrative, not genuine happiness. Additionally, the hands move from being clasped to gesturing outward and upward, which may indicate emphasis or frustration rather than joy. The smile, in this context, seems more forced or strained, aligning better with sarcasm or mockery than genuine amusement.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker appears to be smiling.",
+      "inference_A": "The smile suggests happiness or amusement.",
+      "inference_B": "The smile is a sarcastic or mocking expression, indicating the speaker's disgust or anger.",
+      "chosen_interpretation": "The smile is a sarcastic or mocking expression, indicating the speaker's disgust or anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_26_1",
+      "reply": "Thinking out loud: The speaker’s hand gestures are dynamic and synchronized with their speech, including outward and upward movements, which often accompany emphasis in communication. While both interpretations could apply, the variety and timing of the gestures suggest they are used to underscore key ideas rather than solely expressing emotion. Therefore, interpretation A aligns more closely with the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker frequently uses hand gestures.",
+      "inference_A": "The hand gestures emphasize their points.",
+      "inference_B": "The hand gestures reflect the speaker's enthusiasm and engagement.",
+      "chosen_interpretation": "The hand gestures emphasize their points.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 5.309893485158682
+}

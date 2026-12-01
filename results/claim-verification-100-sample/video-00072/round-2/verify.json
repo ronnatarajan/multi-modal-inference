@@ -1,0 +1,60 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth opens and the audio captures her saying, 'Alright, I'll give you a hint.'\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised at the start of her speech.\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth opens to form the words as she speaks.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"After speaking, the woman's head tilts back slightly.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth opens wider as she continues to talk.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman’s eyes look upward and to the side.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman’s hands move from her lap to her sides as she shifts her body.\", \"correction\": null, \"claim_id\": \"r2_c7\"}, {\"action\": \"supported\", \"evidence\": \"The man sitting next to her turns his head to look at her.\", \"correction\": null, \"claim_id\": \"r2_c8\"}, {\"action\": \"supported\", \"evidence\": \"The man has a neutral expression on his face.\", \"correction\": null, \"claim_id\": \"r2_c9\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth opens and the audio captures her saying, 'Alright, I'll give you a hint.'",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised at the start of her speech.",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth opens to form the words as she speaks.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "After speaking, the woman's head tilts back slightly.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth opens wider as she continues to talk.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman’s eyes look upward and to the side.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman’s hands move from her lap to her sides as she shifts her body.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man sitting next to her turns his head to look at her.",
+      "correction": null,
+      "claim_id": "r2_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man has a neutral expression on his face.",
+      "correction": null,
+      "claim_id": "r2_c9"
+    }
+  ],
+  "seconds": 22.248005189998366
+}

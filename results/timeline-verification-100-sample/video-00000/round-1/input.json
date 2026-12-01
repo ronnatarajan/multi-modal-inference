@@ -1,0 +1,49 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "No."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman looks up and speaks while a man stands beside her looking forward."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The woman holds red flowers and gestures towards her neck area."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "speech",
+      "text": "Those first two windows, that's the"
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "The woman points to her neck and then smiles slightly while speaking. The man maintains his focused expression."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "The woman continues to gesture towards her neck with her right hand."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

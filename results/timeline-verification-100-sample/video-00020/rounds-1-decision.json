@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_60_0",
+      "reply": "Thinking out loud: The man's wide eyes and open mouth, combined with his excited smile and energetic gestures as he enters the room, suggest he is eager to share something impressive. While shock or disbelief could also fit the facial cues, the context of his enthusiastic behavior and the phrase \"Check it out\" strongly point to excitement rather than surprise or disbelief.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man has wide eyes and an open mouth.",
+      "inference_A": "His facial expressions suggest enthusiasm and excitement.",
+      "inference_B": "His facial expressions indicate shock or disbelief.",
+      "chosen_interpretation": "His facial expressions suggest enthusiasm and excitement.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_60_1",
+      "reply": "Thinking out loud: The man is smiling while excitedly gesturing and walking into the room, which suggests genuine enthusiasm. His smile appears consistent with his energetic behavior and the context of sharing something with others, indicating positive emotion.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling as he speaks.",
+      "inference_A": "He appears to be feeling joy.",
+      "inference_B": "He does not appear to be feeling joy.",
+      "chosen_interpretation": "He appears to be feeling joy.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_60_2",
+      "reply": "Thinking out loud: The fact states that the man is smiling as he speaks, which directly contradicts interpretation B that claims his expression is not animated and cheerful. Since smiling is a clear indicator of a cheerful and animated expression, interpretation A aligns with the given observation.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling as he speaks.",
+      "inference_A": "His facial expression is animated and cheerful.",
+      "inference_B": "His facial expression is not animated and cheerful.",
+      "chosen_interpretation": "His facial expression is animated and cheerful.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_60_0",
+      "reply": "Thinking out loud: The man's wide eyes and open mouth, combined with his excited smile and energetic gestures as he enters the room, suggest he is eager to share something impressive. While shock or disbelief could also fit the facial cues, the context of his enthusiastic behavior and the phrase \"Check it out\" strongly point to excitement rather than surprise or disbelief.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man has wide eyes and an open mouth.",
+      "inference_A": "His facial expressions suggest enthusiasm and excitement.",
+      "inference_B": "His facial expressions indicate shock or disbelief.",
+      "chosen_interpretation": "His facial expressions suggest enthusiasm and excitement.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_60_1",
+      "reply": "Thinking out loud: The man is smiling while excitedly gesturing and walking into the room, which suggests genuine enthusiasm. His smile appears consistent with his energetic behavior and the context of sharing something with others, indicating positive emotion.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling as he speaks.",
+      "inference_A": "He appears to be feeling joy.",
+      "inference_B": "He does not appear to be feeling joy.",
+      "chosen_interpretation": "He appears to be feeling joy.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_60_2",
+      "reply": "Thinking out loud: The fact states that the man is smiling as he speaks, which directly contradicts interpretation B that claims his expression is not animated and cheerful. Since smiling is a clear indicator of a cheerful and animated expression, interpretation A aligns with the given observation.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling as he speaks.",
+      "inference_A": "His facial expression is animated and cheerful.",
+      "inference_B": "His facial expression is not animated and cheerful.",
+      "chosen_interpretation": "His facial expression is animated and cheerful.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.975228536874056
+}

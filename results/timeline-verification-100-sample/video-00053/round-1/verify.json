@@ -1,0 +1,127 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth is moving in sync with the audio, and her facial expression matches the apologetic and hesitant tone of the speech.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's furrowed brow and slightly downturned mouth at the start of the clip visually confirm her distressed state.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands are clearly clasped around the man's left hand throughout the clip.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The background features green square tiles and shelves with medical supplies, consistent with a hospital setting.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's expression changes from distressed to surprised and then to a confident, smiling one, matching the shift in her speech.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's right hand is holding the man's left hand, while her left hand is free and gesturing as she speaks.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The background remains consistent throughout the clip, showing the same green tiled wall and medical supplies.\", \"correction\": null, \"claim_id\": \"c7\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1, \"c5\": 2, \"c6\": 2, \"c7\": 2}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The woman's mouth is moving in sync with the audio, and her facial expression matches the apologetic and hesitant tone of the speech.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's furrowed brow and slightly downturned mouth at the start of the clip visually confirm her distressed state.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's hands are clearly clasped around the man's left hand throughout the clip.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The background features green square tiles and shelves with medical supplies, consistent with a hospital setting.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's expression changes from distressed to surprised and then to a confident, smiling one, matching the shift in her speech.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's right hand is holding the man's left hand, while her left hand is free and gesturing as she speaks.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The background remains consistent throughout the clip, showing the same green tiled wall and medical supplies.",
+        "correction": null,
+        "claim_id": "c7"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "I'm sorry, I can't do this. I'm just not an actor."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "The woman looks distressed, her brow is furrowed, and she speaks with a pleading expression."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "She holds the man's hand with both of hers, gripping it tightly."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "They are standing in what appears to be a hospital corridor with green tiled walls. Medical supplies are stored on shelves in the background."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "The woman's expression shifts from distress to surprise and then to a more confident, slightly smiling demeanor as she begins to speak again."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "She releases his right hand but keeps holding his left hand with her right hand while gesturing with her free hand."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "The setting remains unchanged: a hospital corridor with green tiled walls and medical supplies on shelves."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 24.351721202998306
+}

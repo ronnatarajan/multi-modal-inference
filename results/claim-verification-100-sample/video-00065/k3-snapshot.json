@@ -1,0 +1,52 @@
+{
+  "video": "video_269.mp4",
+  "k": 3,
+  "description": "Speech: \"I did. Now I'm the idiot.\"\nFace and body: The woman's eyebrows raise slightly as she speaks. Her eyes look forward and slightly to the side. Her mouth opens to speak and then forms a smile. Her right hand holds the phone receiver to her ear, and her left hand rests on her stomach. Her torso is propped up by pillows.\nRest of the clip: The woman continues to hold the phone to her ear and smile.",
+  "final_claims": "- The woman says, “I did. Now I’m the idiot.”  \n- The woman’s eyebrows raise slightly as she speaks.  \n- The woman’s eyes look forward and slightly to the side.  \n- The woman’s mouth opens to speak and then forms a smile.  \n- The woman’s right hand holds the phone receiver to her ear.  \n- The woman’s left hand rests on her stomach.  \n- The woman’s torso is propped up by pillows.  \n- The woman continues to hold the phone to her ear and smile.",
+  "predictions": [
+    {
+      "qid": "video_269_0",
+      "reply": "Thinking out loud: Bright and focused eyes typically signal engagement and attention, especially when paired with a smile and forward gaze. Given that she is actively listening on the phone and maintaining eye contact, this suggests she is genuinely interested in the conversation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are bright and focused.",
+      "inference_A": "Her eyes being bright and focused do not indicate attentiveness and interest.",
+      "inference_B": "Her eyes being bright and focused indicate attentiveness and interest.",
+      "chosen_interpretation": "Her eyes being bright and focused indicate attentiveness and interest.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_269_1",
+      "reply": "Thinking out loud: The woman’s smile appears genuine, as it is accompanied by raised eyebrows and a forward gaze, which are often associated with positive emotions. Although she says, “Now I’m the idiot,” the smile may reflect self-deprecating humor rather than genuine unhappiness. This suggests the smile is consistent with lightheartedness or amusement rather than sadness or discomfort.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a smile on the speaker's face.",
+      "inference_A": "The smile and facial expression do not indicate happiness and contentment.",
+      "inference_B": "The smile and facial expression indicate happiness and contentment.",
+      "chosen_interpretation": "The smile and facial expression indicate happiness and contentment.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_269_2",
+      "reply": "Thinking out loud: The woman's smile appears forced or strained, especially given her self-deprecating statement, “Now I’m the idiot.” Her eyebrows raise slightly and her eyes look away, which may indicate discomfort or embarrassment rather than genuine joy. The context and facial cues together suggest the smile is not an expression of happiness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a smile on the speaker's face.",
+      "inference_A": "The smile suggests she is experiencing joy.",
+      "inference_B": "The smile does not suggest she is experiencing joy.",
+      "chosen_interpretation": "The smile does not suggest she is experiencing joy.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_269_3",
+      "reply": "Thinking out loud: The woman’s relaxed posture, combined with her smile and forward gaze, suggests comfort and ease in the moment. While her words express self-deprecation, her body language does not show signs of tension or anxiety that would indicate fear. Instead, her smile and relaxed hand placement on her stomach align more closely with genuine contentment or amusement.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has a relaxed posture.",
+      "inference_A": "The relaxed posture suggests she is feeling happy and content.",
+      "inference_B": "The relaxed posture may be a coping mechanism to mask her fear.",
+      "chosen_interpretation": "The relaxed posture suggests she is feeling happy and content.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

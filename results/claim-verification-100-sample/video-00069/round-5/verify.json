@@ -1,0 +1,72 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The man is seen speaking, and the audio captures him saying, 'I do not have feelings for Rachel, okay?'\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows are visibly raised while he speaks.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows are visibly lowered while he speaks.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's forehead shows visible wrinkles while he speaks.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are directed towards the woman on his left.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is open as he speaks.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is closed at the end of the clip.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"The man's right hand is holding a grey jacket on his shoulder.\", \"correction\": null, \"claim_id\": \"r5_c8\"}, {\"action\": \"supported\", \"evidence\": \"The man's left hand moves outward from his body.\", \"correction\": null, \"claim_id\": \"r5_c9\"}, {\"action\": \"supported\", \"evidence\": \"The man's left hand moves back towards his body.\", \"correction\": null, \"claim_id\": \"r5_c10\"}, {\"action\": \"supported\", \"evidence\": \"A woman with blonde hair is partially visible on the left side of the frame.\", \"correction\": null, \"claim_id\": \"r5_c11\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The man is seen speaking, and the audio captures him saying, 'I do not have feelings for Rachel, okay?'",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows are visibly raised while he speaks.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows are visibly lowered while he speaks.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's forehead shows visible wrinkles while he speaks.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes are directed towards the woman on his left.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth is open as he speaks.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth is closed at the end of the clip.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's right hand is holding a grey jacket on his shoulder.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's left hand moves outward from his body.",
+      "correction": null,
+      "claim_id": "r5_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's left hand moves back towards his body.",
+      "correction": null,
+      "claim_id": "r5_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with blonde hair is partially visible on the left side of the frame.",
+      "correction": null,
+      "claim_id": "r5_c11"
+    }
+  ],
+  "seconds": 27.17448144312948
+}

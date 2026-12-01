@@ -1,0 +1,78 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the phrase 'Yeah, I guess so.'\", \"correction\": null, \"claim_id\": \"r4_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows are visibly raised.\", \"correction\": null, \"claim_id\": \"r4_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's forehead is smooth and not wrinkled.\", \"correction\": null, \"claim_id\": \"r4_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are open and visible.\", \"correction\": null, \"claim_id\": \"r4_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are directed forward, looking at someone off-screen.\", \"correction\": null, \"claim_id\": \"r4_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's nose is clearly visible.\", \"correction\": null, \"claim_id\": \"r4_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's cheeks are slightly raised, indicating a subtle expression.\", \"correction\": null, \"claim_id\": \"r4_c7\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is slightly open.\", \"correction\": null, \"claim_id\": \"r4_c8\"}, {\"action\": \"supported\", \"evidence\": \"The man's lips are slightly parted.\", \"correction\": null, \"claim_id\": \"r4_c9\"}, {\"action\": \"supported\", \"evidence\": \"The man's torso is oriented forward.\", \"correction\": null, \"claim_id\": \"r4_c10\"}, {\"action\": \"supported\", \"evidence\": \"The man's arms are down by his sides.\", \"correction\": null, \"claim_id\": \"r4_c11\"}, {\"action\": \"supported\", \"evidence\": \"A woman with blonde hair is partially visible in the foreground on the left side of the frame.\", \"correction\": null, \"claim_id\": \"r4_c12\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the phrase 'Yeah, I guess so.'",
+      "correction": null,
+      "claim_id": "r4_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows are visibly raised.",
+      "correction": null,
+      "claim_id": "r4_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's forehead is smooth and not wrinkled.",
+      "correction": null,
+      "claim_id": "r4_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes are open and visible.",
+      "correction": null,
+      "claim_id": "r4_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes are directed forward, looking at someone off-screen.",
+      "correction": null,
+      "claim_id": "r4_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's nose is clearly visible.",
+      "correction": null,
+      "claim_id": "r4_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's cheeks are slightly raised, indicating a subtle expression.",
+      "correction": null,
+      "claim_id": "r4_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth is slightly open.",
+      "correction": null,
+      "claim_id": "r4_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's lips are slightly parted.",
+      "correction": null,
+      "claim_id": "r4_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's torso is oriented forward.",
+      "correction": null,
+      "claim_id": "r4_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's arms are down by his sides.",
+      "correction": null,
+      "claim_id": "r4_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with blonde hair is partially visible in the foreground on the left side of the frame.",
+      "correction": null,
+      "claim_id": "r4_c12"
+    }
+  ],
+  "seconds": 26.308641117997468
+}

@@ -1,0 +1,102 @@
+{
+  "video": "video_368.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman has her mouth open in surprise."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "She raises both hands up near her shoulders with palms facing forward."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "She is standing in a kitchen with blue shelves filled with jars and pots behind her."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "body",
+        "text": "She brings both hands up to her head, touching her hair."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The woman has her mouth open in surprise.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She raises both hands up near her shoulders with palms facing forward.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"She is standing in a kitchen with blue shelves filled with jars and pots behind her.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She brings both hands up to her head, touching her hair.\"}], \"groups\": [[1], [2]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: The woman has her mouth open in surprise.\n- Moment 1: She raises both hands up near her shoulders with palms facing forward.\n- Moment 1: She is standing in a kitchen with blue shelves filled with jars and pots behind her.\n- Moment 2: She brings both hands up to her head, touching her hair.",
+  "predictions": [
+    {
+      "qid": "video_368_0",
+      "reply": "Thinking out loud: The woman's wide eyes and open mouth are classic indicators of surprise or shock, especially when combined with her defensive hand gesture near her shoulders. While excitement can also involve wide eyes, the initial reaction in the context of a kitchen setting and the protective hand movement leans more toward surprise than delight.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is open, and her eyes are wide.",
+      "inference_A": "The open mouth and wide eyes suggest surprise or shock.",
+      "inference_B": "The open mouth and wide eyes suggest excitement or delight.",
+      "chosen_interpretation": "The open mouth and wide eyes suggest surprise or shock.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_368_1",
+      "reply": "Thinking out loud: The woman's facial expressions clearly transition from surprise to confusion and then to a hint of concern, which aligns with the natural progression of mixed emotions in response to an unexpected event. Her hand gestures—raising them in surprise and then touching her hair—further support the idea that she is processing something unexpected or troubling. Therefore, interpretation B is more consistent with the observed behaviors.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions shift between surprise, confusion, and a hint of concern.",
+      "inference_A": "The shifting facial expressions do not suggest that she is experiencing a mix of emotions.",
+      "inference_B": "The shifting facial expressions suggest that she is experiencing a mix of emotions.",
+      "chosen_interpretation": "The shifting facial expressions suggest that she is experiencing a mix of emotions.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_368_2",
+      "reply": "Thinking out loud: The furrowed brow and downward glances often indicate negative emotions such as frustration or disappointment, especially when paired with a surprised expression and defensive hand gestures. While the initial reaction could be interpreted as surprise, the subtle facial cues suggest an underlying emotional complexity that aligns more with interpretation A.  \nAnswer: A",
+      "pred": "A",
+      "fact": "There is a slight furrow in her brow and she occasionally looks downwards.",
+      "inference_A": "These suggest that she might also be feeling a bit of annoyance or disappointment.",
+      "inference_B": "These do not suggest that she might also be feeling a bit of annoyance or disappointment.",
+      "chosen_interpretation": "These suggest that she might also be feeling a bit of annoyance or disappointment.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_368_3",
+      "reply": "Thinking out loud: The woman's slightly open mouth and wide eyes are classic facial expressions associated with surprise. These cues, combined with her raised hands in a defensive or startled gesture, strongly suggest she is reacting to something unexpected. Therefore, the interpretation that these are typical indicators of surprise is more accurate.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open, and her eyes are wide.",
+      "inference_A": "These are not typical indicators of surprise.",
+      "inference_B": "These are typical indicators of surprise.",
+      "chosen_interpretation": "These are typical indicators of surprise.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_368_4",
+      "reply": "Thinking out loud: The woman's initial reaction includes an open mouth and raised hands, indicating surprise. Touching her hair immediately after could be a self-soothing gesture or a sign of processing unexpected information, which aligns more with confusion or surprise than with a neutral or relaxed state.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The way she touches her hair.",
+      "inference_A": "The way she touches her hair does not suggest a sense of surprise or confusion.",
+      "inference_B": "The way she touches her hair suggests a sense of surprise or confusion.",
+      "chosen_interpretation": "The way she touches her hair suggests a sense of surprise or confusion.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

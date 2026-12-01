@@ -1,0 +1,117 @@
+{
+  "raw": [
+    {
+      "qid": "video_84_0",
+      "reply": "Thinking out loud: The woman is smiling while performing a routine task—cleaning—without any signs of forced or exaggerated laughter. Her smile appears genuine and relaxed, especially as she looks down at her work and continues sweeping. This suggests she is comfortable and possibly enjoying the moment, rather than masking discomfort or disengagement.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is smiling.",
+      "inference_A": "The smile on her face and the way she laughs indicate that she is enjoying herself and is in a positive emotional state.",
+      "inference_B": "The smile on her face and the way she laughs do not indicate that she is enjoying herself and is in a positive emotional state.",
+      "chosen_interpretation": "The smile on her face and the way she laughs indicate that she is enjoying herself and is in a positive emotional state.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_84_1",
+      "reply": "Thinking out loud: The woman is smiling while performing a routine cleaning task in a casual setting, and her body language appears relaxed and natural. There are no signs of discomfort or tension in her posture, and her smile seems genuine as she looks down at her work. This suggests the smile reflects her actual mood rather than hiding negative emotions.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is smiling.",
+      "inference_A": "Her facial expressions suggest that she is in a cheerful and happy mood.",
+      "inference_B": "Her smile is likely masking her feelings of disgust.",
+      "chosen_interpretation": "Her facial expressions suggest that she is in a cheerful and happy mood.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_84_2",
+      "reply": "Thinking out loud: The woman is smiling and laughing while performing a routine task like cleaning, which suggests a positive and lighthearted mood. Her relaxed posture and consistent smile, especially while engaging in a mundane activity, indicate genuine enjoyment rather than forced politeness or sarcasm. Therefore, the interpretation that she is experiencing joy is more consistent with the observed behavior.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker appears to be smiling and laughing.",
+      "inference_A": "The emotion of the speaker is not joy.",
+      "inference_B": "The emotion of the speaker is joy.",
+      "chosen_interpretation": "The emotion of the speaker is joy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_84_3",
+      "reply": "Thinking out loud: The woman is smiling and laughing while performing a routine task—cleaning—indicating a positive and lighthearted mood. Her relaxed posture and consistent smile suggest genuine amusement rather than surprise, which would typically involve a more startled or reactive expression. Therefore, the interpretation of joy and amusement fits the context better.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker appears to be smiling and laughing.",
+      "inference_A": "Her facial expression suggests that she is feeling joy and amusement.",
+      "inference_B": "Her facial expression suggests that she is feeling surprised.",
+      "chosen_interpretation": "Her facial expression suggests that she is feeling joy and amusement.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_84_4",
+      "reply": "Thinking out loud: The woman maintains a relaxed posture, smiles while speaking, and performs routine cleaning motions without any signs of tension or hurried movements. These cues suggest she is at ease in her environment rather than feeling anxious.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The way she stands and moves around the bar.",
+      "inference_A": "The way she stands and moves around the bar indicates a sense of comfort and ease.",
+      "inference_B": "The way she stands and moves around the bar indicates a sense of anxiety and unease.",
+      "chosen_interpretation": "The way she stands and moves around the bar indicates a sense of comfort and ease.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_84_0",
+      "reply": "Thinking out loud: The woman is smiling while performing a routine task—cleaning—without any signs of forced or exaggerated laughter. Her smile appears genuine and relaxed, especially as she looks down at her work and continues sweeping. This suggests she is comfortable and possibly enjoying the moment, rather than masking discomfort or disengagement.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is smiling.",
+      "inference_A": "The smile on her face and the way she laughs indicate that she is enjoying herself and is in a positive emotional state.",
+      "inference_B": "The smile on her face and the way she laughs do not indicate that she is enjoying herself and is in a positive emotional state.",
+      "chosen_interpretation": "The smile on her face and the way she laughs indicate that she is enjoying herself and is in a positive emotional state.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_84_1",
+      "reply": "Thinking out loud: The woman is smiling while performing a routine cleaning task in a casual setting, and her body language appears relaxed and natural. There are no signs of discomfort or tension in her posture, and her smile seems genuine as she looks down at her work. This suggests the smile reflects her actual mood rather than hiding negative emotions.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is smiling.",
+      "inference_A": "Her facial expressions suggest that she is in a cheerful and happy mood.",
+      "inference_B": "Her smile is likely masking her feelings of disgust.",
+      "chosen_interpretation": "Her facial expressions suggest that she is in a cheerful and happy mood.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_84_2",
+      "reply": "Thinking out loud: The woman is smiling and laughing while performing a routine task like cleaning, which suggests a positive and lighthearted mood. Her relaxed posture and consistent smile, especially while engaging in a mundane activity, indicate genuine enjoyment rather than forced politeness or sarcasm. Therefore, the interpretation that she is experiencing joy is more consistent with the observed behavior.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker appears to be smiling and laughing.",
+      "inference_A": "The emotion of the speaker is not joy.",
+      "inference_B": "The emotion of the speaker is joy.",
+      "chosen_interpretation": "The emotion of the speaker is joy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_84_3",
+      "reply": "Thinking out loud: The woman is smiling and laughing while performing a routine task—cleaning—indicating a positive and lighthearted mood. Her relaxed posture and consistent smile suggest genuine amusement rather than surprise, which would typically involve a more startled or reactive expression. Therefore, the interpretation of joy and amusement fits the context better.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker appears to be smiling and laughing.",
+      "inference_A": "Her facial expression suggests that she is feeling joy and amusement.",
+      "inference_B": "Her facial expression suggests that she is feeling surprised.",
+      "chosen_interpretation": "Her facial expression suggests that she is feeling joy and amusement.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_84_4",
+      "reply": "Thinking out loud: The woman maintains a relaxed posture, smiles while speaking, and performs routine cleaning motions without any signs of tension or hurried movements. These cues suggest she is at ease in her environment rather than feeling anxious.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The way she stands and moves around the bar.",
+      "inference_A": "The way she stands and moves around the bar indicates a sense of comfort and ease.",
+      "inference_B": "The way she stands and moves around the bar indicates a sense of anxiety and unease.",
+      "chosen_interpretation": "The way she stands and moves around the bar indicates a sense of comfort and ease.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 5.777601596899331
+}

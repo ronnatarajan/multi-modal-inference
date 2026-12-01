@@ -1,0 +1,30 @@
+{
+  "video": "video_253.mp4",
+  "k": 3,
+  "description": "Speech: \"Just a bit of shopping. How've you been?\"\nFace and body: The man's eyebrows are slightly raised. His forehead is smooth. His eyes are open and looking forward. His nose is visible. His cheeks are neutral. His mouth is slightly open as he speaks, then closes. His lips move as he talks. His right hand is raised with the palm facing forward, then lowered. His left hand is near his waist. His torso is upright. His arms are at his sides.\nRest of the clip: A person walks past in the foreground. A woman pushes a shopping cart. A man in a red apron stands behind a counter.",
+  "final_claims": "- The speaker says, \"Just a bit of shopping. How've you been?\"  \n- The speaker's eyebrows are slightly raised.  \n- The speaker's forehead is smooth.  \n- The speaker's eyes are open and looking forward.  \n- The speaker's nose is visible.  \n- The speaker's cheeks are neutral.  \n- The speaker's mouth is slightly open as he speaks, then closes.  \n- The speaker's lips move as he talks.  \n- The speaker's right hand is raised with the palm facing forward, then lowered.  \n- The speaker's left hand is near his waist.  \n- The speaker's torso is upright.  \n- The speaker's arms are at his sides.  \n- A person walks past in the foreground.  \n- A woman pushes a shopping cart.  \n- A man in a red apron stands behind a counter.",
+  "predictions": [
+    {
+      "qid": "video_253_0",
+      "reply": "Thinking out loud: The speaker's facial expression, including the raised eyebrows and visible cheeks, aligns with genuine positive emotions rather than masking sadness. The context of casual conversation and the presence of a shopping environment suggest a relaxed, everyday interaction, making it more likely that the smile reflects genuine joy or amusement.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is smiling at times.",
+      "inference_A": "The smile may be a mask to hide his sadness.",
+      "inference_B": "The smile suggests moments of joy or amusement.",
+      "chosen_interpretation": "The smile suggests moments of joy or amusement.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_253_1",
+      "reply": "Thinking out loud: The speaker's hand gesture—raising the right hand with the palm forward—is a common open gesture often associated with explanation or offering information. Combined with his upright posture, neutral facial expression, and calm tone, this gesture aligns more with conveying information than expressing sadness. There are no signs of distress or emotional intensity in his body language, making interpretation B more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is using hand gestures.",
+      "inference_A": "His hand gestures indicate that he is expressing his feelings of sadness and perhaps trying to convey a deeper emotional message.",
+      "inference_B": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "chosen_interpretation": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_379_0",
+      "reply": "Thinking out loud: The speaker's open and inviting body language, combined with a slight lean forward, typically signals attentiveness and emotional investment in the interaction. Given that the speaker is holding a chick and looking down at it with a gentle expression, this suggests genuine interest and care, reinforcing the interpretation that they are engaged. Therefore, the body language aligns more closely with active involvement rather than disinterest.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's body language is open and inviting, with a slight lean forward.",
+      "inference_A": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "inference_B": "The open and inviting body language with a slight lean forward does not indicate engagement and interest in the conversation.",
+      "chosen_interpretation": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_379_1",
+      "reply": "Thinking out loud: The speaker's relaxed posture, combined with the open and cupped hands holding a chick, suggests a nurturing and gentle demeanor. The facial expressions—slightly raised eyebrows, smooth forehead, and slightly raised cheeks—align more with positive emotions like relief or tenderness rather than anger. Given the context of rescuing small animals and the calm, upright posture, the interpretation of joy is more consistent with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture indicates that the speaker is feeling joy.",
+      "inference_B": "The relaxed posture may be a defensive mechanism despite the speaker feeling anger.",
+      "chosen_interpretation": "The relaxed posture indicates that the speaker is feeling joy.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_379_0",
+      "reply": "Thinking out loud: The speaker's open and inviting body language, combined with a slight lean forward, typically signals attentiveness and emotional investment in the interaction. Given that the speaker is holding a chick and looking down at it with a gentle expression, this suggests genuine interest and care, reinforcing the interpretation that they are engaged. Therefore, the body language aligns more closely with active involvement rather than disinterest.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's body language is open and inviting, with a slight lean forward.",
+      "inference_A": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "inference_B": "The open and inviting body language with a slight lean forward does not indicate engagement and interest in the conversation.",
+      "chosen_interpretation": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_379_1",
+      "reply": "Thinking out loud: The speaker's relaxed posture, combined with the open and cupped hands holding a chick, suggests a nurturing and gentle demeanor. The facial expressions—slightly raised eyebrows, smooth forehead, and slightly raised cheeks—align more with positive emotions like relief or tenderness rather than anger. Given the context of rescuing small animals and the calm, upright posture, the interpretation of joy is more consistent with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture indicates that the speaker is feeling joy.",
+      "inference_B": "The relaxed posture may be a defensive mechanism despite the speaker feeling anger.",
+      "chosen_interpretation": "The relaxed posture indicates that the speaker is feeling joy.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.9750758959999075
+}

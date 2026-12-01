@@ -1,0 +1,65 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Joey, they're my favorite. Thank you.\"\nFace and body: The woman's eyebrows are slightly raised at the beginning of the speech. Her eyes are open and looking forward. Her mouth is open as she speaks. After speaking, her eyebrows lower and her eyes look down. Her head tilts slightly downward. Her hands are holding a bouquet of white flowers in front of her torso.\nRest of the clip: A man is partially visible on the right side of the frame, facing the woman. The woman continues to hold the bouquet of flowers.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The woman says, “Joey, they're my favorite. Thank you.”"
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "At the beginning of the speech, the woman's eyebrows are slightly raised."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The woman's eyes are open and looking forward."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The woman's mouth is open as she speaks."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "After speaking, the woman's eyebrows lower."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "After speaking, the woman's eyes look down."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "After speaking, the woman's head tilts slightly downward."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The woman is holding a bouquet of white flowers in front of her torso."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "A man is partially visible on the right side of the frame."
+      },
+      {
+        "claim_id": "r1_c10",
+        "action": "supported",
+        "text": "The man is facing the woman."
+      },
+      {
+        "claim_id": "r1_c11",
+        "action": "supported",
+        "text": "The woman continues to hold the bouquet of flowers."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.8479844331741333e-06
+}

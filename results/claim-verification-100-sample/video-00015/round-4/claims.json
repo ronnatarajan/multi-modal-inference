@@ -1,0 +1,51 @@
+{
+  "raw": "{\n  \"r4_c1\": \"audio_visual\",\n  \"r4_c2\": \"visual\",\n  \"r4_c3\": \"visual\",\n  \"r4_c4\": \"visual\",\n  \"r4_c5\": \"visual\",\n  \"r4_c6\": \"visual\",\n  \"r4_c7\": \"visual\",\n  \"r4_c8\": \"visual\",\n  \"r4_c9\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "text": "The speaker says, \"Had you said codependent or self-destructive?\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r4_c2",
+      "text": "The speaker's eyebrows are raised and furrowed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c3",
+      "text": "The speaker's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c4",
+      "text": "The speaker's eyes are wide and looking slightly to his right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c5",
+      "text": "The speaker's mouth is open as he speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c6",
+      "text": "The speaker's mouth then closes and forms a slight frown.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c7",
+      "text": "The speaker's head turns slightly to his right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c8",
+      "text": "The speaker's hands are clasped in front of him on a surface.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c9",
+      "text": "A white cup with a straw and some food is visible on the surface to the speaker's left.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.5347424219362438
+}

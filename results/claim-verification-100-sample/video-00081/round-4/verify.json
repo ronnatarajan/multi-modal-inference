@@ -1,0 +1,114 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the exact phrase spoken by the dark-haired woman.\", \"correction\": null, \"claim_id\": \"r4_c1\"}, {\"action\": \"supported\", \"evidence\": \"The dark-haired woman's eyebrows are visibly raised and drawn together in a look of surprise.\", \"correction\": null, \"claim_id\": \"r4_c2\"}, {\"action\": \"supported\", \"evidence\": \"The dark-haired woman's forehead has visible wrinkles, indicating surprise.\", \"correction\": null, \"claim_id\": \"r4_c3\"}, {\"action\": \"supported\", \"evidence\": \"The dark-haired woman's eyes are wide open and focused on the paper and money she is holding.\", \"correction\": null, \"claim_id\": \"r4_c4\"}, {\"action\": \"supported\", \"evidence\": \"The dark-haired woman's mouth is open as she speaks.\", \"correction\": null, \"claim_id\": \"r4_c5\"}, {\"action\": \"supported\", \"evidence\": \"The dark-haired woman's lips are parted as she speaks.\", \"correction\": null, \"claim_id\": \"r4_c6\"}, {\"action\": \"supported\", \"evidence\": \"The dark-haired woman is holding a yellow envelope and a stack of US dollar bills.\", \"correction\": null, \"claim_id\": \"r4_c7\"}, {\"action\": \"supported\", \"evidence\": \"The dark-haired woman's torso is slightly leaned forward towards the blonde woman.\", \"correction\": null, \"claim_id\": \"r4_c8\"}, {\"action\": \"supported\", \"evidence\": \"A woman with long dark hair is sitting on a step in front of a door.\", \"correction\": null, \"claim_id\": \"r4_c9\"}, {\"action\": \"supported\", \"evidence\": \"The dark-haired woman is looking down at a piece of paper and money in her hands.\", \"correction\": null, \"claim_id\": \"r4_c10\"}, {\"action\": \"supported\", \"evidence\": \"A woman with long blonde hair stands facing the dark-haired woman.\", \"correction\": null, \"claim_id\": \"r4_c11\"}, {\"action\": \"supported\", \"evidence\": \"The blonde-haired woman is holding a large blue bag.\", \"correction\": null, \"claim_id\": \"r4_c12\"}, {\"action\": \"supported\", \"evidence\": \"The scene cuts to a different location, a city street with people and cars.\", \"correction\": null, \"claim_id\": \"r4_c13\"}, {\"action\": \"supported\", \"evidence\": \"The dark-haired woman is sitting on a bench on the street.\", \"correction\": null, \"claim_id\": \"r4_c14\"}, {\"action\": \"supported\", \"evidence\": \"The dark-haired woman is holding and counting a stack of money.\", \"correction\": null, \"claim_id\": \"r4_c15\"}, {\"action\": \"supported\", \"evidence\": \"The blonde-haired woman is standing in front of the dark-haired woman on the street.\", \"correction\": null, \"claim_id\": \"r4_c16\"}, {\"action\": \"supported\", \"evidence\": \"The blonde-haired woman is smiling at the dark-haired woman.\", \"correction\": null, \"claim_id\": \"r4_c17\"}, {\"action\": \"supported\", \"evidence\": \"The blonde-haired woman is using her hands to adjust her hair.\", \"correction\": null, \"claim_id\": \"r4_c18\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the exact phrase spoken by the dark-haired woman.",
+      "correction": null,
+      "claim_id": "r4_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The dark-haired woman's eyebrows are visibly raised and drawn together in a look of surprise.",
+      "correction": null,
+      "claim_id": "r4_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The dark-haired woman's forehead has visible wrinkles, indicating surprise.",
+      "correction": null,
+      "claim_id": "r4_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The dark-haired woman's eyes are wide open and focused on the paper and money she is holding.",
+      "correction": null,
+      "claim_id": "r4_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The dark-haired woman's mouth is open as she speaks.",
+      "correction": null,
+      "claim_id": "r4_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The dark-haired woman's lips are parted as she speaks.",
+      "correction": null,
+      "claim_id": "r4_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The dark-haired woman is holding a yellow envelope and a stack of US dollar bills.",
+      "correction": null,
+      "claim_id": "r4_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The dark-haired woman's torso is slightly leaned forward towards the blonde woman.",
+      "correction": null,
+      "claim_id": "r4_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with long dark hair is sitting on a step in front of a door.",
+      "correction": null,
+      "claim_id": "r4_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The dark-haired woman is looking down at a piece of paper and money in her hands.",
+      "correction": null,
+      "claim_id": "r4_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with long blonde hair stands facing the dark-haired woman.",
+      "correction": null,
+      "claim_id": "r4_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The blonde-haired woman is holding a large blue bag.",
+      "correction": null,
+      "claim_id": "r4_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The scene cuts to a different location, a city street with people and cars.",
+      "correction": null,
+      "claim_id": "r4_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The dark-haired woman is sitting on a bench on the street.",
+      "correction": null,
+      "claim_id": "r4_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The dark-haired woman is holding and counting a stack of money.",
+      "correction": null,
+      "claim_id": "r4_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The blonde-haired woman is standing in front of the dark-haired woman on the street.",
+      "correction": null,
+      "claim_id": "r4_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "The blonde-haired woman is smiling at the dark-haired woman.",
+      "correction": null,
+      "claim_id": "r4_c17"
+    },
+    {
+      "action": "supported",
+      "evidence": "The blonde-haired woman is using her hands to adjust her hair.",
+      "correction": null,
+      "claim_id": "r4_c18"
+    }
+  ],
+  "seconds": 41.836629514116794
+}

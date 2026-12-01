@@ -1,0 +1,117 @@
+{
+  "raw": [
+    {
+      "qid": "video_157_0",
+      "reply": "Thinking out loud: The slight smile on the woman's face, combined with her nodding and self-gesturing, suggests a positive and engaged response. These cues typically indicate comfort and agreement rather than discomfort or negativity. Therefore, the smile is more likely a sign of happiness and contentment.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the woman's face.",
+      "inference_A": "Her facial expression is not one of happiness and contentment.",
+      "inference_B": "Her facial expression is one of happiness and contentment.",
+      "chosen_interpretation": "Her facial expression is one of happiness and contentment.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_157_1",
+      "reply": "Thinking out loud: The slight smile, combined with nodding and a gesture toward herself, indicates openness and a positive emotional response. These cues, along with her relaxed posture and direct eye contact, align more closely with feelings of amusement or genuine enjoyment rather than discomfort or disinterest. Therefore, the smile likely reflects a sense of joy or lightheartedness in the interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the woman's face.",
+      "inference_A": "The slight smile and relaxed demeanor do not suggest she is feeling joy.",
+      "inference_B": "The slight smile and relaxed demeanor suggest she is feeling joy.",
+      "chosen_interpretation": "The slight smile and relaxed demeanor suggest she is feeling joy.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_157_2",
+      "reply": "Thinking out loud: The woman in the yellow coat is actively engaged in the conversation, as shown by her direct eye contact, nodding, and gesturing toward herself. Narrowed eyes in this context are more likely a sign of concentration or thoughtfulness rather than disengagement. Therefore, interpretation A aligns better with her overall attentive body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are slightly narrowed.",
+      "inference_A": "Her eyes being slightly narrowed indicates that she is focused on the conversation.",
+      "inference_B": "Her eyes being slightly narrowed do not indicate that she is focused on the conversation.",
+      "chosen_interpretation": "Her eyes being slightly narrowed indicates that she is focused on the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_157_3",
+      "reply": "Thinking out loud: The woman in the yellow coat touches her hair in a moment of reflection or mild self-consciousness, but her subsequent gestures—such as nodding, smiling, and gesturing toward herself—show engagement and emphasis. These actions suggest she is not just passively listening but actively involved in the conversation. Therefore, her hand gestures do indicate active participation and emphasis.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her hand gestures, such as touching her hair and pointing.",
+      "inference_A": "Her hand gestures do not indicate that she is actively participating in the conversation or emphasizing certain points.",
+      "inference_B": "Her hand gestures indicate she is actively participating in the conversation and emphasizing certain points.",
+      "chosen_interpretation": "Her hand gestures indicate she is actively participating in the conversation and emphasizing certain points.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_157_4",
+      "reply": "Thinking out loud: The woman's smile appears genuine and is accompanied by relaxed body language, such as a natural posture and open gestures. These cues typically align with positive emotions like joy, especially in a conversational context where she is actively engaging and responding. While smiles can sometimes be social masks, the combination with relaxed body language makes it more likely she is genuinely experiencing joy.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She is smiling and maintaining a relaxed posture.",
+      "inference_A": "Smiling and maintaining a relaxed posture do not indicate that she is experiencing joy.",
+      "inference_B": "Smiling and maintaining a relaxed posture indicates that she is experiencing joy.",
+      "chosen_interpretation": "Smiling and maintaining a relaxed posture indicates that she is experiencing joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_157_0",
+      "reply": "Thinking out loud: The slight smile on the woman's face, combined with her nodding and self-gesturing, suggests a positive and engaged response. These cues typically indicate comfort and agreement rather than discomfort or negativity. Therefore, the smile is more likely a sign of happiness and contentment.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the woman's face.",
+      "inference_A": "Her facial expression is not one of happiness and contentment.",
+      "inference_B": "Her facial expression is one of happiness and contentment.",
+      "chosen_interpretation": "Her facial expression is one of happiness and contentment.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_157_1",
+      "reply": "Thinking out loud: The slight smile, combined with nodding and a gesture toward herself, indicates openness and a positive emotional response. These cues, along with her relaxed posture and direct eye contact, align more closely with feelings of amusement or genuine enjoyment rather than discomfort or disinterest. Therefore, the smile likely reflects a sense of joy or lightheartedness in the interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the woman's face.",
+      "inference_A": "The slight smile and relaxed demeanor do not suggest she is feeling joy.",
+      "inference_B": "The slight smile and relaxed demeanor suggest she is feeling joy.",
+      "chosen_interpretation": "The slight smile and relaxed demeanor suggest she is feeling joy.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_157_2",
+      "reply": "Thinking out loud: The woman in the yellow coat is actively engaged in the conversation, as shown by her direct eye contact, nodding, and gesturing toward herself. Narrowed eyes in this context are more likely a sign of concentration or thoughtfulness rather than disengagement. Therefore, interpretation A aligns better with her overall attentive body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are slightly narrowed.",
+      "inference_A": "Her eyes being slightly narrowed indicates that she is focused on the conversation.",
+      "inference_B": "Her eyes being slightly narrowed do not indicate that she is focused on the conversation.",
+      "chosen_interpretation": "Her eyes being slightly narrowed indicates that she is focused on the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_157_3",
+      "reply": "Thinking out loud: The woman in the yellow coat touches her hair in a moment of reflection or mild self-consciousness, but her subsequent gestures—such as nodding, smiling, and gesturing toward herself—show engagement and emphasis. These actions suggest she is not just passively listening but actively involved in the conversation. Therefore, her hand gestures do indicate active participation and emphasis.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her hand gestures, such as touching her hair and pointing.",
+      "inference_A": "Her hand gestures do not indicate that she is actively participating in the conversation or emphasizing certain points.",
+      "inference_B": "Her hand gestures indicate she is actively participating in the conversation and emphasizing certain points.",
+      "chosen_interpretation": "Her hand gestures indicate she is actively participating in the conversation and emphasizing certain points.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_157_4",
+      "reply": "Thinking out loud: The woman's smile appears genuine and is accompanied by relaxed body language, such as a natural posture and open gestures. These cues typically align with positive emotions like joy, especially in a conversational context where she is actively engaging and responding. While smiles can sometimes be social masks, the combination with relaxed body language makes it more likely she is genuinely experiencing joy.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She is smiling and maintaining a relaxed posture.",
+      "inference_A": "Smiling and maintaining a relaxed posture do not indicate that she is experiencing joy.",
+      "inference_B": "Smiling and maintaining a relaxed posture indicates that she is experiencing joy.",
+      "chosen_interpretation": "Smiling and maintaining a relaxed posture indicates that she is experiencing joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 6.389407565351576
+}

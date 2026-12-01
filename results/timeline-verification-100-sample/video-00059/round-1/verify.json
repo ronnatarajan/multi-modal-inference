@@ -1,0 +1,114 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman is seen sitting up in a hospital bed with her hair pulled back, looking forward with a neutral expression.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"She is wearing a red cardigan over a blue top and is covered by a pink blanket.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The scene takes place in what appears to be a hospital room, with a white pillow behind her and a baby bassinet partially visible in front of her.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The audio captures the woman saying, 'And so it begins.'\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"Her expression shifts from neutral to slightly concerned as she looks down and then to her right.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"She remains seated in the hospital bed.\", \"correction\": null, \"claim_id\": \"c6\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The woman is seen sitting up in a hospital bed with her hair pulled back, looking forward with a neutral expression.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "She is wearing a red cardigan over a blue top and is covered by a pink blanket.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The scene takes place in what appears to be a hospital room, with a white pillow behind her and a baby bassinet partially visible in front of her.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio captures the woman saying, 'And so it begins.'",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "Her expression shifts from neutral to slightly concerned as she looks down and then to her right.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "She remains seated in the hospital bed.",
+        "correction": null,
+        "claim_id": "c6"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "face",
+          "text": "A woman with brown hair pulled back sits up in a hospital bed, looking forward with a neutral expression."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "body",
+          "text": "She is wearing a red cardigan over a blue top and is covered by a pink blanket."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene takes place in what appears to be a hospital room, with a white pillow behind her and a baby bassinet partially visible in front of her."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "speech",
+          "text": "And so it begins."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "Her expression shifts from neutral to slightly concerned as she looks down and then to her right."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "She remains seated in the hospital bed."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 21.174115839006845
+}

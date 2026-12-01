@@ -1,0 +1,48 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the spoken phrase 'Oh, there you go.'\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's right hand is seen moving from his face down to his side.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's head is tilted down and to his left.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is open, showing a smile.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are partially closed.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"A woman wearing a red shirt is sitting at a table.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman is looking down.\", \"correction\": null, \"claim_id\": \"r1_c7\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the spoken phrase 'Oh, there you go.'",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's right hand is seen moving from his face down to his side.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head is tilted down and to his left.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth is open, showing a smile.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes are partially closed.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman wearing a red shirt is sitting at a table.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is looking down.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    }
+  ],
+  "seconds": 18.01850511599332
+}

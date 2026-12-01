@@ -1,0 +1,45 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Let me know about that coconut phone. It might be good for the boat.\"\nFace and body: The man in the captain's hat opens his hands with palms up, then brings them together in front of his chest. He then opens his hands again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The speaker says, “Let me know about that coconut phone.”"
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The speaker says, “It might be good for the boat.”"
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The man is wearing a captain’s hat."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The man opens his hands with his palms facing up."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The man brings his hands together in front of his chest."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The man opens his hands again, palms up, and moves them outward."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The man repeatedly brings his hands together, palms up, and moves them outward."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.5359983080998063e-06
+}

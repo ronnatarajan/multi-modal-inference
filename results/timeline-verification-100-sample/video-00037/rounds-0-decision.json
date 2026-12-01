@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_147_0",
+      "reply": "Thinking out loud: A tense and confrontational posture typically involves rigid body positioning, direct orientation toward the other person, and possibly aggressive gestures, which are more consistent with negative emotions like anger. Surprise or joy usually manifests through open, expansive gestures and relaxed or reactive postures, not tension. Given the man's stance and hand movements, the interpretation aligning with anger is more plausible.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man's posture is tense and confrontational.",
+      "inference_A": "His posture is tense and confrontational, indicating that he is feeling anger.",
+      "inference_B": "His posture is tense and confrontational, indicating that he is feeling surprised or joyful about something unexpected.",
+      "chosen_interpretation": "His posture is tense and confrontational, indicating that he is feeling anger.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_147_1",
+      "reply": "Thinking out loud: The man's serious facial expression, combined with his active hand gestures and engaged posture, suggests he is deeply involved in the conversation rather than expressing anger. Since there is no evidence of emotional escalation or aggressive body language, the interpretation aligning the expression with concentration or thought is more consistent with the observed behavior. The mention of surprise or joy in the alternative interpretation, however, is not supported by the serious expression or the context of the interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has a serious facial expression.",
+      "inference_A": "The serious facial expression indicates that he is likely feeling anger or frustration.",
+      "inference_B": "The serious facial expression may be a sign of concentration or deep thought, rather than anger or frustration, especially given the speaker's feelings of surprise and/or joy.",
+      "chosen_interpretation": "The serious facial expression may be a sign of concentration or deep thought, rather than anger or frustration, especially given the speaker's feelings of surprise and/or joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_147_0",
+      "reply": "Thinking out loud: A tense and confrontational posture typically involves rigid body positioning, direct orientation toward the other person, and possibly aggressive gestures, which are more consistent with negative emotions like anger. Surprise or joy usually manifests through open, expansive gestures and relaxed or reactive postures, not tension. Given the man's stance and hand movements, the interpretation aligning with anger is more plausible.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man's posture is tense and confrontational.",
+      "inference_A": "His posture is tense and confrontational, indicating that he is feeling anger.",
+      "inference_B": "His posture is tense and confrontational, indicating that he is feeling surprised or joyful about something unexpected.",
+      "chosen_interpretation": "His posture is tense and confrontational, indicating that he is feeling anger.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_147_1",
+      "reply": "Thinking out loud: The man's serious facial expression, combined with his active hand gestures and engaged posture, suggests he is deeply involved in the conversation rather than expressing anger. Since there is no evidence of emotional escalation or aggressive body language, the interpretation aligning the expression with concentration or thought is more consistent with the observed behavior. The mention of surprise or joy in the alternative interpretation, however, is not supported by the serious expression or the context of the interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has a serious facial expression.",
+      "inference_A": "The serious facial expression indicates that he is likely feeling anger or frustration.",
+      "inference_B": "The serious facial expression may be a sign of concentration or deep thought, rather than anger or frustration, especially given the speaker's feelings of surprise and/or joy.",
+      "chosen_interpretation": "The serious facial expression may be a sign of concentration or deep thought, rather than anger or frustration, especially given the speaker's feelings of surprise and/or joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 5.155721285002073
+}

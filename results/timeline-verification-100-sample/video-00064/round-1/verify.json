@@ -1,0 +1,146 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a female voice saying, 'So she comes to the wedding.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man in the red sweater has a surprised expression with his mouth slightly open.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"A poster with the text 'AUX BUTTON' is visible on the wall behind the man.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The scene cuts to a different angle showing a woman in a pink shirt talking to a man in a red sweater near a refrigerator.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The background shows a kitchen with blue cabinets and a white refrigerator covered in magnets and papers.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman smiles and laughs while talking to the man.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The man turns his head and body to face the woman as she speaks.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The kitchen table is cluttered with items, and a white couch is visible in the foreground.\", \"correction\": null, \"claim_id\": \"c8\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 3, \"c7\": 3, \"c8\": 3}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains a female voice saying, 'So she comes to the wedding.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the red sweater has a surprised expression with his mouth slightly open.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "A poster with the text 'AUX BUTTON' is visible on the wall behind the man.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The scene cuts to a different angle showing a woman in a pink shirt talking to a man in a red sweater near a refrigerator.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The background shows a kitchen with blue cabinets and a white refrigerator covered in magnets and papers.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman smiles and laughs while talking to the man.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man turns his head and body to face the woman as she speaks.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The kitchen table is cluttered with items, and a white couch is visible in the foreground.",
+        "correction": null,
+        "claim_id": "c8"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 3,
+        "c7": 3,
+        "c8": 3
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "So she comes to the wedding."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A man with short brown hair wearing a red sweater looks surprised, his mouth slightly open."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene opens in a living room with purple walls. A poster reading 'AUX BUTTON' is on the wall behind the man."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "body",
+          "text": "After the cut, a woman in a pink shirt stands by a kitchen table, gesturing with her right hand while talking to a man in a red sweater standing near a refrigerator."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "The setting is now a combined kitchen and living area. The kitchen features blue cabinets and a white refrigerator covered in magnets and papers. The man turns from the refrigerator towards the woman."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 3,
+          "kind": "face",
+          "text": "While speaking, the woman smiles and then laughs, looking down briefly before looking back up at the man."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "body",
+          "text": "The man listens attentively, turning his full attention to the woman as she speaks."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "surroundings",
+          "text": "The cluttered kitchen table holds plates, cups, and a bottle of wine. In the foreground, part of a white couch with colorful pillows is visible."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 26.112503968179226
+}

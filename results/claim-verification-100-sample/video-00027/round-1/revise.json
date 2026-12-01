@@ -1,0 +1,55 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I'm just cleaning up.\"\nFace and body: The woman's head turns from the right to the left. Her mouth opens and her lips move as she speaks. Her eyes look forward and then down. Her hands move on the handle of the broom. Her torso turns slightly to the left.\nRest of the clip: The woman continues to hold the broom. She looks down and then to the left. Her hands move on the broom handle.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The woman says, “I’m just cleaning up.”"
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The woman’s head turns from right to left."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "Her mouth opens and her lips move as she speaks."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "Her eyes look forward and then down."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "Her hands move on the handle of the broom."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "Her torso turns slightly to the left."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The woman continues to hold the broom."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "She looks down and then to the left."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "Her hands move on the broom handle."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.471998984925449e-06
+}

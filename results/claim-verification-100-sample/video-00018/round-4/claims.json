@@ -1,0 +1,86 @@
+{
+  "raw": "{\n  \"r4_c1\": \"audio\",\n  \"r4_c2\": \"visual\",\n  \"r4_c3\": \"visual\",\n  \"r4_c4\": \"visual\",\n  \"r4_c5\": \"visual\",\n  \"r4_c6\": \"visual\",\n  \"r4_c7\": \"visual\",\n  \"r4_c8\": \"visual\",\n  \"r4_c9\": \"visual\",\n  \"r4_c10\": \"visual\",\n  \"r4_c11\": \"visual\",\n  \"r4_c12\": \"visual\",\n  \"r4_c13\": \"visual\",\n  \"r4_c14\": \"visual\",\n  \"r4_c15\": \"visual\",\n  \"r4_c16\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "text": "The speaker says, “Fine. We don't have to have a roommate agreement meeting if you don't want to.”",
+      "modality": "audio"
+    },
+    {
+      "claim_id": "r4_c2",
+      "text": "The man's eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c3",
+      "text": "The man's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c4",
+      "text": "The man's eyes are open wide.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c5",
+      "text": "The man's mouth is open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c6",
+      "text": "The man's head is tilted slightly to the right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c7",
+      "text": "The man's arms are at his sides.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c8",
+      "text": "The man's hands are open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c9",
+      "text": "The man's torso is facing forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c10",
+      "text": "The man's legs are together.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c11",
+      "text": "A different man is standing in a room.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c12",
+      "text": "The second man is wearing a blue t‑shirt with a Green Arrow logo.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c13",
+      "text": "The second man looks to his left.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c14",
+      "text": "The second man turns his head to look forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c15",
+      "text": "The second man turns his head to look to his right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c16",
+      "text": "The second man turns his head to look to his left.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 4.350399113001913
+}

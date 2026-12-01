@@ -1,0 +1,75 @@
+{
+  "video": "video_35.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Yes, that was mine."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man in the red shirt looks down while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man in the grey jacket stands still, looking forward with his mouth slightly open."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man in the grey jacket raises his eyebrows and opens his mouth as he begins to speak."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "He remains standing in place, facing the other man."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Yes, that was mine.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man in the red shirt looks down while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man in the grey jacket stands still, looking forward with his mouth slightly open.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man in the grey jacket raises his eyebrows and opens his mouth as he begins to speak.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He remains standing in place, facing the other man.\"}], \"groups\": [[1], [2]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: Yes, that was mine.\n- Moment 1: The man in the red shirt looks down while speaking.\n- Moment 1: The man in the grey jacket stands still, looking forward with his mouth slightly open.\n- Moment 2: The man in the grey jacket raises his eyebrows and opens his mouth as he begins to speak.\n- Moment 2: He remains standing in place, facing the other man.",
+  "predictions": [
+    {
+      "qid": "video_35_0",
+      "reply": "Thinking out loud: The man's upright and engaged posture, combined with his attentive facial expressions like raised eyebrows and an open mouth, suggests active involvement in the conversation. These cues typically signal openness and interest rather than defensiveness or confrontation.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man's posture is upright and engaged.",
+      "inference_A": "His posture shows that he is actively participating in the discussion.",
+      "inference_B": "His posture indicates that he is defensive or confrontational.",
+      "chosen_interpretation": "His posture shows that he is actively participating in the discussion.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_35_1",
+      "reply": "Thinking out loud: The man in the grey jacket's mouth movements—opening his mouth slightly and raising his eyebrows—suggest surprise or heightened attention rather than distress or seriousness. These expressions are more consistent with active listening or reacting to new information than with discussing something upsetting. Given the context and his calm posture, the interpretation leaning toward a neutral or engaged tone seems more accurate.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's mouth movements.",
+      "inference_A": "The mouth movements and the context of the conversation indicate that he is discussing something serious or potentially upsetting.",
+      "inference_B": "The mouth movements and the context of the conversation do not indicate that he is discussing something serious or potentially upsetting.",
+      "chosen_interpretation": "The mouth movements and the context of the conversation do not indicate that he is discussing something serious or potentially upsetting.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

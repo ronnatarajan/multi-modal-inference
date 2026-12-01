@@ -1,0 +1,47 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Oh my god, we killed Bob.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman's eyes are closed and her mouth is open as she speaks.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man is crouching down, looking towards the left of the frame with his mouth slightly agape.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"After the initial exclamation, the woman opens her eyes and looks forward, then turns her head to speak to someone off-screen to her right while gesturing with her hand.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man remains in a crouched position, turning his head to look at the woman as she speaks.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Oh my god, we killed Bob."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman's eyes are closed and her mouth is open as she speaks."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man is crouching down, looking towards the left of the frame with his mouth slightly agape."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "After the initial exclamation, the woman opens her eyes and looks forward, then turns her head to speak to someone off-screen to her right while gesturing with her hand."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man remains in a crouched position, turning his head to look at the woman as she speaks."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 18.551513104699552
+}

@@ -1,0 +1,150 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the exact phrase spoken by the man.\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows are visibly raised in the frames.\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's forehead has visible wrinkles, indicating a furrowed brow.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are wide open, as seen in the close-up shot.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are directed towards the woman, indicating focus.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is slightly open as he speaks.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man is seen gesturing with his right hand while talking.\", \"correction\": null, \"claim_id\": \"r2_c7\"}, {\"action\": \"supported\", \"evidence\": \"The man's right hand moves up and down in a gesturing motion.\", \"correction\": null, \"claim_id\": \"r2_c8\"}, {\"action\": \"supported\", \"evidence\": \"The man's right hand also moves side to side as he gestures.\", \"correction\": null, \"claim_id\": \"r2_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are slightly raised, showing a concerned expression.\", \"correction\": null, \"claim_id\": \"r2_c10\"}, {\"action\": \"supported\", \"evidence\": \"The woman's forehead is smooth, without visible wrinkles.\", \"correction\": null, \"claim_id\": \"r2_c11\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are wide open, conveying surprise or concern.\", \"correction\": null, \"claim_id\": \"r2_c12\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are focused on the man, indicating she is listening.\", \"correction\": null, \"claim_id\": \"r2_c13\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is slightly open, consistent with listening or reacting.\", \"correction\": null, \"claim_id\": \"r2_c14\"}, {\"action\": \"supported\", \"evidence\": \"The woman's head is tilted slightly to her right, towards the man.\", \"correction\": null, \"claim_id\": \"r2_c15\"}, {\"action\": \"supported\", \"evidence\": \"The camera angle changes from a two-shot to a close-up of the woman.\", \"correction\": null, \"claim_id\": \"r2_c16\"}, {\"action\": \"supported\", \"evidence\": \"The new shot provides a clear view of the woman's face from the front.\", \"correction\": null, \"claim_id\": \"r2_c17\"}, {\"action\": \"supported\", \"evidence\": \"The new shot shows the man from the side, with his back partially to the camera.\", \"correction\": null, \"claim_id\": \"r2_c18\"}, {\"action\": \"supported\", \"evidence\": \"The woman's dark hair is styled in a messy bun on top of her head.\", \"correction\": null, \"claim_id\": \"r2_c19\"}, {\"action\": \"supported\", \"evidence\": \"The woman is wearing a sleeveless red dress with a gold floral pattern.\", \"correction\": null, \"claim_id\": \"r2_c20\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a light blue, long-sleeved button-up shirt with a pattern of white horses and cowboys.\", \"correction\": null, \"claim_id\": \"r2_c21\"}, {\"action\": \"supported\", \"evidence\": \"A large, round mirror is visible on the wall behind the woman.\", \"correction\": null, \"claim_id\": \"r2_c22\"}, {\"action\": \"supported\", \"evidence\": \"A wooden dresser with drawers is visible in the background behind the woman.\", \"correction\": null, \"claim_id\": \"r2_c23\"}, {\"action\": \"supported\", \"evidence\": \"There are multiple framed pictures hanging on the wall in the background.\", \"correction\": null, \"claim_id\": \"r2_c24\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the exact phrase spoken by the man.",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows are visibly raised in the frames.",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's forehead has visible wrinkles, indicating a furrowed brow.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes are wide open, as seen in the close-up shot.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes are directed towards the woman, indicating focus.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth is slightly open as he speaks.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is seen gesturing with his right hand while talking.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's right hand moves up and down in a gesturing motion.",
+      "correction": null,
+      "claim_id": "r2_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's right hand also moves side to side as he gestures.",
+      "correction": null,
+      "claim_id": "r2_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are slightly raised, showing a concerned expression.",
+      "correction": null,
+      "claim_id": "r2_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's forehead is smooth, without visible wrinkles.",
+      "correction": null,
+      "claim_id": "r2_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are wide open, conveying surprise or concern.",
+      "correction": null,
+      "claim_id": "r2_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are focused on the man, indicating she is listening.",
+      "correction": null,
+      "claim_id": "r2_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is slightly open, consistent with listening or reacting.",
+      "correction": null,
+      "claim_id": "r2_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's head is tilted slightly to her right, towards the man.",
+      "correction": null,
+      "claim_id": "r2_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The camera angle changes from a two-shot to a close-up of the woman.",
+      "correction": null,
+      "claim_id": "r2_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "The new shot provides a clear view of the woman's face from the front.",
+      "correction": null,
+      "claim_id": "r2_c17"
+    },
+    {
+      "action": "supported",
+      "evidence": "The new shot shows the man from the side, with his back partially to the camera.",
+      "correction": null,
+      "claim_id": "r2_c18"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's dark hair is styled in a messy bun on top of her head.",
+      "correction": null,
+      "claim_id": "r2_c19"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is wearing a sleeveless red dress with a gold floral pattern.",
+      "correction": null,
+      "claim_id": "r2_c20"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is wearing a light blue, long-sleeved button-up shirt with a pattern of white horses and cowboys.",
+      "correction": null,
+      "claim_id": "r2_c21"
+    },
+    {
+      "action": "supported",
+      "evidence": "A large, round mirror is visible on the wall behind the woman.",
+      "correction": null,
+      "claim_id": "r2_c22"
+    },
+    {
+      "action": "supported",
+      "evidence": "A wooden dresser with drawers is visible in the background behind the woman.",
+      "correction": null,
+      "claim_id": "r2_c23"
+    },
+    {
+      "action": "supported",
+      "evidence": "There are multiple framed pictures hanging on the wall in the background.",
+      "correction": null,
+      "claim_id": "r2_c24"
+    }
+  ],
+  "seconds": 52.82538487800048
+}

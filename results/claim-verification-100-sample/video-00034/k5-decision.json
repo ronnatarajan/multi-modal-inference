@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_106_0",
+      "reply": "Thinking out loud: The man's forward head tilt, widened eyes, and raised eyebrows suggest active listening and surprise, which are signs of engagement. Additionally, his hands being clasped in his lap may indicate thoughtfulness or slight nervousness, but combined with his attentive facial expressions and posture, it aligns more with interest than disinterest.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His hands are resting on his lap and his posture is slightly leaned forward.",
+      "inference_A": "His body language indicates discomfort and disinterest in the conversation.",
+      "inference_B": "His body language indicates engagement and interest in the conversation.",
+      "chosen_interpretation": "His body language indicates engagement and interest in the conversation.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_106_0",
+      "reply": "Thinking out loud: The man's forward head tilt, widened eyes, and raised eyebrows suggest active listening and surprise, which are signs of engagement. Additionally, his hands being clasped in his lap may indicate thoughtfulness or slight nervousness, but combined with his attentive facial expressions and posture, it aligns more with interest than disinterest.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His hands are resting on his lap and his posture is slightly leaned forward.",
+      "inference_A": "His body language indicates discomfort and disinterest in the conversation.",
+      "inference_B": "His body language indicates engagement and interest in the conversation.",
+      "chosen_interpretation": "His body language indicates engagement and interest in the conversation.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 3.469381358001556
+}

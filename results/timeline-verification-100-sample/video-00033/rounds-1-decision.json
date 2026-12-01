@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_105_0",
+      "reply": "Thinking out loud: The speaker's wide eyes, broad smile, and triumphant 'aha!' gesture in Moment 4 strongly suggest a moment of positive realization. His animated expressions and emphatic gestures throughout the clip indicate enthusiasm rather than negativity. Therefore, the interpretation that his body language reflects joy is more accurate.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's facial expression is animated and expressive.",
+      "inference_A": "His body language and facial expressions indicate a positive and enthusiastic emotion, likely joy.",
+      "inference_B": "His body language and facial expressions do not indicate a positive and enthusiastic emotion, likely joy.",
+      "chosen_interpretation": "His body language and facial expressions indicate a positive and enthusiastic emotion, likely joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_105_0",
+      "reply": "Thinking out loud: The speaker's wide eyes, broad smile, and triumphant 'aha!' gesture in Moment 4 strongly suggest a moment of positive realization. His animated expressions and emphatic gestures throughout the clip indicate enthusiasm rather than negativity. Therefore, the interpretation that his body language reflects joy is more accurate.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's facial expression is animated and expressive.",
+      "inference_A": "His body language and facial expressions indicate a positive and enthusiastic emotion, likely joy.",
+      "inference_B": "His body language and facial expressions do not indicate a positive and enthusiastic emotion, likely joy.",
+      "chosen_interpretation": "His body language and facial expressions indicate a positive and enthusiastic emotion, likely joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 3.176578661892563
+}

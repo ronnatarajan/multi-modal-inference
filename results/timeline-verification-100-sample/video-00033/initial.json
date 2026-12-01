@@ -1,0 +1,95 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Leonard disproved my element.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man in the red shirt looks surprised and gestures with his right hand.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man in the blue t-shirt stands still, looking towards the other man.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Now all the attention is going to go away.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man in the red shirt leans forward, speaking animatedly with wide eyes and an open mouth.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He rests his left arm on the counter while gesturing emphatically with his right hand.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I'm gonna have to find something else to do.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"His expression shifts from surprise to thoughtfulness, then back to animation as he speaks.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He makes a sweeping gesture with his right hand before resting both arms on the counter.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Oh, I know! I'll start a blog!\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"His eyes widen in sudden realization, and he smiles broadly.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He raises his right hand in a triumphant 'aha!' gesture, then points down at the water bottle on the counter.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Leonard disproved my element."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man in the red shirt looks surprised and gestures with his right hand."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man in the blue t-shirt stands still, looking towards the other man."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "Now all the attention is going to go away."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man in the red shirt leans forward, speaking animatedly with wide eyes and an open mouth."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He rests his left arm on the counter while gesturing emphatically with his right hand."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "speech",
+        "text": "I'm gonna have to find something else to do."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "His expression shifts from surprise to thoughtfulness, then back to animation as he speaks."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "He makes a sweeping gesture with his right hand before resting both arms on the counter."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 4,
+        "kind": "speech",
+        "text": "Oh, I know! I'll start a blog!"
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "face",
+        "text": "His eyes widen in sudden realization, and he smiles broadly."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "He raises his right hand in a triumphant 'aha!' gesture, then points down at the water bottle on the counter."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 29.92590004997328
+}

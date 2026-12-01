@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_232_0",
+      "reply": "Thinking out loud: The speaker's mouth is open in conjunction with expressive hand gestures, direct eye contact, and animated facial expressions, all of which indicate active communication. Given that he is gesturing emphatically and maintaining a charged expression throughout the clip, it is more likely that the open mouth reflects speaking or reacting emotionally rather than being unrelated to communication.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's mouth is open.",
+      "inference_A": "The open mouth suggests they are speaking or reacting to something.",
+      "inference_B": "The open mouth does not suggest that they are speaking or reacting to something.",
+      "chosen_interpretation": "The open mouth suggests they are speaking or reacting to something.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_232_1",
+      "reply": "Thinking out loud: The speaker's hand gestures are emphatic and occur alongside a strained, insistent expression and direct eye contact. These gestures, especially the sweeping motion and pointing, align more with attempts to stress a point or communicate urgency rather than expressing sadness or reflecting on a personal experience. The context of the interaction, including the defensive posture of the other person and the speaker holding the door, suggests a tense but active exchange where emphasis and urgency are key.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is gesturing with their hands.",
+      "inference_A": "The hand gestures indicate that the speaker is expressing their feelings of sadness or reflecting on a difficult experience.",
+      "inference_B": "The hand gestures suggest they are trying to emphasize their points or convey urgency.",
+      "chosen_interpretation": "The hand gestures suggest they are trying to emphasize their points or convey urgency.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_232_0",
+      "reply": "Thinking out loud: The speaker's mouth is open in conjunction with expressive hand gestures, direct eye contact, and animated facial expressions, all of which indicate active communication. Given that he is gesturing emphatically and maintaining a charged expression throughout the clip, it is more likely that the open mouth reflects speaking or reacting emotionally rather than being unrelated to communication.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's mouth is open.",
+      "inference_A": "The open mouth suggests they are speaking or reacting to something.",
+      "inference_B": "The open mouth does not suggest that they are speaking or reacting to something.",
+      "chosen_interpretation": "The open mouth suggests they are speaking or reacting to something.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_232_1",
+      "reply": "Thinking out loud: The speaker's hand gestures are emphatic and occur alongside a strained, insistent expression and direct eye contact. These gestures, especially the sweeping motion and pointing, align more with attempts to stress a point or communicate urgency rather than expressing sadness or reflecting on a personal experience. The context of the interaction, including the defensive posture of the other person and the speaker holding the door, suggests a tense but active exchange where emphasis and urgency are key.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is gesturing with their hands.",
+      "inference_A": "The hand gestures indicate that the speaker is expressing their feelings of sadness or reflecting on a difficult experience.",
+      "inference_B": "The hand gestures suggest they are trying to emphasize their points or convey urgency.",
+      "chosen_interpretation": "The hand gestures suggest they are trying to emphasize their points or convey urgency.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 5.286520017994917
+}

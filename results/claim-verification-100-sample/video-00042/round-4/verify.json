@@ -1,0 +1,96 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The subtitle 'special appearance by Elliott Gould as Jack Geller' is visible on the screen while a woman is speaking.\", \"correction\": null, \"claim_id\": \"r4_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised in the frames.\", \"correction\": null, \"claim_id\": \"r4_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's forehead has visible wrinkles, indicating a furrowed brow.\", \"correction\": null, \"claim_id\": \"r4_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are open wide, showing the whites around the iris.\", \"correction\": null, \"claim_id\": \"r4_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's gaze is directed towards the man.\", \"correction\": null, \"claim_id\": \"r4_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open, consistent with speaking.\", \"correction\": null, \"claim_id\": \"r4_c6\"}, {\"action\": \"supported\", \"evidence\": \"The movement of the woman's lips corresponds with the audio of her speaking.\", \"correction\": null, \"claim_id\": \"r4_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands are placed on her hips.\", \"correction\": null, \"claim_id\": \"r4_c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman's upper body is angled slightly forward towards the man.\", \"correction\": null, \"claim_id\": \"r4_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms are bent, with her hands on her hips.\", \"correction\": null, \"claim_id\": \"r4_c10\"}, {\"action\": \"supported\", \"evidence\": \"The man remains in a stationary position throughout the clip.\", \"correction\": null, \"claim_id\": \"r4_c11\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a white hockey helmet.\", \"correction\": null, \"claim_id\": \"r4_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a red jacket.\", \"correction\": null, \"claim_id\": \"r4_c13\"}, {\"action\": \"supported\", \"evidence\": \"The man is looking at the woman.\", \"correction\": null, \"claim_id\": \"r4_c14\"}, {\"action\": \"supported\", \"evidence\": \"The subtitle on the screen changes from 'special appearance by Elliott Gould as Jack Geller' to 'and Christina Pickles as Judy Geller'.\", \"correction\": null, \"claim_id\": \"r4_c15\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The subtitle 'special appearance by Elliott Gould as Jack Geller' is visible on the screen while a woman is speaking.",
+      "correction": null,
+      "claim_id": "r4_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised in the frames.",
+      "correction": null,
+      "claim_id": "r4_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's forehead has visible wrinkles, indicating a furrowed brow.",
+      "correction": null,
+      "claim_id": "r4_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are open wide, showing the whites around the iris.",
+      "correction": null,
+      "claim_id": "r4_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's gaze is directed towards the man.",
+      "correction": null,
+      "claim_id": "r4_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open, consistent with speaking.",
+      "correction": null,
+      "claim_id": "r4_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The movement of the woman's lips corresponds with the audio of her speaking.",
+      "correction": null,
+      "claim_id": "r4_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands are placed on her hips.",
+      "correction": null,
+      "claim_id": "r4_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's upper body is angled slightly forward towards the man.",
+      "correction": null,
+      "claim_id": "r4_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's arms are bent, with her hands on her hips.",
+      "correction": null,
+      "claim_id": "r4_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man remains in a stationary position throughout the clip.",
+      "correction": null,
+      "claim_id": "r4_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is wearing a white hockey helmet.",
+      "correction": null,
+      "claim_id": "r4_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is wearing a red jacket.",
+      "correction": null,
+      "claim_id": "r4_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is looking at the woman.",
+      "correction": null,
+      "claim_id": "r4_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The subtitle on the screen changes from 'special appearance by Elliott Gould as Jack Geller' to 'and Christina Pickles as Judy Geller'.",
+      "correction": null,
+      "claim_id": "r4_c15"
+    }
+  ],
+  "seconds": 34.38566308699956
+}

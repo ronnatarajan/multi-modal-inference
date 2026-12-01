@@ -1,0 +1,93 @@
+{
+  "video": "video_253.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Just a bit of shopping."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man looks forward with his right hand raised in a wave-like gesture."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands still, then lowers his hand and clasps his fingers in front of him."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place inside a grocery store aisle. A woman pushes a shopping cart filled with groceries nearby. Shelves are stocked with various products like chips and canned goods. In the background, other shoppers and employees are seen"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "speech",
+        "text": "How have you been?"
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man's expression shifts from neutral to slightly smiling as he speaks."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "body",
+        "text": "He maintains his standing position while speaking."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "Another shopper walks past in the foreground, momentarily obscuring part of the view. The woman in the colorful shirt remains by her cart, looking towards the man."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Just a bit of shopping.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man looks forward with his right hand raised in a wave-like gesture.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man stands still, then lowers his hand and clasps his fingers in front of him.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place inside a grocery store aisle. A woman pushes a shopping cart filled with groceries nearby. Shelves are stocked with various products like chips and canned goods. In the background, other shoppers and employees are seen\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"How have you been?\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man's expression shifts from neutral to slightly smiling as he speaks.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He maintains his standing position while speaking.\"}, {\"claim_id\": \"c8\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"Another shopper walks past in the foreground, momentarily obscuring part of the view. The woman in the colorful shirt remains by her cart, looking towards the man.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Just a bit of shopping.\n- Moment 1: A man looks forward with his right hand raised in a wave-like gesture.\n- Moment 1: The man stands still, then lowers his hand and clasps his fingers in front of him.\n- Moment 1: The scene takes place inside a grocery store aisle. A woman pushes a shopping cart filled with groceries nearby. Shelves are stocked with various products like chips and canned goods. In the background, other shoppers and employees are seen\n- Moment 2: How have you been?\n- Moment 2: The man's expression shifts from neutral to slightly smiling as he speaks.\n- Moment 2: He maintains his standing position while speaking.\n- Moment 2: Another shopper walks past in the foreground, momentarily obscuring part of the view. The woman in the colorful shirt remains by her cart, looking towards the man.",
+  "predictions": [
+    {
+      "qid": "video_253_0",
+      "reply": "Thinking out loud: The man's smile appears in response to a friendly greeting (\"How have you been?\") and is accompanied by relaxed body language, such as standing still and maintaining eye contact. There are no signs of distress or emotional suppression in his posture or facial expression, making it more likely that the smile reflects genuine positive emotion rather than masking sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is smiling at times.",
+      "inference_A": "The smile may be a mask to hide his sadness.",
+      "inference_B": "The smile suggests moments of joy or amusement.",
+      "chosen_interpretation": "The smile suggests moments of joy or amusement.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_253_1",
+      "reply": "Thinking out loud: The man's hand gesture is a wave-like motion followed by a relaxed, clasped-hand position, which aligns more with a calm and composed demeanor rather than one expressing sadness. His slight smile and steady posture while speaking further support the interpretation that he is confidently explaining something rather than conveying deep emotional distress.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is using hand gestures.",
+      "inference_A": "His hand gestures indicate that he is expressing his feelings of sadness and perhaps trying to convey a deeper emotional message.",
+      "inference_B": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "chosen_interpretation": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_23_0",
+      "reply": "Thinking out loud: The woman's hands-on-hips posture, combined with her concerned expression and the context of the man entering unexpectedly, suggests a defensive or vulnerable stance rather than outright anger. While this gesture can indicate anger, her facial expression and the situation point more toward unease or defensiveness in response to the man's surprise appearance.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has her hands on her hips.",
+      "inference_A": "Her hands on her hips suggest that she is feeling defensive or vulnerable.",
+      "inference_B": "Her hands on her hips suggest that she is feeling anger.",
+      "chosen_interpretation": "Her hands on her hips suggest that she is feeling defensive or vulnerable.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_23_0",
+      "reply": "Thinking out loud: The woman's hands-on-hips posture, combined with her concerned expression and the context of the man entering unexpectedly, suggests a defensive or vulnerable stance rather than outright anger. While this gesture can indicate anger, her facial expression and the situation point more toward unease or defensiveness in response to the man's surprise appearance.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has her hands on her hips.",
+      "inference_A": "Her hands on her hips suggest that she is feeling defensive or vulnerable.",
+      "inference_B": "Her hands on her hips suggest that she is feeling anger.",
+      "chosen_interpretation": "Her hands on her hips suggest that she is feeling defensive or vulnerable.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 3.467490080278367
+}

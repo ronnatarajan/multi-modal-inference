@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_148_0",
+      "reply": "Thinking out loud: The woman's hand gestures—palms up, moving apart and together—are dynamic and expressive, aligning more with emotional intensity than sadness. Her facial expressions shift from questioning to exasperated or pleading, suggesting frustration or urgency rather than sorrow. These cues support the idea that her gestures are emphasizing a heightened emotional state rather than conveying sadness.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her gestures.",
+      "inference_A": "Her gestures indicate a strong emotional response.",
+      "inference_B": "Her gestures reflect her feelings of sadness.",
+      "chosen_interpretation": "Her gestures indicate a strong emotional response.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_148_1",
+      "reply": "Thinking out loud: The woman's intense mouth movements, combined with her questioning expression and hand gestures, suggest she is emotionally invested in the conversation. Her shift to a slightly exasperated expression with pursed lips and raised eyebrows aligns more closely with frustration than sadness. While sadness can involve intensity, the overall context points to emotional strain or impatience rather than sorrow.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth movements indicate that she is speaking with intensity.",
+      "inference_A": "The mouth movements suggest she is expressing her sadness with intensity.",
+      "inference_B": "The mouth movements suggest she is possibly feeling frustration.",
+      "chosen_interpretation": "The mouth movements suggest she is possibly feeling frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_148_2",
+      "reply": "Thinking out loud: The woman's closed eyes and open mouth in the first moment suggest emotional intensity, while her raised eyebrows and pursed lips in the final moment indicate frustration or exasperation rather than sadness. Her continuous hand gestures with palms up and movements apart and together reinforce a sense of pleading or questioning, aligning more with frustration than sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is standing in the kitchen with her hands gesturing while speaking.",
+      "inference_A": "Her facial expressions and body language suggest that she is feeling sad.",
+      "inference_B": "Her facial expressions and body language suggest that she is feeling frustrated or upset.",
+      "chosen_interpretation": "Her facial expressions and body language suggest that she is feeling frustrated or upset.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_148_0",
+      "reply": "Thinking out loud: The woman's hand gestures—palms up, moving apart and together—are dynamic and expressive, aligning more with emotional intensity than sadness. Her facial expressions shift from questioning to exasperated or pleading, suggesting frustration or urgency rather than sorrow. These cues support the idea that her gestures are emphasizing a heightened emotional state rather than conveying sadness.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her gestures.",
+      "inference_A": "Her gestures indicate a strong emotional response.",
+      "inference_B": "Her gestures reflect her feelings of sadness.",
+      "chosen_interpretation": "Her gestures indicate a strong emotional response.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_148_1",
+      "reply": "Thinking out loud: The woman's intense mouth movements, combined with her questioning expression and hand gestures, suggest she is emotionally invested in the conversation. Her shift to a slightly exasperated expression with pursed lips and raised eyebrows aligns more closely with frustration than sadness. While sadness can involve intensity, the overall context points to emotional strain or impatience rather than sorrow.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth movements indicate that she is speaking with intensity.",
+      "inference_A": "The mouth movements suggest she is expressing her sadness with intensity.",
+      "inference_B": "The mouth movements suggest she is possibly feeling frustration.",
+      "chosen_interpretation": "The mouth movements suggest she is possibly feeling frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_148_2",
+      "reply": "Thinking out loud: The woman's closed eyes and open mouth in the first moment suggest emotional intensity, while her raised eyebrows and pursed lips in the final moment indicate frustration or exasperation rather than sadness. Her continuous hand gestures with palms up and movements apart and together reinforce a sense of pleading or questioning, aligning more with frustration than sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is standing in the kitchen with her hands gesturing while speaking.",
+      "inference_A": "Her facial expressions and body language suggest that she is feeling sad.",
+      "inference_B": "Her facial expressions and body language suggest that she is feeling frustrated or upset.",
+      "chosen_interpretation": "Her facial expressions and body language suggest that she is feeling frustrated or upset.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 5.550168331246823
+}

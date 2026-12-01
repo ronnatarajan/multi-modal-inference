@@ -1,0 +1,41 @@
+{
+  "video": "video_60.mp4",
+  "k": 3,
+  "description": "Speech: \"Check it out, check it out, check it out, check it out, check it out.\"\nFace and body: The speaker's eyebrows raise and lower repeatedly. His forehead wrinkles slightly. His eyes widen and narrow. His mouth opens and closes as he speaks. His head moves slightly from side to side. His arms are bent at the elbows, and his hands move up and down as he gestures.\nRest of the clip: A man in a black jacket walks into a room, holding a stack of papers. He walks past a woman with long curly hair and a woman with long blonde hair. He continues walking, passing by a man sitting at a table. He then walks past a woman sitting on a couch. He stops and hands a paper to the woman on the couch.",
+  "final_claims": "- The speaker says, “Check it out, check it out, check it out, check it out, check it out.”  \n- The speaker’s eyebrows raise and lower repeatedly.  \n- The speaker’s forehead wrinkles slightly.  \n- The speaker’s eyes widen and narrow.  \n- The speaker’s mouth opens and closes as he speaks.  \n- The speaker’s head moves slightly from side to side.  \n- The speaker’s arms are bent at the elbows.  \n- The speaker’s hands move up and down as he gestures.  \n- A man in a black jacket walks into a room holding a stack of papers.  \n- The man walks past a woman with long curly hair.  \n- The man walks past a woman with long blonde hair.  \n- The man continues walking, passing by a man sitting at a table.  \n- The man walks past a woman sitting on a couch.  \n- The man stops and hands a paper to the woman on the couch.",
+  "predictions": [
+    {
+      "qid": "video_60_0",
+      "reply": "Thinking out loud: The man’s wide eyes and open mouth, combined with the context of him walking into the room and handing over papers, suggest a moment of surprise or sudden realization rather than sustained excitement. While enthusiasm can involve wide eyes, the lack of other cues like smiling or energetic gestures makes shock or disbelief a more likely interpretation in this neutral, transactional moment.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has wide eyes and an open mouth.",
+      "inference_A": "His facial expressions suggest enthusiasm and excitement.",
+      "inference_B": "His facial expressions indicate shock or disbelief.",
+      "chosen_interpretation": "His facial expressions indicate shock or disbelief.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_60_1",
+      "reply": "Thinking out loud: The man is smiling while speaking, which is a strong indicator of positive emotion. Combined with his animated facial expressions—such as raised eyebrows, widened eyes, and active hand gestures—the overall body language suggests genuine enthusiasm rather than a lack of joy. Therefore, the interpretation that he appears to be feeling joy is more consistent with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling as he speaks.",
+      "inference_A": "He appears to be feeling joy.",
+      "inference_B": "He does not appear to be feeling joy.",
+      "chosen_interpretation": "He appears to be feeling joy.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_60_2",
+      "reply": "Thinking out loud: The man is smiling while speaking, which directly contradicts the idea that his expression is not animated and cheerful. Additionally, his eyebrows, eyes, and mouth are all moving dynamically, reinforcing an energetic and positive demeanor. Therefore, interpretation A aligns with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling as he speaks.",
+      "inference_A": "His facial expression is animated and cheerful.",
+      "inference_B": "His facial expression is not animated and cheerful.",
+      "chosen_interpretation": "His facial expression is animated and cheerful.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

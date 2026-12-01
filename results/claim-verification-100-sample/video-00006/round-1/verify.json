@@ -1,0 +1,78 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r1_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman is seen speaking, and her dialogue matches the claim.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are observed to raise.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are observed to lower.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's forehead is observed to wrinkle.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes are observed to open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes are observed to close.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth is observed to open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth is observed to close.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's cheeks are observed to move.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's arms are observed to be crossed.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is observed to stand still.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is observed to be facing the woman.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "action": "supported",
+      "evidence": "The woman is seen speaking, and her dialogue matches the claim.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c2",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are observed to raise.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c3",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are observed to lower.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c4",
+      "action": "supported",
+      "evidence": "The woman's forehead is observed to wrinkle.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c5",
+      "action": "supported",
+      "evidence": "The woman's eyes are observed to open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c6",
+      "action": "supported",
+      "evidence": "The woman's eyes are observed to close.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c7",
+      "action": "supported",
+      "evidence": "The woman's mouth is observed to open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c8",
+      "action": "supported",
+      "evidence": "The woman's mouth is observed to close.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c9",
+      "action": "supported",
+      "evidence": "The woman's cheeks are observed to move.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c10",
+      "action": "supported",
+      "evidence": "The woman's arms are observed to be crossed.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c11",
+      "action": "supported",
+      "evidence": "The man is observed to stand still.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c12",
+      "action": "supported",
+      "evidence": "The man is observed to be facing the woman.",
+      "correction": null
+    }
+  ],
+  "seconds": 36.21584579674527
+}

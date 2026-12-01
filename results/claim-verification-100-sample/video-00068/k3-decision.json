@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_278_0",
+      "reply": "Thinking out loud: The speaker's eyebrows are slightly raised, which can indicate surprise or confusion, but his forehead is smooth and his eyes are looking forward in a neutral manner, suggesting he is not genuinely surprised. Combined with his verbal statement, \"No. No, I'm just tired,\" the expression seems more indicative of fatigue or mild exasperation rather than surprise. Therefore, the expression does not strongly suggest surprise or confusion.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open and his eyebrows are raised.",
+      "inference_A": "His facial expression suggests he is feeling surprised or confused.",
+      "inference_B": "His facial expression does not suggest that he is feeling surprised or confused.",
+      "chosen_interpretation": "His facial expression does not suggest that he is feeling surprised or confused.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_278_1",
+      "reply": "Thinking out loud: The fact that his eyes are slightly downcast and his mouth is turned downwards typically signals sadness or disappointment. These facial cues are consistent with emotional downcast expressions, even though his head is upright and he is looking forward. This suggests he may be internally experiencing negative emotions despite outward composure.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are slightly downcast and his mouth is turned downwards.",
+      "inference_A": "He seems to be feeling a bit of sadness or disappointment.",
+      "inference_B": "He does not seem to be feeling a bit of sadness or disappointment.",
+      "chosen_interpretation": "He seems to be feeling a bit of sadness or disappointment.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_278_0",
+      "reply": "Thinking out loud: The speaker's eyebrows are slightly raised, which can indicate surprise or confusion, but his forehead is smooth and his eyes are looking forward in a neutral manner, suggesting he is not genuinely surprised. Combined with his verbal statement, \"No. No, I'm just tired,\" the expression seems more indicative of fatigue or mild exasperation rather than surprise. Therefore, the expression does not strongly suggest surprise or confusion.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open and his eyebrows are raised.",
+      "inference_A": "His facial expression suggests he is feeling surprised or confused.",
+      "inference_B": "His facial expression does not suggest that he is feeling surprised or confused.",
+      "chosen_interpretation": "His facial expression does not suggest that he is feeling surprised or confused.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_278_1",
+      "reply": "Thinking out loud: The fact that his eyes are slightly downcast and his mouth is turned downwards typically signals sadness or disappointment. These facial cues are consistent with emotional downcast expressions, even though his head is upright and he is looking forward. This suggests he may be internally experiencing negative emotions despite outward composure.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are slightly downcast and his mouth is turned downwards.",
+      "inference_A": "He seems to be feeling a bit of sadness or disappointment.",
+      "inference_B": "He does not seem to be feeling a bit of sadness or disappointment.",
+      "chosen_interpretation": "He seems to be feeling a bit of sadness or disappointment.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 4.75142074500036
+}

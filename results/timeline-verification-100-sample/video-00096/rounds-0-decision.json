@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_417_0",
+      "reply": "Thinking out loud: The woman's wide eyes and open mouth are classic indicators of surprise or astonishment, especially when paired with a concerned expression. While she is making a point, the facial cues are more aligned with shock or disbelief than with pleading.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has wide eyes and an open mouth.",
+      "inference_A": "Her facial expressions suggest she is surprised or astonished.",
+      "inference_B": "Her facial expressions suggest she seems to be pleading or trying to make a point.",
+      "chosen_interpretation": "Her facial expressions suggest she is surprised or astonished.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_417_0",
+      "reply": "Thinking out loud: The woman's wide eyes and open mouth are classic indicators of surprise or astonishment, especially when paired with a concerned expression. While she is making a point, the facial cues are more aligned with shock or disbelief than with pleading.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has wide eyes and an open mouth.",
+      "inference_A": "Her facial expressions suggest she is surprised or astonished.",
+      "inference_B": "Her facial expressions suggest she seems to be pleading or trying to make a point.",
+      "chosen_interpretation": "Her facial expressions suggest she is surprised or astonished.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 2.635364652145654
+}

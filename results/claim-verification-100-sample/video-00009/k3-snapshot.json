@@ -1,0 +1,19 @@
+{
+  "video": "video_22.mp4",
+  "k": 3,
+  "description": "Speech: \"I miss this.\"\nFace and body: The woman's head is turned towards the man. Her eyebrows are raised and her eyes are open. Her mouth is open in a smile, showing her teeth. Her cheeks are raised. Her torso is facing forward.\nRest of the clip: The man is standing in front of the woman, facing her. He is wearing a grey suit jacket. The woman is sitting down. There are shelves of movies behind them.",
+  "final_claims": "- The woman says, “I miss this.”  \n- The woman's head is turned toward the man.  \n- The woman's eyebrows are raised.  \n- The woman's eyes are open.  \n- The woman's mouth is open in a smile.  \n- The woman's smile shows her teeth.  \n- The woman's cheeks are raised.  \n- The woman's torso is facing forward.  \n- The woman is sitting down.  \n- The man is standing in front of the woman.  \n- The man is facing the woman.  \n- The man is wearing a grey suit jacket.  \n- Shelves of movies are behind the woman and the man.",
+  "predictions": [
+    {
+      "qid": "video_22_0",
+      "reply": "Thinking out loud: The woman's facial expressions, including her raised eyebrows, open eyes, and toothy smile with raised cheeks, strongly indicate genuine happiness or joy. Her relaxed posture, combined with her head turned toward the man and forward-facing torso, suggests comfort and openness in his presence. These cues align more closely with positive emotions rather than concealed anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a relaxed posture.",
+      "inference_A": "Her relaxed posture is a facade that masks her underlying anger.",
+      "inference_B": "Her relaxed posture indicates that she is feeling joy.",
+      "chosen_interpretation": "Her relaxed posture indicates that she is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

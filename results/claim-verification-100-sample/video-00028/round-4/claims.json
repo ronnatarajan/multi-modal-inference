@@ -1,0 +1,126 @@
+{
+  "raw": "{\n  \"r4_c1\": \"audio\",\n  \"r4_c2\": \"visual\",\n  \"r4_c3\": \"visual\",\n  \"r4_c4\": \"visual\",\n  \"r4_c5\": \"visual\",\n  \"r4_c6\": \"visual\",\n  \"r4_c7\": \"visual\",\n  \"r4_c8\": \"visual\",\n  \"r4_c9\": \"visual\",\n  \"r4_c10\": \"visual\",\n  \"r4_c11\": \"visual\",\n  \"r4_c12\": \"visual\",\n  \"r4_c13\": \"visual\",\n  \"r4_c14\": \"visual\",\n  \"r4_c15\": \"visual\",\n  \"r4_c16\": \"visual\",\n  \"r4_c17\": \"visual\",\n  \"r4_c18\": \"visual\",\n  \"r4_c19\": \"visual\",\n  \"r4_c20\": \"visual\",\n  \"r4_c21\": \"visual\",\n  \"r4_c22\": \"visual\",\n  \"r4_c23\": \"visual\",\n  \"r4_c24\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "text": "The speaker says, \"But we don't do that.\"",
+      "modality": "audio"
+    },
+    {
+      "claim_id": "r4_c2",
+      "text": "The man's eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c3",
+      "text": "The man's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c4",
+      "text": "The man's eyes are wide.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c5",
+      "text": "The man's eyes are focused on the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c6",
+      "text": "The man's mouth is slightly open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c7",
+      "text": "The man gestures with his right hand.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c8",
+      "text": "The man's right hand moves up and down.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c9",
+      "text": "The man's right hand moves side to side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c10",
+      "text": "The woman's eyebrows are slightly raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c11",
+      "text": "The woman's forehead is smooth.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c12",
+      "text": "The woman's eyes are wide.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c13",
+      "text": "The woman's eyes are focused on the man.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c14",
+      "text": "The woman's mouth is slightly open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c15",
+      "text": "The woman's head is tilted slightly to the side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c16",
+      "text": "The camera cuts to a different angle.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c17",
+      "text": "The new angle shows the woman from the front.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c18",
+      "text": "The new angle shows the man from the side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c19",
+      "text": "The woman's hair is pulled back in a bun.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c20",
+      "text": "The woman is wearing a red dress with a floral pattern.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c21",
+      "text": "The man is wearing a blue shirt with a pattern of horses and cowboys.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c22",
+      "text": "The background includes a mirror.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c23",
+      "text": "The background includes a dresser.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c24",
+      "text": "The background includes framed pictures on the wall.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 4.390136230002099
+}

@@ -1,0 +1,101 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"A woman with long brown hair looks up and to her right with wide eyes and an open mouth.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She holds a martini glass in her left hand and a folded piece of clothing in her right.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene takes place indoors, likely in a living room, with furniture including a table, chairs, and a couch visible in the background.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"That would be great.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"Her expression shifts from surprise to a more neutral, pensive look as she lowers her gaze slightly.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She remains standing in the same spot, holding the items.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The indoor setting with various pieces of furniture remains unchanged.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"Her brow furrows and her lips purse into a frown, indicating confusion or concern.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She maintains her stance while looking forward.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The background environment stays consistent.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"Her expression softens into a slight smile as she begins to speak.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She continues to hold the martini glass and cloth.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The indoor setting remains unchanged.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with long brown hair looks up and to her right with wide eyes and an open mouth."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "She holds a martini glass in her left hand and a folded piece of clothing in her right."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors, likely in a living room, with furniture including a table, chairs, and a couch visible in the background."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "That would be great."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her expression shifts from surprise to a more neutral, pensive look as she lowers her gaze slightly."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She remains standing in the same spot, holding the items."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The indoor setting with various pieces of furniture remains unchanged."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "Her brow furrows and her lips purse into a frown, indicating confusion or concern."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "She maintains her stance while looking forward."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The background environment stays consistent."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "face",
+        "text": "Her expression softens into a slight smile as she begins to speak."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "She continues to hold the martini glass and cloth."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 4,
+        "kind": "surroundings",
+        "text": "The indoor setting remains unchanged."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 30.32725975010544
+}

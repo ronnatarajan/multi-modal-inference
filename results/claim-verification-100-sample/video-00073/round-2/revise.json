@@ -1,0 +1,80 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Let's also get a hot plate.\"\nFace and body: The man's eyebrows raise slightly as he speaks. His mouth opens to form the words, and his lips move accordingly. His eyes remain focused on the woman. His right arm is extended towards her, with his hand resting on her shoulder. His left arm is bent, holding a folder on his lap.\nRest of the clip: The woman, wearing a red top, listens to the man. Her head is slightly tilted towards him. She then smiles and nods in response to what he has said.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The man says, \"Let's also get a hot plate.\""
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The man's eyebrows raise slightly as he speaks."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The man's mouth opens to form the words."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The man's lips move accordingly."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The man's eyes remain focused on the woman."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The man's right arm is extended towards the woman."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The man's right hand rests on the woman's shoulder."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The man's left arm is bent."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "The man's left hand holds a folder on his lap."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The woman is wearing a red top."
+      },
+      {
+        "claim_id": "r2_c11",
+        "action": "supported",
+        "text": "The woman listens to the man."
+      },
+      {
+        "claim_id": "r2_c12",
+        "action": "supported",
+        "text": "The woman's head is slightly tilted towards the man."
+      },
+      {
+        "claim_id": "r2_c13",
+        "action": "supported",
+        "text": "The woman smiles."
+      },
+      {
+        "claim_id": "r2_c14",
+        "action": "supported",
+        "text": "The woman nods in response to what the man said."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.967884600162506e-06
+}

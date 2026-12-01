@@ -1,0 +1,92 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Oh my god, there's really money in here.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman with long dark hair has her brows furrowed and her mouth slightly open in surprise while looking down at a piece of paper and some bills she holds.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She is holding a yellow envelope and several dollar bills in her left hand, and a bundle of clothes in her lap. The blonde woman stands facing her, reaching into her blue bag with both hands.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"They are outside a building with tan brick walls and a black door frame. A bicycle with flowers is partially visible behind the blonde woman.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I know.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman with dark hair maintains her surprised expression, looking from the money to the other woman.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The blonde woman pulls a brown object from her bag and places it inside the envelope held by the other woman.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene remains unchanged.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"After the cut, the blonde woman smiles broadly and gestures with her right hand towards her own chest and then towards the other woman, seemingly explaining something.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The blonde woman is smiling widely, showing her teeth. Her eyes crinkle at the corners. The woman with dark hair looks up from the money, her expression still one of confusion and disbelief.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The blonde woman raises her right hand to touch her neck and hair. The woman with dark hair now holds the envelope containing the money and the brown object.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The setting has changed to a city street during the day. People are walking in the background, and a green car is parked nearby.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Oh my god, there's really money in here."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman with long dark hair has her brows furrowed and her mouth slightly open in surprise while looking down at a piece of paper and some bills she holds."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She is holding a yellow envelope and several dollar bills in her left hand, and a bundle of clothes in her lap. The blonde woman stands facing her, reaching into her blue bag with both hands."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are outside a building with tan brick walls and a black door frame. A bicycle with flowers is partially visible behind the blonde woman."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "speech",
+        "text": "I know."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman with dark hair maintains her surprised expression, looking from the money to the other woman."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "body",
+        "text": "The blonde woman pulls a brown object from her bag and places it inside the envelope held by the other woman."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene remains unchanged."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "speech",
+        "text": "After the cut, the blonde woman smiles broadly and gestures with her right hand towards her own chest and then towards the other woman, seemingly explaining something."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "face",
+        "text": "The blonde woman is smiling widely, showing her teeth. Her eyes crinkle at the corners. The woman with dark hair looks up from the money, her expression still one of confusion and disbelief."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 3,
+        "kind": "body",
+        "text": "The blonde woman raises her right hand to touch her neck and hair. The woman with dark hair now holds the envelope containing the money and the brown object."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The setting has changed to a city street during the day. People are walking in the background, and a green car is parked nearby."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 34.7738996129483
+}

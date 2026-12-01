@@ -1,0 +1,152 @@
+{
+  "video": "video_286.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene opens in a living room furnished with a green couch, a glass coffee table, and various chairs."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "A woman in a pink floral cardigan sits on the couch, looking down at something in her lap."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "Another woman stands near a dining area, holding a pair of shoes."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "Now wait a minute!"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The woman on the couch looks up from her lap and begins to stand up."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She moves quickly towards the standing woman."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her expression is animated as she speaks."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 2,
+        "kind": "body",
+        "text": "The standing woman places the shoes on a chair and turns to face the other woman."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "speech",
+        "text": "You just took all the work..."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "body",
+        "text": "The woman who was sitting now stands fully, facing the other woman."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 3,
+        "kind": "body",
+        "text": "The standing woman gestures emphatically with both hands while speaking."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 3,
+        "kind": "face",
+        "text": "Her mouth is open wide as she makes her point."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 4,
+        "kind": "body",
+        "text": "The first woman raises her right hand and points upwards."
+      },
+      {
+        "claim_id": "c14",
+        "moment": 4,
+        "kind": "body",
+        "text": "The second woman extends her left arm forward, palm open, then raises it high above her head."
+      },
+      {
+        "claim_id": "c15",
+        "moment": 4,
+        "kind": "face",
+        "text": "Both women have their mouths open as they continue to speak."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene opens in a living room furnished with a green couch, a glass coffee table, and various chairs.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"A woman in a pink floral cardigan sits on the couch, looking down at something in her lap.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"Another woman stands near a dining area, holding a pair of shoes.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"Now wait a minute!\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The woman on the couch looks up from her lap and begins to stand up.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She moves quickly towards the standing woman.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Her expression is animated as she speaks.\"}, {\"claim_id\": \"c8\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The standing woman places the shoes on a chair and turns to face the other woman.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"speech\", \"text\": \"You just took all the work...\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"body\", \"text\": \"The woman who was sitting now stands fully, facing the other woman.\"}, {\"claim_id\": \"c11\", \"moment\": 3, \"kind\": \"body\", \"text\": \"The standing woman gestures emphatically with both hands while speaking.\"}, {\"claim_id\": \"c12\", \"moment\": 3, \"kind\": \"face\", \"text\": \"Her mouth is open wide as she makes her point.\"}, {\"claim_id\": \"c13\", \"moment\": 4, \"kind\": \"body\", \"text\": \"The first woman raises her right hand and points upwards.\"}, {\"claim_id\": \"c14\", \"moment\": 4, \"kind\": \"body\", \"text\": \"The second woman extends her left arm forward, palm open, then raises it high above her head.\"}, {\"claim_id\": \"c15\", \"moment\": 4, \"kind\": \"face\", \"text\": \"Both women have their mouths open as they continue to speak.\"}], \"groups\": [[1], [2], [3], [4]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: The scene opens in a living room furnished with a green couch, a glass coffee table, and various chairs.\n- Moment 1: A woman in a pink floral cardigan sits on the couch, looking down at something in her lap.\n- Moment 1: Another woman stands near a dining area, holding a pair of shoes.\n- Moment 2: Now wait a minute!\n- Moment 2: The woman on the couch looks up from her lap and begins to stand up.\n- Moment 2: She moves quickly towards the standing woman.\n- Moment 2: Her expression is animated as she speaks.\n- Moment 2: The standing woman places the shoes on a chair and turns to face the other woman.\n- Moment 3: You just took all the work...\n- Moment 3: The woman who was sitting now stands fully, facing the other woman.\n- Moment 3: The standing woman gestures emphatically with both hands while speaking.\n- Moment 3: Her mouth is open wide as she makes her point.\n- Moment 4: The first woman raises her right hand and points upwards.\n- Moment 4: The second woman extends her left arm forward, palm open, then raises it high above her head.\n- Moment 4: Both women have their mouths open as they continue to speak.",
+  "predictions": [
+    {
+      "qid": "video_286_0",
+      "reply": "Thinking out loud: The woman is engaged in a heated exchange, using strong gestures and an animated expression. Her eyes widening in this context likely serves to emphasize her words or express surprise at what the other person has said, rather than signaling sadness or vulnerability. The overall tone of the interaction is confrontational and expressive, making surprise or emphasis more plausible than emotional vulnerability.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes widen at times.",
+      "inference_A": "The widening of her eyes may indicate a moment of vulnerability or a deep emotional response related to her sadness.",
+      "inference_B": "The widening of her eyes could indicate surprise or emphasis on a particular point.",
+      "chosen_interpretation": "The widening of her eyes could indicate surprise or emphasis on a particular point.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_286_1",
+      "reply": "Thinking out loud: The woman's mouth movements are described as firm and deliberate, which suggests controlled and intentional speech rather than unfiltered emotion. This aligns more closely with interpretation A, as such clarity and emphasis often accompany strong emotional states like frustration or urgency. Given her animated expression and emphatic gestures, the deliberate mouth movements likely reflect heightened emotion rather than calmness.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth movements are firm and deliberate.",
+      "inference_A": "Her mouth movements indicate a strong emotional response.",
+      "inference_B": "Her mouth movements do not indicate a strong emotional response.",
+      "chosen_interpretation": "Her mouth movements indicate a strong emotional response.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_286_2",
+      "reply": "Thinking out loud: The woman's animated expression, wide-open mouth, and emphatic gestures, such as pointing upward and raising her arm high, indicate a strong emotional state. While seriousness is present, the intensity and physical expressiveness align more closely with anger than with calm or neutral seriousness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman appears to be speaking with a serious and somewhat intense expression on her face.",
+      "inference_A": "Her expression does not suggest she is feeling anger.",
+      "inference_B": "Her expression suggests she is feeling anger.",
+      "chosen_interpretation": "Her expression suggests she is feeling anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

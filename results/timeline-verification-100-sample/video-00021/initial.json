@@ -1,0 +1,59 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Oh my god, you really are freakishly strong.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A woman with blonde hair lies on her back on a rug, grimacing and clenching her teeth in pain.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She is wearing a grey tank top and appears to be struggling against someone off-screen whose arm is visible holding her down.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene takes place indoors on a patterned rug.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"Her expression shifts from grimacing to looking exhausted and defeated, then she closes her eyes tightly.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She remains pinned on the floor by the other person's arm.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The camera angle shows more of the grey tank top, which has 'GYM SHIRT' written vertically on it along with a graphic of sneakers.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Oh my god, you really are freakishly strong."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with blonde hair lies on her back on a rug, grimacing and clenching her teeth in pain."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She is wearing a grey tank top and appears to be struggling against someone off-screen whose arm is visible holding her down."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors on a patterned rug."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her expression shifts from grimacing to looking exhausted and defeated, then she closes her eyes tightly."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She remains pinned on the floor by the other person's arm."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The camera angle shows more of the grey tank top, which has 'GYM SHIRT' written vertically on it along with a graphic of sneakers."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 23.02115695597604
+}

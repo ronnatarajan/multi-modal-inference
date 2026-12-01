@@ -1,0 +1,117 @@
+{
+  "raw": [
+    {
+      "qid": "video_398_0",
+      "reply": "Thinking out loud: The woman's eyes are slightly squinted and her mouth is slightly open, which could suggest a smile, but her overall expression and the context of saying \"It's not possible\" imply skepticism or disbelief rather than happiness. Additionally, her hand gestures and posture suggest she is trying to convey a serious or firm message, making a smile less likely.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are slightly squinted, and her mouth is slightly open.",
+      "inference_A": "This indicates that she is smiling.",
+      "inference_B": "This does not indicate that she is smiling.",
+      "chosen_interpretation": "This does not indicate that she is smiling.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_398_1",
+      "reply": "Thinking out loud: The woman's smile, combined with her open eyes and direct gaze, suggests a positive emotional state rather than suppression. Her hand gestures—resting on the man's shoulder and moving from her chest to his arm—indicate warmth and connection, which aligns more with genuine joy than masking anger. The overall relaxed posture and physical closeness further support a happy and affectionate interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is smiling.",
+      "inference_A": "She is masking her anger with a smile.",
+      "inference_B": "Her facial expression appears to be joyful and happy.",
+      "chosen_interpretation": "Her facial expression appears to be joyful and happy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_2",
+      "reply": "Thinking out loud: The woman's smile, combined with her relaxed posture and gentle hand placement on the man's shoulder, suggests comfort and engagement rather than distress. Her eyes are open and directed at him, and her body language appears open and connected, which aligns more with enjoyment than masking fear.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is smiling.",
+      "inference_A": "She is trying to mask her fear with a smile.",
+      "inference_B": "She seems to be enjoying the conversation.",
+      "chosen_interpretation": "She seems to be enjoying the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_3",
+      "reply": "Thinking out loud: The woman's slight lean toward the man, combined with her hand resting on his shoulder and her direct eye contact, suggests a desire to maintain physical and emotional connection. These gestures, along with her open mouth and engaged posture, indicate comfort and intimacy rather than distance or disengagement. Therefore, the lean is best interpreted as a sign of closeness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a slight lean towards the man.",
+      "inference_A": "The slight lean does not indicate a sense of closeness and intimacy.",
+      "inference_B": "The slight lean indicates a sense of closeness and intimacy.",
+      "chosen_interpretation": "The slight lean indicates a sense of closeness and intimacy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_4",
+      "reply": "Thinking out loud: The woman's relaxed posture, combined with her gentle hand movements and direct eye contact, suggests she is at ease in the situation. Her physical closeness and touch, such as resting her hand on the man's shoulder, further reinforce a sense of comfort and emotional openness. Therefore, the relaxed posture likely reflects comfort rather than discomfort.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is lying on the bed with a relaxed posture.",
+      "inference_A": "Her relaxed posture indicates a sense of comfort and ease.",
+      "inference_B": "Her relaxed posture does not indicate a sense of comfort and ease.",
+      "chosen_interpretation": "Her relaxed posture indicates a sense of comfort and ease.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_398_0",
+      "reply": "Thinking out loud: The woman's eyes are slightly squinted and her mouth is slightly open, which could suggest a smile, but her overall expression and the context of saying \"It's not possible\" imply skepticism or disbelief rather than happiness. Additionally, her hand gestures and posture suggest she is trying to convey a serious or firm message, making a smile less likely.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are slightly squinted, and her mouth is slightly open.",
+      "inference_A": "This indicates that she is smiling.",
+      "inference_B": "This does not indicate that she is smiling.",
+      "chosen_interpretation": "This does not indicate that she is smiling.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_398_1",
+      "reply": "Thinking out loud: The woman's smile, combined with her open eyes and direct gaze, suggests a positive emotional state rather than suppression. Her hand gestures—resting on the man's shoulder and moving from her chest to his arm—indicate warmth and connection, which aligns more with genuine joy than masking anger. The overall relaxed posture and physical closeness further support a happy and affectionate interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is smiling.",
+      "inference_A": "She is masking her anger with a smile.",
+      "inference_B": "Her facial expression appears to be joyful and happy.",
+      "chosen_interpretation": "Her facial expression appears to be joyful and happy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_2",
+      "reply": "Thinking out loud: The woman's smile, combined with her relaxed posture and gentle hand placement on the man's shoulder, suggests comfort and engagement rather than distress. Her eyes are open and directed at him, and her body language appears open and connected, which aligns more with enjoyment than masking fear.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is smiling.",
+      "inference_A": "She is trying to mask her fear with a smile.",
+      "inference_B": "She seems to be enjoying the conversation.",
+      "chosen_interpretation": "She seems to be enjoying the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_3",
+      "reply": "Thinking out loud: The woman's slight lean toward the man, combined with her hand resting on his shoulder and her direct eye contact, suggests a desire to maintain physical and emotional connection. These gestures, along with her open mouth and engaged posture, indicate comfort and intimacy rather than distance or disengagement. Therefore, the lean is best interpreted as a sign of closeness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a slight lean towards the man.",
+      "inference_A": "The slight lean does not indicate a sense of closeness and intimacy.",
+      "inference_B": "The slight lean indicates a sense of closeness and intimacy.",
+      "chosen_interpretation": "The slight lean indicates a sense of closeness and intimacy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_398_4",
+      "reply": "Thinking out loud: The woman's relaxed posture, combined with her gentle hand movements and direct eye contact, suggests she is at ease in the situation. Her physical closeness and touch, such as resting her hand on the man's shoulder, further reinforce a sense of comfort and emotional openness. Therefore, the relaxed posture likely reflects comfort rather than discomfort.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is lying on the bed with a relaxed posture.",
+      "inference_A": "Her relaxed posture indicates a sense of comfort and ease.",
+      "inference_B": "Her relaxed posture does not indicate a sense of comfort and ease.",
+      "chosen_interpretation": "Her relaxed posture indicates a sense of comfort and ease.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 6.397593407891691
+}

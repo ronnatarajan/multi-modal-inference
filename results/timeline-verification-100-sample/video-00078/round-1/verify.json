@@ -1,0 +1,172 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The man is seen looking towards the woman.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a dark suit jacket, white shirt, and patterned tie.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"A woman in a red top is visible in the background.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"A male voice is heard saying, 'Richard used to do it, didn't he?'\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's facial expression changes as he speaks.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man remains standing next to the pillar, facing the woman.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The background shows other people, suggesting a social gathering.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The man turns his head to face the woman more directly.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The man's body language suggests he is engaged in the conversation.\", \"correction\": null, \"claim_id\": \"c9\"}, {\"action\": \"supported\", \"evidence\": \"Other people are visible in the background.\", \"correction\": null, \"claim_id\": \"c10\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 2, \"c8\": 3, \"c9\": 3, \"c10\": 3}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The man is seen looking towards the woman.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is wearing a dark suit jacket, white shirt, and patterned tie.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "A woman in a red top is visible in the background.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "A male voice is heard saying, 'Richard used to do it, didn't he?'",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's facial expression changes as he speaks.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man remains standing next to the pillar, facing the woman.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The background shows other people, suggesting a social gathering.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man turns his head to face the woman more directly.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's body language suggests he is engaged in the conversation.",
+        "correction": null,
+        "claim_id": "c9"
+      },
+      {
+        "action": "supported",
+        "evidence": "Other people are visible in the background.",
+        "correction": null,
+        "claim_id": "c10"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 3,
+        "c9": 3,
+        "c10": 3
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "face",
+          "text": "A man with short brown hair looks towards a woman."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man stands next to a large grey pillar, wearing a dark suit jacket over a white collared shirt and a patterned tie."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "In the background, other people are present, including a woman in a red top standing near the man."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "speech",
+          "text": "A male voice says, 'Richard used to do it, didn't he?'"
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man's expression shifts from neutral to slightly questioning as he speaks."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "He remains mostly still, looking at the woman beside him."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "The scene appears to be indoors, possibly at a party or gathering."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "face",
+          "text": "The man turns his head more directly toward the woman, listening intently."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "body",
+          "text": "His posture is relaxed but engaged as he converses with her."
+        },
+        {
+          "claim_id": "c10",
+          "moment": 3,
+          "kind": "surroundings",
+          "text": "Other guests are visible in the dimly lit background behind the man."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 28.776252067182213
+}

@@ -1,0 +1,98 @@
+{
+  "video": "video_258.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I know it sounds crazy."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with dark hair looks towards his right, speaking with his mouth open and eyebrows raised."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man gestures with his left hand while talking."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a poster with Cyrillic text on the wall."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man closes his mouth and listens intently, looking slightly down and then back up."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man stops gesturing and stands still, listening."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene remains unchanged from the previous moment."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"I know it sounds crazy.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man with dark hair looks towards his right, speaking with his mouth open and eyebrows raised.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man gestures with his left hand while talking.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, there is a poster with Cyrillic text on the wall.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man closes his mouth and listens intently, looking slightly down and then back up.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man stops gesturing and stands still, listening.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The scene remains unchanged from the previous moment.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: I know it sounds crazy.\n- Moment 1: A man with dark hair looks towards his right, speaking with his mouth open and eyebrows raised.\n- Moment 1: The man gestures with his left hand while talking.\n- Moment 1: In the background, there is a poster with Cyrillic text on the wall.\n- Moment 2: The man closes his mouth and listens intently, looking slightly down and then back up.\n- Moment 2: The man stops gesturing and stands still, listening.\n- Moment 2: The scene remains unchanged from the previous moment.",
+  "predictions": [
+    {
+      "qid": "video_258_0",
+      "reply": "Thinking out loud: The man's eyebrows are slightly furrowed while he is listening intently, looking down and then back up, which suggests he is processing information or reacting thoughtfully to what he is hearing. This behavior aligns more closely with concentration or concern rather than a lack thereof. Therefore, interpretation A is more consistent with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows indicate concentration or concern.",
+      "inference_B": "The furrowed eyebrows do not indicate concentration or concern.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_258_1",
+      "reply": "Thinking out loud: The speaker's bright eyes, combined with raised eyebrows and an open mouth, suggest emotional engagement rather than anger. His attentive listening and calm posture in the second moment further support a positive emotional state, making joy a more likely interpretation than anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker has bright eyes.",
+      "inference_A": "The bright eyes indicate that he is feeling intense or passionate anger.",
+      "inference_B": "The bright eyes indicate that he is feeling joyful.",
+      "chosen_interpretation": "The bright eyes indicate that he is feeling joyful.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_258_2",
+      "reply": "Thinking out loud: The speaker's upright and assertive posture, combined with active gestures and engaged facial expressions, suggests a strong sense of self-assurance. This body language aligns more closely with confidence and determination rather than its absence.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's posture is upright and assertive.",
+      "inference_A": "The upright and assertive posture does not indicate confidence and determination.",
+      "inference_B": "The upright and assertive posture indicates confidence and determination.",
+      "chosen_interpretation": "The upright and assertive posture indicates confidence and determination.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

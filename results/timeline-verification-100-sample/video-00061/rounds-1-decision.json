@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_249_0",
+      "reply": "Thinking out loud: The man's smile appears soft and is accompanied by gentle eye contact and a concerned expression, especially when he furrows his brow and leans in. Given the context of the woman asking if he's okay and his response that she doesn't sound fine, his smile seems more like an attempt to reassure her or mask his own concern rather than genuine enjoyment or suppressed anger. The overall tone of the interaction is caring and intimate, making it unlikely that the smile is masking anger.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "His smile indicates that he is enjoying the interaction with the woman.",
+      "inference_B": "His smile is a facade to mask his anger.",
+      "chosen_interpretation": "His smile indicates that he is enjoying the interaction with the woman.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_249_1",
+      "reply": "Thinking out loud: The man's smile appears to be a response to the woman's reassurance, but it is subtle and does not reach his eyes, which are showing concern. Given the context of her saying she's fine while he questions her, the smile seems more like a polite or reassuring gesture rather than genuine joy.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "His smile does not suggest that he is feeling joy.",
+      "inference_B": "His smile suggests that he is feeling joy.",
+      "chosen_interpretation": "His smile does not suggest that he is feeling joy.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_249_2",
+      "reply": "Thinking out loud: The man's forward-leaning posture, combined with sustained eye contact and physical touch on her stomach, suggests emotional and physical closeness. This body language aligns more with intimacy and care rather than distance or discomfort.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is leaning towards the woman, with his body angled towards her.",
+      "inference_A": "This indicates a sense of closeness and intimacy.",
+      "inference_B": "This does not indicate a sense of closeness and intimacy.",
+      "chosen_interpretation": "This indicates a sense of closeness and intimacy.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_249_3",
+      "reply": "Thinking out loud: The man's relaxed posture, combined with his concerned facial expressions and leaning in toward the woman, indicates that he is focused on her well-being rather than feeling happy or content. His body language reflects attentiveness and care, not emotional ease or joy. Therefore, interpretation B is more accurate given the context of the interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has a relaxed posture.",
+      "inference_A": "His relaxed posture suggests that he is in a happy and content state.",
+      "inference_B": "His relaxed posture does not suggest that he is in a happy and content state.",
+      "chosen_interpretation": "His relaxed posture does not suggest that he is in a happy and content state.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_249_0",
+      "reply": "Thinking out loud: The man's smile appears soft and is accompanied by gentle eye contact and a concerned expression, especially when he furrows his brow and leans in. Given the context of the woman asking if he's okay and his response that she doesn't sound fine, his smile seems more like an attempt to reassure her or mask his own concern rather than genuine enjoyment or suppressed anger. The overall tone of the interaction is caring and intimate, making it unlikely that the smile is masking anger.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "His smile indicates that he is enjoying the interaction with the woman.",
+      "inference_B": "His smile is a facade to mask his anger.",
+      "chosen_interpretation": "His smile indicates that he is enjoying the interaction with the woman.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_249_1",
+      "reply": "Thinking out loud: The man's smile appears to be a response to the woman's reassurance, but it is subtle and does not reach his eyes, which are showing concern. Given the context of her saying she's fine while he questions her, the smile seems more like a polite or reassuring gesture rather than genuine joy.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "His smile does not suggest that he is feeling joy.",
+      "inference_B": "His smile suggests that he is feeling joy.",
+      "chosen_interpretation": "His smile does not suggest that he is feeling joy.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_249_2",
+      "reply": "Thinking out loud: The man's forward-leaning posture, combined with sustained eye contact and physical touch on her stomach, suggests emotional and physical closeness. This body language aligns more with intimacy and care rather than distance or discomfort.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is leaning towards the woman, with his body angled towards her.",
+      "inference_A": "This indicates a sense of closeness and intimacy.",
+      "inference_B": "This does not indicate a sense of closeness and intimacy.",
+      "chosen_interpretation": "This indicates a sense of closeness and intimacy.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_249_3",
+      "reply": "Thinking out loud: The man's relaxed posture, combined with his concerned facial expressions and leaning in toward the woman, indicates that he is focused on her well-being rather than feeling happy or content. His body language reflects attentiveness and care, not emotional ease or joy. Therefore, interpretation B is more accurate given the context of the interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has a relaxed posture.",
+      "inference_A": "His relaxed posture suggests that he is in a happy and content state.",
+      "inference_B": "His relaxed posture does not suggest that he is in a happy and content state.",
+      "chosen_interpretation": "His relaxed posture does not suggest that he is in a happy and content state.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 7.274878416996216
+}

@@ -1,0 +1,81 @@
+{
+  "raw": "{\n  \"r2_c1\": \"audio\",\n  \"r2_c2\": \"visual\",\n  \"r2_c3\": \"visual\",\n  \"r2_c4\": \"visual\",\n  \"r2_c5\": \"visual\",\n  \"r2_c6\": \"visual\",\n  \"r2_c7\": \"visual\",\n  \"r2_c8\": \"visual\",\n  \"r2_c9\": \"visual\",\n  \"r2_c10\": \"visual\",\n  \"r2_c11\": \"visual\",\n  \"r2_c12\": \"visual\",\n  \"r2_c13\": \"audio_visual\",\n  \"r2_c14\": \"visual\",\n  \"r2_c15\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "text": "The speaker says, \"You'll have a last kiss.\"",
+      "modality": "audio"
+    },
+    {
+      "claim_id": "r2_c2",
+      "text": "The woman's eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c3",
+      "text": "The woman's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c4",
+      "text": "The woman's eyes are open and looking forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c5",
+      "text": "The woman's nose is flared.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c6",
+      "text": "The woman's cheeks are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c7",
+      "text": "The woman's mouth is open and her lips are parted.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c8",
+      "text": "The woman's head is tilted slightly to the right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c9",
+      "text": "The woman's torso is facing forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c10",
+      "text": "The woman's arms are down at her sides.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c11",
+      "text": "The woman is wearing a blue jacket.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c12",
+      "text": "The woman is standing in a kitchen.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c13",
+      "text": "The woman is talking to a woman in a chef's uniform.",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r2_c14",
+      "text": "The woman in the chef's uniform is facing away from the camera.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c15",
+      "text": "There is a pizza oven in the background.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 4.129138751886785
+}

@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_64_0",
+      "reply": "Thinking out loud: The woman's open-handed gesture, combined with her shift from questioning to assertive and then to a slight smile, suggests she is actively engaging in a conversation with emotional investment. While open hands can indicate vulnerability, in this context they align more with expressive communication, especially as she is making a clear, confident statement. The gesture supports her verbal assertion rather than signaling a need for connection or openness in a vulnerable sense.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has open hands.",
+      "inference_A": "Her open hands suggest that she is expressing herself with some intensity.",
+      "inference_B": "Her open hands indicate a sense of vulnerability or a desire for connection.",
+      "chosen_interpretation": "Her open hands suggest that she is expressing herself with some intensity.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_64_0",
+      "reply": "Thinking out loud: The woman's open-handed gesture, combined with her shift from questioning to assertive and then to a slight smile, suggests she is actively engaging in a conversation with emotional investment. While open hands can indicate vulnerability, in this context they align more with expressive communication, especially as she is making a clear, confident statement. The gesture supports her verbal assertion rather than signaling a need for connection or openness in a vulnerable sense.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has open hands.",
+      "inference_A": "Her open hands suggest that she is expressing herself with some intensity.",
+      "inference_B": "Her open hands indicate a sense of vulnerability or a desire for connection.",
+      "chosen_interpretation": "Her open hands suggest that she is expressing herself with some intensity.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.25248815305531
+}

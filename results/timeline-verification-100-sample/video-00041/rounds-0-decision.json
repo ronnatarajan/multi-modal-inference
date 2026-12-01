@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_160_0",
+      "reply": "Thinking out loud: The man's furrowed brow and parted lips, combined with his intense gaze and the context of asking \"How do you know so much about this?\", suggest he is processing unexpected information rather than feeling anger. His body language aligns more with surprise or confusion than aggression, especially since he remains stationary and is actively listening.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He has a tense expression on his face.",
+      "inference_A": "The tense expression on his face is a typical sign of anger.",
+      "inference_B": "The tense expression on his face is a sign of surprise.",
+      "chosen_interpretation": "The tense expression on his face is a sign of surprise.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_160_1",
+      "reply": "Thinking out loud: The man's brow is furrowed and his lips are parted, suggesting he is actively processing or questioning something. Since his mouth movements are observed and he is maintaining an intense, focused gaze, it indicates he is likely speaking with some emotional or cognitive intensity. This aligns more with interpretation B, which suggests he is speaking with intensity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth movements indicate that he is speaking.",
+      "inference_A": "His mouth movements do not indicate that he is speaking with a certain level of intensity.",
+      "inference_B": "His mouth movements indicate that he is speaking with a certain level of intensity.",
+      "chosen_interpretation": "His mouth movements indicate that he is speaking with a certain level of intensity.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_160_2",
+      "reply": "Thinking out loud: The man's furrowed brow, parted lips, and intense gaze suggest he is processing information with confusion or skepticism rather than displaying a stern demeanor. His body language aligns more with active listening and questioning than with seriousness or authority. Therefore, the interpretation that his expression is not serious or stern seems more accurate.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is not smiling.",
+      "inference_A": "His lack of a smile and facial expression appears to be serious and somewhat stern.",
+      "inference_B": "His lack of a smile and facial expression does not appear to be serious or somewhat stern.",
+      "chosen_interpretation": "His lack of a smile and facial expression does not appear to be serious or somewhat stern.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_160_3",
+      "reply": "Thinking out loud: The man's open mouth and direct gaze, combined with his furrowed brow and attentive stance, indicate active engagement rather than passive listening. Since he is responding to a question (\"How do you know so much about this?\") and maintaining an intense, focused expression, it is more likely that he is in the process of explaining or asserting a point. This aligns better with interpretation B.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has an open mouth and direct gaze.",
+      "inference_A": "His open mouth and direct gaze do not suggest that he is making a point or explaining something.",
+      "inference_B": "His open mouth and direct gaze suggest he is making a point or explaining something.",
+      "chosen_interpretation": "His open mouth and direct gaze suggest he is making a point or explaining something.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_160_0",
+      "reply": "Thinking out loud: The man's furrowed brow and parted lips, combined with his intense gaze and the context of asking \"How do you know so much about this?\", suggest he is processing unexpected information rather than feeling anger. His body language aligns more with surprise or confusion than aggression, especially since he remains stationary and is actively listening.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He has a tense expression on his face.",
+      "inference_A": "The tense expression on his face is a typical sign of anger.",
+      "inference_B": "The tense expression on his face is a sign of surprise.",
+      "chosen_interpretation": "The tense expression on his face is a sign of surprise.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_160_1",
+      "reply": "Thinking out loud: The man's brow is furrowed and his lips are parted, suggesting he is actively processing or questioning something. Since his mouth movements are observed and he is maintaining an intense, focused gaze, it indicates he is likely speaking with some emotional or cognitive intensity. This aligns more with interpretation B, which suggests he is speaking with intensity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth movements indicate that he is speaking.",
+      "inference_A": "His mouth movements do not indicate that he is speaking with a certain level of intensity.",
+      "inference_B": "His mouth movements indicate that he is speaking with a certain level of intensity.",
+      "chosen_interpretation": "His mouth movements indicate that he is speaking with a certain level of intensity.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_160_2",
+      "reply": "Thinking out loud: The man's furrowed brow, parted lips, and intense gaze suggest he is processing information with confusion or skepticism rather than displaying a stern demeanor. His body language aligns more with active listening and questioning than with seriousness or authority. Therefore, the interpretation that his expression is not serious or stern seems more accurate.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is not smiling.",
+      "inference_A": "His lack of a smile and facial expression appears to be serious and somewhat stern.",
+      "inference_B": "His lack of a smile and facial expression does not appear to be serious or somewhat stern.",
+      "chosen_interpretation": "His lack of a smile and facial expression does not appear to be serious or somewhat stern.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_160_3",
+      "reply": "Thinking out loud: The man's open mouth and direct gaze, combined with his furrowed brow and attentive stance, indicate active engagement rather than passive listening. Since he is responding to a question (\"How do you know so much about this?\") and maintaining an intense, focused expression, it is more likely that he is in the process of explaining or asserting a point. This aligns better with interpretation B.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has an open mouth and direct gaze.",
+      "inference_A": "His open mouth and direct gaze do not suggest that he is making a point or explaining something.",
+      "inference_B": "His open mouth and direct gaze suggest he is making a point or explaining something.",
+      "chosen_interpretation": "His open mouth and direct gaze suggest he is making a point or explaining something.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 6.958781765992171
+}

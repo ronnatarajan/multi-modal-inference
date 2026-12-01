@@ -1,0 +1,78 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth is open, and her facial expression and the accompanying audio confirm she is saying the words.\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open in a wide smile, clearly showing her upper teeth.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The skin around the woman's eyes is visibly crinkled, consistent with smiling.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's head is tilted slightly to her right (the viewer's left) as she looks at the man.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's right hand is resting on her chin, having moved from her neck.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's head is turned towards the woman, and he is looking at her.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is slightly open, as if he is speaking or about to speak.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman is holding a glass containing a clear liquid, consistent with white wine.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"The man is holding a martini glass containing a green liquid.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"A menu card is clearly visible on the table in front of the woman.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"A salt shaker and a pepper shaker are on the table in front of the woman.\", \"correction\": null, \"claim_id\": \"r3_c11\"}, {\"action\": \"supported\", \"evidence\": \"A person is seen walking in the background, out of focus.\", \"correction\": null, \"claim_id\": \"r3_c12\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open, and her facial expression and the accompanying audio confirm she is saying the words.",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open in a wide smile, clearly showing her upper teeth.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The skin around the woman's eyes is visibly crinkled, consistent with smiling.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's head is tilted slightly to her right (the viewer's left) as she looks at the man.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's right hand is resting on her chin, having moved from her neck.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head is turned towards the woman, and he is looking at her.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth is slightly open, as if he is speaking or about to speak.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is holding a glass containing a clear liquid, consistent with white wine.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is holding a martini glass containing a green liquid.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "A menu card is clearly visible on the table in front of the woman.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "A salt shaker and a pepper shaker are on the table in front of the woman.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "A person is seen walking in the background, out of focus.",
+      "correction": null,
+      "claim_id": "r3_c12"
+    }
+  ],
+  "seconds": 29.950961425005517
+}

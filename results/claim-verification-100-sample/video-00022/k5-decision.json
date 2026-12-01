@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_64_0",
+      "reply": "Thinking out loud: The woman’s open hands, combined with her raised eyebrows and extended arms, suggest a gesture of openness and sincerity. While intensity can be conveyed through body language, the overall posture here appears more aligned with openness and a desire to connect rather than assertiveness or forcefulness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has open hands.",
+      "inference_A": "Her open hands suggest that she is expressing herself with some intensity.",
+      "inference_B": "Her open hands indicate a sense of vulnerability or a desire for connection.",
+      "chosen_interpretation": "Her open hands indicate a sense of vulnerability or a desire for connection.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_64_0",
+      "reply": "Thinking out loud: The woman’s open hands, combined with her raised eyebrows and extended arms, suggest a gesture of openness and sincerity. While intensity can be conveyed through body language, the overall posture here appears more aligned with openness and a desire to connect rather than assertiveness or forcefulness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has open hands.",
+      "inference_A": "Her open hands suggest that she is expressing herself with some intensity.",
+      "inference_B": "Her open hands indicate a sense of vulnerability or a desire for connection.",
+      "chosen_interpretation": "Her open hands indicate a sense of vulnerability or a desire for connection.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 3.0058908610008075
+}

@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Leonard disproved my element. Now all the attention is going to go away.\"\nFace and body: The speaker's eyebrows raise and lower. His forehead wrinkles. His eyes widen and narrow. His mouth opens and closes. His right arm extends forward with the palm facing up. His left arm rests on the counter. His torso turns slightly to the left.\nRest of the clip: A man in a blue shirt and green pants stands in the background. He looks down and then up. The man in the red shirt turns his head to the left.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The speaker says, \"Leonard disproved my element. Now all the attention is going to go away.\""
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows raise."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The speaker's eyebrows lower."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The speaker's forehead wrinkles."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The speaker's eyes widen."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The speaker's eyes narrow."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The speaker's mouth opens."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The speaker's mouth closes."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "The speaker's right arm extends forward with the palm facing up."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The speaker's left arm rests on the counter."
+      },
+      {
+        "claim_id": "r2_c11",
+        "action": "supported",
+        "text": "The speaker's torso turns slightly to the left."
+      },
+      {
+        "claim_id": "r2_c12",
+        "action": "supported",
+        "text": "A man in a blue shirt and green pants stands in the background."
+      },
+      {
+        "claim_id": "r2_c13",
+        "action": "supported",
+        "text": "The man in a blue shirt and green pants looks down."
+      },
+      {
+        "claim_id": "r2_c14",
+        "action": "supported",
+        "text": "The man in a blue shirt and green pants looks up."
+      },
+      {
+        "claim_id": "r2_c15",
+        "action": "supported",
+        "text": "A man in a red shirt turns his head to the left."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.471998984925449e-06
+}

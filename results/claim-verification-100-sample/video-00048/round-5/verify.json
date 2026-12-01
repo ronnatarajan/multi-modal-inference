@@ -1,0 +1,90 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth moves in sync with the spoken words.\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's forehead is smooth.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are open.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are directed towards the man.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's nose is visible.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman's cheeks are slightly raised.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is slightly open.\", \"correction\": null, \"claim_id\": \"r5_c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman's lips are closed.\", \"correction\": null, \"claim_id\": \"r5_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands are clasped together in front of her.\", \"correction\": null, \"claim_id\": \"r5_c10\"}, {\"action\": \"supported\", \"evidence\": \"The woman moves her hands apart.\", \"correction\": null, \"claim_id\": \"r5_c11\"}, {\"action\": \"supported\", \"evidence\": \"The woman gestures with her hands.\", \"correction\": null, \"claim_id\": \"r5_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man stands still.\", \"correction\": null, \"claim_id\": \"r5_c13\"}, {\"action\": \"supported\", \"evidence\": \"The man is facing the woman.\", \"correction\": null, \"claim_id\": \"r5_c14\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth moves in sync with the spoken words.",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's forehead is smooth.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are open.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are directed towards the man.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's nose is visible.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's cheeks are slightly raised.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is slightly open.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's lips are closed.",
+      "correction": null,
+      "claim_id": "r5_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands are clasped together in front of her.",
+      "correction": null,
+      "claim_id": "r5_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman moves her hands apart.",
+      "correction": null,
+      "claim_id": "r5_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman gestures with her hands.",
+      "correction": null,
+      "claim_id": "r5_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man stands still.",
+      "correction": null,
+      "claim_id": "r5_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is facing the woman.",
+      "correction": null,
+      "claim_id": "r5_c14"
+    }
+  ],
+  "seconds": 28.223583026003325
+}

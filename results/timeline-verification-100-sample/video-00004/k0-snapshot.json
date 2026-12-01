@@ -1,0 +1,123 @@
+{
+  "video": "video_14.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Now you hate me too."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with blonde hair and glasses cries, her mouth open wide in distress."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "A man sits beside her, looking at her with concern."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "The crying woman closes her eyes tightly and then opens them, still crying but beginning to smile through her tears."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man turns his head slightly towards her while continuing to watch her."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "face",
+        "text": "The woman stops crying and smiles broadly at the man."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "body",
+        "text": "The man looks back at her and begins to speak, gesturing with his right hand."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Now you hate me too.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with blonde hair and glasses cries, her mouth open wide in distress.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"A man sits beside her, looking at her with concern.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The crying woman closes her eyes tightly and then opens them, still crying but beginning to smile through her tears.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man turns his head slightly towards her while continuing to watch her.\"}, {\"claim_id\": \"c6\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The woman stops crying and smiles broadly at the man.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"body\", \"text\": \"The man looks back at her and begins to speak, gesturing with his right hand.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: Now you hate me too.\n- Moment 1: A woman with blonde hair and glasses cries, her mouth open wide in distress.\n- Moment 1: A man sits beside her, looking at her with concern.\n- Moment 2: The crying woman closes her eyes tightly and then opens them, still crying but beginning to smile through her tears.\n- Moment 2: The man turns his head slightly towards her while continuing to watch her.\n- Moment 3: The woman stops crying and smiles broadly at the man.\n- Moment 3: The man looks back at her and begins to speak, gesturing with his right hand.",
+  "predictions": [
+    {
+      "qid": "video_14_0",
+      "reply": "Thinking out loud: The woman is crying and visibly distressed in the early moments, which aligns with negative emotions like worry or sadness rather than disgust. Furrowed brows in this context are more likely a sign of emotional distress or concern, especially since her expression softens and she eventually smiles, indicating an emotional shift rather than a reaction of revulsion.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are often furrowed.",
+      "inference_A": "Furrowed brows indicate that she is feeling disgusted.",
+      "inference_B": "Furrowed brows suggest that she is feeling worried, anxious, or upset.",
+      "chosen_interpretation": "Furrowed brows suggest that she is feeling worried, anxious, or upset.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_14_1",
+      "reply": "Thinking out loud: The woman's mouth is open primarily during moments of crying and emotional expression, and she transitions from distress to smiling, suggesting her open mouth is tied to vocalizing emotions rather than aggression. There is no indication of shouting or frustration in her facial expressions or the context of the interaction.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman's mouth is often open.",
+      "inference_A": "An open mouth could indicate that she is crying or trying to express her feelings through speech.",
+      "inference_B": "An open mouth could indicate that she is shouting or expressing frustration.",
+      "chosen_interpretation": "An open mouth could indicate that she is crying or trying to express her feelings through speech.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_14_2",
+      "reply": "Thinking out loud: The woman's crying is followed by a visible shift from distress to smiling, and she ultimately shares a broad, genuine smile with the man. This transition suggests that her tears may stem from emotional release or overwhelming feelings rather than pure sadness, possibly indicating joy or relief. Therefore, her crying does not necessarily indicate sadness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is seen crying.",
+      "inference_A": "Her crying indicates that she is feeling sadness.",
+      "inference_B": "Her crying does not indicate that she is feeling sadness.",
+      "chosen_interpretation": "Her crying does not indicate that she is feeling sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_14_3",
+      "reply": "Thinking out loud: The woman transitions from crying with her eyes tightly shut to smiling broadly, indicating an emotional shift. Given that her mouth movements are visible and she appears to be speaking during this transition, it is likely she is expressing something emotional, especially since she was previously distressed. This supports the idea that she is still processing or discussing an upsetting topic.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth movements show that she is speaking.",
+      "inference_A": "Her mouth movements do not show that she is speaking about something upsetting or emotional.",
+      "inference_B": "Her mouth movements show that she is speaking about something upsetting or emotional.",
+      "chosen_interpretation": "Her mouth movements show that she is speaking about something upsetting or emotional.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_14_4",
+      "reply": "Thinking out loud: The woman's crying is accompanied by visible distress, with her mouth open wide and eyes tightly shut, which are typical signs of emotional pain. However, her expression transitions from crying to smiling, indicating a shift from sadness to relief or happiness, which contradicts the idea of disgust. Therefore, the crying is more likely a response to emotional pain rather than disgust.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She is crying.",
+      "inference_A": "Crying suggests she is expressing distress and emotional pain.",
+      "inference_B": "Crying may indicate that she is feeling disgusted by a situation or event.",
+      "chosen_interpretation": "Crying suggests she is expressing distress and emotional pain.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

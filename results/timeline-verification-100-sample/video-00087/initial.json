@@ -1,0 +1,62 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene opens in a cluttered apartment living room.\"\n        },\n        {\n          \"kind\": \"speech\",\n          \"text\": \"A woman says, 'Sheldon.'\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"A man replies, 'No, no, no, no. We are done here.'\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The woman stands up from the couch while speaking.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man looks down at the tray he is holding.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man turns his back to the camera and begins walking away.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The background shows framed pictures on the wall.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene opens in a cluttered apartment living room."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "speech",
+        "text": "A woman says, 'Sheldon.'"
+      },
+      {
+        "claim_id": "c3",
+        "moment": 2,
+        "kind": "speech",
+        "text": "A man replies, 'No, no, no, no. We are done here.'"
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "body",
+        "text": "The woman stands up from the couch while speaking."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man looks down at the tray he is holding."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "body",
+        "text": "The man turns his back to the camera and begins walking away."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The background shows framed pictures on the wall."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 20.55786059703678
+}

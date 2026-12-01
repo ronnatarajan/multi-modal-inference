@@ -1,0 +1,95 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Remember how you said that you were really dense about poetry?\"\nFace and body: The speaker's eyebrows raise slightly as she begins speaking. Her forehead shows a slight furrow. Her eyes look towards the other person. Her mouth opens to speak, and her lips move as she articulates the words. After speaking, her mouth closes and her lips purse slightly. Her right hand moves from her hair to her chest, then her hand moves down to hold a glass object. Her left hand remains on the object. Her torso remains mostly still, facing the other person.\nRest of the clip: The other person, standing with her back partially to the camera, listens and then responds. She keeps her left hand on her hip and her right hand on the glass object.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The speaker says, \"Remember how you said that you were really dense about poetry?\""
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows raise slightly as she begins speaking."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The speaker's forehead shows a slight furrow."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The speaker's eyes look towards the other person."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The speaker's mouth opens to speak."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The speaker's lips move as she articulates the words."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "After speaking, the speaker's mouth closes."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "After speaking, the speaker's lips purse slightly."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The speaker's right hand moves from her hair to her chest."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The speaker's right hand then moves down to hold a glass object."
+      },
+      {
+        "claim_id": "r3_c11",
+        "action": "supported",
+        "text": "The speaker's left hand remains on the glass object."
+      },
+      {
+        "claim_id": "r3_c12",
+        "action": "supported",
+        "text": "The speaker's torso remains mostly still."
+      },
+      {
+        "claim_id": "r3_c13",
+        "action": "supported",
+        "text": "The speaker faces the other person."
+      },
+      {
+        "claim_id": "r3_c14",
+        "action": "supported",
+        "text": "The other person stands with her back partially to the camera."
+      },
+      {
+        "claim_id": "r3_c15",
+        "action": "supported",
+        "text": "The other person listens and then responds."
+      },
+      {
+        "claim_id": "r3_c16",
+        "action": "supported",
+        "text": "The other person keeps her left hand on her hip."
+      },
+      {
+        "claim_id": "r3_c17",
+        "action": "supported",
+        "text": "The other person keeps her right hand on the glass object."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.4880060916766524e-06
+}

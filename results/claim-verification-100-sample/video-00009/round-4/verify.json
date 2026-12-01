@@ -1,0 +1,84 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r4_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman is seen speaking and smiling at the man.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's head is turned towards the man.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes are open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth is open in a smile.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's smile shows her teeth.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's cheeks are raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's torso is facing forward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman is sitting down.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is standing in front of the woman.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is facing the woman.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is wearing a grey suit jacket.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c13\",\n    \"action\": \"supported\",\n    \"evidence\": \"Shelves of movies are behind the woman and the man.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "action": "supported",
+      "evidence": "The woman is seen speaking and smiling at the man.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c2",
+      "action": "supported",
+      "evidence": "The woman's head is turned towards the man.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c3",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c4",
+      "action": "supported",
+      "evidence": "The woman's eyes are open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c5",
+      "action": "supported",
+      "evidence": "The woman's mouth is open in a smile.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c6",
+      "action": "supported",
+      "evidence": "The woman's smile shows her teeth.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c7",
+      "action": "supported",
+      "evidence": "The woman's cheeks are raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c8",
+      "action": "supported",
+      "evidence": "The woman's torso is facing forward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c9",
+      "action": "supported",
+      "evidence": "The woman is sitting down.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c10",
+      "action": "supported",
+      "evidence": "The man is standing in front of the woman.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c11",
+      "action": "supported",
+      "evidence": "The man is facing the woman.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c12",
+      "action": "supported",
+      "evidence": "The man is wearing a grey suit jacket.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c13",
+      "action": "supported",
+      "evidence": "Shelves of movies are behind the woman and the man.",
+      "correction": null
+    }
+  ],
+  "seconds": 33.47572215786204
+}

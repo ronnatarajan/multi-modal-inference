@@ -1,0 +1,60 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r2_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman is heard saying, \\\"Oh my god, we killed Bob!\\\".\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes are wide open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth is open as she speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman gestures with her right hand, moving it up and down.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's left hand is resting on the wooden cabinet.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man remains in a crouched position.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is looking forward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man has a neutral expression.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "action": "supported",
+      "evidence": "The woman is heard saying, \"Oh my god, we killed Bob!\".",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c2",
+      "action": "supported",
+      "evidence": "The woman's eyes are wide open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c3",
+      "action": "supported",
+      "evidence": "The woman's mouth is open as she speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c4",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c5",
+      "action": "supported",
+      "evidence": "The woman gestures with her right hand, moving it up and down.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c6",
+      "action": "supported",
+      "evidence": "The woman's left hand is resting on the wooden cabinet.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c7",
+      "action": "supported",
+      "evidence": "The man remains in a crouched position.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c8",
+      "action": "supported",
+      "evidence": "The man is looking forward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c9",
+      "action": "supported",
+      "evidence": "The man has a neutral expression.",
+      "correction": null
+    }
+  ],
+  "seconds": 25.93106233002618
+}

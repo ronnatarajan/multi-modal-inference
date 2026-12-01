@@ -1,0 +1,95 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Scared, happy.\"\nFace and body: The speaker's eyebrows are raised. His forehead is wrinkled. His eyes are open wide. His nose is flared. His cheeks are raised. His mouth is open. His lips are parted. His right hand is raised with the palm facing up. His left hand is raised with the palm facing down.\nRest of the clip: The other person is sitting at a desk. The speaker is sitting at a desk. The speaker is wearing a red shirt. The other person is wearing a green shirt. There is a picture on the desk. There is a phone on the desk. There is a water cooler in the background.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The speaker says \"Scared, happy.\""
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are raised."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The speaker's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The speaker's eyes are open wide."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The speaker's nose is flared."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The speaker's cheeks are raised."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The speaker's mouth is open."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The speaker's lips are parted."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The speaker's right hand is raised with the palm facing up."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The speaker's left hand is raised with the palm facing down."
+      },
+      {
+        "claim_id": "r3_c11",
+        "action": "supported",
+        "text": "The other person is sitting at a desk."
+      },
+      {
+        "claim_id": "r3_c12",
+        "action": "supported",
+        "text": "The speaker is sitting at a desk."
+      },
+      {
+        "claim_id": "r3_c13",
+        "action": "supported",
+        "text": "The speaker is wearing a red shirt."
+      },
+      {
+        "claim_id": "r3_c14",
+        "action": "supported",
+        "text": "The other person is wearing a green shirt."
+      },
+      {
+        "claim_id": "r3_c15",
+        "action": "supported",
+        "text": "There is a picture on the desk."
+      },
+      {
+        "claim_id": "r3_c16",
+        "action": "supported",
+        "text": "There is a phone on the desk."
+      },
+      {
+        "claim_id": "r3_c17",
+        "action": "supported",
+        "text": "There is a water cooler in the background."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 3.888271749019623e-06
+}

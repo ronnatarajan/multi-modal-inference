@@ -1,0 +1,56 @@
+{
+  "raw": "{\n  \"r3_c1\": \"audio_visual\",\n  \"r3_c2\": \"visual\",\n  \"r3_c3\": \"visual\",\n  \"r3_c4\": \"visual\",\n  \"r3_c5\": \"visual\",\n  \"r3_c6\": \"visual\",\n  \"r3_c7\": \"visual\",\n  \"r3_c8\": \"visual\",\n  \"r3_c9\": \"visual\",\n  \"r3_c10\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r3_c1",
+      "text": "The man says, \"Richard used to do it, didn't he?\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r3_c2",
+      "text": "The man's eyebrows raise slightly as he speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c3",
+      "text": "The man's forehead shows a slight furrow.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c4",
+      "text": "The man's eyes look towards the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c5",
+      "text": "The man's mouth opens to speak and then closes.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c6",
+      "text": "The man's head turns slightly towards the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c7",
+      "text": "The man's torso remains mostly still.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c8",
+      "text": "The woman stands with her arms crossed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c9",
+      "text": "The woman looks at the man.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c10",
+      "text": "The woman shifts her weight slightly.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.5009298010045313
+}

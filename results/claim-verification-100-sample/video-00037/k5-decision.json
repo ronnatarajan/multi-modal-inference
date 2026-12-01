@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_147_0",
+      "reply": "Thinking out loud: The raised eyebrows and wrinkled forehead are more consistent with surprise or heightened emotion rather than anger, which typically involves furrowed brows and a tightened jaw. Additionally, the open mouth and parted lips suggest an expression of astonishment or excitement rather than aggression. Therefore, the body language aligns better with surprise or joy than with anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man's posture is tense and confrontational.",
+      "inference_A": "His posture is tense and confrontational, indicating that he is feeling anger.",
+      "inference_B": "His posture is tense and confrontational, indicating that he is feeling surprised or joyful about something unexpected.",
+      "chosen_interpretation": "His posture is tense and confrontational, indicating that he is feeling surprised or joyful about something unexpected.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_147_1",
+      "reply": "Thinking out loud: The raised eyebrows and parted lips suggest surprise or mild excitement, which contradicts the interpretation of anger or frustration. Since the speaker's torso is upright and arms relaxed, there is no tension indicating hostility. The serious expression is more consistent with focus or thoughtfulness, especially in response to the other person's gestures.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has a serious facial expression.",
+      "inference_A": "The serious facial expression indicates that he is likely feeling anger or frustration.",
+      "inference_B": "The serious facial expression may be a sign of concentration or deep thought, rather than anger or frustration, especially given the speaker's feelings of surprise and/or joy.",
+      "chosen_interpretation": "The serious facial expression may be a sign of concentration or deep thought, rather than anger or frustration, especially given the speaker's feelings of surprise and/or joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_147_0",
+      "reply": "Thinking out loud: The raised eyebrows and wrinkled forehead are more consistent with surprise or heightened emotion rather than anger, which typically involves furrowed brows and a tightened jaw. Additionally, the open mouth and parted lips suggest an expression of astonishment or excitement rather than aggression. Therefore, the body language aligns better with surprise or joy than with anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man's posture is tense and confrontational.",
+      "inference_A": "His posture is tense and confrontational, indicating that he is feeling anger.",
+      "inference_B": "His posture is tense and confrontational, indicating that he is feeling surprised or joyful about something unexpected.",
+      "chosen_interpretation": "His posture is tense and confrontational, indicating that he is feeling surprised or joyful about something unexpected.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_147_1",
+      "reply": "Thinking out loud: The raised eyebrows and parted lips suggest surprise or mild excitement, which contradicts the interpretation of anger or frustration. Since the speaker's torso is upright and arms relaxed, there is no tension indicating hostility. The serious expression is more consistent with focus or thoughtfulness, especially in response to the other person's gestures.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has a serious facial expression.",
+      "inference_A": "The serious facial expression indicates that he is likely feeling anger or frustration.",
+      "inference_B": "The serious facial expression may be a sign of concentration or deep thought, rather than anger or frustration, especially given the speaker's feelings of surprise and/or joy.",
+      "chosen_interpretation": "The serious facial expression may be a sign of concentration or deep thought, rather than anger or frustration, especially given the speaker's feelings of surprise and/or joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.157783051021397
+}

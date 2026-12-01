@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "face",
+      "text": "A man wearing glasses and a baseball cap smiles while touching his nose."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "body",
+      "text": "The man stands still, then begins to move his arms slightly."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "The scene takes place in a kitchen with shelves stocked with food items and copper pots hanging from the ceiling."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "speech",
+      "text": "A male voice says, 'Oh, there you go.'"
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "The man continues to smile, looking down and to his left."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "He moves his arms more noticeably, appearing to be preparing something."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The background remains the same kitchen setting."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 3,
+      "kind": "face",
+      "text": "A woman with dark hair, wearing a red floral shirt, looks down and smiles."
+    },
+    {
+      "claim_id": "c9",
+      "moment": 3,
+      "kind": "body",
+      "text": "She appears to be sitting at a table, her hands near the surface."
+    },
+    {
+      "claim_id": "c10",
+      "moment": 3,
+      "kind": "surroundings",
+      "text": "The scene cuts to a different room, possibly a living area, with a lamp and furniture visible in the background."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "timing_status": "proposed"
+}

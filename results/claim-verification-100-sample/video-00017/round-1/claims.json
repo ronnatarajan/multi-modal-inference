@@ -1,0 +1,61 @@
+{
+  "raw": "{\n  \"r1_c1\": \"audio_visual\",\n  \"r1_c2\": \"visual\",\n  \"r1_c3\": \"visual\",\n  \"r1_c4\": \"visual\",\n  \"r1_c5\": \"visual\",\n  \"r1_c6\": \"visual\",\n  \"r1_c7\": \"visual\",\n  \"r1_c8\": \"visual\",\n  \"r1_c9\": \"visual\",\n  \"r1_c10\": \"visual\",\n  \"r1_c11\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "text": "The speaker says, \"So what do we do?\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r1_c2",
+      "text": "The speaker's eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c3",
+      "text": "The speaker's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c4",
+      "text": "The speaker's eyes are wide.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c5",
+      "text": "The speaker's mouth is open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c6",
+      "text": "The speaker's hands are open and moving.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c7",
+      "text": "The speaker's arms are moving.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c8",
+      "text": "The speaker's torso is leaning forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c9",
+      "text": "Another person is standing next to the speaker.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c10",
+      "text": "The other person has their hand on their chin.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c11",
+      "text": "The other person is looking at the speaker.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.2432094337418675
+}

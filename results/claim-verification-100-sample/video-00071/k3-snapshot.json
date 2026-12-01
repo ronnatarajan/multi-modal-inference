@@ -1,0 +1,41 @@
+{
+  "video": "video_286.mp4",
+  "k": 3,
+  "description": "Speech: \"Now wait a minute. You just took all the words.\"\nFace and body: The speaker's eyebrows raise and lower. Her forehead wrinkles. Her eyes widen and narrow. Her mouth opens and closes. Her lips purse and stretch. Her arms extend forward and then retract. Her hands open and close. Her torso leans forward and then straightens. Her legs shift position.\nRest of the clip: A woman in a pink sweater sits on a green couch, then stands up. She turns and faces the other woman. The other woman, wearing a black sweater and black pants, stands with her hands on her hips, then gestures with her right hand.",
+  "final_claims": "- The speaker says, \"Now wait a minute. You just took all the words.\"\n- The speaker's eyebrows raise.\n- The speaker's eyebrows lower.\n- The speaker's forehead wrinkles.\n- The speaker's eyes widen.\n- The speaker's eyes narrow.\n- The speaker's mouth opens.\n- The speaker's mouth closes.\n- The speaker's lips purse.\n- The speaker's lips stretch.\n- The speaker's arms extend forward.\n- The speaker's arms retract.\n- The speaker's hands open.\n- The speaker's hands close.\n- The speaker's torso leans forward.\n- The speaker's torso straightens.\n- The speaker's legs shift position.\n- A woman wearing a pink sweater sits on a green couch.\n- The woman in the pink sweater stands up.\n- The woman in the pink sweater turns.\n- The woman in the pink sweater faces the other woman.\n- The other woman wears a black sweater and black pants.\n- The other woman stands with her hands on her hips.\n- The other woman gestures with her right hand.",
+  "predictions": [
+    {
+      "qid": "video_286_0",
+      "reply": "Thinking out loud: The speaker's eyes widening occurs in the context of her saying, \"Now wait a minute. You just took all the words,\" which suggests she is reacting to something unexpected or challenging. This context aligns more closely with surprise or emphasis rather than vulnerability or sadness, especially since her other body language includes assertive gestures like extending her arms and leaning forward. Therefore, interpretation B is more consistent with the observed behavior.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes widen at times.",
+      "inference_A": "The widening of her eyes may indicate a moment of vulnerability or a deep emotional response related to her sadness.",
+      "inference_B": "The widening of her eyes could indicate surprise or emphasis on a particular point.",
+      "chosen_interpretation": "The widening of her eyes could indicate surprise or emphasis on a particular point.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_286_1",
+      "reply": "Thinking out loud: The speaker's mouth movements are described as firm and deliberate, which suggests control and intentionality rather than an unfiltered emotional outburst. While other body language cues like widened eyes and forward torso lean may indicate heightened emotion, the deliberate mouth movements imply she is managing her expression, possibly to emphasize her point rather than display raw emotion. Therefore, the movements are more consistent with controlled communication than strong emotional display.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth movements are firm and deliberate.",
+      "inference_A": "Her mouth movements indicate a strong emotional response.",
+      "inference_B": "Her mouth movements do not indicate a strong emotional response.",
+      "chosen_interpretation": "Her mouth movements do not indicate a strong emotional response.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_286_2",
+      "reply": "Thinking out loud: The combination of raised eyebrows, forehead wrinkles, widened eyes, and a pursed mouth suggests a heightened emotional state. While these cues can indicate various emotions, the intensity and the context of her forward-leaning posture and assertive gestures align more closely with anger than with neutral seriousness. Therefore, the expression is more indicative of anger than a lack thereof.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman appears to be speaking with a serious and somewhat intense expression on her face.",
+      "inference_A": "Her expression does not suggest she is feeling anger.",
+      "inference_B": "Her expression suggests she is feeling anger.",
+      "chosen_interpretation": "Her expression suggests she is feeling anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

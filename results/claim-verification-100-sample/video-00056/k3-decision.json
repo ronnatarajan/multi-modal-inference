@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_233_0",
+      "reply": "Thinking out loud: The man's serious expression, combined with wide eyes, raised eyebrows, and a wrinkled forehead, could indicate anxiety or fear. However, his body language also shows engagement—his head is tilted toward her, he's holding her, and they are making direct eye contact. These cues suggest emotional intensity rather than fear, pointing more toward a meaningful or serious conversation.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is looking at the woman with a serious expression.",
+      "inference_A": "The serious expression indicates that he is focused and engaged in a positive or meaningful conversation with the woman.",
+      "inference_B": "The serious expression and observations suggest he is feeling fear or anxiety.",
+      "chosen_interpretation": "The serious expression indicates that he is focused and engaged in a positive or meaningful conversation with the woman.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_233_1",
+      "reply": "Thinking out loud: The woman's wide eyes, combined with her raised eyebrows and wrinkled forehead, suggest a sudden emotional reaction rather than a sustained expression of sadness. Her hand on her head and the physical closeness with the man, along with his defensive tone, imply a moment of tension or disbelief, making surprise or shock more likely than sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has wide eyes.",
+      "inference_A": "Her wide eyes reflect her sadness and vulnerability.",
+      "inference_B": "Her wide eyes indicate that she is in a state of surprise or shock.",
+      "chosen_interpretation": "Her wide eyes indicate that she is in a state of surprise or shock.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_233_0",
+      "reply": "Thinking out loud: The man's serious expression, combined with wide eyes, raised eyebrows, and a wrinkled forehead, could indicate anxiety or fear. However, his body language also shows engagement—his head is tilted toward her, he's holding her, and they are making direct eye contact. These cues suggest emotional intensity rather than fear, pointing more toward a meaningful or serious conversation.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is looking at the woman with a serious expression.",
+      "inference_A": "The serious expression indicates that he is focused and engaged in a positive or meaningful conversation with the woman.",
+      "inference_B": "The serious expression and observations suggest he is feeling fear or anxiety.",
+      "chosen_interpretation": "The serious expression indicates that he is focused and engaged in a positive or meaningful conversation with the woman.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_233_1",
+      "reply": "Thinking out loud: The woman's wide eyes, combined with her raised eyebrows and wrinkled forehead, suggest a sudden emotional reaction rather than a sustained expression of sadness. Her hand on her head and the physical closeness with the man, along with his defensive tone, imply a moment of tension or disbelief, making surprise or shock more likely than sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has wide eyes.",
+      "inference_A": "Her wide eyes reflect her sadness and vulnerability.",
+      "inference_B": "Her wide eyes indicate that she is in a state of surprise or shock.",
+      "chosen_interpretation": "Her wide eyes indicate that she is in a state of surprise or shock.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.460931265995896
+}

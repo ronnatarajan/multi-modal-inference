@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_215_0",
+      "reply": "Thinking out loud: The woman's mouth is slightly open during moments when she is actively speaking, such as in Moment 1 and Moment 3, where she is clearly articulating her words. Additionally, her engaged expression and hand gestures support the idea that she is in the process of speaking rather than pausing or listening. Therefore, the open mouth is consistent with her being in the middle of speaking.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open does not suggest that she is in the middle of speaking.",
+      "inference_B": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "chosen_interpretation": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_215_1",
+      "reply": "Thinking out loud: The woman's smile appears genuine and is accompanied by animated gestures, indicating active engagement in the conversation. Her expression shifts from annoyance to a more positive and involved demeanor, suggesting she is responding positively to the interaction rather than concealing negative emotions. There is no evidence of sadness in her facial expressions or tone, making it unlikely that she is masking such feelings.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her smile and animated gestures.",
+      "inference_A": "Her smile and animated gestures suggest that she is feeling joy and surprise.",
+      "inference_B": "Her smile and animated gestures are a way to mask her sadness.",
+      "chosen_interpretation": "Her smile and animated gestures suggest that she is feeling joy and surprise.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_215_2",
+      "reply": "Thinking out loud: The woman's smile broadens and becomes more genuine over time, and her left hand gestures suggest active engagement rather than sarcasm. Her shift from annoyance to a warm smile indicates a change in emotion toward the conversation, supporting a positive interpretation. There is no evidence of masking disgust, as her facial expressions and body language appear congruent with genuine engagement.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her smile and animated gestures.",
+      "inference_A": "Her smile and animated gestures are used sarcastically to mask her true feelings of disgust.",
+      "inference_B": "Her smile and animated gestures indicate a positive and lively interaction.",
+      "chosen_interpretation": "Her smile and animated gestures indicate a positive and lively interaction.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_215_3",
+      "reply": "Thinking out loud: The woman's hand gestures are described as subtle but purposeful, and her expression shifts to become more engaged and smiling as she speaks. This suggests her gestures are aligned with her verbal communication, helping to emphasize or clarify her points rather than detracting from them. Therefore, the gestures likely serve a supportive role in her interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her hand gestures are subtle but purposeful.",
+      "inference_A": "Her subtle but purposeful hand gestures do not reinforce the points she is making.",
+      "inference_B": "Her subtle but purposeful hand gestures reinforce the points she is making.",
+      "chosen_interpretation": "Her subtle but purposeful hand gestures reinforce the points she is making.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_215_0",
+      "reply": "Thinking out loud: The woman's mouth is slightly open during moments when she is actively speaking, such as in Moment 1 and Moment 3, where she is clearly articulating her words. Additionally, her engaged expression and hand gestures support the idea that she is in the process of speaking rather than pausing or listening. Therefore, the open mouth is consistent with her being in the middle of speaking.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open does not suggest that she is in the middle of speaking.",
+      "inference_B": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "chosen_interpretation": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_215_1",
+      "reply": "Thinking out loud: The woman's smile appears genuine and is accompanied by animated gestures, indicating active engagement in the conversation. Her expression shifts from annoyance to a more positive and involved demeanor, suggesting she is responding positively to the interaction rather than concealing negative emotions. There is no evidence of sadness in her facial expressions or tone, making it unlikely that she is masking such feelings.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her smile and animated gestures.",
+      "inference_A": "Her smile and animated gestures suggest that she is feeling joy and surprise.",
+      "inference_B": "Her smile and animated gestures are a way to mask her sadness.",
+      "chosen_interpretation": "Her smile and animated gestures suggest that she is feeling joy and surprise.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_215_2",
+      "reply": "Thinking out loud: The woman's smile broadens and becomes more genuine over time, and her left hand gestures suggest active engagement rather than sarcasm. Her shift from annoyance to a warm smile indicates a change in emotion toward the conversation, supporting a positive interpretation. There is no evidence of masking disgust, as her facial expressions and body language appear congruent with genuine engagement.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her smile and animated gestures.",
+      "inference_A": "Her smile and animated gestures are used sarcastically to mask her true feelings of disgust.",
+      "inference_B": "Her smile and animated gestures indicate a positive and lively interaction.",
+      "chosen_interpretation": "Her smile and animated gestures indicate a positive and lively interaction.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_215_3",
+      "reply": "Thinking out loud: The woman's hand gestures are described as subtle but purposeful, and her expression shifts to become more engaged and smiling as she speaks. This suggests her gestures are aligned with her verbal communication, helping to emphasize or clarify her points rather than detracting from them. Therefore, the gestures likely serve a supportive role in her interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her hand gestures are subtle but purposeful.",
+      "inference_A": "Her subtle but purposeful hand gestures do not reinforce the points she is making.",
+      "inference_B": "Her subtle but purposeful hand gestures reinforce the points she is making.",
+      "chosen_interpretation": "Her subtle but purposeful hand gestures reinforce the points she is making.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 6.9487550258636475
+}

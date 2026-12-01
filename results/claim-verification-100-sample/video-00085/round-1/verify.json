@@ -1,0 +1,84 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open, and the audio captures the words, 'What? Why? Where are you?'\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised, indicating surprise or confusion.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are furrowed, indicating concern or concentration.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide open, conveying a sense of alarm or urgency.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are looking slightly to the left, suggesting she is listening to someone off-screen.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open as she speaks the initial words.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"After speaking, the speaker's mouth closes slightly, as if pausing to listen.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's head is tilted slightly to the right, a common posture during a phone conversation.\", \"correction\": null, \"claim_id\": \"r1_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand is holding a white telephone receiver to her right ear.\", \"correction\": null, \"claim_id\": \"r1_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's left arm is down by her side, not holding anything.\", \"correction\": null, \"claim_id\": \"r1_c10\"}, {\"action\": \"supported\", \"evidence\": \"The background is a room with brown patterned wallpaper.\", \"correction\": null, \"claim_id\": \"r1_c11\"}, {\"action\": \"supported\", \"evidence\": \"A lamp with a beige shade is visible on the left side of the frame.\", \"correction\": null, \"claim_id\": \"r1_c12\"}, {\"action\": \"supported\", \"evidence\": \"A framed picture hangs on the wall in the background.\", \"correction\": null, \"claim_id\": \"r1_c13\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open, and the audio captures the words, 'What? Why? Where are you?'",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised, indicating surprise or confusion.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are furrowed, indicating concern or concentration.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide open, conveying a sense of alarm or urgency.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are looking slightly to the left, suggesting she is listening to someone off-screen.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open as she speaks the initial words.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "After speaking, the speaker's mouth closes slightly, as if pausing to listen.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's head is tilted slightly to the right, a common posture during a phone conversation.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand is holding a white telephone receiver to her right ear.",
+      "correction": null,
+      "claim_id": "r1_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's left arm is down by her side, not holding anything.",
+      "correction": null,
+      "claim_id": "r1_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The background is a room with brown patterned wallpaper.",
+      "correction": null,
+      "claim_id": "r1_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "A lamp with a beige shade is visible on the left side of the frame.",
+      "correction": null,
+      "claim_id": "r1_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "A framed picture hangs on the wall in the background.",
+      "correction": null,
+      "claim_id": "r1_c13"
+    }
+  ],
+  "seconds": 34.458620002958924
+}

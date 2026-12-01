@@ -1,0 +1,72 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman is seen speaking, and the audio confirms she says, 'Nothing. Nothing.'\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly furrowed, indicating a concerned or serious expression.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are directed downwards and towards her left, away from the man.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is closed, with no visible movement for speech.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's right hand is clenched into a fist and held near her chest.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's left hand is resting on the ledge in front of her.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman shifts her weight slightly, as seen in her posture.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman turns her head to her right, looking towards the man.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"A man is standing to the woman's right side.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The man is looking at the woman, with his gaze directed towards her.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"The man has his hands clasped together in front of him.\", \"correction\": null, \"claim_id\": \"r3_c11\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman is seen speaking, and the audio confirms she says, 'Nothing. Nothing.'",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly furrowed, indicating a concerned or serious expression.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are directed downwards and towards her left, away from the man.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is closed, with no visible movement for speech.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's right hand is clenched into a fist and held near her chest.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's left hand is resting on the ledge in front of her.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman shifts her weight slightly, as seen in her posture.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman turns her head to her right, looking towards the man.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "A man is standing to the woman's right side.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is looking at the woman, with his gaze directed towards her.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man has his hands clasped together in front of him.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    }
+  ],
+  "seconds": 26.74237353499484
+}

@@ -1,0 +1,80 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Wow, really?\"\nFace and body: The man's eyebrows raise slightly at the beginning of the phrase. His forehead shows a slight crease. His eyes widen a little. His mouth opens as he speaks, and his lips move to form the words. After speaking, his mouth closes and his lips purse slightly. His head tilts forward slightly as he speaks. His hands are clasped together in his lap.\nRest of the clip: A woman with blonde hair, wearing a red jacket, is sitting on a couch and looking at the man. She has a concerned expression on her face.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The man says, \"Wow, really?\""
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The man's eyebrows raise slightly at the beginning of the phrase."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The man's forehead shows a slight crease."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The man's eyes widen a little."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The man's mouth opens as he speaks."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The man's lips move to form the words."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "After speaking, the man's mouth closes."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "After speaking, the man's lips purse slightly."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The man's head tilts forward slightly as he speaks."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The man's hands are clasped together in his lap."
+      },
+      {
+        "claim_id": "r3_c11",
+        "action": "supported",
+        "text": "A woman with blonde hair is sitting on a couch."
+      },
+      {
+        "claim_id": "r3_c12",
+        "action": "supported",
+        "text": "The woman is wearing a red jacket."
+      },
+      {
+        "claim_id": "r3_c13",
+        "action": "supported",
+        "text": "The woman is looking at the man."
+      },
+      {
+        "claim_id": "r3_c14",
+        "action": "supported",
+        "text": "The woman has a concerned expression on her face."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.064000000245869e-06
+}

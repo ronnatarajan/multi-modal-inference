@@ -1,0 +1,54 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman is seen speaking into the phone, and her dialogue matches the claim.\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised while she speaks.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are directed forward and slightly to her right.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth opens as she speaks and then forms a smile.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's right hand is holding the phone receiver to her right ear.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's left hand is resting on her stomach.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman is propped up in bed by several pillows behind her back.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman maintains her position, holding the phone to her ear and smiling throughout the clip.\", \"correction\": null, \"claim_id\": \"r1_c8\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman is seen speaking into the phone, and her dialogue matches the claim.",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised while she speaks.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are directed forward and slightly to her right.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth opens as she speaks and then forms a smile.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's right hand is holding the phone receiver to her right ear.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's left hand is resting on her stomach.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is propped up in bed by several pillows behind her back.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman maintains her position, holding the phone to her ear and smiling throughout the clip.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    }
+  ],
+  "seconds": 23.43223888799548
+}

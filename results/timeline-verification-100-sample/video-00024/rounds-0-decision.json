@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_73_0",
+      "reply": "Thinking out loud: The man's consistent eye contact, combined with his attentive posture and responsive facial expressions, indicates that he is actively engaged in the conversation. His gaze shifting between thoughtful downward looks and soft smiles while maintaining focus on the other person supports the idea that he is both listening and emotionally involved. Therefore, interpretation A aligns better with the observed behaviors.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are focused and directed towards the person he is speaking to.",
+      "inference_A": "His eyes being focused and directed suggest engagement and attentiveness.",
+      "inference_B": "His eyes being focused and directed do not suggest engagement and attentiveness.",
+      "chosen_interpretation": "His eyes being focused and directed suggest engagement and attentiveness.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_73_1",
+      "reply": "Thinking out loud: The man's slumped posture, combined with his pensive expression, downward gaze, and moments of sadness, suggests a state of emotional vulnerability or low mood. While surprise might cause a momentary reaction, the sustained slumped posture and overall somber demeanor align more closely with a negative emotional state rather than surprise.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He stands with a slightly slumped posture.",
+      "inference_A": "The slightly slumped posture may indicate that he is feeling surprised or caught off guard.",
+      "inference_B": "The slightly slumped posture indicates that he is experiencing a negative emotion.",
+      "chosen_interpretation": "The slightly slumped posture indicates that he is experiencing a negative emotion.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_73_0",
+      "reply": "Thinking out loud: The man's consistent eye contact, combined with his attentive posture and responsive facial expressions, indicates that he is actively engaged in the conversation. His gaze shifting between thoughtful downward looks and soft smiles while maintaining focus on the other person supports the idea that he is both listening and emotionally involved. Therefore, interpretation A aligns better with the observed behaviors.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are focused and directed towards the person he is speaking to.",
+      "inference_A": "His eyes being focused and directed suggest engagement and attentiveness.",
+      "inference_B": "His eyes being focused and directed do not suggest engagement and attentiveness.",
+      "chosen_interpretation": "His eyes being focused and directed suggest engagement and attentiveness.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_73_1",
+      "reply": "Thinking out loud: The man's slumped posture, combined with his pensive expression, downward gaze, and moments of sadness, suggests a state of emotional vulnerability or low mood. While surprise might cause a momentary reaction, the sustained slumped posture and overall somber demeanor align more closely with a negative emotional state rather than surprise.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He stands with a slightly slumped posture.",
+      "inference_A": "The slightly slumped posture may indicate that he is feeling surprised or caught off guard.",
+      "inference_B": "The slightly slumped posture indicates that he is experiencing a negative emotion.",
+      "chosen_interpretation": "The slightly slumped posture indicates that he is experiencing a negative emotion.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.202640429139137
+}

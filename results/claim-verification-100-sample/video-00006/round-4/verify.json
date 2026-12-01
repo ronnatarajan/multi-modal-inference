@@ -1,0 +1,78 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r4_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman is seen speaking, and her mouth movements are synchronized with the audio of her saying, 'And our butts not hanging out.'\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are visibly raised at the beginning of her speech.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are visibly lowered at the end of her speech.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's forehead wrinkles are visible as she speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes are open as she speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes are closed at the end of her speech.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth is open as she speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth is closed at the end of her speech.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's cheeks move as she speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's arms are crossed throughout the clip.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man stands still throughout the clip.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is facing the woman throughout the clip.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "action": "supported",
+      "evidence": "The woman is seen speaking, and her mouth movements are synchronized with the audio of her saying, 'And our butts not hanging out.'",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c2",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised at the beginning of her speech.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c3",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly lowered at the end of her speech.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c4",
+      "action": "supported",
+      "evidence": "The woman's forehead wrinkles are visible as she speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c5",
+      "action": "supported",
+      "evidence": "The woman's eyes are open as she speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c6",
+      "action": "supported",
+      "evidence": "The woman's eyes are closed at the end of her speech.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c7",
+      "action": "supported",
+      "evidence": "The woman's mouth is open as she speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c8",
+      "action": "supported",
+      "evidence": "The woman's mouth is closed at the end of her speech.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c9",
+      "action": "supported",
+      "evidence": "The woman's cheeks move as she speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c10",
+      "action": "supported",
+      "evidence": "The woman's arms are crossed throughout the clip.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c11",
+      "action": "supported",
+      "evidence": "The man stands still throughout the clip.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c12",
+      "action": "supported",
+      "evidence": "The man is facing the woman throughout the clip.",
+      "correction": null
+    }
+  ],
+  "seconds": 34.89730519382283
+}

@@ -1,0 +1,125 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The scene opens in a living room with a yellow couch, a coffee table, and blinds covering the windows.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"A woman speaks, saying, 'I've been waiting so long to get on that body.'\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman looks towards the man while speaking.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"She stands with her hands on her hips initially, then moves her hands down to her thighs.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"On-screen text appears: 'special appearance by Elliott Gould as Jack Geller'.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman continues speaking, saying, 'and Christina Pickles as Judy Geller.'\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The on-screen text updates to display the second special appearance credit.\", \"correction\": null, \"claim_id\": \"c7\"}], \"timing\": {\"status\": \"unclear\", \"groups\": [[1], [2], [3]], \"moves\": {}, \"missing_evidence\": \"The audio of the woman speaking is not synchronized with the on-screen text. The text 'special appearance by Elliott Gould as Jack Geller' appears while she is speaking, but the text 'and Christina Pickles as Judy Geller' appears after she has finished speaking. The timing of the speech and the text display is inconsistent.\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The scene opens in a living room with a yellow couch, a coffee table, and blinds covering the windows.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "A woman speaks, saying, 'I've been waiting so long to get on that body.'",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman looks towards the man while speaking.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "She stands with her hands on her hips initially, then moves her hands down to her thighs.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "On-screen text appears: 'special appearance by Elliott Gould as Jack Geller'.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman continues speaking, saying, 'and Christina Pickles as Judy Geller.'",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The on-screen text updates to display the second special appearance credit.",
+        "correction": null,
+        "claim_id": "c7"
+      }
+    ],
+    "timing": {
+      "status": "unclear",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "moves": {},
+      "missing_evidence": "The audio of the woman speaking is not synchronized with the on-screen text. The text 'special appearance by Elliott Gould as Jack Geller' appears while she is speaking, but the text 'and Christina Pickles as Judy Geller' appears after she has finished speaking. The timing of the speech and the text display is inconsistent."
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene opens in a living room with a yellow couch, a coffee table, and blinds covering the windows."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "speech",
+          "text": "A woman speaks, saying, 'I've been waiting so long to get on that body.'"
+        },
+        {
+          "claim_id": "c3",
+          "moment": 2,
+          "kind": "face",
+          "text": "The woman looks towards the man while speaking."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "body",
+          "text": "She stands with her hands on her hips initially, then moves her hands down to her thighs."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "On-screen text appears: 'special appearance by Elliott Gould as Jack Geller'."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 3,
+          "kind": "speech",
+          "text": "The woman continues speaking, saying, 'and Christina Pickles as Judy Geller.'"
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "surroundings",
+          "text": "The on-screen text updates to display the second special appearance credit."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "timing_status": "unclear"
+    },
+    "converged": false
+  },
+  "seconds": 25.19911181135103
+}

@@ -1,0 +1,150 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the speech, and the visual shows the speaker's mouth moving in sync with the words.\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised in the video.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly lowered in the video.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead shows visible wrinkles in the video.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are visibly wide open in the video.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are visibly narrowed in the video.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is visibly open in the video.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is visibly closed in the video.\", \"correction\": null, \"claim_id\": \"r5_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips are visibly pursed in the video.\", \"correction\": null, \"claim_id\": \"r5_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips are visibly stretched in the video.\", \"correction\": null, \"claim_id\": \"r5_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's arms are visibly extended forward in the video.\", \"correction\": null, \"claim_id\": \"r5_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's arms are visibly retracted in the video.\", \"correction\": null, \"claim_id\": \"r5_c12\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are visibly open in the video.\", \"correction\": null, \"claim_id\": \"r5_c13\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are visibly closed in the video.\", \"correction\": null, \"claim_id\": \"r5_c14\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is visibly leaning forward in the video.\", \"correction\": null, \"claim_id\": \"r5_c15\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is visibly straightening in the video.\", \"correction\": null, \"claim_id\": \"r5_c16\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's legs are visibly shifting position in the video.\", \"correction\": null, \"claim_id\": \"r5_c17\"}, {\"action\": \"supported\", \"evidence\": \"A woman wearing a pink sweater is visibly sitting on a green couch in the video.\", \"correction\": null, \"claim_id\": \"r5_c18\"}, {\"action\": \"supported\", \"evidence\": \"The woman in the pink sweater is visibly standing up in the video.\", \"correction\": null, \"claim_id\": \"r5_c19\"}, {\"action\": \"supported\", \"evidence\": \"The woman in the pink sweater is visibly turning in the video.\", \"correction\": null, \"claim_id\": \"r5_c20\"}, {\"action\": \"supported\", \"evidence\": \"The woman in the pink sweater is visibly facing the other woman in the video.\", \"correction\": null, \"claim_id\": \"r5_c21\"}, {\"action\": \"supported\", \"evidence\": \"The other woman is visibly wearing a black sweater and black pants in the video.\", \"correction\": null, \"claim_id\": \"r5_c22\"}, {\"action\": \"supported\", \"evidence\": \"The other woman is visibly standing with her hands on her hips in the video.\", \"correction\": null, \"claim_id\": \"r5_c23\"}, {\"action\": \"supported\", \"evidence\": \"The other woman is visibly gesturing with her right hand in the video.\", \"correction\": null, \"claim_id\": \"r5_c24\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the speech, and the visual shows the speaker's mouth moving in sync with the words.",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised in the video.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly lowered in the video.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead shows visible wrinkles in the video.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are visibly wide open in the video.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are visibly narrowed in the video.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is visibly open in the video.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is visibly closed in the video.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips are visibly pursed in the video.",
+      "correction": null,
+      "claim_id": "r5_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips are visibly stretched in the video.",
+      "correction": null,
+      "claim_id": "r5_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's arms are visibly extended forward in the video.",
+      "correction": null,
+      "claim_id": "r5_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's arms are visibly retracted in the video.",
+      "correction": null,
+      "claim_id": "r5_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are visibly open in the video.",
+      "correction": null,
+      "claim_id": "r5_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are visibly closed in the video.",
+      "correction": null,
+      "claim_id": "r5_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is visibly leaning forward in the video.",
+      "correction": null,
+      "claim_id": "r5_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is visibly straightening in the video.",
+      "correction": null,
+      "claim_id": "r5_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's legs are visibly shifting position in the video.",
+      "correction": null,
+      "claim_id": "r5_c17"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman wearing a pink sweater is visibly sitting on a green couch in the video.",
+      "correction": null,
+      "claim_id": "r5_c18"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman in the pink sweater is visibly standing up in the video.",
+      "correction": null,
+      "claim_id": "r5_c19"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman in the pink sweater is visibly turning in the video.",
+      "correction": null,
+      "claim_id": "r5_c20"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman in the pink sweater is visibly facing the other woman in the video.",
+      "correction": null,
+      "claim_id": "r5_c21"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other woman is visibly wearing a black sweater and black pants in the video.",
+      "correction": null,
+      "claim_id": "r5_c22"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other woman is visibly standing with her hands on her hips in the video.",
+      "correction": null,
+      "claim_id": "r5_c23"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other woman is visibly gesturing with her right hand in the video.",
+      "correction": null,
+      "claim_id": "r5_c24"
+    }
+  ],
+  "seconds": 51.7489804639481
+}

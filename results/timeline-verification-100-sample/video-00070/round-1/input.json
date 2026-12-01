@@ -1,0 +1,55 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman with short red hair makes a series of hand gestures near her chest and then raises both index fingers."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "body",
+      "text": "The woman stands in front of a white refrigerator covered in magnets and photos, wearing a dark coat over a red top."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "In the background, there is a white refrigerator adorned with various items like photos, magnets, and a blue object. A shelf above holds jars and bottles. To the right is a light-colored door with two round knobs."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "speech",
+      "text": "No, no, the kiss was good."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "The woman stops gesturing, looks forward with a concerned expression, and points her right index finger upwards while speaking."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "She maintains her standing position but shifts her focus from her hands to pointing forward."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The scene remains unchanged, showing the same kitchen setting with the refrigerator and door."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

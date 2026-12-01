@@ -1,0 +1,66 @@
+{
+  "raw": "{\n  \"r2_c1\": \"audio_visual\",\n  \"r2_c2\": \"visual\",\n  \"r2_c3\": \"visual\",\n  \"r2_c4\": \"visual\",\n  \"r2_c5\": \"visual\",\n  \"r2_c6\": \"visual\",\n  \"r2_c7\": \"visual\",\n  \"r2_c8\": \"visual\",\n  \"r2_c9\": \"visual\",\n  \"r2_c10\": \"visual\",\n  \"r2_c11\": \"visual\",\n  \"r2_c12\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "text": "The speaker says, “The winner is...”.",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r2_c2",
+      "text": "The man's eyebrows are slightly furrowed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c3",
+      "text": "The man's eyes are looking down.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c4",
+      "text": "The man's mouth is closed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c5",
+      "text": "The man brings his right hand up to his mouth and covers it.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c6",
+      "text": "The man lowers his right hand.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c7",
+      "text": "The man brings his right hand up to his mouth again and covers it.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c8",
+      "text": "The man remains seated in a black recliner chair.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c9",
+      "text": "The man's hands are clasped in his lap.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c10",
+      "text": "The man brings his right hand up to his mouth and covers it.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c11",
+      "text": "The man lowers his right hand.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c12",
+      "text": "The man brings his right hand up to his mouth again and covers it.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 2.93060713307932
+}

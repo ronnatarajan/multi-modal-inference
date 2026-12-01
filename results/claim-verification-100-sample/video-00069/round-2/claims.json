@@ -1,0 +1,61 @@
+{
+  "raw": "{\n  \"r2_c1\": \"audio_visual\",\n  \"r2_c2\": \"visual\",\n  \"r2_c3\": \"visual\",\n  \"r2_c4\": \"visual\",\n  \"r2_c5\": \"visual\",\n  \"r2_c6\": \"visual\",\n  \"r2_c7\": \"visual\",\n  \"r2_c8\": \"visual\",\n  \"r2_c9\": \"visual\",\n  \"r2_c10\": \"visual\",\n  \"r2_c11\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "text": "The man says, \"I do not have feelings for Rachel, okay?\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r2_c2",
+      "text": "The man's eyebrows raise.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c3",
+      "text": "The man's eyebrows lower.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c4",
+      "text": "The man's forehead wrinkles.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c5",
+      "text": "The man's eyes look toward the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c6",
+      "text": "The man's mouth opens.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c7",
+      "text": "The man's mouth closes.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c8",
+      "text": "The man's right hand holds a grey jacket on his shoulder.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c9",
+      "text": "The man's left hand moves outward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c10",
+      "text": "The man's left hand moves back toward his body.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c11",
+      "text": "A woman with blonde hair is partially visible on the left side of the frame.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.6141640269197524
+}

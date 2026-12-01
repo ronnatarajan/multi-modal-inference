@@ -1,0 +1,133 @@
+{
+  "video": "video_106.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with blonde hair looks down with a sad expression."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors, likely in a living room, with a brown leather couch and wooden furniture visible."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 2,
+        "kind": "speech",
+        "text": "Wow, really?"
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "A man with dark hair smiles slightly while looking towards the woman."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man sits facing the woman, his hands clasped in front of him."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The background includes a closed wooden door and framed pictures on a purple wall."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "face",
+        "text": "The man's smile widens into a grin, showing his teeth, as he continues to speak."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "body",
+        "text": "He maintains his seated posture, leaning forward slightly."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The setting remains unchanged from the previous shot."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 4,
+        "kind": "face",
+        "text": "The man's expression shifts to surprise, with wide eyes and raised eyebrows, before returning to a slight smile."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "body",
+        "text": "His hands remain clasped in his lap."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "surroundings",
+        "text": "The indoor environment with the couch and door is still visible."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 5,
+        "kind": "face",
+        "text": "The man breaks into a broad, happy laugh, closing his eyes tightly."
+      },
+      {
+        "claim_id": "c14",
+        "moment": 5,
+        "kind": "body",
+        "text": "He leans back slightly in his seat while laughing."
+      },
+      {
+        "claim_id": "c15",
+        "moment": 5,
+        "kind": "surroundings",
+        "text": "The camera angle shows more of the couch and the woman sitting on it."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with blonde hair looks down with a sad expression.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place indoors, likely in a living room, with a brown leather couch and wooden furniture visible.\"}, {\"claim_id\": \"c3\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"Wow, really?\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"A man with dark hair smiles slightly while looking towards the woman.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man sits facing the woman, his hands clasped in front of him.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The background includes a closed wooden door and framed pictures on a purple wall.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The man's smile widens into a grin, showing his teeth, as he continues to speak.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"body\", \"text\": \"He maintains his seated posture, leaning forward slightly.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"The setting remains unchanged from the previous shot.\"}, {\"claim_id\": \"c10\", \"moment\": 4, \"kind\": \"face\", \"text\": \"The man's expression shifts to surprise, with wide eyes and raised eyebrows, before returning to a slight smile.\"}, {\"claim_id\": \"c11\", \"moment\": 4, \"kind\": \"body\", \"text\": \"His hands remain clasped in his lap.\"}, {\"claim_id\": \"c12\", \"moment\": 4, \"kind\": \"surroundings\", \"text\": \"The indoor environment with the couch and door is still visible.\"}, {\"claim_id\": \"c13\", \"moment\": 5, \"kind\": \"face\", \"text\": \"The man breaks into a broad, happy laugh, closing his eyes tightly.\"}, {\"claim_id\": \"c14\", \"moment\": 5, \"kind\": \"body\", \"text\": \"He leans back slightly in his seat while laughing.\"}, {\"claim_id\": \"c15\", \"moment\": 5, \"kind\": \"surroundings\", \"text\": \"The camera angle shows more of the couch and the woman sitting on it.\"}], \"groups\": [[1], [2], [3], [4], [5]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: A woman with blonde hair looks down with a sad expression.\n- Moment 1: The scene takes place indoors, likely in a living room, with a brown leather couch and wooden furniture visible.\n- Moment 2: Wow, really?\n- Moment 2: A man with dark hair smiles slightly while looking towards the woman.\n- Moment 2: The man sits facing the woman, his hands clasped in front of him.\n- Moment 2: The background includes a closed wooden door and framed pictures on a purple wall.\n- Moment 3: The man's smile widens into a grin, showing his teeth, as he continues to speak.\n- Moment 3: He maintains his seated posture, leaning forward slightly.\n- Moment 3: The setting remains unchanged from the previous shot.\n- Moment 4: The man's expression shifts to surprise, with wide eyes and raised eyebrows, before returning to a slight smile.\n- Moment 4: His hands remain clasped in his lap.\n- Moment 4: The indoor environment with the couch and door is still visible.\n- Moment 5: The man breaks into a broad, happy laugh, closing his eyes tightly.\n- Moment 5: He leans back slightly in his seat while laughing.\n- Moment 5: The camera angle shows more of the couch and the woman sitting on it.",
+  "predictions": [
+    {
+      "qid": "video_106_0",
+      "reply": "Thinking out loud: The man's slightly leaned-forward posture suggests he is attentive and focused on the woman, which is typically associated with engagement rather than discomfort. Additionally, his hands being clasped in his lap while maintaining eye contact and smiling indicates comfort and active participation in the conversation. Therefore, the interpretation that his body language reflects interest is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His hands are resting on his lap and his posture is slightly leaned forward.",
+      "inference_A": "His body language indicates discomfort and disinterest in the conversation.",
+      "inference_B": "His body language indicates engagement and interest in the conversation.",
+      "chosen_interpretation": "His body language indicates engagement and interest in the conversation.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

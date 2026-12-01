@@ -1,0 +1,98 @@
+{
+  "video": "video_280.mp4",
+  "k": 3,
+  "actual_rounds": 3,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I do not have feelings for Rachel, okay?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man's mouth is open as he speaks emphatically."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man holds a grey hoodie over his left shoulder with his right hand and gestures with his left hand while speaking."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "A green door with the number '20' is visible behind the man."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man looks down and away from the woman, appearing exasperated."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man lowers his gesturing hand and keeps holding the hoodie over his shoulder."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene remains unchanged."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "unclear"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"I do not have feelings for Rachel, okay?\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man's mouth is open as he speaks emphatically.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man holds a grey hoodie over his left shoulder with his right hand and gestures with his left hand while speaking.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"A green door with the number '20' is visible behind the man.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man looks down and away from the woman, appearing exasperated.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man lowers his gesturing hand and keeps holding the hoodie over his shoulder.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The scene remains unchanged.\"}], \"groups\": [[1], [2]], \"timing_status\": \"unclear\"}",
+  "final_claims": "- Moment 1 (timing uncertain): I do not have feelings for Rachel, okay?\n- Moment 1 (timing uncertain): The man's mouth is open as he speaks emphatically.\n- Moment 1 (timing uncertain): The man holds a grey hoodie over his left shoulder with his right hand and gestures with his left hand while speaking.\n- Moment 1 (timing uncertain): A green door with the number '20' is visible behind the man.\n- Moment 2 (timing uncertain): The man looks down and away from the woman, appearing exasperated.\n- Moment 2 (timing uncertain): The man lowers his gesturing hand and keeps holding the hoodie over his shoulder.\n- Moment 2 (timing uncertain): The scene remains unchanged.",
+  "predictions": [
+    {
+      "qid": "video_280_0",
+      "reply": "Thinking out loud: The furrowed eyebrows, combined with the man's emphatic tone and exasperated expression, suggest he is emotionally engaged and possibly concerned about the topic. This aligns more closely with interpretation B, as furrowed brows often signal concentration or worry, especially when paired with his visible frustration. Interpretation A contradicts the emotional cues present in his facial expression and body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows do not indicate that he is focused or worried about the topic of discussion.",
+      "inference_B": "The furrowed eyebrows indicate that he is focused and possibly worried about the topic of discussion.",
+      "chosen_interpretation": "The furrowed eyebrows indicate that he is focused and possibly worried about the topic of discussion.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_280_1",
+      "reply": "Thinking out loud: The man is speaking emphatically, as noted in the observations, and his mouth being open aligns with the intensity of his delivery. This suggests he is not just speaking but doing so with force, which supports Interpretation A. While the mouth could be open for other reasons, the context of his emphatic tone makes shouting or forceful speech more likely.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is open.",
+      "inference_A": "His mouth being open suggests he is shouting or speaking forcefully.",
+      "inference_B": "His mouth being open does not suggest that he is shouting or speaking forcefully.",
+      "chosen_interpretation": "His mouth being open suggests he is shouting or speaking forcefully.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_280_2",
+      "reply": "Thinking out loud: The man's open mouth, emphatic speech, and tense facial expression together suggest strong emotional arousal. While tension can indicate various emotions, the combination with his forceful tone and exasperated glance away points more toward frustration or anger rather than a neutral or positive state.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression does not suggest he is feeling anger.",
+      "inference_B": "The tense facial expression suggests he is feeling anger.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

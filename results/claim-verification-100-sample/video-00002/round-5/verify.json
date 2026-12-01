@@ -1,0 +1,96 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r5_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's mouth opens and closes in sync with the audio, clearly saying the words.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyebrows are visibly raised at the beginning of the clip.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyebrows are visibly lowered after being raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's forehead shows visible wrinkles when her eyebrows are raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyes look upward at the beginning of the clip.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyes look forward after looking upward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's mouth opens wide at the beginning of the clip.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's mouth closes after being open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's lips purse together after her mouth closes.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's lips open again after pursing.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's right hand moves outward from her body.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's right hand moves back towards her body.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c13\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's left hand is holding a white cup.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c14\",\n    \"action\": \"supported\",\n    \"evidence\": \"A man in a dark suit is standing with his back to the camera.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c15\",\n    \"action\": \"supported\",\n    \"evidence\": \"A woman with short blonde hair is standing behind the speaker.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "action": "supported",
+      "evidence": "The speaker's mouth opens and closes in sync with the audio, clearly saying the words.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c2",
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised at the beginning of the clip.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c3",
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly lowered after being raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c4",
+      "action": "supported",
+      "evidence": "The speaker's forehead shows visible wrinkles when her eyebrows are raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c5",
+      "action": "supported",
+      "evidence": "The speaker's eyes look upward at the beginning of the clip.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c6",
+      "action": "supported",
+      "evidence": "The speaker's eyes look forward after looking upward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c7",
+      "action": "supported",
+      "evidence": "The speaker's mouth opens wide at the beginning of the clip.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c8",
+      "action": "supported",
+      "evidence": "The speaker's mouth closes after being open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c9",
+      "action": "supported",
+      "evidence": "The speaker's lips purse together after her mouth closes.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c10",
+      "action": "supported",
+      "evidence": "The speaker's lips open again after pursing.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c11",
+      "action": "supported",
+      "evidence": "The speaker's right hand moves outward from her body.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c12",
+      "action": "supported",
+      "evidence": "The speaker's right hand moves back towards her body.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c13",
+      "action": "supported",
+      "evidence": "The speaker's left hand is holding a white cup.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c14",
+      "action": "supported",
+      "evidence": "A man in a dark suit is standing with his back to the camera.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c15",
+      "action": "supported",
+      "evidence": "A woman with short blonde hair is standing behind the speaker.",
+      "correction": null
+    }
+  ],
+  "seconds": 41.8163394597359
+}

@@ -1,0 +1,46 @@
+{
+  "raw": "{\n  \"r4_c1\": \"audio_visual\",\n  \"r4_c2\": \"visual\",\n  \"r4_c3\": \"visual\",\n  \"r4_c4\": \"visual\",\n  \"r4_c5\": \"visual\",\n  \"r4_c6\": \"visual\",\n  \"r4_c7\": \"visual\",\n  \"r4_c8\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "text": "The woman says, “Tell me something, Joey.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r4_c2",
+      "text": "The woman's eyes are closed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c3",
+      "text": "The woman's mouth is open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c4",
+      "text": "The woman's arms are crossed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c5",
+      "text": "The woman uncrosses her arms.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c6",
+      "text": "The woman moves her legs.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c7",
+      "text": "The woman moves her arms and hands.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c8",
+      "text": "A man sits on the couch next to the woman.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.005811593029648
+}

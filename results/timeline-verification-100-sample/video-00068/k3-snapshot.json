@@ -1,0 +1,120 @@
+{
+  "video": "video_278.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "No."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man looks slightly upward and to his right with his mouth open as he speaks."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands still with his hands in his pockets."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors in what appears to be a living room. Two brown leather recliner chairs are prominent in the foreground. A wooden cabinet is to the left of the frame. In the background, there is a yellow couch, a guitar leaning"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "speech",
+        "text": "No, I'm just tired."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man turns his head further to his right while speaking, then returns his gaze forward."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man remains standing with his hands in his pockets."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The camera begins to pan slowly from left to right, revealing more of the room including a purple CD tower, a poster on the wall, and a window with blinds."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "speech",
+        "text": "I don't know."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "face",
+        "text": "The man's expression becomes pensive as he looks off to his right."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 3,
+        "kind": "body",
+        "text": "The man shifts his weight slightly but keeps his hands in his pockets."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "As the camera continues its slow pan to the right, a microwave oven comes into view on a counter in the far right corner of the room."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"No.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man looks slightly upward and to his right with his mouth open as he speaks.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man stands still with his hands in his pockets.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place indoors in what appears to be a living room. Two brown leather recliner chairs are prominent in the foreground. A wooden cabinet is to the left of the frame. In the background, there is a yellow couch, a guitar leaning\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"No, I'm just tired.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man turns his head further to his right while speaking, then returns his gaze forward.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man remains standing with his hands in his pockets.\"}, {\"claim_id\": \"c8\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The camera begins to pan slowly from left to right, revealing more of the room including a purple CD tower, a poster on the wall, and a window with blinds.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"speech\", \"text\": \"I don't know.\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The man's expression becomes pensive as he looks off to his right.\"}, {\"claim_id\": \"c11\", \"moment\": 3, \"kind\": \"body\", \"text\": \"The man shifts his weight slightly but keeps his hands in his pockets.\"}, {\"claim_id\": \"c12\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"As the camera continues its slow pan to the right, a microwave oven comes into view on a counter in the far right corner of the room.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: No.\n- Moment 1: A man looks slightly upward and to his right with his mouth open as he speaks.\n- Moment 1: The man stands still with his hands in his pockets.\n- Moment 1: The scene takes place indoors in what appears to be a living room. Two brown leather recliner chairs are prominent in the foreground. A wooden cabinet is to the left of the frame. In the background, there is a yellow couch, a guitar leaning\n- Moment 2: No, I'm just tired.\n- Moment 2: The man turns his head further to his right while speaking, then returns his gaze forward.\n- Moment 2: The man remains standing with his hands in his pockets.\n- Moment 2: The camera begins to pan slowly from left to right, revealing more of the room including a purple CD tower, a poster on the wall, and a window with blinds.\n- Moment 3: I don't know.\n- Moment 3: The man's expression becomes pensive as he looks off to his right.\n- Moment 3: The man shifts his weight slightly but keeps his hands in his pockets.\n- Moment 3: As the camera continues its slow pan to the right, a microwave oven comes into view on a counter in the far right corner of the room.",
+  "predictions": [
+    {
+      "qid": "video_278_0",
+      "reply": "Thinking out loud: The man's slightly open mouth and raised eyebrows are classic indicators of surprise or confusion in facial expression. These cues, combined with his hesitant verbal responses (\"No,\" \"I'm just tired,\" \"I don't know\"), suggest he is uncertain or taken aback by something. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is slightly open and his eyebrows are raised.",
+      "inference_A": "His facial expression suggests he is feeling surprised or confused.",
+      "inference_B": "His facial expression does not suggest that he is feeling surprised or confused.",
+      "chosen_interpretation": "His facial expression suggests he is feeling surprised or confused.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_278_1",
+      "reply": "Thinking out loud: The man's eyes being downcast and his mouth turned downwards are classic indicators of negative emotions such as sadness or disappointment. These facial cues, especially when combined with his hesitant verbal responses (\"No,\" \"I'm just tired,\" \"I don't know\"), suggest a state of low mood or emotional fatigue. Interpretation A aligns more closely with these nonverbal and verbal signals.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are slightly downcast and his mouth is turned downwards.",
+      "inference_A": "He seems to be feeling a bit of sadness or disappointment.",
+      "inference_B": "He does not seem to be feeling a bit of sadness or disappointment.",
+      "chosen_interpretation": "He seems to be feeling a bit of sadness or disappointment.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

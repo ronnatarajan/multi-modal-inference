@@ -1,0 +1,59 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I know it sounds crazy.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A man with dark hair looks towards his right, speaking with his mouth open and eyebrows raised.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man gestures with his left hand while talking.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"In the background, there is a poster with Cyrillic text on the wall.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man closes his mouth and listens intently, looking slightly down and then back up.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man stops gesturing and stands still, listening.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene remains unchanged from the previous moment.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I know it sounds crazy."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with dark hair looks towards his right, speaking with his mouth open and eyebrows raised."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man gestures with his left hand while talking."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a poster with Cyrillic text on the wall."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man closes his mouth and listens intently, looking slightly down and then back up."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man stops gesturing and stands still, listening."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene remains unchanged from the previous moment."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 17.832363305002218
+}

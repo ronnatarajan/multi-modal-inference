@@ -1,0 +1,90 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a male voice saying, 'Check it out, check it out, check it out, check it out, check it out.'\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised and lowered in time with the speech.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead shows visible wrinkles, particularly when he raises his eyebrows.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are seen widening and narrowing as he speaks.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth opens and closes as he enunciates the words.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's head moves slightly from side to side as he speaks.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's arms are bent at the elbows, and his hands move up and down as he gestures.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands move up and down as he gestures.\", \"correction\": null, \"claim_id\": \"r5_c8\"}, {\"action\": \"supported\", \"evidence\": \"A man in a black jacket walks into a room holding a stack of papers.\", \"correction\": null, \"claim_id\": \"r5_c9\"}, {\"action\": \"supported\", \"evidence\": \"The man walks past a woman with long curly hair.\", \"correction\": null, \"claim_id\": \"r5_c10\"}, {\"action\": \"supported\", \"evidence\": \"The man walks past a woman with long blonde hair.\", \"correction\": null, \"claim_id\": \"r5_c11\"}, {\"action\": \"supported\", \"evidence\": \"The man continues walking, passing by a man sitting at a table.\", \"correction\": null, \"claim_id\": \"r5_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man walks past a woman sitting on a couch.\", \"correction\": null, \"claim_id\": \"r5_c13\"}, {\"action\": \"supported\", \"evidence\": \"The man stops and hands a paper to the woman on the couch.\", \"correction\": null, \"claim_id\": \"r5_c14\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains a male voice saying, 'Check it out, check it out, check it out, check it out, check it out.'",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised and lowered in time with the speech.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead shows visible wrinkles, particularly when he raises his eyebrows.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are seen widening and narrowing as he speaks.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth opens and closes as he enunciates the words.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's head moves slightly from side to side as he speaks.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's arms are bent at the elbows, and his hands move up and down as he gestures.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands move up and down as he gestures.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "A man in a black jacket walks into a room holding a stack of papers.",
+      "correction": null,
+      "claim_id": "r5_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man walks past a woman with long curly hair.",
+      "correction": null,
+      "claim_id": "r5_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man walks past a woman with long blonde hair.",
+      "correction": null,
+      "claim_id": "r5_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man continues walking, passing by a man sitting at a table.",
+      "correction": null,
+      "claim_id": "r5_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man walks past a woman sitting on a couch.",
+      "correction": null,
+      "claim_id": "r5_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man stops and hands a paper to the woman on the couch.",
+      "correction": null,
+      "claim_id": "r5_c14"
+    }
+  ],
+  "seconds": 33.26856812800543
+}

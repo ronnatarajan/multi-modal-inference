@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_299_0",
+      "reply": "Thinking out loud: The furrowed brow and downward gaze are classic indicators of negative emotions such as sadness or distress. Combined with the hand covering the mouth—a gesture often associated with suppressing emotion—these cues strongly suggest the speaker is experiencing sadness rather than a neutral or positive state. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "There is a furrowed brow and a downward gaze.",
+      "inference_A": "The facial expression indicates the speaker is feeling sadness.",
+      "inference_B": "The facial expression does not indicate that the speaker is feeling sadness.",
+      "chosen_interpretation": "The facial expression indicates the speaker is feeling sadness.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_299_0",
+      "reply": "Thinking out loud: The furrowed brow and downward gaze are classic indicators of negative emotions such as sadness or distress. Combined with the hand covering the mouth—a gesture often associated with suppressing emotion—these cues strongly suggest the speaker is experiencing sadness rather than a neutral or positive state. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "There is a furrowed brow and a downward gaze.",
+      "inference_A": "The facial expression indicates the speaker is feeling sadness.",
+      "inference_B": "The facial expression does not indicate that the speaker is feeling sadness.",
+      "chosen_interpretation": "The facial expression indicates the speaker is feeling sadness.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 3.4776636360038538
+}

@@ -1,0 +1,41 @@
+{
+  "raw": "{\n  \"r3_c1\": \"audio_visual\",\n  \"r3_c2\": \"visual\",\n  \"r3_c3\": \"visual\",\n  \"r3_c4\": \"visual\",\n  \"r3_c5\": \"visual\",\n  \"r3_c6\": \"visual\",\n  \"r3_c7\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r3_c1",
+      "text": "The speaker says, \"Are you sure?\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r3_c2",
+      "text": "The man's head turns slightly to his right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c3",
+      "text": "The man's eyebrows raise and lower.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c4",
+      "text": "The man's eyes look to his right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c5",
+      "text": "The man's mouth opens slightly and then closes.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c6",
+      "text": "The man's head turns back to the front.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c7",
+      "text": "The scene changes to a different man sitting at a table.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.2821254290029174
+}

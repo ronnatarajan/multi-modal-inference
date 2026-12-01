@@ -1,0 +1,80 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"A man with short brown hair looks towards a woman.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man stands next to a large grey pillar, wearing a dark suit jacket over a white collared shirt and a patterned tie.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"In the background, other people are present, including a woman in a red top standing near the man.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"A male voice says, 'Richard used to do it, didn't he?'\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man's expression shifts from neutral to slightly questioning as he speaks.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He remains mostly still, looking at the woman beside him.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene appears to be indoors, possibly at a party or gathering.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man turns his head more directly toward the woman, listening intently.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"His posture is relaxed but engaged as he converses with her.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"Other guests are visible in the dimly lit background behind the man.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with short brown hair looks towards a woman."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands next to a large grey pillar, wearing a dark suit jacket over a white collared shirt and a patterned tie."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, other people are present, including a woman in a red top standing near the man."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "A male voice says, 'Richard used to do it, didn't he?'"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man's expression shifts from neutral to slightly questioning as he speaks."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He remains mostly still, looking at the woman beside him."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene appears to be indoors, possibly at a party or gathering."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "The man turns his head more directly toward the woman, listening intently."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "His posture is relaxed but engaged as he converses with her."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "Other guests are visible in the dimly lit background behind the man."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 26.91843830095604
+}

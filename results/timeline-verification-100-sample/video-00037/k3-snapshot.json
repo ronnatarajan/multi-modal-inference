@@ -1,0 +1,81 @@
+{
+  "video": "video_147.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I I I can do that."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man on the left has his mouth open while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man on the right gestures with his hand towards the other man."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "After the cut, the scene shows two men standing in what appears to be a hotel room."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man on the right stands with his back mostly to the camera, gesturing with both hands."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man on the left stands with his hands by his sides, looking at the other man."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"I I I can do that.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man on the left has his mouth open while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man on the right gestures with his hand towards the other man.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"After the cut, the scene shows two men standing in what appears to be a hotel room.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man on the right stands with his back mostly to the camera, gesturing with both hands.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man on the left stands with his hands by his sides, looking at the other man.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: I I I can do that.\n- Moment 1: The man on the left has his mouth open while speaking.\n- Moment 1: The man on the right gestures with his hand towards the other man.\n- Moment 2: After the cut, the scene shows two men standing in what appears to be a hotel room.\n- Moment 2: The man on the right stands with his back mostly to the camera, gesturing with both hands.\n- Moment 2: The man on the left stands with his hands by his sides, looking at the other man.",
+  "predictions": [
+    {
+      "qid": "video_147_0",
+      "reply": "Thinking out loud: A tense and confrontational posture typically involves rigid body positioning, direct orientation toward the other person, and possibly aggressive gestures, which are more consistent with negative emotions like anger. Surprise or joy usually manifests through open, expansive gestures and relaxed or reactive postures, not tension. Given the man's stance and hand movements, the interpretation aligning with anger is more plausible.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man's posture is tense and confrontational.",
+      "inference_A": "His posture is tense and confrontational, indicating that he is feeling anger.",
+      "inference_B": "His posture is tense and confrontational, indicating that he is feeling surprised or joyful about something unexpected.",
+      "chosen_interpretation": "His posture is tense and confrontational, indicating that he is feeling anger.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_147_1",
+      "reply": "Thinking out loud: The man's serious facial expression, combined with his active hand gestures and engaged posture, suggests he is deeply involved in the conversation rather than expressing anger. Since there is no evidence of emotional escalation or aggressive body language, the interpretation aligning the expression with concentration or thought is more consistent with the observed behavior. The mention of surprise or joy in the alternative interpretation, however, is not supported by the serious expression or the context of the interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has a serious facial expression.",
+      "inference_A": "The serious facial expression indicates that he is likely feeling anger or frustration.",
+      "inference_B": "The serious facial expression may be a sign of concentration or deep thought, rather than anger or frustration, especially given the speaker's feelings of surprise and/or joy.",
+      "chosen_interpretation": "The serious facial expression may be a sign of concentration or deep thought, rather than anger or frustration, especially given the speaker's feelings of surprise and/or joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

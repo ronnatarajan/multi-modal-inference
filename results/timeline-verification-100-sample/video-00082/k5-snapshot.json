@@ -1,0 +1,100 @@
+{
+  "video": "video_333.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Nothing."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman wearing an eyepatch looks down and then up towards a man while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The woman stands next to a man, leaning against a stone wall with her right hand resting on it."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "Nothing."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman turns her head slightly to her left, looking away from the man."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man stands beside the woman, his hands clasped in front of him, listening."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "face",
+        "text": "The woman raises her left hand to touch the side of her head near her ear."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "body",
+        "text": "The man remains standing still, watching the woman."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 4,
+        "kind": "face",
+        "text": "The woman lowers her hand and looks back towards the man."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 4,
+        "kind": "body",
+        "text": "The man shifts his weight slightly but keeps his gaze on the woman."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Nothing.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman wearing an eyepatch looks down and then up towards a man while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The woman stands next to a man, leaning against a stone wall with her right hand resting on it.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"Nothing.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The woman turns her head slightly to her left, looking away from the man.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man stands beside the woman, his hands clasped in front of him, listening.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The woman raises her left hand to touch the side of her head near her ear.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"body\", \"text\": \"The man remains standing still, watching the woman.\"}, {\"claim_id\": \"c9\", \"moment\": 4, \"kind\": \"face\", \"text\": \"The woman lowers her hand and looks back towards the man.\"}, {\"claim_id\": \"c10\", \"moment\": 4, \"kind\": \"body\", \"text\": \"The man shifts his weight slightly but keeps his gaze on the woman.\"}], \"groups\": [[1], [2], [3], [4]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Nothing.\n- Moment 1: A woman wearing an eyepatch looks down and then up towards a man while speaking.\n- Moment 1: The woman stands next to a man, leaning against a stone wall with her right hand resting on it.\n- Moment 2: Nothing.\n- Moment 2: The woman turns her head slightly to her left, looking away from the man.\n- Moment 2: The man stands beside the woman, his hands clasped in front of him, listening.\n- Moment 3: The woman raises her left hand to touch the side of her head near her ear.\n- Moment 3: The man remains standing still, watching the woman.\n- Moment 4: The woman lowers her hand and looks back towards the man.\n- Moment 4: The man shifts his weight slightly but keeps his gaze on the woman.",
+  "predictions": [
+    {
+      "qid": "video_333_0",
+      "reply": "Thinking out loud: The woman's focused gaze, combined with her leaning posture and deliberate hand movements, suggests she is engaged and attentive rather than anxious. Her brief glance away and return to the man indicate thoughtfulness or emphasis, not avoidance due to tension. Therefore, the focused gaze aligns more with confidence than with caution.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She has a focused gaze.",
+      "inference_A": "She does not appear tense and cautious.",
+      "inference_B": "She appears tense and cautious.",
+      "chosen_interpretation": "She does not appear tense and cautious.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

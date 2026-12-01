@@ -1,0 +1,87 @@
+{
+  "video": "video_9.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "That's great."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man wearing a brown cap looks down with a neutral expression."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man holds a white piece of paper in his hand."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a brick wall, a shelf with purple flowers, and various items including cups and bottles."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "A different man sits on a couch, smiling broadly while looking at a photograph he is holding."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He points at the photo with his right index finger."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The man is sitting on a textured gray couch with striped pillows behind him. The photograph shows a young man's face, and the name 'JOEY TRIBIANI' is printed below it."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"That's great.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man wearing a brown cap looks down with a neutral expression.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man holds a white piece of paper in his hand.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, there is a brick wall, a shelf with purple flowers, and various items including cups and bottles.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"A different man sits on a couch, smiling broadly while looking at a photograph he is holding.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He points at the photo with his right index finger.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The man is sitting on a textured gray couch with striped pillows behind him. The photograph shows a young man's face, and the name 'JOEY TRIBIANI' is printed below it.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: That's great.\n- Moment 1: A man wearing a brown cap looks down with a neutral expression.\n- Moment 1: The man holds a white piece of paper in his hand.\n- Moment 1: In the background, there is a brick wall, a shelf with purple flowers, and various items including cups and bottles.\n- Moment 2: A different man sits on a couch, smiling broadly while looking at a photograph he is holding.\n- Moment 2: He points at the photo with his right index finger.\n- Moment 2: The man is sitting on a textured gray couch with striped pillows behind him. The photograph shows a young man's face, and the name 'JOEY TRIBIANI' is printed below it.",
+  "predictions": [
+    {
+      "qid": "video_9_0",
+      "reply": "Thinking out loud: The man is smiling broadly and pointing at the photograph with a warm, engaged expression, which suggests genuine happiness. There are no signs of irony or tension in his facial expression or body language, and the context of the photo (showing a person named 'JOEY TRIBIANI') implies a personal or nostalgic connection rather than mockery.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker is holding a photograph and smiling.",
+      "inference_A": "He appears to be happy and content while looking at the photograph.",
+      "inference_B": "He is smiling in a sarcastic or mocking way while holding the photograph.",
+      "chosen_interpretation": "He appears to be happy and content while looking at the photograph.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_9_1",
+      "reply": "Thinking out loud: The man is smiling broadly and pointing at the photograph with a warm, engaged expression, which indicates positive emotions. Holding a photo with a joyful demeanor typically reflects fondness or happiness, not repulsion. Therefore, the interpretation that he is reminiscing about a happy memory fits the observed body language better.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is holding a photograph.",
+      "inference_A": "The way he is holding the photograph suggests that he is repulsed by the memory associated with it.",
+      "inference_B": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "chosen_interpretation": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

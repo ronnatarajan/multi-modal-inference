@@ -1,0 +1,63 @@
+{
+  "video": "video_14.mp4",
+  "k": 5,
+  "description": "Speech: \"Now you hate me too.\"\nFace and body: The woman's eyebrows are raised and drawn together. Her forehead is wrinkled. Her eyes are squeezed shut and then open slightly. Her nose is wrinkled. Her cheeks are raised. Her mouth is open wide, then closes slightly, then opens again. Her head is tilted back. Her right hand moves from her chest to her shoulder.\nRest of the clip: A man sits next to the woman, looking at her. He raises his right hand and gestures towards her shoulder.",
+  "final_claims": "- The woman says, \"Now you hate me too.\"\n- The woman's eyebrows are raised.\n- The woman's eyebrows are drawn together.\n- The woman's forehead is wrinkled.\n- The woman's eyes are squeezed shut.\n- The woman's eyes open slightly.\n- The woman's nose is wrinkled.\n- The woman's cheeks are raised.\n- The woman's mouth is open wide.\n- The woman's mouth closes slightly.\n- The woman's mouth opens again.\n- The woman's head is tilted back.\n- The woman's right hand moves from her chest to her shoulder.\n- A man sits next to the woman.\n- The man looks at the woman.\n- The man raises his right hand.\n- The man gestures towards the woman's shoulder.",
+  "predictions": [
+    {
+      "qid": "video_14_0",
+      "reply": "Thinking out loud: The woman's furrowed brows, combined with other facial cues like wrinkled forehead, squeezed eyes, and open mouth, suggest emotional distress rather than disgust. Her statement, \"Now you hate me too,\" and the context of the interaction with the man imply she is feeling vulnerable and emotionally hurt, which aligns more with worry or upset than disgust.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are often furrowed.",
+      "inference_A": "Furrowed brows indicate that she is feeling disgusted.",
+      "inference_B": "Furrowed brows suggest that she is feeling worried, anxious, or upset.",
+      "chosen_interpretation": "Furrowed brows suggest that she is feeling worried, anxious, or upset.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_14_1",
+      "reply": "Thinking out loud: The woman's mouth is frequently opening and closing, which, combined with her facial expressions like wrinkled forehead and squeezed eyes, suggests emotional distress rather than aggression. Her body language, including the hand moving from her chest to her shoulder and head tilted back, indicates vulnerability and an attempt to communicate pain or sadness. This context supports the interpretation that she is expressing deep emotion, possibly crying or trying to articulate her feelings, rather than shouting in frustration.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman's mouth is often open.",
+      "inference_A": "An open mouth could indicate that she is crying or trying to express her feelings through speech.",
+      "inference_B": "An open mouth could indicate that she is shouting or expressing frustration.",
+      "chosen_interpretation": "An open mouth could indicate that she is crying or trying to express her feelings through speech.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_14_2",
+      "reply": "Thinking out loud: The woman's facial expressions, including wrinkled forehead, squeezed eyes, and raised cheeks, are consistent with genuine crying, which typically reflects sadness. Her body language, such as the hand moving from her chest to her shoulder and her head tilted back, further supports emotional distress rather than feigned or performative crying. These cues align more closely with interpretation A.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is seen crying.",
+      "inference_A": "Her crying indicates that she is feeling sadness.",
+      "inference_B": "Her crying does not indicate that she is feeling sadness.",
+      "chosen_interpretation": "Her crying indicates that she is feeling sadness.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_14_3",
+      "reply": "Thinking out loud: The woman's facial expressions, including wrinkled forehead, squeezed eyes, and raised cheeks, suggest strong emotional distress. Combined with her statement, \"Now you hate me too,\" and the dramatic mouth movements, it indicates she is expressing something deeply upsetting. Therefore, her mouth movements align with emotional speech rather than neutral conversation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth movements show that she is speaking.",
+      "inference_A": "Her mouth movements do not show that she is speaking about something upsetting or emotional.",
+      "inference_B": "Her mouth movements show that she is speaking about something upsetting or emotional.",
+      "chosen_interpretation": "Her mouth movements show that she is speaking about something upsetting or emotional.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_14_4",
+      "reply": "Thinking out loud: The woman's facial expressions, including wrinkled forehead, squeezed eyes, and raised cheeks, are consistent with crying due to emotional pain rather than disgust. Additionally, her statement, \"Now you hate me too,\" indicates a personal and emotional context, aligning more with distress than disgust. The physical gestures, such as moving her hand from her chest to her shoulder, further suggest vulnerability and emotional reaction rather than revulsion.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She is crying.",
+      "inference_A": "Crying suggests she is expressing distress and emotional pain.",
+      "inference_B": "Crying may indicate that she is feeling disgusted by a situation or event.",
+      "chosen_interpretation": "Crying suggests she is expressing distress and emotional pain.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

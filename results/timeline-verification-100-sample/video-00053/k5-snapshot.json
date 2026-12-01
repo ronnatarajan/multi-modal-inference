@@ -1,0 +1,76 @@
+{
+  "video": "video_224.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I'm sorry, I can't do this. I'm just not an actor."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman looks distressed, her brow is furrowed, and she speaks with a pleading expression."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She holds the man's hand with both of hers, gripping it tightly."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are standing in what appears to be a hospital corridor with green tiled walls. Medical supplies are stored on shelves in the background."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman's expression shifts from distress to surprise and then to a more confident, slightly smiling demeanor as she begins to speak again."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She releases his right hand but keeps holding his left hand with her right hand while gesturing with her free hand."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The setting remains unchanged: a hospital corridor with green tiled walls and medical supplies on shelves."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"I'm sorry, I can't do this. I'm just not an actor.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The woman looks distressed, her brow is furrowed, and she speaks with a pleading expression.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She holds the man's hand with both of hers, gripping it tightly.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"They are standing in what appears to be a hospital corridor with green tiled walls. Medical supplies are stored on shelves in the background.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The woman's expression shifts from distress to surprise and then to a more confident, slightly smiling demeanor as she begins to speak again.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She releases his right hand but keeps holding his left hand with her right hand while gesturing with her free hand.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The setting remains unchanged: a hospital corridor with green tiled walls and medical supplies on shelves.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: I'm sorry, I can't do this. I'm just not an actor.\n- Moment 1: The woman looks distressed, her brow is furrowed, and she speaks with a pleading expression.\n- Moment 1: She holds the man's hand with both of hers, gripping it tightly.\n- Moment 1: They are standing in what appears to be a hospital corridor with green tiled walls. Medical supplies are stored on shelves in the background.\n- Moment 2: The woman's expression shifts from distress to surprise and then to a more confident, slightly smiling demeanor as she begins to speak again.\n- Moment 2: She releases his right hand but keeps holding his left hand with her right hand while gesturing with her free hand.\n- Moment 2: The setting remains unchanged: a hospital corridor with green tiled walls and medical supplies on shelves.",
+  "predictions": [
+    {
+      "qid": "video_224_0",
+      "reply": "Thinking out loud: The woman transitions from a distressed and pleading state to one of confidence and engagement, suggesting she is actively processing and responding to the conversation. Her wide, focused eyes align more with deep attention and emotional investment rather than excitement, especially given the serious hospital setting and her earlier emotional state. This supports attentiveness over enthusiasm.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are wide and focused.",
+      "inference_A": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "inference_B": "Her eyes being wide and focused indicate excitement and enthusiasm about the topic being discussed.",
+      "chosen_interpretation": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

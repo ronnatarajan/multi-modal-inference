@@ -1,0 +1,90 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open and moving in sync with the audio, and the words spoken match the transcript.\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised, especially when she says 'fifty dollars'.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly furrowed, especially when she says 'fifty dollars'.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead has visible wrinkles, especially when she says 'fifty dollars'.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide open.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are looking forward, towards the other woman.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips are parted.\", \"correction\": null, \"claim_id\": \"r5_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand is raised and moving as she speaks.\", \"correction\": null, \"claim_id\": \"r5_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand is moving as she speaks.\", \"correction\": null, \"claim_id\": \"r5_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's left hand is on her hip.\", \"correction\": null, \"claim_id\": \"r5_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is leaning forward.\", \"correction\": null, \"claim_id\": \"r5_c12\"}, {\"action\": \"supported\", \"evidence\": \"A woman with blonde hair is sitting next to the speaker.\", \"correction\": null, \"claim_id\": \"r5_c13\"}, {\"action\": \"supported\", \"evidence\": \"The blonde-haired woman is looking at the speaker.\", \"correction\": null, \"claim_id\": \"r5_c14\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open and moving in sync with the audio, and the words spoken match the transcript.",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised, especially when she says 'fifty dollars'.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly furrowed, especially when she says 'fifty dollars'.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead has visible wrinkles, especially when she says 'fifty dollars'.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide open.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are looking forward, towards the other woman.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips are parted.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand is raised and moving as she speaks.",
+      "correction": null,
+      "claim_id": "r5_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand is moving as she speaks.",
+      "correction": null,
+      "claim_id": "r5_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's left hand is on her hip.",
+      "correction": null,
+      "claim_id": "r5_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is leaning forward.",
+      "correction": null,
+      "claim_id": "r5_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with blonde hair is sitting next to the speaker.",
+      "correction": null,
+      "claim_id": "r5_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The blonde-haired woman is looking at the speaker.",
+      "correction": null,
+      "claim_id": "r5_c14"
+    }
+  ],
+  "seconds": 32.14706997573376
+}

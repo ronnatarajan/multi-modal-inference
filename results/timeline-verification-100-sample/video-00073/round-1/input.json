@@ -1,0 +1,58 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Let's also get a hot plate."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "The man looks intently at the woman while speaking."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The man has his left hand resting on the woman's right shoulder."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "face",
+      "text": "The woman listens with a neutral expression, then begins to smile slightly."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "body",
+      "text": "The man keeps his hand on her shoulder, maintaining eye contact."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 3,
+      "kind": "face",
+      "text": "The woman breaks into a wide, happy laugh."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 3,
+      "kind": "body",
+      "text": "The man smiles back at her, still holding her shoulder."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "timing_status": "proposed"
+}

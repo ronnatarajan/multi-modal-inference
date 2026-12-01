@@ -1,0 +1,66 @@
+{
+  "raw": "{\n  \"r2_c1\": \"audio_visual\",\n  \"r2_c2\": \"visual\",\n  \"r2_c3\": \"visual\",\n  \"r2_c4\": \"visual\",\n  \"r2_c5\": \"visual\",\n  \"r2_c6\": \"visual\",\n  \"r2_c7\": \"visual\",\n  \"r2_c8\": \"visual\",\n  \"r2_c9\": \"visual\",\n  \"r2_c10\": \"visual\",\n  \"r2_c11\": \"visual\",\n  \"r2_c12\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "text": "The woman says, “I miss this.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r2_c2",
+      "text": "The woman's head is turned toward the man.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c3",
+      "text": "The woman's eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c4",
+      "text": "The woman's eyes are open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c5",
+      "text": "The woman's mouth is open in a smile, showing her teeth.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c6",
+      "text": "The woman's cheeks are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c7",
+      "text": "The woman's torso is facing forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c8",
+      "text": "The woman is sitting down.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c9",
+      "text": "The man is standing in front of the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c10",
+      "text": "The man is facing the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c11",
+      "text": "The man is wearing a grey suit jacket.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c12",
+      "text": "Shelves of movies are behind the man and the woman.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.084227257873863
+}

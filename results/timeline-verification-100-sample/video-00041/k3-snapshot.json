@@ -1,0 +1,109 @@
+{
+  "video": "video_160.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "How do you know so much about this?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man in a dark suit looks towards a woman with his brow furrowed and lips parted."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands facing the woman, while she stands with her arms crossed."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are standing indoors next to a large grey pillar."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man maintains a confused expression, looking intently at the woman."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He remains stationary, listening to the other person."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "Another man in a suit is partially visible behind the first man."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"How do you know so much about this?\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man in a dark suit looks towards a woman with his brow furrowed and lips parted.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man stands facing the woman, while she stands with her arms crossed.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"They are standing indoors next to a large grey pillar.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man maintains a confused expression, looking intently at the woman.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He remains stationary, listening to the other person.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"Another man in a suit is partially visible behind the first man.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: How do you know so much about this?\n- Moment 1: A man in a dark suit looks towards a woman with his brow furrowed and lips parted.\n- Moment 1: The man stands facing the woman, while she stands with her arms crossed.\n- Moment 1: They are standing indoors next to a large grey pillar.\n- Moment 2: The man maintains a confused expression, looking intently at the woman.\n- Moment 2: He remains stationary, listening to the other person.\n- Moment 2: Another man in a suit is partially visible behind the first man.",
+  "predictions": [
+    {
+      "qid": "video_160_0",
+      "reply": "Thinking out loud: The man's furrowed brow and parted lips, combined with his intense gaze and the context of asking \"How do you know so much about this?\", suggest he is processing unexpected information rather than feeling anger. His body language aligns more with surprise or confusion than aggression, especially since he remains stationary and is actively listening.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He has a tense expression on his face.",
+      "inference_A": "The tense expression on his face is a typical sign of anger.",
+      "inference_B": "The tense expression on his face is a sign of surprise.",
+      "chosen_interpretation": "The tense expression on his face is a sign of surprise.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_160_1",
+      "reply": "Thinking out loud: The man's brow is furrowed and his lips are parted, suggesting he is actively processing or questioning something. Since his mouth movements are observed and he is maintaining an intense, focused gaze, it indicates he is likely speaking with some emotional or cognitive intensity. This aligns more with interpretation B, which suggests he is speaking with intensity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth movements indicate that he is speaking.",
+      "inference_A": "His mouth movements do not indicate that he is speaking with a certain level of intensity.",
+      "inference_B": "His mouth movements indicate that he is speaking with a certain level of intensity.",
+      "chosen_interpretation": "His mouth movements indicate that he is speaking with a certain level of intensity.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_160_2",
+      "reply": "Thinking out loud: The man's furrowed brow, parted lips, and intense gaze suggest he is processing information with confusion or skepticism rather than displaying a stern demeanor. His body language aligns more with active listening and questioning than with seriousness or authority. Therefore, the interpretation that his expression is not serious or stern seems more accurate.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is not smiling.",
+      "inference_A": "His lack of a smile and facial expression appears to be serious and somewhat stern.",
+      "inference_B": "His lack of a smile and facial expression does not appear to be serious or somewhat stern.",
+      "chosen_interpretation": "His lack of a smile and facial expression does not appear to be serious or somewhat stern.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_160_3",
+      "reply": "Thinking out loud: The man's open mouth and direct gaze, combined with his furrowed brow and attentive stance, indicate active engagement rather than passive listening. Since he is responding to a question (\"How do you know so much about this?\") and maintaining an intense, focused expression, it is more likely that he is in the process of explaining or asserting a point. This aligns better with interpretation B.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has an open mouth and direct gaze.",
+      "inference_A": "His open mouth and direct gaze do not suggest that he is making a point or explaining something.",
+      "inference_B": "His open mouth and direct gaze suggest he is making a point or explaining something.",
+      "chosen_interpretation": "His open mouth and direct gaze suggest he is making a point or explaining something.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

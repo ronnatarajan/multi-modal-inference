@@ -1,0 +1,117 @@
+{
+  "raw": [
+    {
+      "qid": "video_319_0",
+      "reply": "Thinking out loud: The man's mouth is open and his lips are pursed while he is speaking, as indicated by the timing of the audio and his engaged expression. This combination is consistent with earnest speech or mild disbelief, especially given his questioning facial shift and attentive posture. Therefore, interpretation A aligns better with the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is open and his lips are pursed at times.",
+      "inference_A": "The open mouth and pursed lips suggest he is either speaking earnestly or expressing disbelief.",
+      "inference_B": "The open mouth and pursed lips do not suggest that he is either speaking earnestly or expressing disbelief.",
+      "chosen_interpretation": "The open mouth and pursed lips suggest he is either speaking earnestly or expressing disbelief.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_319_1",
+      "reply": "Thinking out loud: The man's tight lips, combined with his slightly questioning expression and engaged posture, are more consistent with emotional tension or frustration rather than sadness. Since he is actively listening and responding in a social setting, the tight lips likely reflect suppressed irritation or disagreement rather than sorrow.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has tight lips.",
+      "inference_A": "The tight lips suggest that he is feeling sadness or holding back tears.",
+      "inference_B": "The tight lips suggest that he is feeling anger or frustration.",
+      "chosen_interpretation": "The tight lips suggest that he is feeling anger or frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_319_2",
+      "reply": "Thinking out loud: The man's furrowed brows, combined with his questioning expression and engaged posture, are more consistent with concentration or curiosity rather than anger or frustration. Given the context of a social gathering and his attentive behavior toward the woman, the furrowing likely reflects active listening or thoughtfulness.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man has furrowed brows.",
+      "inference_A": "The furrowed brows do not suggest that he is feeling anger or frustration.",
+      "inference_B": "The furrowed brows suggest that he is feeling anger or frustration.",
+      "chosen_interpretation": "The furrowed brows do not suggest that he is feeling anger or frustration.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_319_3",
+      "reply": "Thinking out loud: The man's posture is slightly hunched, but his overall demeanor appears relaxed and engaged, especially as he listens intently and maintains eye contact with the woman. Given that he is in a social setting and his body language otherwise suggests comfort and attentiveness, the hunch is more likely due to casual positioning rather than tension. Therefore, interpretation A is more consistent with the observed context.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man's posture is slightly hunched.",
+      "inference_A": "The hunched posture does not indicate a sense of tension or unease.",
+      "inference_B": "The hunched posture indicates a sense of tension or unease.",
+      "chosen_interpretation": "The hunched posture does not indicate a sense of tension or unease.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_319_4",
+      "reply": "Thinking out loud: The man's posture is relaxed but engaged, and he turns his head to listen intently, indicating active participation rather than frustration. His expression shifts to slightly questioning, which aligns more with thoughtful engagement than annoyance. Given that he is making strong points, this suggests confidence and interest in the conversation.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is making strong points.",
+      "inference_A": "He is confidently sharing his ideas and feels pleased with the discussion.",
+      "inference_B": "He is possibly expressing frustration or annoyance.",
+      "chosen_interpretation": "He is confidently sharing his ideas and feels pleased with the discussion.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_319_0",
+      "reply": "Thinking out loud: The man's mouth is open and his lips are pursed while he is speaking, as indicated by the timing of the audio and his engaged expression. This combination is consistent with earnest speech or mild disbelief, especially given his questioning facial shift and attentive posture. Therefore, interpretation A aligns better with the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is open and his lips are pursed at times.",
+      "inference_A": "The open mouth and pursed lips suggest he is either speaking earnestly or expressing disbelief.",
+      "inference_B": "The open mouth and pursed lips do not suggest that he is either speaking earnestly or expressing disbelief.",
+      "chosen_interpretation": "The open mouth and pursed lips suggest he is either speaking earnestly or expressing disbelief.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_319_1",
+      "reply": "Thinking out loud: The man's tight lips, combined with his slightly questioning expression and engaged posture, are more consistent with emotional tension or frustration rather than sadness. Since he is actively listening and responding in a social setting, the tight lips likely reflect suppressed irritation or disagreement rather than sorrow.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has tight lips.",
+      "inference_A": "The tight lips suggest that he is feeling sadness or holding back tears.",
+      "inference_B": "The tight lips suggest that he is feeling anger or frustration.",
+      "chosen_interpretation": "The tight lips suggest that he is feeling anger or frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_319_2",
+      "reply": "Thinking out loud: The man's furrowed brows, combined with his questioning expression and engaged posture, are more consistent with concentration or curiosity rather than anger or frustration. Given the context of a social gathering and his attentive behavior toward the woman, the furrowing likely reflects active listening or thoughtfulness.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man has furrowed brows.",
+      "inference_A": "The furrowed brows do not suggest that he is feeling anger or frustration.",
+      "inference_B": "The furrowed brows suggest that he is feeling anger or frustration.",
+      "chosen_interpretation": "The furrowed brows do not suggest that he is feeling anger or frustration.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_319_3",
+      "reply": "Thinking out loud: The man's posture is slightly hunched, but his overall demeanor appears relaxed and engaged, especially as he listens intently and maintains eye contact with the woman. Given that he is in a social setting and his body language otherwise suggests comfort and attentiveness, the hunch is more likely due to casual positioning rather than tension. Therefore, interpretation A is more consistent with the observed context.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man's posture is slightly hunched.",
+      "inference_A": "The hunched posture does not indicate a sense of tension or unease.",
+      "inference_B": "The hunched posture indicates a sense of tension or unease.",
+      "chosen_interpretation": "The hunched posture does not indicate a sense of tension or unease.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_319_4",
+      "reply": "Thinking out loud: The man's posture is relaxed but engaged, and he turns his head to listen intently, indicating active participation rather than frustration. His expression shifts to slightly questioning, which aligns more with thoughtful engagement than annoyance. Given that he is making strong points, this suggests confidence and interest in the conversation.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is making strong points.",
+      "inference_A": "He is confidently sharing his ideas and feels pleased with the discussion.",
+      "inference_B": "He is possibly expressing frustration or annoyance.",
+      "chosen_interpretation": "He is confidently sharing his ideas and feels pleased with the discussion.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 6.010886742267758
+}

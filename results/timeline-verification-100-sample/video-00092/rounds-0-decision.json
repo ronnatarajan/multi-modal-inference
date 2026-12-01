@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_393_0",
+      "reply": "Thinking out loud: The man's mouth is wide open, showing his teeth and tongue, which is more indicative of surprise or strong emotional expression rather than controlled, determined speech. His animated facial expression and the context of the conversation suggest he is reacting emotionally rather than delivering a confident statement. Therefore, the open mouth is more likely a sign of surprise or emphasis rather than conviction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is open.",
+      "inference_A": "The open mouth indicates that he is speaking with conviction and determination.",
+      "inference_B": "The open mouth does not indicate that he is speaking with conviction and determination.",
+      "chosen_interpretation": "The open mouth does not indicate that he is speaking with conviction and determination.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_393_1",
+      "reply": "Thinking out loud: The man's raised eyebrows and tense posture, combined with his animated expression and active hand gestures, suggest he is emotionally engaged in the conversation. His body language aligns more with concern or emphasis rather than frustration, especially as he points and gestures thoughtfully while speaking. Therefore, the interpretation that he is not upset seems more consistent with the observed behavior.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has raised eyebrows and a tense posture.",
+      "inference_A": "His body language, including raised eyebrows and a tense posture, suggests that he is upset or frustrated about something.",
+      "inference_B": "His body language, including raised eyebrows and a tense posture, does not suggest that he is upset or frustrated about something.",
+      "chosen_interpretation": "His body language, including raised eyebrows and a tense posture, does not suggest that he is upset or frustrated about something.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_393_0",
+      "reply": "Thinking out loud: The man's mouth is wide open, showing his teeth and tongue, which is more indicative of surprise or strong emotional expression rather than controlled, determined speech. His animated facial expression and the context of the conversation suggest he is reacting emotionally rather than delivering a confident statement. Therefore, the open mouth is more likely a sign of surprise or emphasis rather than conviction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is open.",
+      "inference_A": "The open mouth indicates that he is speaking with conviction and determination.",
+      "inference_B": "The open mouth does not indicate that he is speaking with conviction and determination.",
+      "chosen_interpretation": "The open mouth does not indicate that he is speaking with conviction and determination.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_393_1",
+      "reply": "Thinking out loud: The man's raised eyebrows and tense posture, combined with his animated expression and active hand gestures, suggest he is emotionally engaged in the conversation. His body language aligns more with concern or emphasis rather than frustration, especially as he points and gestures thoughtfully while speaking. Therefore, the interpretation that he is not upset seems more consistent with the observed behavior.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has raised eyebrows and a tense posture.",
+      "inference_A": "His body language, including raised eyebrows and a tense posture, suggests that he is upset or frustrated about something.",
+      "inference_B": "His body language, including raised eyebrows and a tense posture, does not suggest that he is upset or frustrated about something.",
+      "chosen_interpretation": "His body language, including raised eyebrows and a tense posture, does not suggest that he is upset or frustrated about something.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.428463247139007
+}

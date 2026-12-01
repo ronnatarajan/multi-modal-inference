@@ -1,0 +1,61 @@
+{
+  "raw": "{\n  \"r5_c1\": \"audio\",\n  \"r5_c2\": \"visual\",\n  \"r5_c3\": \"visual\",\n  \"r5_c4\": \"visual\",\n  \"r5_c5\": \"visual\",\n  \"r5_c6\": \"visual\",\n  \"r5_c7\": \"visual\",\n  \"r5_c8\": \"visual\",\n  \"r5_c9\": \"visual\",\n  \"r5_c10\": \"visual\",\n  \"r5_c11\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "text": "The speaker says, “Okay, fine. I’ll I’ll give the suit back.”",
+      "modality": "audio"
+    },
+    {
+      "claim_id": "r5_c2",
+      "text": "The man is wearing a Santa suit.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c3",
+      "text": "The man’s head is turned slightly to his right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c4",
+      "text": "The man’s mouth is open as he speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c5",
+      "text": "The man’s right hand moves from his side to his right, then back to his side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c6",
+      "text": "The man’s head turns further to his right as he continues speaking.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c7",
+      "text": "A woman stands to the right of the man in the Santa suit.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c8",
+      "text": "The woman is wearing a blue and white patterned shirt.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c9",
+      "text": "The woman looks at the man as he speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c10",
+      "text": "A large brown textured object moves into the frame from the right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c11",
+      "text": "The object partially obscures the woman.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.7079381899966393
+}

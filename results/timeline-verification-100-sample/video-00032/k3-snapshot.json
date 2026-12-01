@@ -1,0 +1,64 @@
+{
+  "video": "video_99.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Well then to quote Ross, I better be going."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man's mouth opens wide as he speaks, his expression animated."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "He stands facing the woman, gesturing with both hands open and palms up."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "His expression shifts from surprise to a smile as he finishes speaking."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "He brings his hands down and points first towards himself, then towards the woman."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Well then to quote Ross, I better be going.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man's mouth opens wide as he speaks, his expression animated.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"He stands facing the woman, gesturing with both hands open and palms up.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"His expression shifts from surprise to a smile as he finishes speaking.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He brings his hands down and points first towards himself, then towards the woman.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Well then to quote Ross, I better be going.\n- Moment 1: The man's mouth opens wide as he speaks, his expression animated.\n- Moment 1: He stands facing the woman, gesturing with both hands open and palms up.\n- Moment 2: His expression shifts from surprise to a smile as he finishes speaking.\n- Moment 2: He brings his hands down and points first towards himself, then towards the woman.",
+  "predictions": [
+    {
+      "qid": "video_99_0",
+      "reply": "Thinking out loud: The man's wide mouth opening, animated expression, and open-handed gestures with palms up indicate a high level of emotional engagement. His subsequent shift to a smile and pointing toward both himself and the woman further supports the idea that he is conveying his feelings with expressive hand movements. Therefore, the gesturing clearly reflects strong emotions.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "His gesturing suggests that he is expressing strong emotions.",
+      "inference_B": "His gesturing does not suggest that he is expressing strong emotions.",
+      "chosen_interpretation": "His gesturing suggests that he is expressing strong emotions.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

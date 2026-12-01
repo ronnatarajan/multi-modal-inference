@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_217_0",
+      "reply": "Thinking out loud: The man's posture—hands on hips and direct gaze—combined with the slight tension in his facial muscles, indicates a state of alertness and engagement. This tension likely reflects his effort to communicate clearly or emphasize a point, rather than a lack of focus. Therefore, the tension supports the idea that he is actively trying to convey something important.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is slight tension in his facial muscles.",
+      "inference_A": "The slight tension in his facial muscles does not suggest that he is focused on conveying a message or making a point.",
+      "inference_B": "The slight tension in his facial muscles suggests that he is focused on conveying a message or making a point.",
+      "chosen_interpretation": "The slight tension in his facial muscles suggests that he is focused on conveying a message or making a point.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_217_0",
+      "reply": "Thinking out loud: The man's posture—hands on hips and direct gaze—combined with the slight tension in his facial muscles, indicates a state of alertness and engagement. This tension likely reflects his effort to communicate clearly or emphasize a point, rather than a lack of focus. Therefore, the tension supports the idea that he is actively trying to convey something important.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is slight tension in his facial muscles.",
+      "inference_A": "The slight tension in his facial muscles does not suggest that he is focused on conveying a message or making a point.",
+      "inference_B": "The slight tension in his facial muscles suggests that he is focused on conveying a message or making a point.",
+      "chosen_interpretation": "The slight tension in his facial muscles suggests that he is focused on conveying a message or making a point.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 3.616560575988842
+}

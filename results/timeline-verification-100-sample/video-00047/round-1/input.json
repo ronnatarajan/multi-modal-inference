@@ -1,0 +1,55 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "It's Joey, they're my favorite. Thank you."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "Rachel looks up from the flowers she is holding towards someone off-screen, her expression shifting from pleasant surprise to confusion and concern as she speaks."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "Rachel holds a bouquet of white lilies with both hands, looking down at them before looking back up at the unseen person."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "The scene takes place indoors, likely in an apartment kitchen or living area. A wooden cabinet, bookshelf, microwave, and a pizza box are visible in the background."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "Rachel lowers her gaze to the flowers again, her brow furrowed in thought or mild annoyance as she examines them closely."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "She continues to hold the bouquet, turning it slightly in her hands while looking down at it."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "A poster with the word 'EXCELLENT' is partially visible on the wall behind Rachel."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

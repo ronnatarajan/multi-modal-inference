@@ -1,0 +1,30 @@
+{
+  "video": "video_26.mp4",
+  "k": 5,
+  "description": "Speech: \"I do know that it won't be from an asteroid strike.\"\nFace and body: The speaker's eyebrows raise and lower. His forehead wrinkles. His eyes look upward and to the right. His mouth opens and closes. His hands move from being clasped together to opening and gesturing outward. His right arm extends forward and then moves upward.\nRest of the clip: The speaker continues to gesture with his hands and arms while speaking.",
+  "final_claims": "- The speaker says, “I do know that it won't be from an asteroid strike.”  \n- The speaker’s eyebrows raise.  \n- The speaker’s eyebrows lower.  \n- The speaker’s forehead wrinkles.  \n- The speaker’s eyes look upward and to the right.  \n- The speaker’s mouth opens.  \n- The speaker’s mouth closes.  \n- The speaker’s hands move from being clasped together to opening.  \n- The speaker’s hands gesture outward.  \n- The speaker’s right arm extends forward.  \n- The speaker’s right arm moves upward.  \n- The speaker continues to gesture with his hands while speaking.  \n- The speaker continues to gesture with his arms while speaking.",
+  "predictions": [
+    {
+      "qid": "video_26_0",
+      "reply": "Thinking out loud: The speaker's eyebrows raise and lower, forehead wrinkles, and eyes look upward and to the right—these are often associated with cognitive effort or constructing a narrative, not genuine happiness. Additionally, the hands move from being clasped to gesturing outward and upward, which may indicate emphasis or frustration rather than joy. The smile, in this context, seems more forced or strained, aligning better with sarcasm or mockery than genuine amusement.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker appears to be smiling.",
+      "inference_A": "The smile suggests happiness or amusement.",
+      "inference_B": "The smile is a sarcastic or mocking expression, indicating the speaker's disgust or anger.",
+      "chosen_interpretation": "The smile is a sarcastic or mocking expression, indicating the speaker's disgust or anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_26_1",
+      "reply": "Thinking out loud: The speaker’s hand gestures are dynamic and synchronized with their speech, including outward and upward movements, which often accompany emphasis in communication. While both interpretations could apply, the variety and timing of the gestures suggest they are used to underscore key ideas rather than solely expressing emotion. Therefore, interpretation A aligns more closely with the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker frequently uses hand gestures.",
+      "inference_A": "The hand gestures emphasize their points.",
+      "inference_B": "The hand gestures reflect the speaker's enthusiasm and engagement.",
+      "chosen_interpretation": "The hand gestures emphasize their points.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

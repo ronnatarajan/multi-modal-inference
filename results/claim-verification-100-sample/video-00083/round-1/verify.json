@@ -1,0 +1,72 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the exact phrase spoken by the male character.\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The male speaker's eyebrows are visibly raised while he talks.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The male speaker's forehead shows visible wrinkles, indicating a concerned or stressed expression.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The male speaker's eyes are open wide, conveying concern.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The male speaker's gaze is directed towards the other person throughout the clip.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The male speaker's mouth is open as he articulates his words.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The male speaker uses hand gestures to emphasize his points.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The person being spoken to is wearing a white chef's coat.\", \"correction\": null, \"claim_id\": \"r1_c8\"}, {\"action\": \"supported\", \"evidence\": \"A distinct brownish stain is visible on the front of the person's chef's coat.\", \"correction\": null, \"claim_id\": \"r1_c9\"}, {\"action\": \"supported\", \"evidence\": \"The setting includes kitchen counters, pots, and an 'EXIT' sign, characteristic of a kitchen.\", \"correction\": null, \"claim_id\": \"r1_c10\"}, {\"action\": \"supported\", \"evidence\": \"A brick wall is clearly visible in the background behind the characters.\", \"correction\": null, \"claim_id\": \"r1_c11\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the exact phrase spoken by the male character.",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The male speaker's eyebrows are visibly raised while he talks.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The male speaker's forehead shows visible wrinkles, indicating a concerned or stressed expression.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The male speaker's eyes are open wide, conveying concern.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The male speaker's gaze is directed towards the other person throughout the clip.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The male speaker's mouth is open as he articulates his words.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The male speaker uses hand gestures to emphasize his points.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The person being spoken to is wearing a white chef's coat.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "A distinct brownish stain is visible on the front of the person's chef's coat.",
+      "correction": null,
+      "claim_id": "r1_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The setting includes kitchen counters, pots, and an 'EXIT' sign, characteristic of a kitchen.",
+      "correction": null,
+      "claim_id": "r1_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "A brick wall is clearly visible in the background behind the characters.",
+      "correction": null,
+      "claim_id": "r1_c11"
+    }
+  ],
+  "seconds": 29.51269447989762
+}

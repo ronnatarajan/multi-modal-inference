@@ -1,0 +1,77 @@
+{
+  "video": "video_430.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "You were with Kenny today, weren't you?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with long blonde hair wearing a white button-down shirt looks down and then up towards her right."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She holds a small bouquet of flowers in her left hand."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors, possibly in a bar or restaurant, with other people and tables in the background."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"You were with Kenny today, weren't you?\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with long blonde hair wearing a white button-down shirt looks down and then up towards her right.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She holds a small bouquet of flowers in her left hand.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place indoors, possibly in a bar or restaurant, with other people and tables in the background.\"}], \"groups\": [[1]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: You were with Kenny today, weren't you?\n- Moment 1: A woman with long blonde hair wearing a white button-down shirt looks down and then up towards her right.\n- Moment 1: She holds a small bouquet of flowers in her left hand.\n- Moment 1: The scene takes place indoors, possibly in a bar or restaurant, with other people and tables in the background.",
+  "predictions": [
+    {
+      "qid": "video_430_0",
+      "reply": "Thinking out loud: The woman's slightly open mouth, combined with her gaze shifting toward her right, suggests she is either in the middle of speaking or reacting to something or someone off-camera. This is consistent with Interpretation B, which acknowledges both possibilities. Interpretation A dismisses these natural reactions, making it less likely.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "The slightly open mouth does not suggest that she is either speaking earnestly or reacting to something.",
+      "inference_B": "The slightly open mouth could suggest she is either speaking earnestly or reacting to something.",
+      "chosen_interpretation": "The slightly open mouth could suggest she is either speaking earnestly or reacting to something.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_430_1",
+      "reply": "Thinking out loud: The woman's upright and attentive posture suggests she is engaged and paying attention to the person speaking. This body language typically signals focus and interest, especially when combined with her gaze shifting toward the speaker. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman's posture is upright and attentive.",
+      "inference_A": "Her posture does not indicate that she is focused on the conversation.",
+      "inference_B": "Her posture indicates she is focused on the conversation.",
+      "chosen_interpretation": "Her posture indicates she is focused on the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_430_2",
+      "reply": "Thinking out loud: Both interpretations are very similar, but interpretation B is slightly better because it more clearly conveys the emotional tone suggested by the direct gaze—avoiding the slight ambiguity in A where \"does not suggest\" could imply uncertainty. The direct eye contact, combined with her looking down and then up, may indicate discomfort or unease, supporting the idea that she is not happy with the situation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "She is looking directly at the other woman.",
+      "inference_A": "The way she is looking directly at the other woman does not suggest that she is happy with the conversation or situation at hand.",
+      "inference_B": "The way she is looking directly at the other woman suggests that she is not happy with the conversation or situation at hand.",
+      "chosen_interpretation": "The way she is looking directly at the other woman suggests that she is not happy with the conversation or situation at hand.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

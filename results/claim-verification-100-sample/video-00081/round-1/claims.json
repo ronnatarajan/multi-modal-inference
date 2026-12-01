@@ -1,0 +1,96 @@
+{
+  "raw": "```json\n{\n  \"r1_c1\": \"audio_visual\",\n  \"r1_c2\": \"visual\",\n  \"r1_c3\": \"visual\",\n  \"r1_c4\": \"visual\",\n  \"r1_c5\": \"visual\",\n  \"r1_c6\": \"visual\",\n  \"r1_c7\": \"visual\",\n  \"r1_c8\": \"visual\",\n  \"r1_c9\": \"visual\",\n  \"r1_c10\": \"visual\",\n  \"r1_c11\": \"visual\",\n  \"r1_c12\": \"visual\",\n  \"r1_c13\": \"visual\",\n  \"r1_c14\": \"visual\",\n  \"r1_c15\": \"visual\",\n  \"r1_c16\": \"visual\",\n  \"r1_c17\": \"visual\",\n  \"r1_c18\": \"visual\"\n}\n```",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "text": "The speaker says, \"Oh my god, there's really money in here.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r1_c2",
+      "text": "The speaker's eyebrows are raised and drawn together.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c3",
+      "text": "The speaker's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c4",
+      "text": "The speaker's eyes are wide and focused on the object in their hands.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c5",
+      "text": "The speaker's mouth is open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c6",
+      "text": "The speaker's lips are parted.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c7",
+      "text": "The speaker's hands are holding a piece of paper and a stack of bills.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c8",
+      "text": "The speaker's torso is slightly leaned forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c9",
+      "text": "A woman with long dark hair sits on a step.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c10",
+      "text": "The dark‑haired woman is looking at a piece of paper and money.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c11",
+      "text": "Another woman with long blonde hair stands facing the dark‑haired woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c12",
+      "text": "The blonde‑haired woman is holding a blue bag.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c13",
+      "text": "The scene changes to a street.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c14",
+      "text": "The dark‑haired woman is now sitting on a bench.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c15",
+      "text": "The dark‑haired woman is counting money.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c16",
+      "text": "The blonde‑haired woman stands in front of the dark‑haired woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c17",
+      "text": "The blonde‑haired woman is smiling.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c18",
+      "text": "The blonde‑haired woman is adjusting her hair.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 5.485672268085182
+}

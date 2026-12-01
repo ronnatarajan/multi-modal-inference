@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_322_0",
+      "reply": "Thinking out loud: The slight furrowing of the eyebrows, combined with the emphatic verbal response \"Yes, hell yes\" and focused eye contact, suggests genuine emotional engagement. This nonverbal cue aligns more with earnest expression than with disinterest or neutrality.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "Her eyebrows being slightly furrowed indicates she might be speaking earnestly or expressing her feelings.",
+      "inference_B": "Her eyebrows being slightly furrowed does not indicate that she might be speaking earnestly or expressing her feelings.",
+      "chosen_interpretation": "Her eyebrows being slightly furrowed indicates she might be speaking earnestly or expressing her feelings.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_322_1",
+      "reply": "Thinking out loud: The speaker says “Yes, hell yes” with a clear and assertive tone, and her eyes remain focused forward, suggesting engagement and confidence. The slight opening of her mouth aligns with active speech and emotional expression rather than vulnerability or sadness. Therefore, interpretation B better fits the context and accompanying body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open may indicate that she is feeling vulnerable or overwhelmed by her sadness.",
+      "inference_B": "Her mouth being slightly open indicates she might be speaking earnestly or expressing her feelings.",
+      "chosen_interpretation": "Her mouth being slightly open indicates she might be speaking earnestly or expressing her feelings.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_322_2",
+      "reply": "Thinking out loud: The speaker's furrowed eyebrows, combined with her emphatic verbal response (\"Yes, hell yes\") and focused gaze, suggest intensity rather than sadness or anger. Her overall expression appears more aligned with strong agreement or determination, making it unlikely that the furrowing indicates sadness or anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows could be interpreted as a combination of sadness and anger.",
+      "inference_B": "The furrowed eyebrows could not be interpreted as a combination of sadness and anger.",
+      "chosen_interpretation": "The furrowed eyebrows could not be interpreted as a combination of sadness and anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_322_0",
+      "reply": "Thinking out loud: The slight furrowing of the eyebrows, combined with the emphatic verbal response \"Yes, hell yes\" and focused eye contact, suggests genuine emotional engagement. This nonverbal cue aligns more with earnest expression than with disinterest or neutrality.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "Her eyebrows being slightly furrowed indicates she might be speaking earnestly or expressing her feelings.",
+      "inference_B": "Her eyebrows being slightly furrowed does not indicate that she might be speaking earnestly or expressing her feelings.",
+      "chosen_interpretation": "Her eyebrows being slightly furrowed indicates she might be speaking earnestly or expressing her feelings.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_322_1",
+      "reply": "Thinking out loud: The speaker says “Yes, hell yes” with a clear and assertive tone, and her eyes remain focused forward, suggesting engagement and confidence. The slight opening of her mouth aligns with active speech and emotional expression rather than vulnerability or sadness. Therefore, interpretation B better fits the context and accompanying body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open may indicate that she is feeling vulnerable or overwhelmed by her sadness.",
+      "inference_B": "Her mouth being slightly open indicates she might be speaking earnestly or expressing her feelings.",
+      "chosen_interpretation": "Her mouth being slightly open indicates she might be speaking earnestly or expressing her feelings.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_322_2",
+      "reply": "Thinking out loud: The speaker's furrowed eyebrows, combined with her emphatic verbal response (\"Yes, hell yes\") and focused gaze, suggest intensity rather than sadness or anger. Her overall expression appears more aligned with strong agreement or determination, making it unlikely that the furrowing indicates sadness or anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows could be interpreted as a combination of sadness and anger.",
+      "inference_B": "The furrowed eyebrows could not be interpreted as a combination of sadness and anger.",
+      "chosen_interpretation": "The furrowed eyebrows could not be interpreted as a combination of sadness and anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.852166287135333
+}

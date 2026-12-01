@@ -1,0 +1,70 @@
+{
+  "video": "video_243.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with brown hair pulled back sits up in a hospital bed, looking forward with a neutral expression."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "She is wearing a red cardigan over a blue top and is covered by a pink blanket."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place in what appears to be a hospital room, with a white pillow behind her and a baby bassinet partially visible in front of her."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "And so it begins."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her expression shifts from neutral to slightly concerned as she looks down and then to her right."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She remains seated in the hospital bed."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with brown hair pulled back sits up in a hospital bed, looking forward with a neutral expression.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She is wearing a red cardigan over a blue top and is covered by a pink blanket.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place in what appears to be a hospital room, with a white pillow behind her and a baby bassinet partially visible in front of her.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"And so it begins.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Her expression shifts from neutral to slightly concerned as she looks down and then to her right.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She remains seated in the hospital bed.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: A woman with brown hair pulled back sits up in a hospital bed, looking forward with a neutral expression.\n- Moment 1: She is wearing a red cardigan over a blue top and is covered by a pink blanket.\n- Moment 1: The scene takes place in what appears to be a hospital room, with a white pillow behind her and a baby bassinet partially visible in front of her.\n- Moment 2: And so it begins.\n- Moment 2: Her expression shifts from neutral to slightly concerned as she looks down and then to her right.\n- Moment 2: She remains seated in the hospital bed.",
+  "predictions": [
+    {
+      "qid": "video_243_0",
+      "reply": "Thinking out loud: The woman’s neutral expression transitioning to slight concern, combined with the hospital setting and the presence of a baby bassinet, suggests she may be processing a significant or emotionally charged moment. While sitting up in a hospital bed could imply recovery, her subtle shift in expression leans more toward emotional weight than celebration. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She is sitting on a hospital bed.",
+      "inference_A": "Sitting on a hospital bed could indicate that she is recovering from a procedure or celebrating a positive health milestone.",
+      "inference_B": "Sitting on a hospital bed could indicate that she is dealing with a difficult situation or health issue.",
+      "chosen_interpretation": "Sitting on a hospital bed could indicate that she is dealing with a difficult situation or health issue.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

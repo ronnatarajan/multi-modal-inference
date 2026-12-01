@@ -1,0 +1,7 @@
+[
+  {
+    "type": "TimingDisagreement",
+    "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The scene opens in a living room with a yellow couch, a coffee table, and blinds covering the windows.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"A woman speaks, saying, 'I've been waiting so long to get on that body.'\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman looks towards the man while speaking.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"She stands with her hands on her hips initially, then moves her hands down to her thighs.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"On-screen text appears: 'special appearance by Elliott Gould as Jack Geller'.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman continues speaking, saying, 'and Christina Pickles as Judy Geller.'\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The on-screen text updates to display the second special appearance credit.\", \"correction\": null, \"claim_id\": \"c7\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 2, \"c3\": 2, \"c4\": 2, \"c5\": 2, \"c6\": 3, \"c7\": 3}, \"missing_evidence\": \"\"}}",
+    "seconds": 23.523170702159405
+  }
+]

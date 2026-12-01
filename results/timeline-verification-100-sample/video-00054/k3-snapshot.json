@@ -1,0 +1,91 @@
+{
+  "video": "video_227.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "No, that's not true."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man has his eyes closed and then opens them while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man raises both hands up in front of him with palms facing forward."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "That is not true."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man keeps his eyes open and looks towards the woman while talking."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man lowers his hands slightly but keeps them raised and gesturing."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "speech",
+        "text": "I don't know what you're talking about."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "The man closes his eyes briefly, then opens them and looks down before looking back at the woman."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "The man brings his hands together in front of him, interlocking his fingers."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"No, that's not true.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man has his eyes closed and then opens them while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man raises both hands up in front of him with palms facing forward.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"That is not true.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man keeps his eyes open and looks towards the woman while talking.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man lowers his hands slightly but keeps them raised and gesturing.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"speech\", \"text\": \"I don't know what you're talking about.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The man closes his eyes briefly, then opens them and looks down before looking back at the woman.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"body\", \"text\": \"The man brings his hands together in front of him, interlocking his fingers.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: No, that's not true.\n- Moment 1: The man has his eyes closed and then opens them while speaking.\n- Moment 1: The man raises both hands up in front of him with palms facing forward.\n- Moment 2: That is not true.\n- Moment 2: The man keeps his eyes open and looks towards the woman while talking.\n- Moment 2: The man lowers his hands slightly but keeps them raised and gesturing.\n- Moment 3: I don't know what you're talking about.\n- Moment 3: The man closes his eyes briefly, then opens them and looks down before looking back at the woman.\n- Moment 3: The man brings his hands together in front of him, interlocking his fingers.",
+  "predictions": [
+    {
+      "qid": "video_227_0",
+      "reply": "Thinking out loud: The man's raised hands and animated gestures, combined with his defensive statements like \"No, that's not true\" and \"I don't know what you're talking about,\" suggest he is trying to emphasize or defend his point rather than express joy. His gestures seem purposeful and tied to the content of his speech, indicating emotional investment in the topic. Therefore, interpretation B is more consistent with the context and tone of his communication.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His hands are raised and he is making animated gestures.",
+      "inference_A": "His raised hands and animated gestures indicate that he is expressing joy and enthusiasm.",
+      "inference_B": "His raised hands and animated gestures indicate that he is passionate about the topic he is discussing.",
+      "chosen_interpretation": "His raised hands and animated gestures indicate that he is passionate about the topic he is discussing.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

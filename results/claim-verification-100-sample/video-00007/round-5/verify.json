@@ -1,0 +1,72 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r5_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker says, “Oh, thank God.”\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s head is slightly tilted forward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s eyes are open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s eyes are looking down and to the right.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s mouth is slightly open as she begins speaking.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s mouth closes.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s mouth opens again as she continues speaking.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s eyebrows are raised slightly.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s torso is upright.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s arms are at her sides.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker remains in the same position throughout the clip.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "action": "supported",
+      "evidence": "The speaker says, “Oh, thank God.”",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c2",
+      "action": "supported",
+      "evidence": "The speaker’s head is slightly tilted forward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c3",
+      "action": "supported",
+      "evidence": "The speaker’s eyes are open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c4",
+      "action": "supported",
+      "evidence": "The speaker’s eyes are looking down and to the right.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c5",
+      "action": "supported",
+      "evidence": "The speaker’s mouth is slightly open as she begins speaking.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c6",
+      "action": "supported",
+      "evidence": "The speaker’s mouth closes.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c7",
+      "action": "supported",
+      "evidence": "The speaker’s mouth opens again as she continues speaking.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c8",
+      "action": "supported",
+      "evidence": "The speaker’s eyebrows are raised slightly.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c9",
+      "action": "supported",
+      "evidence": "The speaker’s torso is upright.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c10",
+      "action": "supported",
+      "evidence": "The speaker’s arms are at her sides.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c11",
+      "action": "supported",
+      "evidence": "The speaker remains in the same position throughout the clip.",
+      "correction": null
+    }
+  ],
+  "seconds": 24.069028857164085
+}

@@ -1,0 +1,76 @@
+{
+  "video": "video_61.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Oh my god, you really are freakishly strong."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with blonde hair lies on her back on a rug, grimacing and clenching her teeth in pain."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She is wearing a grey tank top and appears to be struggling against someone off-screen whose arm is visible holding her down."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors on a patterned rug."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her expression shifts from grimacing to looking exhausted and defeated, then she closes her eyes tightly."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She remains pinned on the floor by the other person's arm."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The camera angle shows more of the grey tank top, which has 'GYM SHIRT' written vertically on it along with a graphic of sneakers."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Oh my god, you really are freakishly strong.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with blonde hair lies on her back on a rug, grimacing and clenching her teeth in pain.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She is wearing a grey tank top and appears to be struggling against someone off-screen whose arm is visible holding her down.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place indoors on a patterned rug.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Her expression shifts from grimacing to looking exhausted and defeated, then she closes her eyes tightly.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She remains pinned on the floor by the other person's arm.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The camera angle shows more of the grey tank top, which has 'GYM SHIRT' written vertically on it along with a graphic of sneakers.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Oh my god, you really are freakishly strong.\n- Moment 1: A woman with blonde hair lies on her back on a rug, grimacing and clenching her teeth in pain.\n- Moment 1: She is wearing a grey tank top and appears to be struggling against someone off-screen whose arm is visible holding her down.\n- Moment 1: The scene takes place indoors on a patterned rug.\n- Moment 2: Her expression shifts from grimacing to looking exhausted and defeated, then she closes her eyes tightly.\n- Moment 2: She remains pinned on the floor by the other person's arm.\n- Moment 2: The camera angle shows more of the grey tank top, which has 'GYM SHIRT' written vertically on it along with a graphic of sneakers.",
+  "predictions": [
+    {
+      "qid": "video_61_0",
+      "reply": "Thinking out loud: The woman is grimacing, clenching her teeth, and appears to be struggling against someone holding her down. Her expression shifts to exhaustion and defeat, and she closes her eyes tightly, which suggests physical strain rather than relaxation. The context of her being pinned on the floor and the gym shirt she's wearing may imply a physical challenge, but her body language indicates distress, not rest or play.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The person on the floor is lying down.",
+      "inference_A": "The person on the floor is seemingly in distress.",
+      "inference_B": "The person on the floor is likely resting or playing.",
+      "chosen_interpretation": "The person on the floor is seemingly in distress.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

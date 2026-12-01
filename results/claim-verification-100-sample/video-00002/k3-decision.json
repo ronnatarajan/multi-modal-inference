@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_8_0",
+      "reply": "Thinking out loud: The speaker's facial expressions, such as raised and lowered eyebrows, forehead wrinkles, and pursed lips, suggest emotional intensity rather than joy. Her hand gestures—moving outward and then back in—appear expressive and possibly defensive or emphatic, aligning more with emotional intensity than lightheartedness. Holding the cup while gesturing could indicate a need for grounding or comfort during an emotionally charged moment.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The way she holds the cup and gestures with her hands.",
+      "inference_A": "The way she holds the cup and gestures with her hands further emphasizes her emotional intensity.",
+      "inference_B": "The way she holds the cup and gestures with her hands reflects her joyful demeanor.",
+      "chosen_interpretation": "The way she holds the cup and gestures with her hands further emphasizes her emotional intensity.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_8_0",
+      "reply": "Thinking out loud: The speaker's facial expressions, such as raised and lowered eyebrows, forehead wrinkles, and pursed lips, suggest emotional intensity rather than joy. Her hand gestures—moving outward and then back in—appear expressive and possibly defensive or emphatic, aligning more with emotional intensity than lightheartedness. Holding the cup while gesturing could indicate a need for grounding or comfort during an emotionally charged moment.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The way she holds the cup and gestures with her hands.",
+      "inference_A": "The way she holds the cup and gestures with her hands further emphasizes her emotional intensity.",
+      "inference_B": "The way she holds the cup and gestures with her hands reflects her joyful demeanor.",
+      "chosen_interpretation": "The way she holds the cup and gestures with her hands further emphasizes her emotional intensity.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.203320323023945
+}

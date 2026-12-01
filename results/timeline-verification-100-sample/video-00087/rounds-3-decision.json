@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_359_0",
+      "reply": "Thinking out loud: The man is clearly disengaging from the conversation, as shown by his turning away and dismissive tone. Raised eyebrows in this context are more likely signaling disbelief or exasperation rather than genuine curiosity. Given his body language of walking away and avoiding eye contact, interpretation A aligns better with the overall scene.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are slightly raised.",
+      "inference_A": "His eyebrows being slightly raised could indicate frustration or disbelief in response to the conversation.",
+      "inference_B": "His eyebrows being slightly raised could indicate curiosity or interest in the conversation.",
+      "chosen_interpretation": "His eyebrows being slightly raised could indicate frustration or disbelief in response to the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_359_1",
+      "reply": "Thinking out loud: The man is clearly in the middle of saying, \"No, no, no, no. We are done here,\" which directly indicates he is speaking. His mouth being open aligns with active speech rather than smiling, especially given the context of his firm tone and turning away, which suggests finality rather than happiness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is open.",
+      "inference_A": "His mouth being open suggests he is smiling or expressing happiness.",
+      "inference_B": "His mouth being open suggests he is speaking.",
+      "chosen_interpretation": "His mouth being open suggests he is speaking.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_359_2",
+      "reply": "Thinking out loud: The man's open mouth occurs while he is actively speaking (\"No, no, no, no. We are done here\"), which directly correlates with his verbal communication. Since he is clearly articulating words and not displaying other signs of happiness like crinkled eyes or relaxed facial muscles, the interpretation that he is speaking is more accurate.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man consistently has an open mouth.",
+      "inference_A": "The open mouth indicates he is speaking.",
+      "inference_B": "The open mouth suggests he is smiling or expressing happiness.",
+      "chosen_interpretation": "The open mouth indicates he is speaking.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_359_0",
+      "reply": "Thinking out loud: The man is clearly disengaging from the conversation, as shown by his turning away and dismissive tone. Raised eyebrows in this context are more likely signaling disbelief or exasperation rather than genuine curiosity. Given his body language of walking away and avoiding eye contact, interpretation A aligns better with the overall scene.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are slightly raised.",
+      "inference_A": "His eyebrows being slightly raised could indicate frustration or disbelief in response to the conversation.",
+      "inference_B": "His eyebrows being slightly raised could indicate curiosity or interest in the conversation.",
+      "chosen_interpretation": "His eyebrows being slightly raised could indicate frustration or disbelief in response to the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_359_1",
+      "reply": "Thinking out loud: The man is clearly in the middle of saying, \"No, no, no, no. We are done here,\" which directly indicates he is speaking. His mouth being open aligns with active speech rather than smiling, especially given the context of his firm tone and turning away, which suggests finality rather than happiness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is open.",
+      "inference_A": "His mouth being open suggests he is smiling or expressing happiness.",
+      "inference_B": "His mouth being open suggests he is speaking.",
+      "chosen_interpretation": "His mouth being open suggests he is speaking.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_359_2",
+      "reply": "Thinking out loud: The man's open mouth occurs while he is actively speaking (\"No, no, no, no. We are done here\"), which directly correlates with his verbal communication. Since he is clearly articulating words and not displaying other signs of happiness like crinkled eyes or relaxed facial muscles, the interpretation that he is speaking is more accurate.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man consistently has an open mouth.",
+      "inference_A": "The open mouth indicates he is speaking.",
+      "inference_B": "The open mouth suggests he is smiling or expressing happiness.",
+      "chosen_interpretation": "The open mouth indicates he is speaking.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 5.347913539968431
+}

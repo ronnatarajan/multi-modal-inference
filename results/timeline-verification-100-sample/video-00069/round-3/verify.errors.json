@@ -1,0 +1,7 @@
+[
+  {
+    "type": "TimingDisagreement",
+    "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The man's mouth is open as he speaks emphatically.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man holds a grey hoodie over his left shoulder with his right hand and gestures with his left hand while speaking.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"A green door with the number '20' is visible behind the man.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The man looks down and away from the woman, appearing exasperated.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man lowers his gesturing hand and keeps holding the hoodie over his shoulder.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The scene remains unchanged.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is open as he speaks emphatically.\", \"correction\": null, \"claim_id\": \"c7\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 2}, \"missing_evidence\": \"\"}}",
+    "seconds": 22.901147181008128
+  }
+]

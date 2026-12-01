@@ -1,0 +1,86 @@
+{
+  "raw": "{\n  \"r1_c1\": \"audio_visual\",\n  \"r1_c2\": \"visual\",\n  \"r1_c3\": \"visual\",\n  \"r1_c4\": \"visual\",\n  \"r1_c5\": \"visual\",\n  \"r1_c6\": \"visual\",\n  \"r1_c7\": \"visual\",\n  \"r1_c8\": \"visual\",\n  \"r1_c9\": \"visual\",\n  \"r1_c10\": \"visual\",\n  \"r1_c11\": \"visual\",\n  \"r1_c12\": \"visual\",\n  \"r1_c13\": \"visual\",\n  \"r1_c14\": \"visual\",\n  \"r1_c15\": \"visual\",\n  \"r1_c16\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "text": "The man says, “Well then to quote Ross, I better be going.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r1_c2",
+      "text": "The man's mouth opens wide as he speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c3",
+      "text": "The man's eyebrows raise slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c4",
+      "text": "The man's eyebrows lower slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c5",
+      "text": "The man's eyes look forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c6",
+      "text": "The man's eyes shift slightly to the side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c7",
+      "text": "The man's head tilts slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c8",
+      "text": "The man's hands move outward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c9",
+      "text": "The man's hands come together in front of him.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c10",
+      "text": "The man's arms move up and down as he gestures.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c11",
+      "text": "A woman with blonde hair in a ponytail stands with her back to the camera.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c12",
+      "text": "The woman is wearing a black top.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c13",
+      "text": "The woman is wearing a red necklace.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c14",
+      "text": "The woman remains mostly still.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c15",
+      "text": "The woman makes slight movements of her head.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c16",
+      "text": "The woman makes slight movements of her shoulders.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.8957869810037664
+}

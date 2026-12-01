@@ -1,0 +1,101 @@
+{
+  "video": "video_359.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene opens in a cluttered apartment living room."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "speech",
+        "text": "A woman says, 'Sheldon.'"
+      },
+      {
+        "claim_id": "c3",
+        "moment": 2,
+        "kind": "speech",
+        "text": "A man replies, 'No, no, no, no. We are done here.'"
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "body",
+        "text": "The woman stands up from the couch while speaking."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man looks down at the tray he is holding."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "body",
+        "text": "The man turns his back to the camera and begins walking away."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The background shows framed pictures on the wall."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene opens in a cluttered apartment living room.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"A woman says, 'Sheldon.'\"}, {\"claim_id\": \"c3\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"A man replies, 'No, no, no, no. We are done here.'\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The woman stands up from the couch while speaking.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man looks down at the tray he is holding.\"}, {\"claim_id\": \"c6\", \"moment\": 3, \"kind\": \"body\", \"text\": \"The man turns his back to the camera and begins walking away.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"The background shows framed pictures on the wall.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: The scene opens in a cluttered apartment living room.\n- Moment 1: A woman says, 'Sheldon.'\n- Moment 2: A man replies, 'No, no, no, no. We are done here.'\n- Moment 2: The woman stands up from the couch while speaking.\n- Moment 2: The man looks down at the tray he is holding.\n- Moment 3: The man turns his back to the camera and begins walking away.\n- Moment 3: The background shows framed pictures on the wall.",
+  "predictions": [
+    {
+      "qid": "video_359_0",
+      "reply": "Thinking out loud: The man is clearly disengaging from the conversation, as shown by his turning away and dismissive verbal response. Raised eyebrows in this context are more likely signaling disbelief or exasperation rather than genuine curiosity. His body language suggests emotional withdrawal, making frustration a more plausible interpretation than interest.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are slightly raised.",
+      "inference_A": "His eyebrows being slightly raised could indicate frustration or disbelief in response to the conversation.",
+      "inference_B": "His eyebrows being slightly raised could indicate curiosity or interest in the conversation.",
+      "chosen_interpretation": "His eyebrows being slightly raised could indicate frustration or disbelief in response to the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_359_1",
+      "reply": "Thinking out loud: The man is actively saying, \"No, no, no, no. We are done here,\" which directly indicates that he is speaking. While his mouth is open, there is no visual evidence of smiling or happiness in his expression or posture. Therefore, the most accurate interpretation is that he is speaking.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is open.",
+      "inference_A": "His mouth being open suggests he is smiling or expressing happiness.",
+      "inference_B": "His mouth being open suggests he is speaking.",
+      "chosen_interpretation": "His mouth being open suggests he is speaking.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_359_2",
+      "reply": "Thinking out loud: The man's open mouth is most likely due to him actively speaking, as he is heard saying, \"No, no, no, no. We are done here.\" His tone and the context of the conversation suggest he is expressing frustration or finality, not happiness. Smiling or expressing happiness would typically involve other cues like raised cheeks or crinkled eyes, which are not mentioned here.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man consistently has an open mouth.",
+      "inference_A": "The open mouth indicates he is speaking.",
+      "inference_B": "The open mouth suggests he is smiling or expressing happiness.",
+      "chosen_interpretation": "The open mouth indicates he is speaking.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

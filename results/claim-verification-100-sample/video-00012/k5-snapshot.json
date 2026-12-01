@@ -1,0 +1,19 @@
+{
+  "video": "video_28.mp4",
+  "k": 5,
+  "description": "Speech: \"They delivered it to the wrong address again.\"\nFace and body: The man's eyebrows are raised. His forehead is wrinkled. His eyes are wide and looking forward. His mouth is slightly open. His hands are on the table, one near a box. His torso is leaning forward slightly.\nRest of the clip: A person in a black shirt walks from the left side of the frame to the right side, partially obscuring the view of the man.",
+  "final_claims": "- The speaker says, “They delivered it to the wrong address again.”  \n- The man's eyebrows are raised.  \n- The man's forehead is wrinkled.  \n- The man's eyes are wide.  \n- The man's eyes are looking forward.  \n- The man's mouth is slightly open.  \n- The man's hands are on the table.  \n- One of the man's hands is near a box.  \n- The man's torso is leaning forward slightly.  \n- A person wearing a black shirt walks from the left side of the frame to the right side.  \n- The person in the black shirt partially obscures the view of the man.",
+  "predictions": [
+    {
+      "qid": "video_28_0",
+      "reply": "Thinking out loud: The man's eyebrows are raised, forehead wrinkled, eyes wide, and torso leaning forward—these are all signs of heightened emotional engagement. Although his hands are on the table and near a box, the fact that he is gesturing suggests active involvement in the conversation. These cues collectively point toward animation rather than passivity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "His body language does not suggest that he is animated or possibly excited or enthusiastic about what he is saying.",
+      "inference_B": "His body language suggests that he is animated and possibly excited or enthusiastic about what he is saying.",
+      "chosen_interpretation": "His body language suggests that he is animated and possibly excited or enthusiastic about what he is saying.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

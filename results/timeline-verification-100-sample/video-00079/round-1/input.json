@@ -1,0 +1,61 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Yes."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman with long blonde hair looks towards her right with a slightly surprised expression, then begins speaking while looking forward."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The woman stands still, facing mostly forward but turned slightly toward the man beside her."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "In the background, there is a large bulletin board covered with photos of clothing and fabric swatches, suggesting a fashion design studio."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "speech",
+      "text": "Hell yes."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "face",
+      "text": "The woman's expression becomes more emphatic and animated as she speaks, raising her eyebrows and widening her eyes."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "body",
+      "text": "She remains standing in place, continuing to speak directly to the man next to her."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The scene remains unchanged from the previous moment."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

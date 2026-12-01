@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_22_0",
+      "reply": "Thinking out loud: The woman's facial expressions, including her raised eyebrows, open eyes, and toothy smile with raised cheeks, strongly indicate genuine happiness or joy. Her relaxed posture, combined with her head turned toward the man and forward-facing torso, suggests comfort and openness in his presence. These cues align more closely with positive emotions rather than concealed anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a relaxed posture.",
+      "inference_A": "Her relaxed posture is a facade that masks her underlying anger.",
+      "inference_B": "Her relaxed posture indicates that she is feeling joy.",
+      "chosen_interpretation": "Her relaxed posture indicates that she is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_22_0",
+      "reply": "Thinking out loud: The woman's facial expressions, including her raised eyebrows, open eyes, and toothy smile with raised cheeks, strongly indicate genuine happiness or joy. Her relaxed posture, combined with her head turned toward the man and forward-facing torso, suggests comfort and openness in his presence. These cues align more closely with positive emotions rather than concealed anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a relaxed posture.",
+      "inference_A": "Her relaxed posture is a facade that masks her underlying anger.",
+      "inference_B": "Her relaxed posture indicates that she is feeling joy.",
+      "chosen_interpretation": "Her relaxed posture indicates that she is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 3.4988184203393757
+}

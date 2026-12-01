@@ -1,0 +1,117 @@
+{
+  "raw": [
+    {
+      "qid": "video_206_0",
+      "reply": "Thinking out loud: The woman's focused and intense eyes, combined with her active hand gestures and facial expressions, indicate that she is emphasizing a particular idea or detail. This level of engagement suggests she is trying to communicate something important, especially since the camera zooms in on her face while she speaks. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are focused and intense.",
+      "inference_A": "Her focused and intense eyes suggest that she is trying to make a point or convey a strong message.",
+      "inference_B": "Her focused and intense eyes do not suggest that she is trying to make a point or convey a strong message.",
+      "chosen_interpretation": "Her focused and intense eyes suggest that she is trying to make a point or convey a strong message.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_206_1",
+      "reply": "Thinking out loud: The woman's facial expression is tense, but her tone and context suggest she is describing something with focus and detail rather than expressing negative emotion. Her hand gestures and steady eye contact with the listener also indicate engagement rather than hostility, making it more likely that the tension reflects concentration or effort rather than anger.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The tense facial expression does not indicate she is feeling anger.",
+      "inference_B": "The tense facial expression indicates she is feeling anger.",
+      "chosen_interpretation": "The tense facial expression does not indicate she is feeling anger.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_206_2",
+      "reply": "Thinking out loud: The woman's mouth is open as part of natural speech, and her overall body language—including controlled hand gestures, steady torso position, and calm facial expressions—does not indicate shouting or strong displeasure. The context of her speaking about architectural details also supports that her open mouth is simply for articulation, not emotional intensity.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is open.",
+      "inference_A": "Her mouth being open does not suggest that she is shouting or expressing strong displeasure.",
+      "inference_B": "Her mouth being open suggests she is shouting or expressing strong displeasure.",
+      "chosen_interpretation": "Her mouth being open does not suggest that she is shouting or expressing strong displeasure.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_206_3",
+      "reply": "Thinking out loud: The woman's hand gestures, including raising both hands with palms forward and using her right hand to gesture, are synchronized with her speech and occur while she is describing specific architectural features. These deliberate and expressive movements are commonly associated with emphasizing key points during communication. Therefore, the gestures appear to serve a purpose in highlighting her message.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is gesturing with her hands.",
+      "inference_A": "Her gesturing does not suggest that she is trying to emphasize her points.",
+      "inference_B": "Her gesturing suggests that she is trying to emphasize her points.",
+      "chosen_interpretation": "Her gesturing suggests that she is trying to emphasize her points.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_206_4",
+      "reply": "Thinking out loud: The woman's animated hand gestures, facial expressions, and vocal intensity suggest strong emotional engagement. While such intensity can be associated with various emotions, the combination of raised palms, active gestures, and focused delivery aligns more closely with passion or enthusiasm rather than anger. Anger typically includes more aggressive movements or tense facial features, which are not evident here.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The way she gestures and speaks with a certain level of intensity.",
+      "inference_A": "The way she gestures and speaks with intensity does not indicate that she is not feeling joy, sadness, fear, disgust, or surprise, but rather anger.",
+      "inference_B": "The way she gestures and speaks with intensity indicates that she is not feeling joy, sadness, fear, disgust, or surprise, but rather anger.",
+      "chosen_interpretation": "The way she gestures and speaks with intensity indicates that she is not feeling joy, sadness, fear, disgust, or surprise, but rather anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_206_0",
+      "reply": "Thinking out loud: The woman's focused and intense eyes, combined with her active hand gestures and facial expressions, indicate that she is emphasizing a particular idea or detail. This level of engagement suggests she is trying to communicate something important, especially since the camera zooms in on her face while she speaks. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are focused and intense.",
+      "inference_A": "Her focused and intense eyes suggest that she is trying to make a point or convey a strong message.",
+      "inference_B": "Her focused and intense eyes do not suggest that she is trying to make a point or convey a strong message.",
+      "chosen_interpretation": "Her focused and intense eyes suggest that she is trying to make a point or convey a strong message.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_206_1",
+      "reply": "Thinking out loud: The woman's facial expression is tense, but her tone and context suggest she is describing something with focus and detail rather than expressing negative emotion. Her hand gestures and steady eye contact with the listener also indicate engagement rather than hostility, making it more likely that the tension reflects concentration or effort rather than anger.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The tense facial expression does not indicate she is feeling anger.",
+      "inference_B": "The tense facial expression indicates she is feeling anger.",
+      "chosen_interpretation": "The tense facial expression does not indicate she is feeling anger.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_206_2",
+      "reply": "Thinking out loud: The woman's mouth is open as part of natural speech, and her overall body language—including controlled hand gestures, steady torso position, and calm facial expressions—does not indicate shouting or strong displeasure. The context of her speaking about architectural details also supports that her open mouth is simply for articulation, not emotional intensity.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is open.",
+      "inference_A": "Her mouth being open does not suggest that she is shouting or expressing strong displeasure.",
+      "inference_B": "Her mouth being open suggests she is shouting or expressing strong displeasure.",
+      "chosen_interpretation": "Her mouth being open does not suggest that she is shouting or expressing strong displeasure.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_206_3",
+      "reply": "Thinking out loud: The woman's hand gestures, including raising both hands with palms forward and using her right hand to gesture, are synchronized with her speech and occur while she is describing specific architectural features. These deliberate and expressive movements are commonly associated with emphasizing key points during communication. Therefore, the gestures appear to serve a purpose in highlighting her message.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is gesturing with her hands.",
+      "inference_A": "Her gesturing does not suggest that she is trying to emphasize her points.",
+      "inference_B": "Her gesturing suggests that she is trying to emphasize her points.",
+      "chosen_interpretation": "Her gesturing suggests that she is trying to emphasize her points.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_206_4",
+      "reply": "Thinking out loud: The woman's animated hand gestures, facial expressions, and vocal intensity suggest strong emotional engagement. While such intensity can be associated with various emotions, the combination of raised palms, active gestures, and focused delivery aligns more closely with passion or enthusiasm rather than anger. Anger typically includes more aggressive movements or tense facial features, which are not evident here.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The way she gestures and speaks with a certain level of intensity.",
+      "inference_A": "The way she gestures and speaks with intensity does not indicate that she is not feeling joy, sadness, fear, disgust, or surprise, but rather anger.",
+      "inference_B": "The way she gestures and speaks with intensity indicates that she is not feeling joy, sadness, fear, disgust, or surprise, but rather anger.",
+      "chosen_interpretation": "The way she gestures and speaks with intensity indicates that she is not feeling joy, sadness, fear, disgust, or surprise, but rather anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 5.904221862001577
+}

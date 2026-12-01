@@ -1,0 +1,114 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker's mouth moves in sync with the audio, and the words 'No, no, the kiss was good' are spoken.\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised, indicating a questioning or surprised expression.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are furrowed, indicating a concerned or confused expression.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead has visible wrinkles, consistent with a concerned or confused expression.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide open, consistent with a concerned or confused expression.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are directed forward, looking at someone off-screen.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open while speaking, as seen in the video.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips move in time with the spoken words.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands make small, gesturing movements in front of her chest.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker raises her right hand to gesture.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker points her right index finger upward.\", \"correction\": null, \"claim_id\": \"r3_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso remains relatively still while her arms and head move.\", \"correction\": null, \"claim_id\": \"r3_c12\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's head turns slightly to her right as she speaks.\", \"correction\": null, \"claim_id\": \"r3_c13\"}, {\"action\": \"supported\", \"evidence\": \"The background clearly shows a kitchen setting.\", \"correction\": null, \"claim_id\": \"r3_c14\"}, {\"action\": \"supported\", \"evidence\": \"A refrigerator is visible in the background.\", \"correction\": null, \"claim_id\": \"r3_c15\"}, {\"action\": \"supported\", \"evidence\": \"The refrigerator is covered with various magnets and photos.\", \"correction\": null, \"claim_id\": \"r3_c16\"}, {\"action\": \"supported\", \"evidence\": \"The background elements, including the refrigerator and door, remain static.\", \"correction\": null, \"claim_id\": \"r3_c17\"}, {\"action\": \"supported\", \"evidence\": \"The lighting on the speaker and in the background is consistent throughout the clip.\", \"correction\": null, \"claim_id\": \"r3_c18\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth moves in sync with the audio, and the words 'No, no, the kiss was good' are spoken.",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised, indicating a questioning or surprised expression.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are furrowed, indicating a concerned or confused expression.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead has visible wrinkles, consistent with a concerned or confused expression.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide open, consistent with a concerned or confused expression.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are directed forward, looking at someone off-screen.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open while speaking, as seen in the video.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips move in time with the spoken words.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands make small, gesturing movements in front of her chest.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker raises her right hand to gesture.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker points her right index finger upward.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso remains relatively still while her arms and head move.",
+      "correction": null,
+      "claim_id": "r3_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's head turns slightly to her right as she speaks.",
+      "correction": null,
+      "claim_id": "r3_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The background clearly shows a kitchen setting.",
+      "correction": null,
+      "claim_id": "r3_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "A refrigerator is visible in the background.",
+      "correction": null,
+      "claim_id": "r3_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The refrigerator is covered with various magnets and photos.",
+      "correction": null,
+      "claim_id": "r3_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "The background elements, including the refrigerator and door, remain static.",
+      "correction": null,
+      "claim_id": "r3_c17"
+    },
+    {
+      "action": "supported",
+      "evidence": "The lighting on the speaker and in the background is consistent throughout the clip.",
+      "correction": null,
+      "claim_id": "r3_c18"
+    }
+  ],
+  "seconds": 40.489566630996705
+}

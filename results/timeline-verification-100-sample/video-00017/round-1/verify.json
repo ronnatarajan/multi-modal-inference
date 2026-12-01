@@ -1,0 +1,133 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The background clearly shows kitchen cabinets, countertops, a coffee maker, and a microwave.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"Two men are visible standing behind a foosball table, dressed as described.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"A male voice is heard asking, 'So what do we do?'\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The man on the left has his hands open and palms up, looking confused.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man on the right brings his hand to his chin and then opens his mouth in surprise.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"Both men have their mouths open in expressions of shock.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"Both men gesture with their hands, palms forward, in a questioning manner.\", \"correction\": null, \"claim_id\": \"c7\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 2, \"c4\": 2, \"c5\": 2, \"c6\": 3, \"c7\": 3}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The background clearly shows kitchen cabinets, countertops, a coffee maker, and a microwave.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "Two men are visible standing behind a foosball table, dressed as described.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "A male voice is heard asking, 'So what do we do?'",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the left has his hands open and palms up, looking confused.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the right brings his hand to his chin and then opens his mouth in surprise.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "Both men have their mouths open in expressions of shock.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "Both men gesture with their hands, palms forward, in a questioning manner.",
+        "correction": null,
+        "claim_id": "c7"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 2,
+        "c4": 2,
+        "c5": 2,
+        "c6": 3,
+        "c7": 3
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene takes place in a kitchen with light-colored cabinets, countertops, and appliances like a coffee maker and microwave."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "body",
+          "text": "Two men are standing behind a foosball table. The man on the left wears a dark blue button-down shirt and jeans. The man on the right wears a white t-shirt under a striped button-down shirt and khaki pants."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 2,
+          "kind": "speech",
+          "text": "A male voice asks, 'So what do we do?'"
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man on the left looks confused and gestures with his hands open, palms up, as he speaks."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "body",
+          "text": "The man on the right brings his hand to his chin and then opens his mouth in surprise while looking towards the other man."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 3,
+          "kind": "face",
+          "text": "Both men have their mouths open in expressions of shock or disbelief."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "body",
+          "text": "They both gesture with their hands, palms facing forward, as if questioning something they just saw."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 21.19120501400903
+}

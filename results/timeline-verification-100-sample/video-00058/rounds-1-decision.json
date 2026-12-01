@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_240_0",
+      "reply": "Thinking out loud: The woman's facial expression clearly shows concern and apprehension, with furrowed brows and a pursed mouth, which contradicts the idea that she is feeling joy. Her gaze moving around anxiously and her focus shifting off-camera suggest she is reacting to something outside the frame rather than experiencing internal joy. Therefore, interpretation B aligns better with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression shows a look of concern and apprehension.",
+      "inference_A": "The facial expression indicates she is feeling joy despite her concerned and apprehensive look.",
+      "inference_B": "The facial expression suggests she is reacting to something off-camera.",
+      "chosen_interpretation": "The facial expression suggests she is reacting to something off-camera.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_240_1",
+      "reply": "Thinking out loud: Wide eyes and furrowed eyebrows are classic indicators of distress or concern in body language. Given that her expression shifts from confusion to worry and her gaze becomes anxious, these facial cues align more closely with emotional discomfort rather than a neutral or positive state. Therefore, the interpretation that she might be feeling anxious or upset is more consistent with the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are wide open, and her eyebrows are furrowed.",
+      "inference_A": "This suggests that she might be feeling anxious or upset.",
+      "inference_B": "This does not suggest that she might be feeling anxious or upset.",
+      "chosen_interpretation": "This suggests that she might be feeling anxious or upset.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_240_0",
+      "reply": "Thinking out loud: The woman's facial expression clearly shows concern and apprehension, with furrowed brows and a pursed mouth, which contradicts the idea that she is feeling joy. Her gaze moving around anxiously and her focus shifting off-camera suggest she is reacting to something outside the frame rather than experiencing internal joy. Therefore, interpretation B aligns better with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression shows a look of concern and apprehension.",
+      "inference_A": "The facial expression indicates she is feeling joy despite her concerned and apprehensive look.",
+      "inference_B": "The facial expression suggests she is reacting to something off-camera.",
+      "chosen_interpretation": "The facial expression suggests she is reacting to something off-camera.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_240_1",
+      "reply": "Thinking out loud: Wide eyes and furrowed eyebrows are classic indicators of distress or concern in body language. Given that her expression shifts from confusion to worry and her gaze becomes anxious, these facial cues align more closely with emotional discomfort rather than a neutral or positive state. Therefore, the interpretation that she might be feeling anxious or upset is more consistent with the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are wide open, and her eyebrows are furrowed.",
+      "inference_A": "This suggests that she might be feeling anxious or upset.",
+      "inference_B": "This does not suggest that she might be feeling anxious or upset.",
+      "chosen_interpretation": "This suggests that she might be feeling anxious or upset.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.57290201773867
+}

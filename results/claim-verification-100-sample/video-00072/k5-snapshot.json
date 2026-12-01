@@ -1,0 +1,41 @@
+{
+  "video": "video_290.mp4",
+  "k": 5,
+  "description": "Speech: \"Alright, I'll give you a hint.\"\nFace and body: The woman's eyebrows raise slightly as she begins to speak. Her mouth opens to form the words. After speaking, her head tilts back slightly, and her mouth opens wider as she continues to talk. Her eyes look upward and to the side. Her hands move from her lap to her sides as she shifts her body.\nRest of the clip: The man sitting next to her turns his head to look at her. He has a neutral expression on his face.",
+  "final_claims": "- The woman says, “Alright, I’ll give you a hint.”  \n- The woman’s eyebrows raise slightly as she begins to speak.  \n- The woman’s mouth opens to form the words.  \n- After speaking, the woman’s head tilts back slightly.  \n- The woman’s mouth opens wider as she continues to talk.  \n- The woman’s eyes look upward and to the side.  \n- The woman’s hands move from her lap to her sides as she shifts her body.  \n- The man sitting next to her turns his head to look at her.  \n- The man has a neutral expression on his face.",
+  "predictions": [
+    {
+      "qid": "video_290_0",
+      "reply": "Thinking out loud: The observation that her mouth opens wider and forms different shapes as she speaks aligns with natural speech patterns, which are typically associated with active participation in conversation. Since she is providing a hint and her body language (such as head tilting and hand movement) supports active communication, the lip movements are best interpreted as signs of engagement.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth movements suggest she is engaged in conversation.",
+      "inference_A": "Her lips forming various shapes as she speaks indicates engagement in conversation.",
+      "inference_B": "Her lips forming various shapes as she speaks does not indicate engagement in conversation.",
+      "chosen_interpretation": "Her lips forming various shapes as she speaks indicates engagement in conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_290_1",
+      "reply": "Thinking out loud: The woman’s eyes looking upward and to the side, combined with her head tilt and expressive hand movements, suggest she is engaged in a cognitive process, possibly recalling information or formulating a response. Since she is providing a hint and her eyes are focused and attentive, this behavior aligns more closely with active listening or responding rather than disengagement.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes appear to be focused and attentive.",
+      "inference_A": "Her eyes being focused and attentive do not indicate that she is actively listening or responding to someone.",
+      "inference_B": "Her eyes being focused and attentive indicates she is actively listening or responding to someone.",
+      "chosen_interpretation": "Her eyes being focused and attentive indicates she is actively listening or responding to someone.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_290_2",
+      "reply": "Thinking out loud: The woman’s raised eyebrows, upward and sideward gaze, and open mouth suggest she is engaged and possibly trying to appear helpful or playful. Her frequent smiling, combined with these expressive cues, aligns more with positive emotional states like joy rather than an attempt to mask sadness. Additionally, her body language appears open and animated, which is inconsistent with someone concealing negative emotions.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She smiles frequently.",
+      "inference_A": "Smiling frequently may be a way for her to mask her sadness.",
+      "inference_B": "Smiling frequently suggests that she is feeling joy.",
+      "chosen_interpretation": "Smiling frequently suggests that she is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

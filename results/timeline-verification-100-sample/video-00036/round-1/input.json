@@ -1,0 +1,70 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Okay, fine. I'll give the suit back."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A man wearing a Santa Claus costume looks towards his right while speaking."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The man in the Santa suit gestures with his left hand."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "In the background, a woman stands looking towards her right. A large armadillo statue is partially visible on the far right of the frame."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "The man in the Santa suit turns his head further to his right, then looks down and to his left."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "The man in the Santa suit lowers his left hand."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The woman remains standing in the same spot, watching him."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 3,
+      "kind": "body",
+      "text": "The woman takes a step forward and slightly to her left, moving behind the armadillo statue."
+    },
+    {
+      "claim_id": "c9",
+      "moment": 3,
+      "kind": "surroundings",
+      "text": "The armadillo statue now obscures most of the view of the woman."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "timing_status": "proposed"
+}

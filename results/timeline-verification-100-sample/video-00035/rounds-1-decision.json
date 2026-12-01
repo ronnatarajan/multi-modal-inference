@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_112_0",
+      "reply": "Thinking out loud: The woman is actively speaking in the video, as indicated by her utterance, \"Look, um, about what happened earlier...\" Her mouth being slightly open aligns with the natural pauses and speech patterns during conversation. Therefore, it is consistent with her being in the middle of speaking.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "inference_B": "Her mouth being slightly open does not suggest that she is in the middle of speaking.",
+      "chosen_interpretation": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_112_1",
+      "reply": "Thinking out loud: The woman's expression remains serious, and she holds her body in a somewhat rigid manner while speaking. Her slight mouth movement appears hesitant rather than expressive, and her overall posture does not convey strong emotional engagement. This suggests she is not passionate about the topic but rather cautious or concerned.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The slight movement of her mouth and the way she holds her body.",
+      "inference_A": "The slight movement of her mouth and the way she holds her body do not suggest that she is passionate about the topic she is discussing.",
+      "inference_B": "The slight movement of her mouth and the way she holds her body suggest that she is passionate about the topic she is discussing.",
+      "chosen_interpretation": "The slight movement of her mouth and the way she holds her body do not suggest that she is passionate about the topic she is discussing.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_112_0",
+      "reply": "Thinking out loud: The woman is actively speaking in the video, as indicated by her utterance, \"Look, um, about what happened earlier...\" Her mouth being slightly open aligns with the natural pauses and speech patterns during conversation. Therefore, it is consistent with her being in the middle of speaking.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "inference_B": "Her mouth being slightly open does not suggest that she is in the middle of speaking.",
+      "chosen_interpretation": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_112_1",
+      "reply": "Thinking out loud: The woman's expression remains serious, and she holds her body in a somewhat rigid manner while speaking. Her slight mouth movement appears hesitant rather than expressive, and her overall posture does not convey strong emotional engagement. This suggests she is not passionate about the topic but rather cautious or concerned.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The slight movement of her mouth and the way she holds her body.",
+      "inference_A": "The slight movement of her mouth and the way she holds her body do not suggest that she is passionate about the topic she is discussing.",
+      "inference_B": "The slight movement of her mouth and the way she holds her body suggest that she is passionate about the topic she is discussing.",
+      "chosen_interpretation": "The slight movement of her mouth and the way she holds her body do not suggest that she is passionate about the topic she is discussing.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.732206755783409
+}

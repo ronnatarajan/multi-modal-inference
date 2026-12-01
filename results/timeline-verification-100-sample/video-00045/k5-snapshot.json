@@ -1,0 +1,103 @@
+{
+  "video": "video_193.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "So you know, like there was like one and $50."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "Rachel looks annoyed and frustrated while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "Rachel gestures with her right hand towards her hair and then makes a dismissive wave with both hands. She leans forward slightly."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene opens on Rachel and Phoebe sitting on a couch in what appears to be a living room. There are stacks of CDs on the coffee table between them."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Rachel maintains an exasperated expression, looking directly at Phoebe."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "Rachel continues to gesture emphatically with her left hand while resting her right hand on her hip."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "Phoebe listens intently from the couch next to Rachel."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "speech",
+        "text": "Oh my god!"
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "face",
+        "text": "Phoebe reacts with wide-eyed surprise, turning her head sharply towards Rachel."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "body",
+        "text": "Phoebe turns her upper body and head completely towards Rachel in reaction to her statement."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The camera angle shifts slightly to focus more on their interaction."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"So you know, like there was like one and $50.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"Rachel looks annoyed and frustrated while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"Rachel gestures with her right hand towards her hair and then makes a dismissive wave with both hands. She leans forward slightly.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene opens on Rachel and Phoebe sitting on a couch in what appears to be a living room. There are stacks of CDs on the coffee table between them.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Rachel maintains an exasperated expression, looking directly at Phoebe.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"Rachel continues to gesture emphatically with her left hand while resting her right hand on her hip.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"Phoebe listens intently from the couch next to Rachel.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"speech\", \"text\": \"Oh my god!\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"face\", \"text\": \"Phoebe reacts with wide-eyed surprise, turning her head sharply towards Rachel.\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"body\", \"text\": \"Phoebe turns her upper body and head completely towards Rachel in reaction to her statement.\"}, {\"claim_id\": \"c11\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"The camera angle shifts slightly to focus more on their interaction.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: So you know, like there was like one and $50.\n- Moment 1: Rachel looks annoyed and frustrated while speaking.\n- Moment 1: Rachel gestures with her right hand towards her hair and then makes a dismissive wave with both hands. She leans forward slightly.\n- Moment 1: The scene opens on Rachel and Phoebe sitting on a couch in what appears to be a living room. There are stacks of CDs on the coffee table between them.\n- Moment 2: Rachel maintains an exasperated expression, looking directly at Phoebe.\n- Moment 2: Rachel continues to gesture emphatically with her left hand while resting her right hand on her hip.\n- Moment 2: Phoebe listens intently from the couch next to Rachel.\n- Moment 3: Oh my god!\n- Moment 3: Phoebe reacts with wide-eyed surprise, turning her head sharply towards Rachel.\n- Moment 3: Phoebe turns her upper body and head completely towards Rachel in reaction to her statement.\n- Moment 3: The camera angle shifts slightly to focus more on their interaction.",
+  "predictions": [
+    {
+      "qid": "video_193_0",
+      "reply": "Thinking out loud: Rachel's facial expression is described as tense, and she appears annoyed and frustrated. Her dismissive hand gestures, leaning forward, and emphatic movements suggest emotional intensity, but in a negative direction. These cues align more with frustration or anger rather than surprise or joy.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The overall body language and facial expression indicate that she is feeling surprised or joyful.",
+      "inference_B": "The overall body language and facial expression indicate that she is feeling anger.",
+      "chosen_interpretation": "The overall body language and facial expression indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

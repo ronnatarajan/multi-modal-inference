@@ -1,0 +1,66 @@
+{
+  "video": "video_233.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "You know that wasn't part of it."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman looks up at a man with her mouth open in surprise."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man holds the woman in his arms while they stand by a green door."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are standing outside apartment number 20."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"You know that wasn't part of it.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman looks up at a man with her mouth open in surprise.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man holds the woman in his arms while they stand by a green door.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"They are standing outside apartment number 20.\"}], \"groups\": [[1]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: You know that wasn't part of it.\n- Moment 1: A woman looks up at a man with her mouth open in surprise.\n- Moment 1: The man holds the woman in his arms while they stand by a green door.\n- Moment 1: They are standing outside apartment number 20.",
+  "predictions": [
+    {
+      "qid": "video_233_0",
+      "reply": "Thinking out loud: The man's serious expression, combined with the context of holding the woman closely and being outside apartment 20, suggests a moment of emotional weight or tension rather than lighthearted engagement. While surprise is evident in the woman, the man's demeanor appears more protective or concerned, aligning more with anxiety or fear than with positive focus.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is looking at the woman with a serious expression.",
+      "inference_A": "The serious expression indicates that he is focused and engaged in a positive or meaningful conversation with the woman.",
+      "inference_B": "The serious expression and observations suggest he is feeling fear or anxiety.",
+      "chosen_interpretation": "The serious expression and observations suggest he is feeling fear or anxiety.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_233_1",
+      "reply": "Thinking out loud: The woman's mouth is open in surprise, and she is looking up at the man while being held by him, suggesting an unexpected or startling moment. Wide eyes in this context are more consistent with surprise or shock rather than sadness, especially since there are no cues of distress or emotional withdrawal.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has wide eyes.",
+      "inference_A": "Her wide eyes reflect her sadness and vulnerability.",
+      "inference_B": "Her wide eyes indicate that she is in a state of surprise or shock.",
+      "chosen_interpretation": "Her wide eyes indicate that she is in a state of surprise or shock.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

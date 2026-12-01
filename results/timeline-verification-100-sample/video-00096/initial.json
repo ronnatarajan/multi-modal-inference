@@ -1,0 +1,47 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"A blonde woman looks down and speaks.\"\n        },\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Right, I know, I know. So it's just not a big deal.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The camera cuts to a brunette woman looking up and speaking with a concerned expression.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She gestures with her hands while talking.\"\n        },\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I don't think so.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A blonde woman looks down and speaks."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Right, I know, I know. So it's just not a big deal."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 2,
+        "kind": "face",
+        "text": "The camera cuts to a brunette woman looking up and speaking with a concerned expression."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "body",
+        "text": "She gestures with her hands while talking."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "speech",
+        "text": "I don't think so."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 15.57018850184977
+}

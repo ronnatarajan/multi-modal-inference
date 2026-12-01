@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_213_0",
+      "reply": "Thinking out loud: The woman's gaze becomes more focused and direct during her response, especially after the initial surprise. This shift in gaze intensity, combined with her slightly parted lips and neutral-to-responding expression, suggests emotional engagement rather than passive observation. Given the context of a direct question (\"You'll have a last kiss?\") and her attentive stance, the intensity likely reflects emotional investment rather than frustration or annoyance.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The intensity of her gaze.",
+      "inference_A": "The intensity of her gaze does not indicate that she is expressing strong emotions, likely frustration or annoyance.",
+      "inference_B": "The intensity of her gaze indicates that she is expressing strong emotions, likely frustration or annoyance.",
+      "chosen_interpretation": "The intensity of her gaze indicates that she is expressing strong emotions, likely frustration or annoyance.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_213_0",
+      "reply": "Thinking out loud: The woman's gaze becomes more focused and direct during her response, especially after the initial surprise. This shift in gaze intensity, combined with her slightly parted lips and neutral-to-responding expression, suggests emotional engagement rather than passive observation. Given the context of a direct question (\"You'll have a last kiss?\") and her attentive stance, the intensity likely reflects emotional investment rather than frustration or annoyance.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The intensity of her gaze.",
+      "inference_A": "The intensity of her gaze does not indicate that she is expressing strong emotions, likely frustration or annoyance.",
+      "inference_B": "The intensity of her gaze indicates that she is expressing strong emotions, likely frustration or annoyance.",
+      "chosen_interpretation": "The intensity of her gaze indicates that she is expressing strong emotions, likely frustration or annoyance.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.0686471670051105
+}

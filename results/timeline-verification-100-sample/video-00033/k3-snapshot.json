@@ -1,0 +1,112 @@
+{
+  "video": "video_105.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Leonard disproved my element."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man in the red shirt looks surprised and gestures with his right hand."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man in the blue t-shirt stands still, looking towards the other man."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "Now all the attention is going to go away."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man in the red shirt leans forward, speaking animatedly with wide eyes and an open mouth."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He rests his left arm on the counter while gesturing emphatically with his right hand."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "speech",
+        "text": "I'm gonna have to find something else to do."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "His expression shifts from surprise to thoughtfulness, then back to animation as he speaks."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "He makes a sweeping gesture with his right hand before resting both arms on the counter."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 4,
+        "kind": "speech",
+        "text": "Oh, I know! I'll start a blog!"
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "face",
+        "text": "His eyes widen in sudden realization, and he smiles broadly."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "He raises his right hand in a triumphant 'aha!' gesture, then points down at the water bottle on the counter."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Leonard disproved my element.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man in the red shirt looks surprised and gestures with his right hand.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man in the blue t-shirt stands still, looking towards the other man.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"Now all the attention is going to go away.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man in the red shirt leans forward, speaking animatedly with wide eyes and an open mouth.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He rests his left arm on the counter while gesturing emphatically with his right hand.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"speech\", \"text\": \"I'm gonna have to find something else to do.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"face\", \"text\": \"His expression shifts from surprise to thoughtfulness, then back to animation as he speaks.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"body\", \"text\": \"He makes a sweeping gesture with his right hand before resting both arms on the counter.\"}, {\"claim_id\": \"c10\", \"moment\": 4, \"kind\": \"speech\", \"text\": \"Oh, I know! I'll start a blog!\"}, {\"claim_id\": \"c11\", \"moment\": 4, \"kind\": \"face\", \"text\": \"His eyes widen in sudden realization, and he smiles broadly.\"}, {\"claim_id\": \"c12\", \"moment\": 4, \"kind\": \"body\", \"text\": \"He raises his right hand in a triumphant 'aha!' gesture, then points down at the water bottle on the counter.\"}], \"groups\": [[1], [2], [3], [4]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Leonard disproved my element.\n- Moment 1: The man in the red shirt looks surprised and gestures with his right hand.\n- Moment 1: The man in the blue t-shirt stands still, looking towards the other man.\n- Moment 2: Now all the attention is going to go away.\n- Moment 2: The man in the red shirt leans forward, speaking animatedly with wide eyes and an open mouth.\n- Moment 2: He rests his left arm on the counter while gesturing emphatically with his right hand.\n- Moment 3: I'm gonna have to find something else to do.\n- Moment 3: His expression shifts from surprise to thoughtfulness, then back to animation as he speaks.\n- Moment 3: He makes a sweeping gesture with his right hand before resting both arms on the counter.\n- Moment 4: Oh, I know! I'll start a blog!\n- Moment 4: His eyes widen in sudden realization, and he smiles broadly.\n- Moment 4: He raises his right hand in a triumphant 'aha!' gesture, then points down at the water bottle on the counter.",
+  "predictions": [
+    {
+      "qid": "video_105_0",
+      "reply": "Thinking out loud: The speaker's wide eyes, broad smile, and triumphant 'aha!' gesture in Moment 4 strongly suggest a moment of positive realization. His animated expressions and emphatic gestures throughout the clip indicate enthusiasm rather than negativity. Therefore, the interpretation that his body language reflects joy is more accurate.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's facial expression is animated and expressive.",
+      "inference_A": "His body language and facial expressions indicate a positive and enthusiastic emotion, likely joy.",
+      "inference_B": "His body language and facial expressions do not indicate a positive and enthusiastic emotion, likely joy.",
+      "chosen_interpretation": "His body language and facial expressions indicate a positive and enthusiastic emotion, likely joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

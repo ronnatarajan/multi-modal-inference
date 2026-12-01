@@ -1,0 +1,75 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"What? Why? Where are you?\"\nFace and body: The speaker's eyebrows are raised and furrowed. Her eyes are wide and looking slightly to the left. Her mouth is open as she speaks, then closes slightly. Her head is tilted slightly to the right. Her right hand is holding a white telephone receiver to her right ear. Her left arm is down by her side.\nRest of the clip: The background is a room with brown patterned wallpaper. A lamp with a beige shade is visible on the left side of the frame. A framed picture hangs on the wall in the background.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The speaker says, \"What? Why? Where are you?\""
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are raised."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The speaker's eyebrows are furrowed."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The speaker's eyes are wide."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The speaker's eyes are looking slightly to the left."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The speaker's mouth is open as she speaks."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The speaker's mouth then closes slightly."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The speaker's head is tilted slightly to the right."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "The speaker's right hand is holding a white telephone receiver to her right ear."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The speaker's left arm is down by her side."
+      },
+      {
+        "claim_id": "r2_c11",
+        "action": "supported",
+        "text": "The background is a room with brown patterned wallpaper."
+      },
+      {
+        "claim_id": "r2_c12",
+        "action": "supported",
+        "text": "A lamp with a beige shade is visible on the left side of the frame."
+      },
+      {
+        "claim_id": "r2_c13",
+        "action": "supported",
+        "text": "A framed picture hangs on the wall in the background."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.6964040696620941e-06
+}

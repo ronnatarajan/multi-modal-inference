@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I mean, I could, but I wouldn't.\"\nFace and body: The speaker's eyebrows are raised and drawn together. Her forehead is wrinkled. Her eyes are wide and looking forward. Her mouth is open, then her lips purse, then her mouth opens again. Her hands move from holding a blue mug to gesturing with one hand, then back to holding the mug with both hands.\nRest of the clip: A person with blonde hair is visible on the right side of the frame, facing the speaker. A person with short brown hair is visible on the left side of the frame, with their back to the camera.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The speaker says, \"I mean, I could, but I wouldn't.\""
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are raised."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The speaker's eyebrows are drawn together."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The speaker's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The speaker's eyes are wide."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The speaker's eyes are looking forward."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The speaker's mouth is open."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The speaker's lips purse."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The speaker's mouth opens again."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The speaker's hands move from holding a blue mug to gesturing with one hand."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "The speaker's hands then move back to holding the mug with both hands."
+      },
+      {
+        "claim_id": "r4_c12",
+        "action": "supported",
+        "text": "A person with blonde hair is visible on the right side of the frame."
+      },
+      {
+        "claim_id": "r4_c13",
+        "action": "supported",
+        "text": "The blonde-haired person is facing the speaker."
+      },
+      {
+        "claim_id": "r4_c14",
+        "action": "supported",
+        "text": "A person with short brown hair is visible on the left side of the frame."
+      },
+      {
+        "claim_id": "r4_c15",
+        "action": "supported",
+        "text": "The short brown-haired person has their back to the camera."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.5839978004805744e-06
+}

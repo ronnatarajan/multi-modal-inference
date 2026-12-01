@@ -1,0 +1,82 @@
+{
+  "video": "video_77.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "You wouldn't return my calls."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with dark hair looks down and then up towards a woman, his expression is pleading."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man holds a bouquet of flowers while talking to the woman."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are standing outside a building with a brick wall and a neon sign."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "speech",
+        "text": "You sent back my letters."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man continues to speak, looking directly at the woman with a concerned expression."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "body",
+        "text": "He gestures slightly with his free hand while holding the flowers."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The woman stands with her back mostly to the camera, wearing a floral top."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"You wouldn't return my calls.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man with dark hair looks down and then up towards a woman, his expression is pleading.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man holds a bouquet of flowers while talking to the woman.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"They are standing outside a building with a brick wall and a neon sign.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"You sent back my letters.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man continues to speak, looking directly at the woman with a concerned expression.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He gestures slightly with his free hand while holding the flowers.\"}, {\"claim_id\": \"c8\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The woman stands with her back mostly to the camera, wearing a floral top.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: You wouldn't return my calls.\n- Moment 1: A man with dark hair looks down and then up towards a woman, his expression is pleading.\n- Moment 1: The man holds a bouquet of flowers while talking to the woman.\n- Moment 1: They are standing outside a building with a brick wall and a neon sign.\n- Moment 2: You sent back my letters.\n- Moment 2: The man continues to speak, looking directly at the woman with a concerned expression.\n- Moment 2: He gestures slightly with his free hand while holding the flowers.\n- Moment 2: The woman stands with her back mostly to the camera, wearing a floral top.",
+  "predictions": [
+    {
+      "qid": "video_77_0",
+      "reply": "Thinking out loud: The man is holding flowers, has a pleading expression, and is speaking emotionally about being ignored. Frequent direct eye contact in this context supports the idea that he is trying to convey something meaningful and heartfelt. Therefore, interpretation A aligns better with the emotional and contextual cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He frequently looks directly at the woman he is speaking to.",
+      "inference_A": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "inference_B": "Looking directly at the woman does not suggest that he is trying to convey something important or emotional.",
+      "chosen_interpretation": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

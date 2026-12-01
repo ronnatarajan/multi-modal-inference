@@ -1,0 +1,58 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "The scene takes place inside a dimly lit coffee shop or bar. A woman stands behind a counter."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "body",
+      "text": "A woman wearing a blue shirt and a floral apron holds a long-handled cleaning tool, possibly a mop or broom."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 2,
+      "kind": "speech",
+      "text": "I'm just cleaning up."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "face",
+      "text": "The woman smiles while looking off-camera to her right."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "body",
+      "text": "She shifts her weight slightly but remains mostly stationary."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 3,
+      "kind": "body",
+      "text": "The woman begins to move the cleaning tool in a sweeping motion from side to side."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 3,
+      "kind": "face",
+      "text": "She looks down towards the floor where she is sweeping, still smiling."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "timing_status": "proposed"
+}

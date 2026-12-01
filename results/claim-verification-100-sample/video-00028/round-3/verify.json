@@ -1,0 +1,150 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the exact phrase spoken by the man.\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows are visibly raised.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's forehead has visible wrinkles.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are wide open.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are directed towards the woman.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is slightly open as he speaks.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man gestures with his right hand.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The man's right hand moves up and down.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"The man's right hand moves side to side.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are slightly raised.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"The woman's forehead is smooth.\", \"correction\": null, \"claim_id\": \"r3_c11\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are wide open.\", \"correction\": null, \"claim_id\": \"r3_c12\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are focused on the man.\", \"correction\": null, \"claim_id\": \"r3_c13\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is slightly open.\", \"correction\": null, \"claim_id\": \"r3_c14\"}, {\"action\": \"supported\", \"evidence\": \"The woman's head is tilted slightly to the side.\", \"correction\": null, \"claim_id\": \"r3_c15\"}, {\"action\": \"supported\", \"evidence\": \"The camera cuts to a different angle.\", \"correction\": null, \"claim_id\": \"r3_c16\"}, {\"action\": \"supported\", \"evidence\": \"The new angle shows the woman from the front.\", \"correction\": null, \"claim_id\": \"r3_c17\"}, {\"action\": \"supported\", \"evidence\": \"The new angle shows the man from the side.\", \"correction\": null, \"claim_id\": \"r3_c18\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hair is pulled back in a bun.\", \"correction\": null, \"claim_id\": \"r3_c19\"}, {\"action\": \"supported\", \"evidence\": \"The woman is wearing a red dress with a floral pattern.\", \"correction\": null, \"claim_id\": \"r3_c20\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a blue shirt with a pattern of horses and cowboys.\", \"correction\": null, \"claim_id\": \"r3_c21\"}, {\"action\": \"supported\", \"evidence\": \"The background includes a mirror.\", \"correction\": null, \"claim_id\": \"r3_c22\"}, {\"action\": \"supported\", \"evidence\": \"The background includes a dresser.\", \"correction\": null, \"claim_id\": \"r3_c23\"}, {\"action\": \"supported\", \"evidence\": \"The background includes framed pictures on the wall.\", \"correction\": null, \"claim_id\": \"r3_c24\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the exact phrase spoken by the man.",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows are visibly raised.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's forehead has visible wrinkles.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes are wide open.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes are directed towards the woman.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth is slightly open as he speaks.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man gestures with his right hand.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's right hand moves up and down.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's right hand moves side to side.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are slightly raised.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's forehead is smooth.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are wide open.",
+      "correction": null,
+      "claim_id": "r3_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are focused on the man.",
+      "correction": null,
+      "claim_id": "r3_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is slightly open.",
+      "correction": null,
+      "claim_id": "r3_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's head is tilted slightly to the side.",
+      "correction": null,
+      "claim_id": "r3_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The camera cuts to a different angle.",
+      "correction": null,
+      "claim_id": "r3_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "The new angle shows the woman from the front.",
+      "correction": null,
+      "claim_id": "r3_c17"
+    },
+    {
+      "action": "supported",
+      "evidence": "The new angle shows the man from the side.",
+      "correction": null,
+      "claim_id": "r3_c18"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hair is pulled back in a bun.",
+      "correction": null,
+      "claim_id": "r3_c19"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is wearing a red dress with a floral pattern.",
+      "correction": null,
+      "claim_id": "r3_c20"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is wearing a blue shirt with a pattern of horses and cowboys.",
+      "correction": null,
+      "claim_id": "r3_c21"
+    },
+    {
+      "action": "supported",
+      "evidence": "The background includes a mirror.",
+      "correction": null,
+      "claim_id": "r3_c22"
+    },
+    {
+      "action": "supported",
+      "evidence": "The background includes a dresser.",
+      "correction": null,
+      "claim_id": "r3_c23"
+    },
+    {
+      "action": "supported",
+      "evidence": "The background includes framed pictures on the wall.",
+      "correction": null,
+      "claim_id": "r3_c24"
+    }
+  ],
+  "seconds": 46.079048913001316
+}

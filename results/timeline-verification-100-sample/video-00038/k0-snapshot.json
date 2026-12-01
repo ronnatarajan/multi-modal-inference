@@ -1,0 +1,101 @@
+{
+  "video": "video_148.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Did you help me out or not?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman has her eyes closed and her mouth open as she speaks."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She gestures with both hands while speaking."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her eyes are now open, looking towards the man, her expression questioning."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "She continues to gesture with both hands, palms up, as if asking a question."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "face",
+        "text": "Her expression shifts from questioning to slightly exasperated or pleading, with raised eyebrows and pursed lips."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "body",
+        "text": "She keeps gesturing with her hands, moving them apart and then bringing them back together near her waist."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Did you help me out or not?\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The woman has her eyes closed and her mouth open as she speaks.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She gestures with both hands while speaking.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Her eyes are now open, looking towards the man, her expression questioning.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She continues to gesture with both hands, palms up, as if asking a question.\"}, {\"claim_id\": \"c6\", \"moment\": 3, \"kind\": \"face\", \"text\": \"Her expression shifts from questioning to slightly exasperated or pleading, with raised eyebrows and pursed lips.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"body\", \"text\": \"She keeps gesturing with her hands, moving them apart and then bringing them back together near her waist.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: Did you help me out or not?\n- Moment 1: The woman has her eyes closed and her mouth open as she speaks.\n- Moment 1: She gestures with both hands while speaking.\n- Moment 2: Her eyes are now open, looking towards the man, her expression questioning.\n- Moment 2: She continues to gesture with both hands, palms up, as if asking a question.\n- Moment 3: Her expression shifts from questioning to slightly exasperated or pleading, with raised eyebrows and pursed lips.\n- Moment 3: She keeps gesturing with her hands, moving them apart and then bringing them back together near her waist.",
+  "predictions": [
+    {
+      "qid": "video_148_0",
+      "reply": "Thinking out loud: The woman's hand gestures—palms up, moving apart and together—are dynamic and expressive, aligning more with emotional intensity than sadness. Her facial expressions shift from questioning to exasperated or pleading, suggesting frustration or urgency rather than sorrow. These cues support the idea that her gestures are emphasizing a heightened emotional state rather than conveying sadness.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her gestures.",
+      "inference_A": "Her gestures indicate a strong emotional response.",
+      "inference_B": "Her gestures reflect her feelings of sadness.",
+      "chosen_interpretation": "Her gestures indicate a strong emotional response.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_148_1",
+      "reply": "Thinking out loud: The woman's intense mouth movements, combined with her questioning expression and hand gestures, suggest she is emotionally invested in the conversation. Her shift to a slightly exasperated expression with pursed lips and raised eyebrows aligns more closely with frustration than sadness. While sadness can involve intensity, the overall context points to emotional strain or impatience rather than sorrow.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth movements indicate that she is speaking with intensity.",
+      "inference_A": "The mouth movements suggest she is expressing her sadness with intensity.",
+      "inference_B": "The mouth movements suggest she is possibly feeling frustration.",
+      "chosen_interpretation": "The mouth movements suggest she is possibly feeling frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_148_2",
+      "reply": "Thinking out loud: The woman's closed eyes and open mouth in the first moment suggest emotional intensity, while her raised eyebrows and pursed lips in the final moment indicate frustration or exasperation rather than sadness. Her continuous hand gestures with palms up and movements apart and together reinforce a sense of pleading or questioning, aligning more with frustration than sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is standing in the kitchen with her hands gesturing while speaking.",
+      "inference_A": "Her facial expressions and body language suggest that she is feeling sad.",
+      "inference_B": "Her facial expressions and body language suggest that she is feeling frustrated or upset.",
+      "chosen_interpretation": "Her facial expressions and body language suggest that she is feeling frustrated or upset.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

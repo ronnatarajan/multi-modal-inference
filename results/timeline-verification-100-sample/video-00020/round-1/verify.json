@@ -1,0 +1,217 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"A male voice says 'Phoebe' at the beginning of the audio clip.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man in the grey shirt is looking towards his right with a surprised expression.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man in the grey shirt is standing still, looking off-screen.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"A male voice says 'Check it out, check it out, check it out, check it out, check it out' in a rapid, excited tone.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"A man (Joey) enters from a doorway, smiling excitedly and gesturing with his hand.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"Joey walks forward into the room while holding a stack of papers.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The scene takes place inside a cafe or restaurant with other patrons seated at tables.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"Joey walks through the crowded room, moving past people sitting at tables.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"He smiles down at the stack of papers he is carrying.\", \"correction\": null, \"claim_id\": \"c9\"}, {\"action\": \"supported\", \"evidence\": \"The camera follows Joey as he moves through the busy interior of the establishment.\", \"correction\": null, \"claim_id\": \"c10\"}, {\"action\": \"supported\", \"evidence\": \"Joey sits down on a couch next to a woman (Rachel).\", \"correction\": null, \"claim_id\": \"c11\"}, {\"action\": \"supported\", \"evidence\": \"He leans over and shows her something from the stack of papers he is holding.\", \"correction\": null, \"claim_id\": \"c12\"}, {\"action\": \"supported\", \"evidence\": \"Other people are seen socializing in the background.\", \"correction\": null, \"claim_id\": \"c13\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3], [4]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 2, \"c8\": 3, \"c9\": 3, \"c10\": 3, \"c11\": 4, \"c12\": 4, \"c13\": 4}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "A male voice says 'Phoebe' at the beginning of the audio clip.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the grey shirt is looking towards his right with a surprised expression.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the grey shirt is standing still, looking off-screen.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "A male voice says 'Check it out, check it out, check it out, check it out, check it out' in a rapid, excited tone.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "A man (Joey) enters from a doorway, smiling excitedly and gesturing with his hand.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "Joey walks forward into the room while holding a stack of papers.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The scene takes place inside a cafe or restaurant with other patrons seated at tables.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "Joey walks through the crowded room, moving past people sitting at tables.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "He smiles down at the stack of papers he is carrying.",
+        "correction": null,
+        "claim_id": "c9"
+      },
+      {
+        "action": "supported",
+        "evidence": "The camera follows Joey as he moves through the busy interior of the establishment.",
+        "correction": null,
+        "claim_id": "c10"
+      },
+      {
+        "action": "supported",
+        "evidence": "Joey sits down on a couch next to a woman (Rachel).",
+        "correction": null,
+        "claim_id": "c11"
+      },
+      {
+        "action": "supported",
+        "evidence": "He leans over and shows her something from the stack of papers he is holding.",
+        "correction": null,
+        "claim_id": "c12"
+      },
+      {
+        "action": "supported",
+        "evidence": "Other people are seen socializing in the background.",
+        "correction": null,
+        "claim_id": "c13"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 3,
+        "c9": 3,
+        "c10": 3,
+        "c11": 4,
+        "c12": 4,
+        "c13": 4
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Phoebe."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A man (Chandler) looks towards his right with a surprised expression."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The same man stands still, looking off-screen."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "speech",
+          "text": "Check it out, check it out, check it out, check it out, check it out."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "A man (Joey) enters from a doorway, smiling excitedly and gesturing with his hand."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "Joey walks forward into the room while holding a stack of papers."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "The scene takes place inside a cafe or restaurant with other patrons seated at tables."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "body",
+          "text": "Joey walks through the crowded room, moving past people sitting at tables."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "face",
+          "text": "He smiles down at the stack of papers he is carrying."
+        },
+        {
+          "claim_id": "c10",
+          "moment": 3,
+          "kind": "surroundings",
+          "text": "The camera follows Joey as he moves through the busy interior of the establishment."
+        },
+        {
+          "claim_id": "c11",
+          "moment": 4,
+          "kind": "body",
+          "text": "Joey sits down on a couch next to a woman (Rachel)."
+        },
+        {
+          "claim_id": "c12",
+          "moment": 4,
+          "kind": "face",
+          "text": "He leans over and shows her something from the stack of papers he is holding."
+        },
+        {
+          "claim_id": "c13",
+          "moment": 4,
+          "kind": "surroundings",
+          "text": "Other people are seen socializing in the background."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 39.20535785565153
+}

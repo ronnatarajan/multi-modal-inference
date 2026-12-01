@@ -1,0 +1,204 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth is moving as she says, 'I can't live like this.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are initially downcast, then she looks up at the man with a worried expression.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman stands facing the man, her hands clasped in front of her.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is moving as she asks, 'What are we going to do?'\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman maintains eye contact with the man, her brow furrowed in concern.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man leans against the doorframe, looking down towards the woman.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is moving as she repeats, 'What are we going to do?'\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman repeats the question, her expression remaining anxious.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The man remains leaning against the doorframe, his gaze fixed downwards.\", \"correction\": null, \"claim_id\": \"c9\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is moving as he says, 'I don't know.'\", \"correction\": null, \"claim_id\": \"c10\"}, {\"action\": \"supported\", \"evidence\": \"The man lifts his head slightly to look at the woman, his expression somber.\", \"correction\": null, \"claim_id\": \"c11\"}, {\"action\": \"supported\", \"evidence\": \"The man shifts his weight slightly but stays in the same general position by the doorway.\", \"correction\": null, \"claim_id\": \"c12\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3], [4]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 3, \"c8\": 3, \"c9\": 3, \"c10\": 4, \"c11\": 4, \"c12\": 4}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The woman's mouth is moving as she says, 'I can't live like this.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's eyes are initially downcast, then she looks up at the man with a worried expression.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman stands facing the man, her hands clasped in front of her.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's mouth is moving as she asks, 'What are we going to do?'",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman maintains eye contact with the man, her brow furrowed in concern.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man leans against the doorframe, looking down towards the woman.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's mouth is moving as she repeats, 'What are we going to do?'",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman repeats the question, her expression remaining anxious.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man remains leaning against the doorframe, his gaze fixed downwards.",
+        "correction": null,
+        "claim_id": "c9"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's mouth is moving as he says, 'I don't know.'",
+        "correction": null,
+        "claim_id": "c10"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man lifts his head slightly to look at the woman, his expression somber.",
+        "correction": null,
+        "claim_id": "c11"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man shifts his weight slightly but stays in the same general position by the doorway.",
+        "correction": null,
+        "claim_id": "c12"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 3,
+        "c8": 3,
+        "c9": 3,
+        "c10": 4,
+        "c11": 4,
+        "c12": 4
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "I can't live like this."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "The woman looks down and then up at the man with a worried expression while speaking."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The woman stands facing the man, her hands clasped in front of her."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "speech",
+          "text": "What are we going to do?"
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "The woman maintains eye contact with the man, her brow furrowed in concern."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "The man leans against the doorframe, looking down towards the woman."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "speech",
+          "text": "What are we going to do?"
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "face",
+          "text": "The woman repeats the question, her expression remaining anxious."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "body",
+          "text": "The man remains leaning against the doorframe, his gaze fixed downwards."
+        },
+        {
+          "claim_id": "c10",
+          "moment": 4,
+          "kind": "speech",
+          "text": "I don't know."
+        },
+        {
+          "claim_id": "c11",
+          "moment": 4,
+          "kind": "face",
+          "text": "The man lifts his head slightly to look at the woman, his expression somber."
+        },
+        {
+          "claim_id": "c12",
+          "moment": 4,
+          "kind": "body",
+          "text": "The man shifts his weight slightly but stays in the same general position by the doorway."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 35.60129331192002
+}

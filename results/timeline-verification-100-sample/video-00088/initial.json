@@ -1,0 +1,41 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman has her mouth open in surprise.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She raises both hands up near her shoulders with palms facing forward.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"She is standing in a kitchen with blue shelves filled with jars and pots behind her.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"body\",\n          \"text\": \"She brings both hands up to her head, touching her hair.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman has her mouth open in surprise."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "She raises both hands up near her shoulders with palms facing forward."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "She is standing in a kitchen with blue shelves filled with jars and pots behind her."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "body",
+        "text": "She brings both hands up to her head, touching her hair."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 11.30099080922082
+}

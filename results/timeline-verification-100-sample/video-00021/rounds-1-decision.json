@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_61_0",
+      "reply": "Thinking out loud: The woman is grimacing, clenching her teeth, and appears to be struggling against someone holding her down. Her expression shifts to exhaustion and defeat, and she closes her eyes tightly, which suggests physical strain rather than relaxation. The context of her being pinned on the floor and the gym shirt she's wearing may imply a physical challenge, but her body language indicates distress, not rest or play.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The person on the floor is lying down.",
+      "inference_A": "The person on the floor is seemingly in distress.",
+      "inference_B": "The person on the floor is likely resting or playing.",
+      "chosen_interpretation": "The person on the floor is seemingly in distress.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_61_0",
+      "reply": "Thinking out loud: The woman is grimacing, clenching her teeth, and appears to be struggling against someone holding her down. Her expression shifts to exhaustion and defeat, and she closes her eyes tightly, which suggests physical strain rather than relaxation. The context of her being pinned on the floor and the gym shirt she's wearing may imply a physical challenge, but her body language indicates distress, not rest or play.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The person on the floor is lying down.",
+      "inference_A": "The person on the floor is seemingly in distress.",
+      "inference_B": "The person on the floor is likely resting or playing.",
+      "chosen_interpretation": "The person on the floor is seemingly in distress.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.112972253002226
+}

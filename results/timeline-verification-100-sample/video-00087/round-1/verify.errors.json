@@ -1,0 +1,7 @@
+[
+  {
+    "type": "TimingDisagreement",
+    "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The scene opens in a cluttered apartment living room.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"A woman says, 'Sheldon.'\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"A man replies, 'No, no, no, no. We are done here.'\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman stands up from the couch while speaking.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man looks down at the tray he is holding.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man turns his back to the camera and begins walking away.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The background shows framed pictures on the wall.\", \"correction\": null, \"claim_id\": \"c7\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 2, \"c3\": 2, \"c4\": 2, \"c5\": 2, \"c6\": 3, \"c7\": 3}, \"missing_evidence\": \"\"}}",
+    "seconds": 22.371993283741176
+  }
+]

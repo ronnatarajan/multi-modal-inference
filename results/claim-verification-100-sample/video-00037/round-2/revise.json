@@ -1,0 +1,60 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I can do that.\"\nFace and body: The speaker's eyebrows are raised. His forehead is wrinkled. His eyes are open. His mouth is open. His lips are parted. His torso is upright. His arms are at his sides.\nRest of the clip: The other person's hands are visible and gesturing.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The speaker says, \"I can do that.\""
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are raised."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The speaker's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The speaker's eyes are open."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The speaker's mouth is open."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The speaker's lips are parted."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The speaker's torso is upright."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The speaker's arms are at his sides."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "The other person's hands are visible."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The other person's hands are gesturing."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.5918707251548767e-06
+}

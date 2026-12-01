@@ -1,0 +1,60 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r3_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth is open as if speaking, and the audio confirms the line 'Tell me something, Joey.'\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r3_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes are closed during the initial part of the clip.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r3_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth is open while she is speaking.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r3_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's arms are crossed over her chest.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r3_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman uncrosses her arms and moves her legs.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r3_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman moves her legs.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r3_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman moves her arms.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r3_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman moves her hands.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r3_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"A man is sitting on the couch next to the woman.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r3_c1",
+      "action": "supported",
+      "evidence": "The woman's mouth is open as if speaking, and the audio confirms the line 'Tell me something, Joey.'",
+      "correction": null
+    },
+    {
+      "claim_id": "r3_c2",
+      "action": "supported",
+      "evidence": "The woman's eyes are closed during the initial part of the clip.",
+      "correction": null
+    },
+    {
+      "claim_id": "r3_c3",
+      "action": "supported",
+      "evidence": "The woman's mouth is open while she is speaking.",
+      "correction": null
+    },
+    {
+      "claim_id": "r3_c4",
+      "action": "supported",
+      "evidence": "The woman's arms are crossed over her chest.",
+      "correction": null
+    },
+    {
+      "claim_id": "r3_c5",
+      "action": "supported",
+      "evidence": "The woman uncrosses her arms and moves her legs.",
+      "correction": null
+    },
+    {
+      "claim_id": "r3_c6",
+      "action": "supported",
+      "evidence": "The woman moves her legs.",
+      "correction": null
+    },
+    {
+      "claim_id": "r3_c7",
+      "action": "supported",
+      "evidence": "The woman moves her arms.",
+      "correction": null
+    },
+    {
+      "claim_id": "r3_c8",
+      "action": "supported",
+      "evidence": "The woman moves her hands.",
+      "correction": null
+    },
+    {
+      "claim_id": "r3_c9",
+      "action": "supported",
+      "evidence": "A man is sitting on the couch next to the woman.",
+      "correction": null
+    }
+  ],
+  "seconds": 27.065180973149836
+}

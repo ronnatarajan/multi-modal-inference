@@ -1,0 +1,50 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Thank you.\"\nFace and body: The man's eyebrows raise and lower. His forehead wrinkles. His eyes look forward and then shift slightly. His mouth opens and closes. His head moves slightly. His hands hold a white object.\nRest of the clip: A woman with blonde curly hair stands with her back to the camera.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The man says, \"Thank you.\""
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The man's eyebrows raise and lower."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The man's forehead wrinkles."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The man's eyes look forward and then shift slightly."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The man's mouth opens and closes."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The man's head moves slightly."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The man's hands hold a white object."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "A woman with blonde curly hair stands with her back to the camera."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.463995770085603e-06
+}

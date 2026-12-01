@@ -1,0 +1,102 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The man's mouth is open as he speaks, and the audio confirms the dialogue.\", \"correction\": null, \"claim_id\": \"r4_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is wide open, showing his teeth and tongue.\", \"correction\": null, \"claim_id\": \"r4_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows are raised, indicating a questioning or surprised expression.\", \"correction\": null, \"claim_id\": \"r4_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows are raised, indicating a questioning or surprised expression.\", \"correction\": null, \"claim_id\": \"r4_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are directed forward, looking at the woman.\", \"correction\": null, \"claim_id\": \"r4_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes shift slightly to the side, looking at the woman.\", \"correction\": null, \"claim_id\": \"r4_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's head tilts slightly to the side.\", \"correction\": null, \"claim_id\": \"r4_c7\"}, {\"action\": \"supported\", \"evidence\": \"The man's hands move outward from his body.\", \"correction\": null, \"claim_id\": \"r4_c8\"}, {\"action\": \"supported\", \"evidence\": \"The man's hands come together in front of him.\", \"correction\": null, \"claim_id\": \"r4_c9\"}, {\"action\": \"supported\", \"evidence\": \"The man's arms move up and down as he gestures.\", \"correction\": null, \"claim_id\": \"r4_c10\"}, {\"action\": \"supported\", \"evidence\": \"A woman with blonde hair in a ponytail stands with her back to the camera.\", \"correction\": null, \"claim_id\": \"r4_c11\"}, {\"action\": \"supported\", \"evidence\": \"The woman is wearing a black top.\", \"correction\": null, \"claim_id\": \"r4_c12\"}, {\"action\": \"supported\", \"evidence\": \"The woman is wearing a red necklace.\", \"correction\": null, \"claim_id\": \"r4_c13\"}, {\"action\": \"supported\", \"evidence\": \"The woman remains mostly still.\", \"correction\": null, \"claim_id\": \"r4_c14\"}, {\"action\": \"supported\", \"evidence\": \"The woman makes slight movements of her head.\", \"correction\": null, \"claim_id\": \"r4_c15\"}, {\"action\": \"supported\", \"evidence\": \"The woman makes slight movements of her shoulders.\", \"correction\": null, \"claim_id\": \"r4_c16\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The man's mouth is open as he speaks, and the audio confirms the dialogue.",
+      "correction": null,
+      "claim_id": "r4_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth is wide open, showing his teeth and tongue.",
+      "correction": null,
+      "claim_id": "r4_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows are raised, indicating a questioning or surprised expression.",
+      "correction": null,
+      "claim_id": "r4_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows are raised, indicating a questioning or surprised expression.",
+      "correction": null,
+      "claim_id": "r4_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes are directed forward, looking at the woman.",
+      "correction": null,
+      "claim_id": "r4_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes shift slightly to the side, looking at the woman.",
+      "correction": null,
+      "claim_id": "r4_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head tilts slightly to the side.",
+      "correction": null,
+      "claim_id": "r4_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's hands move outward from his body.",
+      "correction": null,
+      "claim_id": "r4_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's hands come together in front of him.",
+      "correction": null,
+      "claim_id": "r4_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's arms move up and down as he gestures.",
+      "correction": null,
+      "claim_id": "r4_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with blonde hair in a ponytail stands with her back to the camera.",
+      "correction": null,
+      "claim_id": "r4_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is wearing a black top.",
+      "correction": null,
+      "claim_id": "r4_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is wearing a red necklace.",
+      "correction": null,
+      "claim_id": "r4_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman remains mostly still.",
+      "correction": null,
+      "claim_id": "r4_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman makes slight movements of her head.",
+      "correction": null,
+      "claim_id": "r4_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman makes slight movements of her shoulders.",
+      "correction": null,
+      "claim_id": "r4_c16"
+    }
+  ],
+  "seconds": 35.49535925799864
+}

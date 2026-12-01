@@ -1,0 +1,4 @@
+{
+  "description": "Speech: \"Oh my god!\"\nFace and body: The speaker's eyes are wide and looking upward. The mouth is open. The hands are raised with palms facing forward. The hands move upward toward the head and then rest on the sides of the head.\nRest of the clip: The background remains static, showing shelves filled with kitchen items.",
+  "assertions": "- The speaker says “Oh my god!”.  \n- The speaker’s eyes are wide.  \n- The speaker’s eyes are looking upward.  \n- The speaker’s mouth is open.  \n- The speaker’s hands are raised with palms facing forward.  \n- The speaker’s hands move upward toward the head.  \n- The speaker’s hands rest on the sides of the head.  \n- The background remains static.  \n- The background shows shelves filled with kitchen items."
+}

@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_428_0",
+      "reply": "Thinking out loud: The woman's open mouth, slightly raised eyebrows, and forward head tilt indicate engagement and expressiveness, which align with active participation rather than a sudden emotional reaction like surprise. Since she is speaking about a personal sensation and the other person is attentively listening and responding by offering a drink, her animated gestures seem to reflect involvement in the interaction rather than excitement or surprise.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman exhibits animated body language.",
+      "inference_A": "Her animated body language suggests she is expressing surprise or excitement about the topic being discussed.",
+      "inference_B": "Her animated body language suggests she is actively involved in the conversation.",
+      "chosen_interpretation": "Her animated body language suggests she is actively involved in the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_428_1",
+      "reply": "Thinking out loud: The speaker's firm and deliberate gestures, combined with her open mouth and slightly raised eyebrows, suggest she is emphasizing a point or expressing a strong sensation rather than anger. Her head tilt forward indicates engagement, and the context of describing a physical sensation (\"spreading warmth\") makes it more likely she is conveying intensity of feeling rather than frustration or irritation. Therefore, the gestures are better interpreted as expressive rather than aggressive.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's gestures are firm and deliberate.",
+      "inference_A": "The firm and deliberate gestures further suggest anger.",
+      "inference_B": "The firm and deliberate gestures do not suggest anger.",
+      "chosen_interpretation": "The firm and deliberate gestures do not suggest anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_428_0",
+      "reply": "Thinking out loud: The woman's open mouth, slightly raised eyebrows, and forward head tilt indicate engagement and expressiveness, which align with active participation rather than a sudden emotional reaction like surprise. Since she is speaking about a personal sensation and the other person is attentively listening and responding by offering a drink, her animated gestures seem to reflect involvement in the interaction rather than excitement or surprise.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman exhibits animated body language.",
+      "inference_A": "Her animated body language suggests she is expressing surprise or excitement about the topic being discussed.",
+      "inference_B": "Her animated body language suggests she is actively involved in the conversation.",
+      "chosen_interpretation": "Her animated body language suggests she is actively involved in the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_428_1",
+      "reply": "Thinking out loud: The speaker's firm and deliberate gestures, combined with her open mouth and slightly raised eyebrows, suggest she is emphasizing a point or expressing a strong sensation rather than anger. Her head tilt forward indicates engagement, and the context of describing a physical sensation (\"spreading warmth\") makes it more likely she is conveying intensity of feeling rather than frustration or irritation. Therefore, the gestures are better interpreted as expressive rather than aggressive.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's gestures are firm and deliberate.",
+      "inference_A": "The firm and deliberate gestures further suggest anger.",
+      "inference_B": "The firm and deliberate gestures do not suggest anger.",
+      "chosen_interpretation": "The firm and deliberate gestures do not suggest anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.8973150059973705
+}

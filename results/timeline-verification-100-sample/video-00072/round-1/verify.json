@@ -1,0 +1,204 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman is smiling while speaking in the first moment.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The audio captures the woman saying, 'Alright, I'll give you a hint.'\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man turns his head to face the woman.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's facial expression shows surprise, followed by attentive listening.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman places her right hand on her hip.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The audio captures the woman saying, 'From porn.'\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman's expression changes from a smile to a more thoughtful one.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman gestures with her right hand.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The audio captures the woman saying, 'I don't know what you're talking about.'\", \"correction\": null, \"claim_id\": \"c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes widen and her mouth opens in surprise.\", \"correction\": null, \"claim_id\": \"c10\"}, {\"action\": \"supported\", \"evidence\": \"The woman leans back on the couch.\", \"correction\": null, \"claim_id\": \"c11\"}, {\"action\": \"supported\", \"evidence\": \"A green pillar is visible in the background.\", \"correction\": null, \"claim_id\": \"c12\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3], [4]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 2, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 3, \"c8\": 3, \"c9\": 3, \"c10\": 4, \"c11\": 4, \"c12\": 4}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The woman is smiling while speaking in the first moment.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio captures the woman saying, 'Alright, I'll give you a hint.'",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man turns his head to face the woman.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's facial expression shows surprise, followed by attentive listening.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman places her right hand on her hip.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio captures the woman saying, 'From porn.'",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's expression changes from a smile to a more thoughtful one.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman gestures with her right hand.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio captures the woman saying, 'I don't know what you're talking about.'",
+        "correction": null,
+        "claim_id": "c9"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's eyes widen and her mouth opens in surprise.",
+        "correction": null,
+        "claim_id": "c10"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman leans back on the couch.",
+        "correction": null,
+        "claim_id": "c11"
+      },
+      {
+        "action": "supported",
+        "evidence": "A green pillar is visible in the background.",
+        "correction": null,
+        "claim_id": "c12"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 2,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 3,
+        "c8": 3,
+        "c9": 3,
+        "c10": 4,
+        "c11": 4,
+        "c12": 4
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "face",
+          "text": "The woman smiles while speaking."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Alright, I'll give you a hint."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 2,
+          "kind": "body",
+          "text": "The man turns his head towards the woman."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man looks surprised, then listens intently."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "body",
+          "text": "The woman places her hand on her hip."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "speech",
+          "text": "From porn."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "face",
+          "text": "The woman's expression shifts from smiling to thoughtful as she speaks."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "body",
+          "text": "The woman gestures with her right hand while talking."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "speech",
+          "text": "I don't know what you're talking about."
+        },
+        {
+          "claim_id": "c10",
+          "moment": 4,
+          "kind": "face",
+          "text": "The woman's eyes widen and her mouth opens in surprise."
+        },
+        {
+          "claim_id": "c11",
+          "moment": 4,
+          "kind": "body",
+          "text": "The woman leans back slightly on the couch."
+        },
+        {
+          "claim_id": "c12",
+          "moment": 4,
+          "kind": "surroundings",
+          "text": "A green pillar is visible behind the couch."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 32.76587600307539
+}

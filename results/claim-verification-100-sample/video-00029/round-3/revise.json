@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I can't, I can't.\"\nFace and body: The man's eyebrows are raised and his forehead is wrinkled. His eyes are wide and focused forward. His mouth is open as he speaks, and his lips move with the words. His right arm is extended forward with the hand open, palm facing forward, then he lowers it and brings it back up with the palm still facing forward. His left hand is holding a black object and remains at his side. His torso is slightly turned to the left.\nRest of the clip: A woman with long brown hair, wearing a black top and a grey skirt, walks from the right side of the frame to the left, passing behind the man. She is out of the frame by the end of the clip.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The man says, “I can’t, I can’t.”"
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The man’s eyebrows are raised."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The man’s forehead is wrinkled."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The man’s eyes are wide and focused forward."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The man’s mouth is open as he speaks."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The man’s lips move with the words."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The man’s right arm is extended forward with the hand open, palm facing forward."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The man lowers his right arm and then brings it back up, with the palm still facing forward."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The man’s left hand is holding a black object."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The man’s left hand remains at his side."
+      },
+      {
+        "claim_id": "r3_c11",
+        "action": "supported",
+        "text": "The man’s torso is slightly turned to the left."
+      },
+      {
+        "claim_id": "r3_c12",
+        "action": "supported",
+        "text": "A woman with long brown hair walks from the right side of the frame to the left."
+      },
+      {
+        "claim_id": "r3_c13",
+        "action": "supported",
+        "text": "The woman is wearing a black top and a grey skirt."
+      },
+      {
+        "claim_id": "r3_c14",
+        "action": "supported",
+        "text": "The woman passes behind the man."
+      },
+      {
+        "claim_id": "r3_c15",
+        "action": "supported",
+        "text": "The woman is out of the frame by the end of the clip."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.5039986465126276e-06
+}

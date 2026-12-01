@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Oh my god, you really are freakishly strong.\"\nFace and body: The woman's head is tilted back, her eyes are closed, and her mouth is open. Her facial muscles are tensed, and her cheeks are raised. Her arms are extended outward, and her hands are open. Her torso is arched, and her body is lying on the floor.\nRest of the clip: The woman remains lying on the floor with her head tilted back and eyes closed. Her mouth opens and closes as she speaks. Her arms stay extended outward with open hands. Her torso remains arched, and her body stays on the floor.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The speaker says, “Oh my god, you really are freakishly strong.”"
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The woman's head is tilted back."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The woman's eyes are closed."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The woman's mouth is open."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The woman's facial muscles are tensed."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The woman's cheeks are raised."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The woman's arms are extended outward."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The woman's hands are open."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The woman's torso is arched."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The woman's body is lying on the floor."
+      },
+      {
+        "claim_id": "r3_c11",
+        "action": "supported",
+        "text": "The woman remains lying on the floor with her head tilted back."
+      },
+      {
+        "claim_id": "r3_c12",
+        "action": "supported",
+        "text": "The woman keeps her eyes closed."
+      },
+      {
+        "claim_id": "r3_c13",
+        "action": "supported",
+        "text": "The woman's mouth opens and closes as she speaks."
+      },
+      {
+        "claim_id": "r3_c14",
+        "action": "supported",
+        "text": "The woman's arms stay extended outward with open hands."
+      },
+      {
+        "claim_id": "r3_c15",
+        "action": "supported",
+        "text": "The woman's torso remains arched."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.8880018615163863e-06
+}

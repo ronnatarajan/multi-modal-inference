@@ -1,0 +1,95 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Now you hate me too.\"\nFace and body: The woman's eyebrows are raised and drawn together. Her forehead is wrinkled. Her eyes are squeezed shut and then open slightly. Her nose is wrinkled. Her cheeks are raised. Her mouth is open wide, then closes slightly, then opens again. Her head is tilted back. Her right hand moves from her chest to her shoulder.\nRest of the clip: A man sits next to the woman, looking at her. He raises his right hand and gestures towards her shoulder.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The woman says, \"Now you hate me too.\""
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows are raised."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The woman's eyebrows are drawn together."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The woman's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The woman's eyes are squeezed shut."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The woman's eyes open slightly."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The woman's nose is wrinkled."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The woman's cheeks are raised."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The woman's mouth is open wide."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The woman's mouth closes slightly."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "The woman's mouth opens again."
+      },
+      {
+        "claim_id": "r4_c12",
+        "action": "supported",
+        "text": "The woman's head is tilted back."
+      },
+      {
+        "claim_id": "r4_c13",
+        "action": "supported",
+        "text": "The woman's right hand moves from her chest to her shoulder."
+      },
+      {
+        "claim_id": "r4_c14",
+        "action": "supported",
+        "text": "A man sits next to the woman."
+      },
+      {
+        "claim_id": "r4_c15",
+        "action": "supported",
+        "text": "The man looks at the woman."
+      },
+      {
+        "claim_id": "r4_c16",
+        "action": "supported",
+        "text": "The man raises his right hand."
+      },
+      {
+        "claim_id": "r4_c17",
+        "action": "supported",
+        "text": "The man gestures towards the woman's shoulder."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.6158446669578552e-06
+}

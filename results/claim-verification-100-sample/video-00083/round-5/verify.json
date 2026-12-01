@@ -1,0 +1,72 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the exact words spoken by the character.\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The character's eyebrows are visibly raised while speaking.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The character's forehead shows visible wrinkles.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The character's eyes are open wider than a neutral expression.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The character's gaze is directed towards the other person.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The character's mouth is open, consistent with speaking.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The character's hands are moving in front of his body as he talks.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"The person being spoken to is wearing a white chef's coat.\", \"correction\": null, \"claim_id\": \"r5_c8\"}, {\"action\": \"supported\", \"evidence\": \"A distinct brownish stain is visible on the front of the chef's coat.\", \"correction\": null, \"claim_id\": \"r5_c9\"}, {\"action\": \"supported\", \"evidence\": \"The setting includes kitchen equipment like pots and a brick wall, indicating a kitchen.\", \"correction\": null, \"claim_id\": \"r5_c10\"}, {\"action\": \"supported\", \"evidence\": \"A brick wall is clearly visible in the background.\", \"correction\": null, \"claim_id\": \"r5_c11\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the exact words spoken by the character.",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's eyebrows are visibly raised while speaking.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's forehead shows visible wrinkles.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's eyes are open wider than a neutral expression.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's gaze is directed towards the other person.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's mouth is open, consistent with speaking.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The character's hands are moving in front of his body as he talks.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The person being spoken to is wearing a white chef's coat.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "A distinct brownish stain is visible on the front of the chef's coat.",
+      "correction": null,
+      "claim_id": "r5_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The setting includes kitchen equipment like pots and a brick wall, indicating a kitchen.",
+      "correction": null,
+      "claim_id": "r5_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "A brick wall is clearly visible in the background.",
+      "correction": null,
+      "claim_id": "r5_c11"
+    }
+  ],
+  "seconds": 25.39083036594093
+}

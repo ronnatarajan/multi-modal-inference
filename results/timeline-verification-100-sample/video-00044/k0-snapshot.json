@@ -1,0 +1,76 @@
+{
+  "video": "video_177.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "David Schwimmer (Ross) looks towards Jennifer Aniston (Rachel), his expression shifting from neutral to smiling."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "Ross holds papers in his left hand while talking to Rachel."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors, likely in an apartment hallway, with a bulletin board covered in flyers behind Ross and a wall sconce lamp to his left."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "A male voice says, 'Thank you.'"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Ross maintains eye contact with Rachel, his smile widening slightly as he speaks."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "Ross continues to hold the papers and gesture subtly with his right hand while speaking."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The background remains unchanged, showing the same bulletin board and lighting fixture."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"face\", \"text\": \"David Schwimmer (Ross) looks towards Jennifer Aniston (Rachel), his expression shifting from neutral to smiling.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"Ross holds papers in his left hand while talking to Rachel.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place indoors, likely in an apartment hallway, with a bulletin board covered in flyers behind Ross and a wall sconce lamp to his left.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"A male voice says, 'Thank you.'\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Ross maintains eye contact with Rachel, his smile widening slightly as he speaks.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"Ross continues to hold the papers and gesture subtly with his right hand while speaking.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The background remains unchanged, showing the same bulletin board and lighting fixture.\"}], \"groups\": [[1], [2]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: David Schwimmer (Ross) looks towards Jennifer Aniston (Rachel), his expression shifting from neutral to smiling.\n- Moment 1: Ross holds papers in his left hand while talking to Rachel.\n- Moment 1: The scene takes place indoors, likely in an apartment hallway, with a bulletin board covered in flyers behind Ross and a wall sconce lamp to his left.\n- Moment 2: A male voice says, 'Thank you.'\n- Moment 2: Ross maintains eye contact with Rachel, his smile widening slightly as he speaks.\n- Moment 2: Ross continues to hold the papers and gesture subtly with his right hand while speaking.\n- Moment 2: The background remains unchanged, showing the same bulletin board and lighting fixture.",
+  "predictions": [
+    {
+      "qid": "video_177_0",
+      "reply": "Thinking out loud: The raised eyebrows occur in conjunction with a widening smile and sustained eye contact, which are typically associated with positive engagement. Given that Ross is speaking warmly to Rachel and maintaining a friendly demeanor, the raised eyebrows are more likely signaling interest rather than surprise.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often raised.",
+      "inference_A": "The raised eyebrows indicate surprise or interest.",
+      "inference_B": "The raised eyebrows do not indicate surprise or interest.",
+      "chosen_interpretation": "The raised eyebrows indicate surprise or interest.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

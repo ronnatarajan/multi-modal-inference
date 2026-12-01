@@ -1,0 +1,140 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the speech 'Just a bit of shopping.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man is seen raising his right hand in a wave-like gesture.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man lowers his hand and clasps his fingers in front of him.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The scene is set in a grocery store aisle with shelves stocked with products. A woman with a shopping cart is visible, and other people are in the background.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The audio contains the speech 'How have you been?'\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's facial expression changes to a slight smile as he speaks.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The man remains standing in the same spot while speaking.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"A person walks past in the foreground, partially blocking the view. The woman in the colorful shirt is still by her cart, looking at the man.\", \"correction\": null, \"claim_id\": \"c8\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1, \"c5\": 2, \"c6\": 2, \"c7\": 2, \"c8\": 2}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains the speech 'Just a bit of shopping.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is seen raising his right hand in a wave-like gesture.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man lowers his hand and clasps his fingers in front of him.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The scene is set in a grocery store aisle with shelves stocked with products. A woman with a shopping cart is visible, and other people are in the background.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio contains the speech 'How have you been?'",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's facial expression changes to a slight smile as he speaks.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man remains standing in the same spot while speaking.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "A person walks past in the foreground, partially blocking the view. The woman in the colorful shirt is still by her cart, looking at the man.",
+        "correction": null,
+        "claim_id": "c8"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 2
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Just a bit of shopping."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A man looks forward with his right hand raised in a wave-like gesture."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man stands still, then lowers his hand and clasps his fingers in front of him."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene takes place inside a grocery store aisle. A woman pushes a shopping cart filled with groceries nearby. Shelves are stocked with various products like chips and canned goods. In the background, other shoppers and employees are seen"
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "speech",
+          "text": "How have you been?"
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man's expression shifts from neutral to slightly smiling as he speaks."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "body",
+          "text": "He maintains his standing position while speaking."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "Another shopper walks past in the foreground, momentarily obscuring part of the view. The woman in the colorful shirt remains by her cart, looking towards the man."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 26.774137341883034
+}

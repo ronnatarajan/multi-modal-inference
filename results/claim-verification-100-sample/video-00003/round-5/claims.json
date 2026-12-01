@@ -1,0 +1,86 @@
+{
+  "raw": "{\n  \"r5_c1\": \"audio_visual\",\n  \"r5_c2\": \"visual\",\n  \"r5_c3\": \"visual\",\n  \"r5_c4\": \"visual\",\n  \"r5_c5\": \"visual\",\n  \"r5_c6\": \"visual\",\n  \"r5_c7\": \"visual\",\n  \"r5_c8\": \"visual\",\n  \"r5_c9\": \"visual\",\n  \"r5_c10\": \"visual\",\n  \"r5_c11\": \"visual\",\n  \"r5_c12\": \"visual\",\n  \"r5_c13\": \"visual\",\n  \"r5_c14\": \"visual\",\n  \"r5_c15\": \"visual\",\n  \"r5_c16\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "text": "The man says, “That’s great.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r5_c2",
+      "text": "The man’s eyebrows raise slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c3",
+      "text": "The man’s eyebrows lower slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c4",
+      "text": "The man’s forehead shows creases when he smiles.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c5",
+      "text": "The man’s eyes close partially.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c6",
+      "text": "The man’s eyes open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c7",
+      "text": "The man’s mouth opens as he speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c8",
+      "text": "The man’s mouth closes as he speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c9",
+      "text": "The man’s lips move.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c10",
+      "text": "The man’s head tilts slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c11",
+      "text": "The man’s hands hold a photograph.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c12",
+      "text": "The man’s fingers adjust their grip on the photograph.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c13",
+      "text": "The man’s torso remains relatively still.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c14",
+      "text": "The man’s shoulders move slightly with his breathing.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c15",
+      "text": "A different man wearing a brown cap sits at a table.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c16",
+      "text": "The second man looks down at a piece of paper.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.1497486969456077
+}

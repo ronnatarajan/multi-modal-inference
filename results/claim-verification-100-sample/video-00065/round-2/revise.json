@@ -1,0 +1,50 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I did. Now I'm the idiot.\"\nFace and body: The woman's eyebrows raise slightly as she speaks. Her eyes look forward and slightly to the side. Her mouth opens to speak and then forms a smile. Her right hand holds the phone receiver to her ear, and her left hand rests on her stomach. Her torso is propped up by pillows.\nRest of the clip: The woman continues to hold the phone to her ear and smile.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The woman says, “I did. Now I’m the idiot.”"
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The woman’s eyebrows raise slightly as she speaks."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The woman’s eyes look forward and slightly to the side."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The woman’s mouth opens to speak and then forms a smile."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The woman’s right hand holds the phone receiver to her ear."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The woman’s left hand rests on her stomach."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The woman’s torso is propped up by pillows."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The woman continues to hold the phone to her ear and smile."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.552049070596695e-06
+}

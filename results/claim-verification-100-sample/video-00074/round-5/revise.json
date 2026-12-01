@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Did you break up with her?\"\nFace and body: The woman's eyebrows are slightly raised. Her eyes are directed towards the man. Her mouth is slightly open as she speaks. Her head is tilted slightly forward. Her hands are holding a book open. Her torso is angled towards the man.\nRest of the clip: The man is sitting next to the woman on a couch. He is looking down at the book she is holding. He has his left arm resting on the back of the couch. He is wearing glasses and a plaid shirt. The woman is wearing a brown turtleneck and a brown skirt. She is holding a book with a landscape on the cover.",
+    "edits": [
+      {
+        "claim_id": "r5_c1",
+        "action": "supported",
+        "text": "The woman says, “Did you break up with her?”"
+      },
+      {
+        "claim_id": "r5_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows are slightly raised."
+      },
+      {
+        "claim_id": "r5_c3",
+        "action": "supported",
+        "text": "The woman's eyes are directed towards the man."
+      },
+      {
+        "claim_id": "r5_c4",
+        "action": "supported",
+        "text": "The woman's mouth is slightly open as she speaks."
+      },
+      {
+        "claim_id": "r5_c5",
+        "action": "supported",
+        "text": "The woman's head is tilted slightly forward."
+      },
+      {
+        "claim_id": "r5_c6",
+        "action": "supported",
+        "text": "The woman's hands are holding a book open."
+      },
+      {
+        "claim_id": "r5_c7",
+        "action": "supported",
+        "text": "The woman's torso is angled towards the man."
+      },
+      {
+        "claim_id": "r5_c8",
+        "action": "supported",
+        "text": "The woman is wearing a brown turtleneck."
+      },
+      {
+        "claim_id": "r5_c9",
+        "action": "supported",
+        "text": "The woman is wearing a brown skirt."
+      },
+      {
+        "claim_id": "r5_c10",
+        "action": "supported",
+        "text": "The book she is holding has a landscape on the cover."
+      },
+      {
+        "claim_id": "r5_c11",
+        "action": "supported",
+        "text": "The man is sitting next to the woman on a couch."
+      },
+      {
+        "claim_id": "r5_c12",
+        "action": "supported",
+        "text": "The man is looking down at the book the woman is holding."
+      },
+      {
+        "claim_id": "r5_c13",
+        "action": "supported",
+        "text": "The man's left arm is resting on the back of the couch."
+      },
+      {
+        "claim_id": "r5_c14",
+        "action": "supported",
+        "text": "The man is wearing glasses."
+      },
+      {
+        "claim_id": "r5_c15",
+        "action": "supported",
+        "text": "The man is wearing a plaid shirt."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.5600020308047533e-06
+}

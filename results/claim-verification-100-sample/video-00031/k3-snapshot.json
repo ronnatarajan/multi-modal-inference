@@ -1,0 +1,19 @@
+{
+  "video": "video_94.mp4",
+  "k": 3,
+  "description": "Speech: \"I'm turning it on.\"\nFace and body: The speaker's mouth opens wide as she speaks. Her eyebrows raise and her eyes widen. Her head turns slightly to the side as she looks at the other person. Her hands move from the other person's leg to the floor, and her body shifts forward as she leans in.\nRest of the clip: The other person is lying on the floor, moving their arms and legs. The speaker kneels beside them, holding a small object in her hand.",
+  "final_claims": "- The speaker says, \"I'm turning it on.\"\n- The speaker's mouth opens wide as she speaks.\n- The speaker's eyebrows raise.\n- The speaker's eyes widen.\n- The speaker's head turns slightly to the side as she looks at the other person.\n- The speaker's hands move from the other person's leg to the floor.\n- The speaker's body shifts forward as she leans in.\n- The other person is lying on the floor.\n- The other person moves their arms and legs.\n- The speaker kneels beside the other person.\n- The speaker holds a small object in her hand.",
+  "predictions": [
+    {
+      "qid": "video_94_0",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and forward-leaning posture indicate heightened attention and emotional engagement, which are more consistent with concern than confrontation. Additionally, her hands moving gently from the person's leg to the floor and her kneeling position suggest care and support rather than aggression or frustration. These cues collectively point to a nurturing or worried demeanor.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker appears to be kneeling next to the person on the floor.",
+      "inference_A": "Their body language suggests that they are concerned and possibly worried about the person on the floor.",
+      "inference_B": "Their body language suggests that they are confrontational and possibly frustrated with the situation involving the person on the floor.",
+      "chosen_interpretation": "Their body language suggests that they are concerned and possibly worried about the person on the floor.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

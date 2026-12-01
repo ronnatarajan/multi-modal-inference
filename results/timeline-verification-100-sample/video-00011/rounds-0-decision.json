@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_26_0",
+      "reply": "Thinking out loud: The speaker's smile is accompanied by open eyes, forward-pointing gestures, and an animated expression, which are consistent with genuine engagement and enthusiasm rather than sarcasm or anger. The shift from a closed-eyed, still posture to an expressive, gesturing demeanor suggests a positive emotional transition, supporting the interpretation of happiness or amusement.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker appears to be smiling.",
+      "inference_A": "The smile suggests happiness or amusement.",
+      "inference_B": "The smile is a sarcastic or mocking expression, indicating the speaker's disgust or anger.",
+      "chosen_interpretation": "The smile suggests happiness or amusement.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_26_1",
+      "reply": "Thinking out loud: The speaker's shift from a still, closed-eyed posture to an animated expression with smiling and expansive hand gestures suggests a rise in emotional engagement. While both interpretations are plausible, the context of the expressive change—especially the smile and forward-pointing gesture—aligns more closely with enthusiasm than with merely emphasizing points. The gestures appear to reflect active involvement in the message rather than just being functional tools for clarity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker frequently uses hand gestures.",
+      "inference_A": "The hand gestures emphasize their points.",
+      "inference_B": "The hand gestures reflect the speaker's enthusiasm and engagement.",
+      "chosen_interpretation": "The hand gestures reflect the speaker's enthusiasm and engagement.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_26_0",
+      "reply": "Thinking out loud: The speaker's smile is accompanied by open eyes, forward-pointing gestures, and an animated expression, which are consistent with genuine engagement and enthusiasm rather than sarcasm or anger. The shift from a closed-eyed, still posture to an expressive, gesturing demeanor suggests a positive emotional transition, supporting the interpretation of happiness or amusement.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker appears to be smiling.",
+      "inference_A": "The smile suggests happiness or amusement.",
+      "inference_B": "The smile is a sarcastic or mocking expression, indicating the speaker's disgust or anger.",
+      "chosen_interpretation": "The smile suggests happiness or amusement.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_26_1",
+      "reply": "Thinking out loud: The speaker's shift from a still, closed-eyed posture to an animated expression with smiling and expansive hand gestures suggests a rise in emotional engagement. While both interpretations are plausible, the context of the expressive change—especially the smile and forward-pointing gesture—aligns more closely with enthusiasm than with merely emphasizing points. The gestures appear to reflect active involvement in the message rather than just being functional tools for clarity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker frequently uses hand gestures.",
+      "inference_A": "The hand gestures emphasize their points.",
+      "inference_B": "The hand gestures reflect the speaker's enthusiasm and engagement.",
+      "chosen_interpretation": "The hand gestures reflect the speaker's enthusiasm and engagement.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.778544599656016
+}

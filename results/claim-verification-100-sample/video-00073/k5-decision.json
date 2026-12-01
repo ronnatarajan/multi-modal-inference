@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_294_0",
+      "reply": "Thinking out loud: The man's eyes are wide and focused, and he is speaking directly to the woman while maintaining physical contact by resting his hand on her shoulder. This combination of direct gaze, physical touch, and engaged posture suggests he is trying to connect with her and emphasize his point. Interpretation A, linking the eye expression to sadness, doesn't align with the supportive and engaged tone conveyed by his body language and the woman's positive response.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man's eyes are wide and focused.",
+      "inference_A": "The wide and focused eyes suggest that he is deeply reflecting on something that causes him sadness.",
+      "inference_B": "The wide and focused eyes could imply that he is earnestly trying to convey his message.",
+      "chosen_interpretation": "The wide and focused eyes could imply that he is earnestly trying to convey his message.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_294_1",
+      "reply": "Thinking out loud: The man's serious expression, combined with his direct eye contact, physical touch on the woman's shoulder, and the context of making a practical suggestion (\"Let's also get a hot plate\"), suggests he is genuinely engaged and earnest in his communication. There are no signs of sadness such as downturned lips or a slumped posture; instead, his body language conveys confidence and involvement. Therefore, interpretation A aligns better with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He has a serious expression.",
+      "inference_A": "He appears to be speaking earnestly and with a serious expression.",
+      "inference_B": "He is likely feeling sad and is reflecting that emotion through his serious expression.",
+      "chosen_interpretation": "He appears to be speaking earnestly and with a serious expression.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_294_2",
+      "reply": "Thinking out loud: The man's intense and stern expression is paired with a direct gaze and physical touch (hand on shoulder), which indicates engagement and intent rather than anger. His tone and the woman's positive response (smiling, nodding) suggest a constructive interaction, making it more likely that his expression reflects focus and determination rather than anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He has an intense and somewhat stern facial expression.",
+      "inference_A": "His intense and somewhat stern facial expression suggests that he is feeling anger.",
+      "inference_B": "His intense and somewhat stern facial expression suggests that he is focused and determined, despite feeling joy.",
+      "chosen_interpretation": "His intense and somewhat stern facial expression suggests that he is focused and determined, despite feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_294_0",
+      "reply": "Thinking out loud: The man's eyes are wide and focused, and he is speaking directly to the woman while maintaining physical contact by resting his hand on her shoulder. This combination of direct gaze, physical touch, and engaged posture suggests he is trying to connect with her and emphasize his point. Interpretation A, linking the eye expression to sadness, doesn't align with the supportive and engaged tone conveyed by his body language and the woman's positive response.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man's eyes are wide and focused.",
+      "inference_A": "The wide and focused eyes suggest that he is deeply reflecting on something that causes him sadness.",
+      "inference_B": "The wide and focused eyes could imply that he is earnestly trying to convey his message.",
+      "chosen_interpretation": "The wide and focused eyes could imply that he is earnestly trying to convey his message.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_294_1",
+      "reply": "Thinking out loud: The man's serious expression, combined with his direct eye contact, physical touch on the woman's shoulder, and the context of making a practical suggestion (\"Let's also get a hot plate\"), suggests he is genuinely engaged and earnest in his communication. There are no signs of sadness such as downturned lips or a slumped posture; instead, his body language conveys confidence and involvement. Therefore, interpretation A aligns better with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He has a serious expression.",
+      "inference_A": "He appears to be speaking earnestly and with a serious expression.",
+      "inference_B": "He is likely feeling sad and is reflecting that emotion through his serious expression.",
+      "chosen_interpretation": "He appears to be speaking earnestly and with a serious expression.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_294_2",
+      "reply": "Thinking out loud: The man's intense and stern expression is paired with a direct gaze and physical touch (hand on shoulder), which indicates engagement and intent rather than anger. His tone and the woman's positive response (smiling, nodding) suggest a constructive interaction, making it more likely that his expression reflects focus and determination rather than anger.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He has an intense and somewhat stern facial expression.",
+      "inference_A": "His intense and somewhat stern facial expression suggests that he is feeling anger.",
+      "inference_B": "His intense and somewhat stern facial expression suggests that he is focused and determined, despite feeling joy.",
+      "chosen_interpretation": "His intense and somewhat stern facial expression suggests that he is focused and determined, despite feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 6.523971664719284
+}

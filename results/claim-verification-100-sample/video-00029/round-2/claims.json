@@ -1,0 +1,81 @@
+{
+  "raw": "{\n  \"r2_c1\": \"audio_visual\",\n  \"r2_c2\": \"visual\",\n  \"r2_c3\": \"visual\",\n  \"r2_c4\": \"visual\",\n  \"r2_c5\": \"visual\",\n  \"r2_c6\": \"visual\",\n  \"r2_c7\": \"visual\",\n  \"r2_c8\": \"visual\",\n  \"r2_c9\": \"visual\",\n  \"r2_c10\": \"visual\",\n  \"r2_c11\": \"visual\",\n  \"r2_c12\": \"visual\",\n  \"r2_c13\": \"visual\",\n  \"r2_c14\": \"visual\",\n  \"r2_c15\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "text": "The man says, “I can’t, I can’t.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r2_c2",
+      "text": "The man’s eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c3",
+      "text": "The man’s forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c4",
+      "text": "The man’s eyes are wide and focused forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c5",
+      "text": "The man’s mouth is open as he speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c6",
+      "text": "The man’s lips move with the words.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c7",
+      "text": "The man’s right arm is extended forward with the hand open, palm facing forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c8",
+      "text": "The man lowers his right arm and then brings it back up, with the palm still facing forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c9",
+      "text": "The man’s left hand is holding a black object.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c10",
+      "text": "The man’s left hand remains at his side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c11",
+      "text": "The man’s torso is slightly turned to the left.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c12",
+      "text": "A woman with long brown hair walks from the right side of the frame to the left.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c13",
+      "text": "The woman is wearing a black top and a grey skirt.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c14",
+      "text": "The woman passes behind the man.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c15",
+      "text": "The woman is out of the frame by the end of the clip.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 2.7768597440008307
+}

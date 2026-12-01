@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_94_0",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and forward-leaning posture indicate heightened attention and emotional engagement, which are more consistent with concern than confrontation. Additionally, her hands moving gently from the person's leg to the floor and her kneeling position suggest care and support rather than aggression or frustration. These cues collectively point to a nurturing or worried demeanor.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker appears to be kneeling next to the person on the floor.",
+      "inference_A": "Their body language suggests that they are concerned and possibly worried about the person on the floor.",
+      "inference_B": "Their body language suggests that they are confrontational and possibly frustrated with the situation involving the person on the floor.",
+      "chosen_interpretation": "Their body language suggests that they are concerned and possibly worried about the person on the floor.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_94_0",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and forward-leaning posture indicate heightened attention and emotional engagement, which are more consistent with concern than confrontation. Additionally, her hands moving gently from the person's leg to the floor and her kneeling position suggest care and support rather than aggression or frustration. These cues collectively point to a nurturing or worried demeanor.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker appears to be kneeling next to the person on the floor.",
+      "inference_A": "Their body language suggests that they are concerned and possibly worried about the person on the floor.",
+      "inference_B": "Their body language suggests that they are confrontational and possibly frustrated with the situation involving the person on the floor.",
+      "chosen_interpretation": "Their body language suggests that they are concerned and possibly worried about the person on the floor.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 3.623560959000315
+}

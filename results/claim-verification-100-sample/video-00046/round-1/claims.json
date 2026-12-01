@@ -1,0 +1,66 @@
+{
+  "raw": "{\n  \"r1_c1\": \"audio_visual\",\n  \"r1_c2\": \"visual\",\n  \"r1_c3\": \"visual\",\n  \"r1_c4\": \"visual\",\n  \"r1_c5\": \"visual\",\n  \"r1_c6\": \"visual\",\n  \"r1_c7\": \"visual\",\n  \"r1_c8\": \"visual\",\n  \"r1_c9\": \"visual\",\n  \"r1_c10\": \"visual\",\n  \"r1_c11\": \"visual\",\n  \"r1_c12\": \"audio_visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "text": "The woman says, “And the crown molding and the dormer windows in the attic.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r1_c2",
+      "text": "The woman raises both hands with her palms facing forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c3",
+      "text": "The woman lowers both hands.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c4",
+      "text": "The woman gestures with her right hand.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c5",
+      "text": "The woman's mouth opens and closes as she speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c6",
+      "text": "The woman's eyebrows move up and down.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c7",
+      "text": "The woman's torso remains mostly still.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c8",
+      "text": "The woman's arms and hands move as she speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c9",
+      "text": "The man stands with his hands in his pockets.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c10",
+      "text": "The man looks at the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c11",
+      "text": "The camera zooms in on the woman's face.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c12",
+      "text": "The woman continues to speak while the camera is zoomed in.",
+      "modality": "audio_visual"
+    }
+  ],
+  "seconds": 6.7705952750038705
+}

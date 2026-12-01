@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "I understand that would be difficult."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman with brown hair lies in bed, holding a white telephone receiver to her ear. She initially looks down and then up towards the camera while speaking, smiling slightly."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The woman is propped up against pillows in a bed with a white metal frame. She wears a grey top and holds the phone receiver in her right hand, resting her left hand on her stomach."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "In the background, there are two framed pictures on a blue wall above the bed. To the right of the bed is a nightstand with a lamp, an alarm clock showing approximately 7:05, and other small items."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "The woman smiles more broadly and nods her head slightly while listening to the person on the phone."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "She maintains her position in bed, continuing to hold the phone receiver to her ear."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The scene remains unchanged from the previous moment."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 3,
+      "kind": "face",
+      "text": "The woman's expression shifts back to being more thoughtful as she listens intently to the conversation."
+    },
+    {
+      "claim_id": "c9",
+      "moment": 3,
+      "kind": "body",
+      "text": "Her posture and grip on the phone remain consistent."
+    },
+    {
+      "claim_id": "c10",
+      "moment": 3,
+      "kind": "surroundings",
+      "text": "The bedroom setting is static throughout this segment."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "timing_status": "proposed"
+}

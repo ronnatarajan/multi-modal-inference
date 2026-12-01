@@ -1,0 +1,65 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I do not have feelings for Rachel, okay?\"\nFace and body: The man's eyebrows raise and lower. His forehead wrinkles. His eyes look toward the woman. His mouth opens and closes. His right hand holds a grey jacket on his shoulder. His left hand moves outward and then back toward his body.\nRest of the clip: A woman with blonde hair is partially visible on the left side of the frame.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The man says, \"I do not have feelings for Rachel, okay?\""
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The man's eyebrows raise."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The man's eyebrows lower."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The man's forehead wrinkles."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The man's eyes look toward the woman."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The man's mouth opens."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The man's mouth closes."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The man's right hand holds a grey jacket on his shoulder."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The man's left hand moves outward."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The man's left hand moves back toward his body."
+      },
+      {
+        "claim_id": "r3_c11",
+        "action": "supported",
+        "text": "A woman with blonde hair is partially visible on the left side of the frame."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.3837201297283173e-06
+}

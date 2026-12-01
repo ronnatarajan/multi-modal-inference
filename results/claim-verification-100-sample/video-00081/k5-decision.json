@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_330_0",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and open mouth are classic indicators of surprise or excitement, especially when combined with the context of discovering money. While the forehead wrinkling might suggest concern, the overall expression and the enthusiastic tone of the statement \"Oh my god, there's really money in here\" point more strongly toward surprise or joy rather than fear. The forward lean and focus on the object further support engagement and positive emotion.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression appears to be one of concern or worry.",
+      "inference_A": "The facial expression suggests that the speaker is likely feeling fear.",
+      "inference_B": "The facial expression suggests that the speaker is likely feeling surprised or joyful despite appearing concerned.",
+      "chosen_interpretation": "The facial expression suggests that the speaker is likely feeling surprised or joyful despite appearing concerned.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_330_0",
+      "reply": "Thinking out loud: The speaker's wide eyes, raised eyebrows, and open mouth are classic indicators of surprise or excitement, especially when combined with the context of discovering money. While the forehead wrinkling might suggest concern, the overall expression and the enthusiastic tone of the statement \"Oh my god, there's really money in here\" point more strongly toward surprise or joy rather than fear. The forward lean and focus on the object further support engagement and positive emotion.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression appears to be one of concern or worry.",
+      "inference_A": "The facial expression suggests that the speaker is likely feeling fear.",
+      "inference_B": "The facial expression suggests that the speaker is likely feeling surprised or joyful despite appearing concerned.",
+      "chosen_interpretation": "The facial expression suggests that the speaker is likely feeling surprised or joyful despite appearing concerned.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.330492766108364
+}

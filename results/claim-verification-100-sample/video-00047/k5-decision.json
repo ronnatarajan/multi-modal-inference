@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_207_0",
+      "reply": "Thinking out loud: The woman's downcast expression—lowered eyebrows, eyes looking down, and head tilt—typically signals a moment of humility or emotional vulnerability, especially when expressing gratitude. Given that she just said, “Thank you,” and is holding flowers, this gesture likely reflects sincerity rather than sadness. Therefore, the expression is more aligned with modesty or emotional sincerity than disappointment.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is downcast.",
+      "inference_A": "The downcast facial expression is often associated with sadness or disappointment.",
+      "inference_B": "The downcast facial expression is not often associated with sadness or disappointment.",
+      "chosen_interpretation": "The downcast facial expression is not often associated with sadness or disappointment.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_207_1",
+      "reply": "Thinking out loud: The woman's initial raised eyebrows and direct eye contact suggest engagement and warmth when speaking. After she finishes her sentence, her gaze lowers, her head tilts down, and she maintains a gentle hold on the bouquet—behaviors that align more with modesty or shyness than sadness. Given the context of gratitude (\"Thank you\") and the presence of a gift (flowers), the downward gaze likely reflects humility rather than disappointment.  \nAnswer: B",
+      "pred": "B",
+      "fact": "She seems to be looking down.",
+      "inference_A": "Looking down is often associated with sadness or disappointment.",
+      "inference_B": "Looking down is not often associated with sadness or disappointment.",
+      "chosen_interpretation": "Looking down is not often associated with sadness or disappointment.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_207_0",
+      "reply": "Thinking out loud: The woman's downcast expression—lowered eyebrows, eyes looking down, and head tilt—typically signals a moment of humility or emotional vulnerability, especially when expressing gratitude. Given that she just said, “Thank you,” and is holding flowers, this gesture likely reflects sincerity rather than sadness. Therefore, the expression is more aligned with modesty or emotional sincerity than disappointment.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is downcast.",
+      "inference_A": "The downcast facial expression is often associated with sadness or disappointment.",
+      "inference_B": "The downcast facial expression is not often associated with sadness or disappointment.",
+      "chosen_interpretation": "The downcast facial expression is not often associated with sadness or disappointment.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_207_1",
+      "reply": "Thinking out loud: The woman's initial raised eyebrows and direct eye contact suggest engagement and warmth when speaking. After she finishes her sentence, her gaze lowers, her head tilts down, and she maintains a gentle hold on the bouquet—behaviors that align more with modesty or shyness than sadness. Given the context of gratitude (\"Thank you\") and the presence of a gift (flowers), the downward gaze likely reflects humility rather than disappointment.  \nAnswer: B",
+      "pred": "B",
+      "fact": "She seems to be looking down.",
+      "inference_A": "Looking down is often associated with sadness or disappointment.",
+      "inference_B": "Looking down is not often associated with sadness or disappointment.",
+      "chosen_interpretation": "Looking down is not often associated with sadness or disappointment.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 5.090134854894131
+}

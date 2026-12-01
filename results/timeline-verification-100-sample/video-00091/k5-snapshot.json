@@ -1,0 +1,109 @@
+{
+  "video": "video_383.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I just thought it would be fun."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with dark hair pulled up looks towards her right with a slightly concerned expression while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The woman stands still, facing mostly forward but turned slightly to her right."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "An indoor room setting with framed pictures on the wall behind the woman and a man partially visible on the right side of the frame."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "After the cut, a man with brown hair looks surprised, his mouth open as he begins to speak."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man gestures with his left hand while looking at the woman."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The background now shows a white door and a different arrangement of framed pictures on the wall compared to the previous shot."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"I just thought it would be fun.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with dark hair pulled up looks towards her right with a slightly concerned expression while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The woman stands still, facing mostly forward but turned slightly to her right.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"An indoor room setting with framed pictures on the wall behind the woman and a man partially visible on the right side of the frame.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"After the cut, a man with brown hair looks surprised, his mouth open as he begins to speak.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man gestures with his left hand while looking at the woman.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The background now shows a white door and a different arrangement of framed pictures on the wall compared to the previous shot.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: I just thought it would be fun.\n- Moment 1: A woman with dark hair pulled up looks towards her right with a slightly concerned expression while speaking.\n- Moment 1: The woman stands still, facing mostly forward but turned slightly to her right.\n- Moment 1: An indoor room setting with framed pictures on the wall behind the woman and a man partially visible on the right side of the frame.\n- Moment 2: After the cut, a man with brown hair looks surprised, his mouth open as he begins to speak.\n- Moment 2: The man gestures with his left hand while looking at the woman.\n- Moment 2: The background now shows a white door and a different arrangement of framed pictures on the wall compared to the previous shot.",
+  "predictions": [
+    {
+      "qid": "video_383_0",
+      "reply": "Thinking out loud: The woman's eyes are directed toward the man, and she is in the middle of speaking, which suggests she is actively engaged in the interaction. Her slightly concerned expression further supports that she is paying close attention to what the man is saying. Therefore, her focused gaze is likely a sign of attentiveness rather than disengagement.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are focused and directed towards the man.",
+      "inference_A": "Her focused eyes indicate attentiveness and engagement.",
+      "inference_B": "Her focused eyes do not indicate attentiveness and engagement.",
+      "chosen_interpretation": "Her focused eyes indicate attentiveness and engagement.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_383_1",
+      "reply": "Thinking out loud: The woman's expression is described as neutral to slightly concerned, which aligns more closely with interpretation A, as it acknowledges the presence of concern and seriousness. Interpretation B suggests surprise, but surprise typically involves widened eyes and raised eyebrows, which are not mentioned here. Therefore, A is a more accurate reflection of the observed expression.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her facial expression appears to be neutral to slightly concerned.",
+      "inference_A": "The emotion of the speaker can be identified as a combination of concern and seriousness.",
+      "inference_B": "The speaker is surprised by the situation, which is reflected in her neutral to slightly concerned facial expression.",
+      "chosen_interpretation": "The emotion of the speaker can be identified as a combination of concern and seriousness.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_383_2",
+      "reply": "Thinking out loud: The slight furrow in her brow and tension around her mouth are classic indicators of emotional engagement and concern, especially when paired with her focused gaze toward the man. These cues suggest she is processing something meaningful or unexpected, rather than being emotionally neutral. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "There is a slight furrow in her brow and tension around her mouth.",
+      "inference_A": "The combination of these features suggests that she is likely experiencing a complex emotional state, possibly a blend of concern, engagement, and perhaps a hint of apprehension.",
+      "inference_B": "The combination of these features does not suggest that she is likely experiencing a complex emotional state, possibly a blend of concern, engagement, and perhaps a hint of apprehension.",
+      "chosen_interpretation": "The combination of these features suggests that she is likely experiencing a complex emotional state, possibly a blend of concern, engagement, and perhaps a hint of apprehension.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_383_3",
+      "reply": "Thinking out loud: The fact states that she is speaking with a stern and intense expression, which contradicts the earlier observation of her having a \"slightly concerned expression.\" However, the intensity and sternness of her expression may have developed during the moment of speaking, especially given the context of the man's surprised reaction afterward. Since the fact is presented as a given, it overrides the initial observation of concern, suggesting a shift in tone or emotion. Therefore, the interpretation that aligns with the provided fact is more accurate.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She is speaking with a stern and intense expression.",
+      "inference_A": "She does not appear to be speaking with a stern and intense expression.",
+      "inference_B": "She appears to be speaking with a stern and intense expression.",
+      "chosen_interpretation": "She appears to be speaking with a stern and intense expression.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Now wait a minute. You just took all the words.\"\nFace and body: The speaker's eyebrows raise and lower. Her forehead wrinkles. Her eyes widen and narrow. Her mouth opens and closes. Her lips purse and stretch. Her arms extend forward and then retract. Her hands open and close. Her torso leans forward and then straightens. Her legs shift position.\nRest of the clip: A woman in a pink sweater sits on a green couch, then stands up. She turns and faces the other woman. The other woman, wearing a black sweater and black pants, stands with her hands on her hips, then gestures with her right hand.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The speaker says, \"Now wait a minute. You just took all the words.\""
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows raise."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The speaker's eyebrows lower."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The speaker's forehead wrinkles."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The speaker's eyes widen."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The speaker's eyes narrow."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The speaker's mouth opens."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The speaker's mouth closes."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The speaker's lips purse."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The speaker's lips stretch."
+      },
+      {
+        "claim_id": "r3_c11",
+        "action": "supported",
+        "text": "The speaker's arms extend forward."
+      },
+      {
+        "claim_id": "r3_c12",
+        "action": "supported",
+        "text": "The speaker's arms retract."
+      },
+      {
+        "claim_id": "r3_c13",
+        "action": "supported",
+        "text": "The speaker's hands open."
+      },
+      {
+        "claim_id": "r3_c14",
+        "action": "supported",
+        "text": "The speaker's hands close."
+      },
+      {
+        "claim_id": "r3_c15",
+        "action": "supported",
+        "text": "The speaker's torso leans forward."
+      },
+      {
+        "claim_id": "r3_c16",
+        "action": "supported",
+        "text": "The speaker's torso straightens."
+      },
+      {
+        "claim_id": "r3_c17",
+        "action": "supported",
+        "text": "The speaker's legs shift position."
+      },
+      {
+        "claim_id": "r3_c18",
+        "action": "supported",
+        "text": "A woman wearing a pink sweater sits on a green couch."
+      },
+      {
+        "claim_id": "r3_c19",
+        "action": "supported",
+        "text": "The woman in the pink sweater stands up."
+      },
+      {
+        "claim_id": "r3_c20",
+        "action": "supported",
+        "text": "The woman in the pink sweater turns."
+      },
+      {
+        "claim_id": "r3_c21",
+        "action": "supported",
+        "text": "The woman in the pink sweater faces the other woman."
+      },
+      {
+        "claim_id": "r3_c22",
+        "action": "supported",
+        "text": "The other woman wears a black sweater and black pants."
+      },
+      {
+        "claim_id": "r3_c23",
+        "action": "supported",
+        "text": "The other woman stands with her hands on her hips."
+      },
+      {
+        "claim_id": "r3_c24",
+        "action": "supported",
+        "text": "The other woman gestures with her right hand."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.4638138711452484e-06
+}

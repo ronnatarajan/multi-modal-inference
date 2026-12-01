@@ -1,0 +1,4 @@
+{
+  "description": "Speech: \"Yeah, I don't think you should say that even when\"\nFace and body: The speaker's head turns slightly to the right. His eyebrows are raised and his eyes look towards the right. His mouth is open as he speaks, and his lips move. His torso is angled slightly to the right.\nRest of the clip: The scene remains static with the speaker seated.",
+  "assertions": "- The speaker says, \"Yeah, I don't think you should say that even when\".  \n- The speaker's head turns slightly to the right.  \n- The speaker's eyebrows are raised.  \n- The speaker's eyes look towards the right.  \n- The speaker's mouth is open as he speaks.  \n- The speaker's lips move.  \n- The speaker's torso is angled slightly to the right.  \n- The scene remains static with the speaker seated."
+}

@@ -1,0 +1,19 @@
+{
+  "video": "video_105.mp4",
+  "k": 5,
+  "description": "Speech: \"Leonard disproved my element. Now all the attention is going to go away.\"\nFace and body: The speaker's eyebrows raise and lower. His forehead wrinkles. His eyes widen and narrow. His mouth opens and closes. His right arm extends forward with the palm facing up. His left arm rests on the counter. His torso turns slightly to the left.\nRest of the clip: A man in a blue shirt and green pants stands in the background. He looks down and then up. The man in the red shirt turns his head to the left.",
+  "final_claims": "- The speaker says, \"Leonard disproved my element. Now all the attention is going to go away.\"\n- The speaker's eyebrows raise.\n- The speaker's eyebrows lower.\n- The speaker's forehead wrinkles.\n- The speaker's eyes widen.\n- The speaker's eyes narrow.\n- The speaker's mouth opens.\n- The speaker's mouth closes.\n- The speaker's right arm extends forward with the palm facing up.\n- The speaker's left arm rests on the counter.\n- The speaker's torso turns slightly to the left.\n- A man in a blue shirt and green pants stands in the background.\n- The man in a blue shirt and green pants looks down.\n- The man in a blue shirt and green pants looks up.\n- A man in a red shirt turns his head to the left.",
+  "predictions": [
+    {
+      "qid": "video_105_0",
+      "reply": "Thinking out loud: The speaker's facial expressions, including raised and lowered eyebrows, forehead wrinkles, and alternating wide and narrowed eyes, suggest emotional intensity rather than joy. The animated expression combined with the forward arm gesture and torso turn indicates a plea or emphasis, likely reflecting frustration or concern rather than enthusiasm. The context of the statement—“Now all the attention is going to go away”—also supports a negative emotional tone.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's facial expression is animated and expressive.",
+      "inference_A": "His body language and facial expressions indicate a positive and enthusiastic emotion, likely joy.",
+      "inference_B": "His body language and facial expressions do not indicate a positive and enthusiastic emotion, likely joy.",
+      "chosen_interpretation": "His body language and facial expressions do not indicate a positive and enthusiastic emotion, likely joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

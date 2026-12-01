@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_378_0",
+      "reply": "Thinking out loud: The man's smile appears genuine and relaxed, and his gaze directed downward while moving his arms suggests he is focused on an activity he finds enjoyable. This behavior is consistent with someone experiencing a moment of amusement or contentment, especially in a casual kitchen setting. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man smiles and looks down.",
+      "inference_A": "Smiling and looking down does not suggest a moment of amusement or contentment.",
+      "inference_B": "Smiling and looking down suggests a moment of amusement or contentment.",
+      "chosen_interpretation": "Smiling and looking down suggests a moment of amusement or contentment.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_378_1",
+      "reply": "Thinking out loud: The man is in a relaxed kitchen setting, smiling while preparing something and moving his arms in a casual manner. His smile appears genuine and is accompanied by natural body language, such as slight arm movements and a calm posture, which suggests comfort rather than distress. There are no signs of tension or avoidance that would typically accompany nervousness or fear.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "The smiling indicates a positive and happy emotion.",
+      "inference_B": "The smiling is a nervous or anxious response to fear.",
+      "chosen_interpretation": "The smiling indicates a positive and happy emotion.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_378_0",
+      "reply": "Thinking out loud: The man's smile appears genuine and relaxed, and his gaze directed downward while moving his arms suggests he is focused on an activity he finds enjoyable. This behavior is consistent with someone experiencing a moment of amusement or contentment, especially in a casual kitchen setting. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man smiles and looks down.",
+      "inference_A": "Smiling and looking down does not suggest a moment of amusement or contentment.",
+      "inference_B": "Smiling and looking down suggests a moment of amusement or contentment.",
+      "chosen_interpretation": "Smiling and looking down suggests a moment of amusement or contentment.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_378_1",
+      "reply": "Thinking out loud: The man is in a relaxed kitchen setting, smiling while preparing something and moving his arms in a casual manner. His smile appears genuine and is accompanied by natural body language, such as slight arm movements and a calm posture, which suggests comfort rather than distress. There are no signs of tension or avoidance that would typically accompany nervousness or fear.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "The smiling indicates a positive and happy emotion.",
+      "inference_B": "The smiling is a nervous or anxious response to fear.",
+      "chosen_interpretation": "The smiling indicates a positive and happy emotion.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.201430986169726
+}

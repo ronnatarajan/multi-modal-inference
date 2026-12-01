@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_193_0",
+      "reply": "Thinking out loud: The combination of furrowed eyebrows, wrinkled forehead, and tense facial expression suggests discomfort or frustration rather than joy or surprise. While wide eyes and an open mouth can indicate surprise, the tension in her face and forward-leaning posture align more closely with emotional intensity associated with anger. The hand-on-hip stance and active hand movement further support a confrontational or agitated state.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The overall body language and facial expression indicate that she is feeling surprised or joyful.",
+      "inference_B": "The overall body language and facial expression indicate that she is feeling anger.",
+      "chosen_interpretation": "The overall body language and facial expression indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_193_0",
+      "reply": "Thinking out loud: The combination of furrowed eyebrows, wrinkled forehead, and tense facial expression suggests discomfort or frustration rather than joy or surprise. While wide eyes and an open mouth can indicate surprise, the tension in her face and forward-leaning posture align more closely with emotional intensity associated with anger. The hand-on-hip stance and active hand movement further support a confrontational or agitated state.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The overall body language and facial expression indicate that she is feeling surprised or joyful.",
+      "inference_B": "The overall body language and facial expression indicate that she is feeling anger.",
+      "chosen_interpretation": "The overall body language and facial expression indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 3.863339716102928
+}

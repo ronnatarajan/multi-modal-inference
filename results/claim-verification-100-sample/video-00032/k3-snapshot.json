@@ -1,0 +1,19 @@
+{
+  "video": "video_99.mp4",
+  "k": 3,
+  "description": "- The man says, “Well then to quote Ross, I better be going.”\n- The man's mouth opens wide as he speaks.\n- The man's eyebrows raise slightly.\n- The man's eyebrows raise slightly.\n- The man's eyes look forward.\n- The man's eyes shift slightly to the side.\n- The man's head tilts slightly.\n- The man's hands move outward.\n- The man's hands come together in front of him.\n- The man's arms move up and down as he gestures.\n- A woman with blonde hair in a ponytail stands with her back to the camera.\n- The woman is wearing a black top.\n- The woman is wearing a red necklace.\n- The woman remains mostly still.\n- The woman makes slight movements of her head.\n- The woman makes slight movements of her shoulders.",
+  "final_claims": "- The man says, “Well then to quote Ross, I better be going.”  \n- The man's mouth opens wide as he speaks.  \n- The man's eyebrows raise slightly.  \n- The man's eyebrows raise slightly.  \n- The man's eyes look forward.  \n- The man's eyes shift slightly to the side.  \n- The man's head tilts slightly.  \n- The man's hands move outward.  \n- The man's hands come together in front of him.  \n- The man's arms move up and down as he gestures.  \n- A woman with blonde hair in a ponytail stands with her back to the camera.  \n- The woman is wearing a black top.  \n- The woman is wearing a red necklace.  \n- The woman remains mostly still.  \n- The woman makes slight movements of her head.  \n- The woman makes slight movements of her shoulders.",
+  "predictions": [
+    {
+      "qid": "video_99_0",
+      "reply": "Thinking out loud: The man's hand movements are expansive and rhythmic, involving outward motions and bringing his hands together, which typically indicates emotional engagement or emphasis. These gestures, combined with his raised eyebrows and wide mouth, suggest he is conveying something with noticeable feeling or intensity. Therefore, the gestures align more with expressing strong emotions rather than being neutral or subdued.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "His gesturing suggests that he is expressing strong emotions.",
+      "inference_B": "His gesturing does not suggest that he is expressing strong emotions.",
+      "chosen_interpretation": "His gesturing suggests that he is expressing strong emotions.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

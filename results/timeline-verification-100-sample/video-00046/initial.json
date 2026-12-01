@@ -1,0 +1,89 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The woman speaks rapidly.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man listens with his mouth slightly open.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The woman gestures with her right hand towards the man.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"body\",\n          \"text\": \"The woman raises both hands up in front of her chest, palms facing forward, then brings them down while continuing to speak.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man looks surprised, raising his own left hand slightly.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The woman continues speaking.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman's expression becomes more animated and pleading as she talks.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The woman gestures with her hands clasped together in front of her.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The woman continues speaking.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman's eyes widen and her mouth opens in surprise as she speaks.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The woman keeps gesturing with her hands.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "The woman speaks rapidly."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man listens with his mouth slightly open."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The woman gestures with her right hand towards the man."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "body",
+        "text": "The woman raises both hands up in front of her chest, palms facing forward, then brings them down while continuing to speak."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man looks surprised, raising his own left hand slightly."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "speech",
+        "text": "The woman continues speaking."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "face",
+        "text": "The woman's expression becomes more animated and pleading as she talks."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "body",
+        "text": "The woman gestures with her hands clasped together in front of her."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 4,
+        "kind": "speech",
+        "text": "The woman continues speaking."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 4,
+        "kind": "face",
+        "text": "The woman's eyes widen and her mouth opens in surprise as she speaks."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "body",
+        "text": "The woman keeps gesturing with her hands."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 25.20315270824358
+}

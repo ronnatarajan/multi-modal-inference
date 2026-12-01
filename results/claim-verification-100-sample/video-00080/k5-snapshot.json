@@ -1,0 +1,30 @@
+{
+  "video": "video_323.mp4",
+  "k": 5,
+  "description": "Speech: \"Holy moly, are we in a pickle now?\"\nFace and body: The man's eyebrows raise and lower. His forehead wrinkles. His eyes look down and then up. His mouth opens and closes. His head turns slightly. His torso shifts.\nRest of the clip: A woman with blonde hair is partially visible on the right side of the frame, facing the man.",
+  "final_claims": "- The man says, “Holy moly, are we in a pickle now?”  \n- The man's eyebrows raise.  \n- The man's eyebrows lower.  \n- The man's forehead wrinkles.  \n- The man's eyes look down.  \n- The man's eyes look up.  \n- The man's mouth opens.  \n- The man's mouth closes.  \n- The man's head turns slightly.  \n- The man's torso shifts.  \n- A woman with blonde hair is partially visible on the right side of the frame.  \n- The woman is facing the man.",
+  "predictions": [
+    {
+      "qid": "video_323_0",
+      "reply": "Thinking out loud: The slight smile, despite the man's raised eyebrows and forehead wrinkles, could indicate a mix of emotions. However, the presence of a smile typically signals some level of positivity or amusement, even in tense situations. Given that he exclaims, “Holy moly, are we in a pickle now?”—a phrase often used humorously—the smile likely reflects a lighthearted or amused reaction rather than pure distress.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "He has a slight smile on his face.",
+      "inference_A": "The slight smile does not suggest a positive and happy emotion.",
+      "inference_B": "The slight smile suggests a positive and happy emotion.",
+      "chosen_interpretation": "The slight smile suggests a positive and happy emotion.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_323_1",
+      "reply": "Thinking out loud: The speaker's mouth movements are synchronized with his speech, and his facial expressions—such as raised and lowered eyebrows, forehead wrinkles, and shifting gaze—suggest he is processing a surprising or stressful situation. These cues align more closely with someone earnestly conveying concern or disbelief rather than expressing frustration or agitation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's mouth movements are active and consistent.",
+      "inference_A": "The active and consistent mouth movements indicate that he is expressing frustration or agitation.",
+      "inference_B": "The active and consistent mouth movements indicate that he is speaking earnestly.",
+      "chosen_interpretation": "The active and consistent mouth movements indicate that he is speaking earnestly.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

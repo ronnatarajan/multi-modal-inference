@@ -1,0 +1,54 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The man's mouth opens and closes, and the audio confirms the words 'Thank you.'\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows are visibly raised and then lowered.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's forehead shows wrinkles, particularly when he raises his eyebrows.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes look forward and then shift slightly to his right.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth opens and closes as he speaks.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's head moves slightly as he speaks.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's hands are holding a white object, which appears to be a piece of paper.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"A woman with blonde curly hair is standing with her back to the camera.\", \"correction\": null, \"claim_id\": \"r5_c8\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The man's mouth opens and closes, and the audio confirms the words 'Thank you.'",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows are visibly raised and then lowered.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's forehead shows wrinkles, particularly when he raises his eyebrows.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes look forward and then shift slightly to his right.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth opens and closes as he speaks.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head moves slightly as he speaks.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's hands are holding a white object, which appears to be a piece of paper.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with blonde curly hair is standing with her back to the camera.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    }
+  ],
+  "seconds": 19.271059455000795
+}

@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_8_0",
+      "reply": "Thinking out loud: The woman's wide eyes, open mouth, and expressive hand gestures suggest a strong emotional reaction, likely surprise or disbelief, rather than joy. Holding the mug tightly while gesturing with her right hand indicates she is emotionally engaged and possibly taken aback by something. Joyful demeanor typically involves relaxed posture and smiling, which are not evident here.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The way she holds the cup and gestures with her hands.",
+      "inference_A": "The way she holds the cup and gestures with her hands further emphasizes her emotional intensity.",
+      "inference_B": "The way she holds the cup and gestures with her hands reflects her joyful demeanor.",
+      "chosen_interpretation": "The way she holds the cup and gestures with her hands further emphasizes her emotional intensity.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_8_0",
+      "reply": "Thinking out loud: The woman's wide eyes, open mouth, and expressive hand gestures suggest a strong emotional reaction, likely surprise or disbelief, rather than joy. Holding the mug tightly while gesturing with her right hand indicates she is emotionally engaged and possibly taken aback by something. Joyful demeanor typically involves relaxed posture and smiling, which are not evident here.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The way she holds the cup and gestures with her hands.",
+      "inference_A": "The way she holds the cup and gestures with her hands further emphasizes her emotional intensity.",
+      "inference_B": "The way she holds the cup and gestures with her hands reflects her joyful demeanor.",
+      "chosen_interpretation": "The way she holds the cup and gestures with her hands further emphasizes her emotional intensity.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.578469523228705
+}

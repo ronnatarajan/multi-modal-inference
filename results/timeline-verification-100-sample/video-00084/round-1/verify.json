@@ -1,0 +1,82 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a female voice saying, 'The wedding is in less than an hour.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's facial expression clearly shows concern, with a furrowed brow and parted lips.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman is visibly holding a white corded phone to her ear and is wearing the described jewelry and dress.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The background of the scene is consistent with the description, showing patterned wallpaper and a lamp.\", \"correction\": null, \"claim_id\": \"c4\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains a female voice saying, 'The wedding is in less than an hour.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman's facial expression clearly shows concern, with a furrowed brow and parted lips.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman is visibly holding a white corded phone to her ear and is wearing the described jewelry and dress.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The background of the scene is consistent with the description, showing patterned wallpaper and a lamp.",
+        "correction": null,
+        "claim_id": "c4"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "The wedding is in less than an hour."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A woman with brown hair pulled back looks concerned while talking on the phone. Her brow is furrowed, her lips are parted, and she blinks slowly."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "She holds a white corded telephone receiver to her right ear with her right hand. She wears a light-colored dress with gold embroidery, a necklace, earrings, and bracelets."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene takes place indoors against a wall with dark patterned wallpaper. A lamp and flowers are partially visible in the foreground to the left."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 16.312043291982263
+}

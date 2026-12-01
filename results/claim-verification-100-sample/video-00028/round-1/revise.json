@@ -1,0 +1,130 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"But we don't do that.\"\nFace and body: The man's eyebrows are raised and his forehead is wrinkled. His eyes are wide and focused on the woman. His mouth is slightly open as he speaks. He gestures with his right hand, moving it up and down and side to side. The woman's eyebrows are slightly raised and her forehead is smooth. Her eyes are wide and focused on the man. Her mouth is slightly open. Her head is tilted slightly to the side.\nRest of the clip: The camera cuts to a different angle, showing the woman from the front and the man from the side. The woman's hair is pulled back in a bun. She is wearing a red dress with a floral pattern. The man is wearing a blue shirt with a pattern of horses and cowboys. The background includes a mirror, a dresser, and framed pictures on the wall.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The speaker says, \"But we don't do that.\""
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The man's eyebrows are raised."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The man's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The man's eyes are wide."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The man's eyes are focused on the woman."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The man's mouth is slightly open."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The man gestures with his right hand."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The man's right hand moves up and down."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "The man's right hand moves side to side."
+      },
+      {
+        "claim_id": "r1_c10",
+        "action": "supported",
+        "text": "The woman's eyebrows are slightly raised."
+      },
+      {
+        "claim_id": "r1_c11",
+        "action": "supported",
+        "text": "The woman's forehead is smooth."
+      },
+      {
+        "claim_id": "r1_c12",
+        "action": "supported",
+        "text": "The woman's eyes are wide."
+      },
+      {
+        "claim_id": "r1_c13",
+        "action": "supported",
+        "text": "The woman's eyes are focused on the man."
+      },
+      {
+        "claim_id": "r1_c14",
+        "action": "supported",
+        "text": "The woman's mouth is slightly open."
+      },
+      {
+        "claim_id": "r1_c15",
+        "action": "supported",
+        "text": "The woman's head is tilted slightly to the side."
+      },
+      {
+        "claim_id": "r1_c16",
+        "action": "supported",
+        "text": "The camera cuts to a different angle."
+      },
+      {
+        "claim_id": "r1_c17",
+        "action": "supported",
+        "text": "The new angle shows the woman from the front."
+      },
+      {
+        "claim_id": "r1_c18",
+        "action": "supported",
+        "text": "The new angle shows the man from the side."
+      },
+      {
+        "claim_id": "r1_c19",
+        "action": "supported",
+        "text": "The woman's hair is pulled back in a bun."
+      },
+      {
+        "claim_id": "r1_c20",
+        "action": "supported",
+        "text": "The woman is wearing a red dress with a floral pattern."
+      },
+      {
+        "claim_id": "r1_c21",
+        "action": "supported",
+        "text": "The man is wearing a blue shirt with a pattern of horses and cowboys."
+      },
+      {
+        "claim_id": "r1_c22",
+        "action": "supported",
+        "text": "The background includes a mirror."
+      },
+      {
+        "claim_id": "r1_c23",
+        "action": "supported",
+        "text": "The background includes a dresser."
+      },
+      {
+        "claim_id": "r1_c24",
+        "action": "supported",
+        "text": "The background includes framed pictures on the wall."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.959997800644487e-06
+}

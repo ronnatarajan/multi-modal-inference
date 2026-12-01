@@ -1,0 +1,76 @@
+{
+  "video": "video_37.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "had you said codependent or self-destructive?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man has his brows furrowed and his mouth slightly open as he speaks."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "His hands are clasped in front of him on the table."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "He is sitting at a table next to a white refrigerator. A cup of instant noodles sits on the table beside him."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "After speaking, he turns his head to his right (viewer's left) and raises his eyebrows while pursing his lips into a skeptical expression."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "His hands remain clasped on the table."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The setting remains unchanged."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"had you said codependent or self-destructive?\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man has his brows furrowed and his mouth slightly open as he speaks.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"His hands are clasped in front of him on the table.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"He is sitting at a table next to a white refrigerator. A cup of instant noodles sits on the table beside him.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"After speaking, he turns his head to his right (viewer's left) and raises his eyebrows while pursing his lips into a skeptical expression.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"His hands remain clasped on the table.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The setting remains unchanged.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: had you said codependent or self-destructive?\n- Moment 1: The man has his brows furrowed and his mouth slightly open as he speaks.\n- Moment 1: His hands are clasped in front of him on the table.\n- Moment 1: He is sitting at a table next to a white refrigerator. A cup of instant noodles sits on the table beside him.\n- Moment 2: After speaking, he turns his head to his right (viewer's left) and raises his eyebrows while pursing his lips into a skeptical expression.\n- Moment 2: His hands remain clasped on the table.\n- Moment 2: The setting remains unchanged.",
+  "predictions": [
+    {
+      "qid": "video_37_0",
+      "reply": "Thinking out loud: The man's eyes being focused and engaged, combined with his furrowed brows and slightly open mouth during speech, indicate active cognitive processing and attention. His subsequent skeptical expression and head turn suggest he is processing what was said and responding thoughtfully, which aligns more with attentive listening than disengagement. Therefore, the focused and engaged eyes are consistent with him listening intently.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His eyes being focused and engaged do not suggest that he is listening intently to the other person.",
+      "inference_B": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "chosen_interpretation": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

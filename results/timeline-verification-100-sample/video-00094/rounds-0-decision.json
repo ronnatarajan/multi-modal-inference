@@ -1,0 +1,117 @@
+{
+  "raw": [
+    {
+      "qid": "video_409_0",
+      "reply": "Thinking out loud: The man's eyes are consistently directed toward the speaker, and his facial expressions shift from questioning to skeptical to thoughtful, indicating cognitive processing. His focused gaze, combined with head orientation and subtle changes in expression, suggests active mental engagement rather than disengagement. Therefore, the interpretation that his eyes indicate active listening or thinking is more consistent with the observed behavior.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His focused and engaged eyes do not indicate that he is actively listening or thinking about what he is saying.",
+      "inference_B": "His focused and engaged eyes might indicate that he is actively listening or thinking about what he is saying.",
+      "chosen_interpretation": "His focused and engaged eyes might indicate that he is actively listening or thinking about what he is saying.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_409_1",
+      "reply": "Thinking out loud: The man's slightly open mouth, combined with his furrowed brows and skeptical expression, suggests he is processing information or reacting to a question. Given that he was just asked, \"Are you sure?\" and his expression shows disbelief or confusion, the open mouth is more likely a sign of him being in the middle of forming a response rather than being silent. This makes interpretation B more plausible as it aligns with his engaged and reactive demeanor.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "The slightly open mouth does not suggest that he is either speaking or about to speak.",
+      "inference_B": "The slightly open mouth could suggest that he is either speaking or about to speak.",
+      "chosen_interpretation": "The slightly open mouth could suggest that he is either speaking or about to speak.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_409_2",
+      "reply": "Thinking out loud: The man's facial expressions throughout the clip—such as furrowed brows, pursed lips, and a questioning gaze—indicate deep thought or skepticism rather than anger. His gradual shift from pensive to slightly confused, combined with his head movements and lack of aggressive gestures, supports the idea that he is processing information rather than expressing hostility. Therefore, interpretation B aligns better with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth movements and facial expressions.",
+      "inference_A": "His mouth movements and facial expressions suggest that he is expressing frustration or hostility.",
+      "inference_B": "His mouth movements and facial expressions suggest that he is trying to process or understand what is happening.",
+      "chosen_interpretation": "His mouth movements and facial expressions suggest that he is trying to process or understand what is happening.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_409_3",
+      "reply": "Thinking out loud: The man's side glances are consistently paired with expressions of skepticism, confusion, and contemplation rather than signs of frustration or distraction. His furrowed brows and pursed lips suggest he is processing information or reacting to something unexpected, not that he is annoyed or disengaged. Therefore, interpretation A aligns better with his thoughtful and questioning demeanor.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He frequently looks to the side.",
+      "inference_A": "Looking to the side indicates that he is reacting to something unexpected or concerning.",
+      "inference_B": "Looking to the side suggests that he is feeling frustrated or distracted.",
+      "chosen_interpretation": "Looking to the side indicates that he is reacting to something unexpected or concerning.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_409_4",
+      "reply": "Thinking out loud: The combination of a slightly open mouth and raised eyebrows is commonly recognized as a facial expression associated with surprise or astonishment. Although the man's overall demeanor appears pensive and skeptical, this specific facial cue aligns more closely with interpretation B, as it reflects a momentary reaction to the question posed. The context of the question \"Are you sure?\" further supports that he may be processing unexpected information, making surprise a plausible interpretation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open, and his eyebrows are raised.",
+      "inference_A": "A slightly open mouth and raised eyebrows are not typical indicators of surprise.",
+      "inference_B": "A slightly open mouth and raised eyebrows are typical indicators of surprise.",
+      "chosen_interpretation": "A slightly open mouth and raised eyebrows are typical indicators of surprise.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_409_0",
+      "reply": "Thinking out loud: The man's eyes are consistently directed toward the speaker, and his facial expressions shift from questioning to skeptical to thoughtful, indicating cognitive processing. His focused gaze, combined with head orientation and subtle changes in expression, suggests active mental engagement rather than disengagement. Therefore, the interpretation that his eyes indicate active listening or thinking is more consistent with the observed behavior.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His focused and engaged eyes do not indicate that he is actively listening or thinking about what he is saying.",
+      "inference_B": "His focused and engaged eyes might indicate that he is actively listening or thinking about what he is saying.",
+      "chosen_interpretation": "His focused and engaged eyes might indicate that he is actively listening or thinking about what he is saying.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_409_1",
+      "reply": "Thinking out loud: The man's slightly open mouth, combined with his furrowed brows and skeptical expression, suggests he is processing information or reacting to a question. Given that he was just asked, \"Are you sure?\" and his expression shows disbelief or confusion, the open mouth is more likely a sign of him being in the middle of forming a response rather than being silent. This makes interpretation B more plausible as it aligns with his engaged and reactive demeanor.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "The slightly open mouth does not suggest that he is either speaking or about to speak.",
+      "inference_B": "The slightly open mouth could suggest that he is either speaking or about to speak.",
+      "chosen_interpretation": "The slightly open mouth could suggest that he is either speaking or about to speak.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_409_2",
+      "reply": "Thinking out loud: The man's facial expressions throughout the clip—such as furrowed brows, pursed lips, and a questioning gaze—indicate deep thought or skepticism rather than anger. His gradual shift from pensive to slightly confused, combined with his head movements and lack of aggressive gestures, supports the idea that he is processing information rather than expressing hostility. Therefore, interpretation B aligns better with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth movements and facial expressions.",
+      "inference_A": "His mouth movements and facial expressions suggest that he is expressing frustration or hostility.",
+      "inference_B": "His mouth movements and facial expressions suggest that he is trying to process or understand what is happening.",
+      "chosen_interpretation": "His mouth movements and facial expressions suggest that he is trying to process or understand what is happening.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_409_3",
+      "reply": "Thinking out loud: The man's side glances are consistently paired with expressions of skepticism, confusion, and contemplation rather than signs of frustration or distraction. His furrowed brows and pursed lips suggest he is processing information or reacting to something unexpected, not that he is annoyed or disengaged. Therefore, interpretation A aligns better with his thoughtful and questioning demeanor.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He frequently looks to the side.",
+      "inference_A": "Looking to the side indicates that he is reacting to something unexpected or concerning.",
+      "inference_B": "Looking to the side suggests that he is feeling frustrated or distracted.",
+      "chosen_interpretation": "Looking to the side indicates that he is reacting to something unexpected or concerning.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_409_4",
+      "reply": "Thinking out loud: The combination of a slightly open mouth and raised eyebrows is commonly recognized as a facial expression associated with surprise or astonishment. Although the man's overall demeanor appears pensive and skeptical, this specific facial cue aligns more closely with interpretation B, as it reflects a momentary reaction to the question posed. The context of the question \"Are you sure?\" further supports that he may be processing unexpected information, making surprise a plausible interpretation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open, and his eyebrows are raised.",
+      "inference_A": "A slightly open mouth and raised eyebrows are not typical indicators of surprise.",
+      "inference_B": "A slightly open mouth and raised eyebrows are typical indicators of surprise.",
+      "chosen_interpretation": "A slightly open mouth and raised eyebrows are typical indicators of surprise.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 7.352273193188012
+}

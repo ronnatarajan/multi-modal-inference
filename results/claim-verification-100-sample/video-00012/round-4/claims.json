@@ -1,0 +1,61 @@
+{
+  "raw": "{\n  \"r4_c1\": \"audio_visual\",\n  \"r4_c2\": \"visual\",\n  \"r4_c3\": \"visual\",\n  \"r4_c4\": \"visual\",\n  \"r4_c5\": \"visual\",\n  \"r4_c6\": \"visual\",\n  \"r4_c7\": \"visual\",\n  \"r4_c8\": \"visual\",\n  \"r4_c9\": \"visual\",\n  \"r4_c10\": \"visual\",\n  \"r4_c11\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "text": "The speaker says, “They delivered it to the wrong address again.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r4_c2",
+      "text": "The man's eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c3",
+      "text": "The man's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c4",
+      "text": "The man's eyes are wide.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c5",
+      "text": "The man's eyes are looking forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c6",
+      "text": "The man's mouth is slightly open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c7",
+      "text": "The man's hands are on the table.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c8",
+      "text": "One of the man's hands is near a box.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c9",
+      "text": "The man's torso is leaning forward slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c10",
+      "text": "A person wearing a black shirt walks from the left side of the frame to the right side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c11",
+      "text": "The person in the black shirt partially obscures the view of the man.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 4.060491392854601
+}

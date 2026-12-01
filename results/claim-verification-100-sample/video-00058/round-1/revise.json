@@ -1,0 +1,60 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"What is wrong with this dog?\"\nFace and body: The speaker's head turns to the right. The eyebrows raise and furrow. The forehead wrinkles. The eyes look upward and to the right. The mouth opens. The right arm extends forward, holding a remote control. The hand grips the remote control.\nRest of the clip: A black leather armchair is visible on the right side of the frame.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The speaker says, \"What is wrong with this dog?\""
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The speaker's head turns to the right."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The speaker's eyebrows raise."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The speaker's eyebrows furrow."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The speaker's forehead wrinkles."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The speaker's eyes look upward and to the right."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The speaker's mouth opens."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The speaker's right arm extends forward, holding a remote control."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "The speaker's hand grips the remote control."
+      },
+      {
+        "claim_id": "r1_c10",
+        "action": "supported",
+        "text": "A black leather armchair is visible on the right side of the frame."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.767999831121415e-06
+}

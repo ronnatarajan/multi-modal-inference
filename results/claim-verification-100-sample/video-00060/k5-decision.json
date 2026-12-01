@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_244_0",
+      "reply": "Thinking out loud: The raised eyebrows and slightly open mouth are classic indicators of surprise or confusion, especially when paired with forward-looking eyes and a neutral head tilt. While vulnerability or distress can involve similar cues, the absence of tears, furrowed brows (beyond mild wrinkling), or defensive posture makes A a more fitting interpretation. The context of her saying “That would be great” also suggests a positive or neutral reaction rather than distress.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyebrows are raised and mouth slightly open.",
+      "inference_A": "This indicates she appears to be surprised or confused.",
+      "inference_B": "This indicates she is feeling vulnerable or distressed.",
+      "chosen_interpretation": "This indicates she appears to be surprised or confused.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_244_0",
+      "reply": "Thinking out loud: The raised eyebrows and slightly open mouth are classic indicators of surprise or confusion, especially when paired with forward-looking eyes and a neutral head tilt. While vulnerability or distress can involve similar cues, the absence of tears, furrowed brows (beyond mild wrinkling), or defensive posture makes A a more fitting interpretation. The context of her saying “That would be great” also suggests a positive or neutral reaction rather than distress.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyebrows are raised and mouth slightly open.",
+      "inference_A": "This indicates she appears to be surprised or confused.",
+      "inference_B": "This indicates she is feeling vulnerable or distressed.",
+      "chosen_interpretation": "This indicates she appears to be surprised or confused.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.292115619995457
+}

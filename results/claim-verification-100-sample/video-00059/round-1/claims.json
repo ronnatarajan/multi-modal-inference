@@ -1,0 +1,126 @@
+{
+  "raw": "{\n  \"r1_c1\": \"audio_visual\",\n  \"r1_c2\": \"visual\",\n  \"r1_c3\": \"visual\",\n  \"r1_c4\": \"visual\",\n  \"r1_c5\": \"visual\",\n  \"r1_c6\": \"visual\",\n  \"r1_c7\": \"visual\",\n  \"r1_c8\": \"visual\",\n  \"r1_c9\": \"visual\",\n  \"r1_c10\": \"visual\",\n  \"r1_c11\": \"visual\",\n  \"r1_c12\": \"visual\",\n  \"r1_c13\": \"visual\",\n  \"r1_c14\": \"visual\",\n  \"r1_c15\": \"visual\",\n  \"r1_c16\": \"visual\",\n  \"r1_c17\": \"visual\",\n  \"r1_c18\": \"visual\",\n  \"r1_c19\": \"visual\",\n  \"r1_c20\": \"visual\",\n  \"r1_c21\": \"visual\",\n  \"r1_c22\": \"visual\",\n  \"r1_c23\": \"visual\",\n  \"r1_c24\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "text": "The speaker says, \"And so it begins.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r1_c2",
+      "text": "The speaker's eyebrows are slightly raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c3",
+      "text": "The speaker's forehead is smooth.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c4",
+      "text": "The speaker's eyes are open and looking forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c5",
+      "text": "The speaker's nose is visible.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c6",
+      "text": "The speaker's cheeks are slightly raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c7",
+      "text": "The speaker's mouth is closed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c8",
+      "text": "The speaker's lips are slightly parted.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c9",
+      "text": "The speaker's head is tilted slightly to the right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c10",
+      "text": "The speaker's torso is upright.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c11",
+      "text": "The speaker's arms are resting on her lap.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c12",
+      "text": "The speaker's hands are resting on her lap.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c13",
+      "text": "The speaker's head turns slightly to the left.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c14",
+      "text": "The speaker's eyes look to the left.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c15",
+      "text": "The speaker's mouth opens slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c16",
+      "text": "The speaker's head turns back to the right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c17",
+      "text": "The speaker's eyes look forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c18",
+      "text": "The speaker's mouth closes.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c19",
+      "text": "The speaker's head turns slightly to the left again.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c20",
+      "text": "The speaker's eyes look to the left.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c21",
+      "text": "The speaker's mouth opens slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c22",
+      "text": "The speaker's head turns back to the right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c23",
+      "text": "The speaker's eyes look forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c24",
+      "text": "The speaker's mouth closes.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.224090425297618
+}

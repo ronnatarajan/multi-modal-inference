@@ -1,0 +1,38 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The wedding is in less than an hour.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A woman with brown hair pulled back looks concerned while talking on the phone. Her brow is furrowed, her lips are parted, and she blinks slowly.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She holds a white corded telephone receiver to her right ear with her right hand. She wears a light-colored dress with gold embroidery, a necklace, earrings, and bracelets.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene takes place indoors against a wall with dark patterned wallpaper. A lamp and flowers are partially visible in the foreground to the left.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "The wedding is in less than an hour."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with brown hair pulled back looks concerned while talking on the phone. Her brow is furrowed, her lips are parted, and she blinks slowly."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She holds a white corded telephone receiver to her right ear with her right hand. She wears a light-colored dress with gold embroidery, a necklace, earrings, and bracelets."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors against a wall with dark patterned wallpaper. A lamp and flowers are partially visible in the foreground to the left."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 17.312627234961838
+}

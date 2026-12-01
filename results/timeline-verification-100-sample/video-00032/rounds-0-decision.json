@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_99_0",
+      "reply": "Thinking out loud: The man's wide mouth opening, animated expression, and open-handed gestures with palms up indicate a high level of emotional engagement. His subsequent shift to a smile and pointing toward both himself and the woman further supports the idea that he is conveying his feelings with expressive hand movements. Therefore, the gesturing clearly reflects strong emotions.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "His gesturing suggests that he is expressing strong emotions.",
+      "inference_B": "His gesturing does not suggest that he is expressing strong emotions.",
+      "chosen_interpretation": "His gesturing suggests that he is expressing strong emotions.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_99_0",
+      "reply": "Thinking out loud: The man's wide mouth opening, animated expression, and open-handed gestures with palms up indicate a high level of emotional engagement. His subsequent shift to a smile and pointing toward both himself and the woman further supports the idea that he is conveying his feelings with expressive hand movements. Therefore, the gesturing clearly reflects strong emotions.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "His gesturing suggests that he is expressing strong emotions.",
+      "inference_B": "His gesturing does not suggest that he is expressing strong emotions.",
+      "chosen_interpretation": "His gesturing suggests that he is expressing strong emotions.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.3722079480066895
+}
