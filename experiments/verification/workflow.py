@@ -115,11 +115,62 @@ def judgments(raw, claims):
         text(row["evidence"])
         correction = row.get("correction")
         if action == "needs_update":
+            original = next(claim for claim in claims if claim["claim_id"] == row["claim_id"])
+            if isinstance(correction, str) and "text" in original:
+                normalize = lambda value: " ".join(value.casefold().split()).rstrip(".!?")
+                if normalize(correction) == normalize(original["text"]):
+                    raise ValueError("Correction repeats the original claim")
             if "\n" in text(correction) or "\r" in correction:
                 raise ValueError("Correction must be one observation")
         elif correction is not None:
             raise ValueError("Unexpected correction")
     return rows
+
+
+def verify_with_repair(models, video, claims, directory):
+    """Retry invalid judgments only when the original response covers each ID."""
+    failure = directory / "verify.errors.json"
+    previous = read(failure)[-1]["raw"] if failure.exists() else None
+    raw = None
+    if previous:
+        try:
+            payload = object_json(previous, allow_array=True)
+            by_claim(payload if isinstance(payload, list) else payload["judgments"], claims)
+        except (ValueError, KeyError, TypeError):
+            pass
+        else:
+            raw = previous
+    if raw is None:
+        raw = models.verify(video, claims)
+    try:
+        judgments(raw, claims)
+        return raw
+    except (ValueError, KeyError, TypeError):
+        try:
+            payload = object_json(raw, allow_array=True)
+            rows = by_claim(payload if isinstance(payload, list) else payload["judgments"], claims)
+        except (ValueError, KeyError, TypeError):
+            return raw  # Let the checkpoint validator record the original failure.
+
+    invalid, valid = [], {}
+    for claim, row in zip(claims, rows):
+        try:
+            judgments(json.dumps([row]), [claim])
+        except (ValueError, KeyError, TypeError):
+            invalid.append(claim)
+        else:
+            valid[claim["claim_id"]] = row
+    if not invalid or not valid:
+        return raw
+    audit_path = directory / "verify-repair-audit.json"
+    audit = read(audit_path) if audit_path.exists() else []
+    invalid_ids = {claim["claim_id"] for claim in invalid}
+    rejected = [row for row in rows if row["claim_id"] in invalid_ids]
+    retry = models.verify(video, invalid, feedback=rejected)
+    audit.append({"original": raw, "retry": retry, "retried_ids": sorted(invalid_ids)})
+    save(audit_path, audit)
+    valid.update((row["claim_id"], row) for row in judgments(retry, invalid))
+    return json.dumps({"judgments": [valid[c["claim_id"]] for c in claims]}, ensure_ascii=False)
 
 
 def edit_plan(claims, verdicts):
@@ -161,6 +212,9 @@ def run(directory, items, rounds, models, baseline=None):
     for index, (video, questions) in enumerate(groups.items()):
         work = directory / f"video-{index:05d}"
         work.mkdir(exist_ok=True)
+        if all((work / f"k{k}-snapshot.json").exists() for k in rounds):
+            continue
+        carry = None
         seed = baseline[video] if baseline is not None else None
         description = step(work, "initial",
                            lambda: seed["description"] if seed else models.describe(video), text)
@@ -169,8 +223,9 @@ def run(directory, items, rounds, models, baseline=None):
             number = k + 1
             assertions = step(
                 work, f"k{k}-decompose",
-                lambda: seed["assertions"] if seed and k == 0 else (
-                    models.decompose(description) if description.strip() else ""),
+                lambda: (carry if carry is not None else
+                         seed["assertions"] if seed and k == 0 else
+                         models.decompose(description) if description.strip() else ""),
                 lambda raw: checked_assertions(raw, max(rounds) > 0, bool(description.strip())),
             )
             if k in rounds:
@@ -195,7 +250,7 @@ def run(directory, items, rounds, models, baseline=None):
                           lambda: models.classify(claims) if claims else "{}",
                           lambda raw: modalities(raw, claims))
             verdicts = step(round_path, "verify",
-                            lambda: models.verify(video, claims) if claims else '{"judgments":[]}',
+                            lambda: verify_with_repair(models, video, claims, round_path) if claims else '{"judgments":[]}',
                             lambda raw: judgments(raw, claims))
             edits = edit_plan(claims, verdicts)
             if all(row["action"] == "supported" for row in verdicts):
@@ -206,6 +261,7 @@ def run(directory, items, rounds, models, baseline=None):
                 result = step(round_path, "revise",
                               lambda: models.revise(description, claims, verdicts, edits),
                               lambda raw: revision(raw, edits))
+            carry = assertions if result["description"] == description else None
             description = result["description"]
 
 

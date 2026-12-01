@@ -59,7 +59,7 @@ class WorkflowTest(unittest.TestCase):
         self.assertEqual(before, target.read_bytes())
         self.assertEqual(self.models.describe.call_count, 1)
         self.assertEqual(self.models.verify.call_count, 5)
-        self.assertEqual(self.models.decompose.call_count, 6)
+        self.assertEqual(self.models.decompose.call_count, 2)
         self.assertEqual(self.models.revise.call_count, 1)
         self.assertEqual(self.models.decide.call_count, 3)
         for call in self.models.mock_calls:
@@ -94,11 +94,26 @@ class WorkflowTest(unittest.TestCase):
         seed = {"one.mp4": {"description": "- Blue shirt", "assertions": "- Blue shirt"}}
         run(self.path, self.items, {3, 5}, self.models, baseline=seed)
         self.models.describe.assert_not_called()
-        self.assertEqual(self.models.decompose.call_count, 5)
+        self.models.decompose.assert_not_called()
         self.assertEqual(self.models.verify.call_count, 5)
         self.assertEqual(self.models.verify.call_args_list[0].args[1][0]["text"], "Blue shirt")
         self.assertEqual(self.models.decide.call_count, 2)
         self.assertFalse((self.path / "video-00000/k0-snapshot.json").exists())
+
+    def test_retry_only_conflicting_cached_judgment(self):
+        from workflow import save, verify_with_repair
+
+        claims = [{"claim_id": "A"}, {"claim_id": "B"}]
+        valid = {"claim_id": "A", "action": "supported", "evidence": "Visible"}
+        bad = dict(valid, claim_id="B", correction="Hand touches chin")
+        fixed = dict(bad, action="needs_update")
+        save(self.path / "verify.errors.json", [{"raw": json.dumps([valid, bad])}])
+        self.models.verify.side_effect = None
+        self.models.verify.return_value = json.dumps([fixed])
+        repaired = verify_with_repair(self.models, "one.mp4", claims, self.path)
+        self.assertEqual(judgments(repaired, claims), [valid, fixed])
+        self.models.verify.assert_called_once_with("one.mp4", [claims[1]], feedback=[bad])
+        self.assertEqual(read(self.path / "verify-repair-audit.json")[0]["retried_ids"], ["B"])
 
     def test_invalid_verdicts(self):
         claims = [{"claim_id": "A"}, {"claim_id": "B"}]

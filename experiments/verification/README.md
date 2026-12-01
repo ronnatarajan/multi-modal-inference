@@ -56,3 +56,29 @@ python3 results/annotation/annotate.py --name YOUR_NAME --clips 1:20 --claims PA
 ```
 
 Use the exported CSV alone for independent annotation. For review, append `--research PATH_TO_MATCHING_RESEARCH_JSON` and open **Review results**. Each neutral CSV name has a matching `.research.json` containing the run, checkpoint, and original per-video snapshots. Label files are separate for each CSV and annotator. Keep the research bundles separate during independent labeling. Use the same supported/contradicted rubric as k=0, recording ambiguous cases in notes for adjudication.
+
+## Direct timeline pilot
+
+Timeline mode generates ordered observations directly with Qwen using
+`prompts/describe_timeline.txt`. Qwen checks factual claims and timing together.
+The runner applies explicit edits, stops when both checks pass, and records
+the actual round count. The flat-claim commands use their existing prompts.
+
+```bash
+out="/scratch/scholar/$USER/multi-modal-inference/verification/timeline-video52-$(date +%s)"
+mkdir -p "$(dirname "$out")"
+sbatch -A scholar --qos=normal --partition=spark-batch --time=00:45:00 \
+  --nodes=1 --ntasks=1 --cpus-per-task=10 --gres=gpu:1 \
+  --output="$out-%j.log" experiments/verification/batch.sh \
+  --timeline-runner --data data/sampled100 --video video_52.mp4 --rounds 0 3 5 --output "$out"
+```
+
+
+The default batch entry point runs the flat experiment (`run_verification.py`).
+Pass `--timeline-runner` as the first argument to select `run_timeline.py`.
+Add `--persistent` immediately after it to keep the model loaded for repeat
+tests. At `verification>`, enter the timeline runner arguments starting with
+`--data`, or enter `q` to release the allocation. Each test should use its own
+output folder. Edit `timeline.py` and the timeline prompts for timeline-only
+changes. The runners share the existing model, decision, and checkpoint
+utilities.

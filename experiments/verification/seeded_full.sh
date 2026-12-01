@@ -5,7 +5,9 @@ pilot=$1
 out=$2
 previous=${3:-}
 resume=()
-if [[ -n "$previous" ]]; then
+if [[ "$previous" == resume ]]; then
+    resume=(--resume)
+elif [[ -n "$previous" ]]; then
     state=$(sacct -j "$previous" -X -n -o State | awk 'NF {print $1; exit}')
     case "$state" in
         TIMEOUT) resume=(--resume) ;;
@@ -16,7 +18,11 @@ else
     python3 experiments/verification/validate_seeded_run.py "$pilot" 2
     python3 experiments/verification/export_review.py "$pilot" "$pilot/annotation"
 fi
-bash experiments/verification/batch.sh --data data/sampled100 --clips 100 --rounds 3 5 \
+runner=()
+if [[ "${VSPI_CONSTRAINED_FLAT:-0}" == 1 ]]; then
+    runner=(--flat-constrained-runner)
+fi
+bash experiments/verification/batch.sh "${runner[@]}" --data data/sampled100 --clips 100 --rounds 3 5 \
     --baseline results/sampled100/describe_speaker_and_surroundings_2.jsonl \
     --baseline-prompt results/sampled100/describe_speaker_and_surroundings_2.prompt.txt \
     --output "$out" "${resume[@]}"

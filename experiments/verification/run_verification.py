@@ -8,6 +8,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import timeline
 from baseline_input import load_baseline
 from workflow import export, read, run, save
 
@@ -46,6 +47,12 @@ class Models:
 
     def describe(self, video):
         self.load()
+        if "timeline_verify" in self.prompts:
+            sampling = self.qwen.SAMPLING.clone()
+            sampling.max_tokens = self.metadata["timeline_description_max_tokens"]
+            sampling.repetition_penalty = self.metadata["timeline_description_repetition_penalty"]
+            output, = self.engine.generate([self.video_request(video, self.prompts["describe"])], sampling)
+            return output.outputs[0].text.strip()
         return self.qwen.generate_in_chunks(
             self.engine, [video], lambda name: self.video_request(name, self.prompts["describe"]),
         )[0]
@@ -57,9 +64,26 @@ class Models:
     def classify(self, claims):
         return self.ask(self.prompts["modalities"] + "\n" + json.dumps(claims, ensure_ascii=False))
 
-    def verify(self, video, claims):
+    def verify(self, video, claims, feedback=None):
         self.load()
         prompt = self.prompts["verify"] + "\n" + json.dumps(claims, ensure_ascii=False)
+        if feedback is not None:
+            prompt = ("Watch the attached clip and reassess only these claims. For a movement, "
+                      "check the starting position, actual motion, and ending position separately. "
+                      "Seeing only the ending position does not support a claim about a transition. "
+                      "If one part is not clear, use unclear. If a different observation is clearly "
+                      "visible, use needs_update with a distinct replacement. For supported, unclear, "
+                      "or delete, correction must be null. Return a JSON object with a judgments array. "
+                      "Every entry needs claim_id, action, evidence, and correction.\n"
+                      + json.dumps(claims, ensure_ascii=False))
+        return self.verify_prompt(video, prompt)
+
+    def verify_timeline(self, video, timeline_input):
+        prompt = self.prompts["timeline_verify"] + "\n" + json.dumps(timeline_input, ensure_ascii=False)
+        return self.verify_prompt(video, prompt)
+
+    def verify_prompt(self, video, prompt):
+        self.load()
         sampling = self.qwen.SAMPLING.clone()
         sampling.max_tokens = self.metadata["verify_max_tokens"]
         output, = self.engine.generate([self.video_request(video, prompt)], sampling)
@@ -90,17 +114,19 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def main():
+def main(argv=None, warm=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--data", type=Path, default=ROOT / "vibe")
     parser.add_argument("--clips", type=int, default=3, help="choose the first N video IDs in dataset order")
+    parser.add_argument("--timeline", action="store_true")
+    parser.add_argument("--video", help="select exactly this dataset video filename")
     parser.add_argument("--rounds", type=int, nargs="+", default=[0, 1])
     parser.add_argument("--baseline", type=Path, help="saved baseline question JSONL")
     parser.add_argument("--baseline-prompt", type=Path, help="saved description prompt for --baseline")
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--export", action="store_true", help="export existing 0/3/5 snapshots without inference")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     if args.export:
         print(export(args.output))
         return
@@ -111,6 +137,8 @@ def main():
 
     if bool(args.baseline) != bool(args.baseline_prompt):
         parser.error("--baseline and --baseline-prompt must be supplied together")
+    if args.timeline and args.baseline:
+        parser.error("--timeline requires fresh descriptions")
     if args.baseline and 0 in args.rounds:
         parser.error("Use the saved k=0 decisions when starting from --baseline.")
 
@@ -120,6 +148,10 @@ def main():
     items = load_items(dataset)
     baseline = load_baseline(args.baseline, items) if args.baseline else None
     videos = list(dict.fromkeys(item["video"] for item in items))[:args.clips]
+    if args.video:
+        if not any(item["video"] == args.video for item in items):
+            parser.error(f"Unknown video: {args.video}")
+        videos = [args.video]
     if not videos:
         parser.error("Dataset has no clips.")
     chosen = set(videos)
@@ -129,8 +161,18 @@ def main():
         **{name: ROOT / "prompts" / f"{name}.txt" for name in ("decompose", "decide")},
         **{name: HERE / "prompts" / f"{name}.txt" for name in ("modalities", "verify", "revise")},
     }
+    if args.timeline:
+        paths["describe"] = ROOT / "prompts/describe_timeline.txt"
+        paths["timeline_verify"] = HERE / "prompts/timeline_verify.txt"
     prompts = {name: path.read_text() for name, path in paths.items()}
-    models = Models(dataset, prompts)
+    models = warm[0] if warm else Models(dataset, prompts)
+    if warm is not None:
+        if not warm:
+            warm.append(models)
+        models.data, models.prompts = dataset, prompts
+    if args.timeline:
+        models.metadata.update(timeline_description_max_tokens=768,
+                               timeline_description_repetition_penalty=1.1)
     source = [HERE / name for name in ("workflow.py", "run_verification.py", "baseline_input.py")]
     source += [ROOT / name for name in ("pipeline.py", "qwen_omni.py", "llm.py", "run_baseline.py",
                                          "requirements.txt", "scripts/env.sh")]
@@ -142,6 +184,9 @@ def main():
         "source_sha256": {str(path.relative_to(ROOT)): digest(path) for path in source},
         "revision": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
     }
+    if args.timeline:
+        manifest["mode"] = "timeline"
+        manifest["source_sha256"]["experiments/verification/timeline.py"] = digest(HERE / "timeline.py")
     if args.baseline:
         manifest["baseline"] = {"path": str(args.baseline.resolve()), "sha256": digest(args.baseline),
                                 "prompt_sha256": digest(args.baseline_prompt)}
@@ -160,7 +205,10 @@ def main():
                 save(path, manifest)
             print(f"Running {len(videos)} clips, {len(items)} questions, checkpoints {sorted(set(args.rounds))}",
                   flush=True)
-            run(args.output, items, set(args.rounds), models, baseline=baseline)
+            if args.timeline:
+                timeline.run(args.output, items, set(args.rounds), models)
+            else:
+                run(args.output, items, set(args.rounds), models, baseline=baseline)
     finally:
         os.umask(old_umask)
     for k in sorted(set(args.rounds)):
@@ -170,5 +218,26 @@ def main():
               f"{sum(row['pred'] is None for row in rows)} unparseable", flush=True)
 
 
+def persistent(arguments):
+    import shlex
+
+    warm = []
+    while True:
+        try:
+            main(arguments, warm)
+        except (Exception, SystemExit) as error:
+            print(f"Run stopped: {error}", flush=True)
+        try:
+            command = input("verification> ").strip()
+            if command == "q":
+                return
+            arguments = shlex.split(command)
+        except (EOFError, KeyboardInterrupt):
+            return
+
+
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:2] == ["--persistent"]:
+        persistent(sys.argv[2:])
+    else:
+        main()
