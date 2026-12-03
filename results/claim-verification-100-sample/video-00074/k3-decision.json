@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_298_0",
+      "reply": "Thinking out loud: The woman's eyes are directed toward the book, but her body is oriented toward the man, and her facial expression shows curiosity or concern. This suggests she is using the book as a conversational tool or a way to maintain composure while asking a personal question. Her engagement with the content seems more plausible than using it as a distraction from sadness, given the context of her direct gaze and open posture toward the man.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are focused on the book.",
+      "inference_A": "Her eyes being focused on the book suggests she is using it as a distraction from her sadness.",
+      "inference_B": "Her eyes being focused on the book indicates her engagement with the content.",
+      "chosen_interpretation": "Her eyes being focused on the book indicates her engagement with the content.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_298_1",
+      "reply": "Thinking out loud: The man's smile, combined with his relaxed posture and focus on the book, suggests comfort and engagement rather than hidden tension. The speaker's open and forward-leaning body language indicates curiosity or concern, not fear, and there is no evidence of distress or avoidance in her demeanor. Therefore, the interpretation that the man is enjoying the moment fits the observed cues better.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man next to her is smiling.",
+      "inference_A": "The man seems to be enjoying the moment, indicating a positive and joyful atmosphere.",
+      "inference_B": "The man is smiling, which may be masking his true feelings or intentions, causing the speaker to feel fear.",
+      "chosen_interpretation": "The man seems to be enjoying the moment, indicating a positive and joyful atmosphere.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_298_2",
+      "reply": "Thinking out loud: The woman's body language—such as her forward head tilt, direct eye contact with the man, and torso angled toward him—indicates she is more engaged in the conversation than in reading. Although she is holding the book open, her attention seems directed at the man rather than the book, especially since he is looking at it too. This suggests her actions are more relational than focused on the content.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is holding a book and appears to be reading it.",
+      "inference_A": "Her body language suggests that she is engaged and focused on the content of the book.",
+      "inference_B": "Her body language does not suggest that she is engaged and focused on the content of the book.",
+      "chosen_interpretation": "Her body language does not suggest that she is engaged and focused on the content of the book.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_298_3",
+      "reply": "Thinking out loud: The woman's body language—such as her forward head tilt, direct eye contact, and torso orientation—shows engagement and interest in the conversation. Her occasional smiles, combined with this attentive posture, suggest she is genuinely pleased or amused by the interaction, rather than being sarcastic or emotionally detached. Therefore, the smiles are likely reflecting a positive emotional state.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She occasionally smiles while reading.",
+      "inference_A": "Her occasional smiles do not indicate a positive and happy emotion.",
+      "inference_B": "Her occasional smiles indicate a positive and happy emotion.",
+      "chosen_interpretation": "Her occasional smiles indicate a positive and happy emotion.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_298_0",
+      "reply": "Thinking out loud: The woman's eyes are directed toward the book, but her body is oriented toward the man, and her facial expression shows curiosity or concern. This suggests she is using the book as a conversational tool or a way to maintain composure while asking a personal question. Her engagement with the content seems more plausible than using it as a distraction from sadness, given the context of her direct gaze and open posture toward the man.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are focused on the book.",
+      "inference_A": "Her eyes being focused on the book suggests she is using it as a distraction from her sadness.",
+      "inference_B": "Her eyes being focused on the book indicates her engagement with the content.",
+      "chosen_interpretation": "Her eyes being focused on the book indicates her engagement with the content.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_298_1",
+      "reply": "Thinking out loud: The man's smile, combined with his relaxed posture and focus on the book, suggests comfort and engagement rather than hidden tension. The speaker's open and forward-leaning body language indicates curiosity or concern, not fear, and there is no evidence of distress or avoidance in her demeanor. Therefore, the interpretation that the man is enjoying the moment fits the observed cues better.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man next to her is smiling.",
+      "inference_A": "The man seems to be enjoying the moment, indicating a positive and joyful atmosphere.",
+      "inference_B": "The man is smiling, which may be masking his true feelings or intentions, causing the speaker to feel fear.",
+      "chosen_interpretation": "The man seems to be enjoying the moment, indicating a positive and joyful atmosphere.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_298_2",
+      "reply": "Thinking out loud: The woman's body language—such as her forward head tilt, direct eye contact with the man, and torso angled toward him—indicates she is more engaged in the conversation than in reading. Although she is holding the book open, her attention seems directed at the man rather than the book, especially since he is looking at it too. This suggests her actions are more relational than focused on the content.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is holding a book and appears to be reading it.",
+      "inference_A": "Her body language suggests that she is engaged and focused on the content of the book.",
+      "inference_B": "Her body language does not suggest that she is engaged and focused on the content of the book.",
+      "chosen_interpretation": "Her body language does not suggest that she is engaged and focused on the content of the book.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_298_3",
+      "reply": "Thinking out loud: The woman's body language—such as her forward head tilt, direct eye contact, and torso orientation—shows engagement and interest in the conversation. Her occasional smiles, combined with this attentive posture, suggest she is genuinely pleased or amused by the interaction, rather than being sarcastic or emotionally detached. Therefore, the smiles are likely reflecting a positive emotional state.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She occasionally smiles while reading.",
+      "inference_A": "Her occasional smiles do not indicate a positive and happy emotion.",
+      "inference_B": "Her occasional smiles indicate a positive and happy emotion.",
+      "chosen_interpretation": "Her occasional smiles indicate a positive and happy emotion.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 7.49365818399383
+}

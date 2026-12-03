@@ -1,0 +1,159 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The man on the left says, 'That's all right, sir.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man on the left has his mouth wide open, showing his teeth and tongue, looking surprised or shouting.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man on the left holds a glass of dark liquid with a straw in his right hand. The man on the right looks towards him with a neutral expression.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The man on the left says, 'And that's just one girl.'\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man on the left maintains his wide-mouthed, expressive look. The man on the right turns his head slightly upwards and to his right, his expression shifting from neutral to concerned or thoughtful.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man on the right raises his left hand, pointing his index finger forward as he speaks.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The man on the right says, 'Yeah.'\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The man on the left closes his mouth into a more conversational shape but remains animated. The man on the right lowers his hand and looks back at the other man.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The man on the right rests his hand near his chin, then gestures with his fingers while speaking.\", \"correction\": null, \"claim_id\": \"c9\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 3, \"c8\": 3, \"c9\": 3}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The man on the left says, 'That's all right, sir.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the left has his mouth wide open, showing his teeth and tongue, looking surprised or shouting.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the left holds a glass of dark liquid with a straw in his right hand. The man on the right looks towards him with a neutral expression.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the left says, 'And that's just one girl.'",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the left maintains his wide-mouthed, expressive look. The man on the right turns his head slightly upwards and to his right, his expression shifting from neutral to concerned or thoughtful.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the right raises his left hand, pointing his index finger forward as he speaks.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the right says, 'Yeah.'",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the left closes his mouth into a more conversational shape but remains animated. The man on the right lowers his hand and looks back at the other man.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the right rests his hand near his chin, then gestures with his fingers while speaking.",
+        "correction": null,
+        "claim_id": "c9"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 3,
+        "c8": 3,
+        "c9": 3
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "That's all right, sir."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "The man on the left has his mouth wide open, showing his teeth and tongue, looking surprised or shouting."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man on the left holds a glass of dark liquid with a straw in his right hand. The man on the right looks towards him with a neutral expression."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "speech",
+          "text": "And that's just one girl."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man on the left maintains his wide-mouthed, expressive look. The man on the right turns his head slightly upwards and to his right, his expression shifting from neutral to concerned or thoughtful."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "The man on the right raises his left hand, pointing his index finger forward as he speaks."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "speech",
+          "text": "Yeah."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "face",
+          "text": "The man on the left closes his mouth into a more conversational shape but remains animated. The man on the right lowers his hand and looks back at the other man."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "body",
+          "text": "The man on the right rests his hand near his chin, then gestures with his fingers while speaking."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 32.470503418240696
+}

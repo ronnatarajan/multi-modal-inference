@@ -1,0 +1,59 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The Hitler's will be so disappointed.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A man with brown hair looks down and then up towards the camera while speaking.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He stands with his hands on his hips.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"In the background, there is a bookshelf filled with books and various decorative items.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"After the cut, the same man looks forward with a neutral expression.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"His hands remain on his hips.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The setting remains unchanged, showing the interior of a room with a bookshelf behind him.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "The Hitler's will be so disappointed."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with brown hair looks down and then up towards the camera while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "He stands with his hands on his hips."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a bookshelf filled with books and various decorative items."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "After the cut, the same man looks forward with a neutral expression."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "His hands remain on his hips."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The setting remains unchanged, showing the interior of a room with a bookshelf behind him."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 18.828354392011533
+}

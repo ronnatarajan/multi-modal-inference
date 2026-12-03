@@ -1,0 +1,70 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Yeah, I guess so.\"\nFace and body: The man's eyebrows are slightly raised. His forehead is smooth. His eyes are open and looking forward. His nose is visible. His cheeks are slightly raised. His mouth is slightly open. His lips are slightly parted. His torso is facing forward. His arms are down by his sides.\nRest of the clip: A woman with blonde hair is partially visible in the foreground on the left side of the frame.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The speaker says, “Yeah, I guess so.”"
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The man's eyebrows are slightly raised."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The man's forehead is smooth."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The man's eyes are open."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The man's eyes are looking forward."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The man's nose is visible."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The man's cheeks are slightly raised."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The man's mouth is slightly open."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The man's lips are slightly parted."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The man's torso is facing forward."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "The man's arms are down by his sides."
+      },
+      {
+        "claim_id": "r4_c12",
+        "action": "supported",
+        "text": "A woman with blonde hair is partially visible in the foreground on the left side of the frame."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 3.520006430335343e-06
+}

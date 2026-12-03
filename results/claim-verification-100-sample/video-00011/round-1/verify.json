@@ -1,0 +1,90 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r1_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's mouth is open, and the audio confirms the words 'I do know that it won't be from an asteroid strike.'\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyebrows are visibly raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyebrows are visibly lowered.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's forehead has visible wrinkles.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyes are looking upwards.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyes are looking to the right.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's mouth is open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's mouth is closed.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's hands are initially clasped and then open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's hands gesture outward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's right arm extends forward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's right arm moves upward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c13\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker gestures with his hands while speaking.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c14\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker gestures with his arms while speaking.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "action": "supported",
+      "evidence": "The speaker's mouth is open, and the audio confirms the words 'I do know that it won't be from an asteroid strike.'",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c2",
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c3",
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly lowered.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c4",
+      "action": "supported",
+      "evidence": "The speaker's forehead has visible wrinkles.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c5",
+      "action": "supported",
+      "evidence": "The speaker's eyes are looking upwards.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c6",
+      "action": "supported",
+      "evidence": "The speaker's eyes are looking to the right.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c7",
+      "action": "supported",
+      "evidence": "The speaker's mouth is open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c8",
+      "action": "supported",
+      "evidence": "The speaker's mouth is closed.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c9",
+      "action": "supported",
+      "evidence": "The speaker's hands are initially clasped and then open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c10",
+      "action": "supported",
+      "evidence": "The speaker's hands gesture outward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c11",
+      "action": "supported",
+      "evidence": "The speaker's right arm extends forward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c12",
+      "action": "supported",
+      "evidence": "The speaker's right arm moves upward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c13",
+      "action": "supported",
+      "evidence": "The speaker gestures with his hands while speaking.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c14",
+      "action": "supported",
+      "evidence": "The speaker gestures with his arms while speaking.",
+      "correction": null
+    }
+  ],
+  "seconds": 41.25190414721146
+}

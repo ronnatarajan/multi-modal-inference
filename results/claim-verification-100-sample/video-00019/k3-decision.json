@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_59_0",
+      "reply": "Thinking out loud: The woman's wide smile, crinkled eyes, and head tilt suggest genuine warmth and engagement, which are classic indicators of authentic happiness. Her hand gesture moving from neck to chin could indicate thoughtfulness or emphasis, but in context with her open smile and the man's responsive reaction, it aligns more with friendly enthusiasm than masking disgust.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman smiles frequently with her mouth open in a wide, friendly manner.",
+      "inference_A": "Her facial expressions and body language may be masking her true feelings of disgust.",
+      "inference_B": "Her facial expressions and body language convey a sense of happiness and enthusiasm.",
+      "chosen_interpretation": "Her facial expressions and body language convey a sense of happiness and enthusiasm.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_59_1",
+      "reply": "Thinking out loud: The woman's wide smile, crinkled eyes, and head tilt are classic indicators of genuine happiness or amusement, often referred to as a Duchenne smile. Her hand moving from her neck to her chin could suggest thoughtfulness or playful engagement, especially in a social setting like this one. There is no evidence of discomfort or tension in her posture, and the context appears to be a casual, friendly interaction. Therefore, the interpretation that she is expressing positive emotions is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman smiles frequently with her mouth open in a wide, friendly manner.",
+      "inference_A": "Her facial expressions and body language suggest that she is masking her true feelings of disgust with a friendly demeanor.",
+      "inference_B": "Her facial expressions and body language indicate that she is feeling positive emotions such as joy and excitement.",
+      "chosen_interpretation": "Her facial expressions and body language indicate that she is feeling positive emotions such as joy and excitement.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_59_2",
+      "reply": "Thinking out loud: The woman's wide smile, crinkled eyes, and slight head tilt suggest a genuine expression of happiness, often referred to as a Duchenne smile. These cues are typically associated with positive emotions rather than sarcasm, especially in a social setting like a restaurant where she is holding a wine glass and engaging with another person. The man's attentive reaction further supports a positive, connected interaction rather than one tinged with sarcasm or disgust.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is smiling.",
+      "inference_A": "Her facial expression is one of joy and contentment, indicating that she is feeling happy and enjoying the interaction.",
+      "inference_B": "She is smiling sarcastically, indicating her feelings of disgust despite her outward appearance.",
+      "chosen_interpretation": "Her facial expression is one of joy and contentment, indicating that she is feeling happy and enjoying the interaction.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_59_3",
+      "reply": "Thinking out loud: The woman's wide smile, crinkled eyes, and slight head tilt are classic indicators of genuine joy or amusement. Her relaxed posture and leaning toward the man further support a positive emotional state, as these gestures typically signal comfort and interest in social interaction. There is no evidence of discomfort or negative emotion that would suggest she is masking disgust.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her body language includes a relaxed posture and the way she leans slightly towards the man.",
+      "inference_A": "Her body language suggests that she is feeling joy.",
+      "inference_B": "Her body language suggests that she is trying to appear open and engaged despite feeling disgust.",
+      "chosen_interpretation": "Her body language suggests that she is feeling joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_59_0",
+      "reply": "Thinking out loud: The woman's wide smile, crinkled eyes, and head tilt suggest genuine warmth and engagement, which are classic indicators of authentic happiness. Her hand gesture moving from neck to chin could indicate thoughtfulness or emphasis, but in context with her open smile and the man's responsive reaction, it aligns more with friendly enthusiasm than masking disgust.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman smiles frequently with her mouth open in a wide, friendly manner.",
+      "inference_A": "Her facial expressions and body language may be masking her true feelings of disgust.",
+      "inference_B": "Her facial expressions and body language convey a sense of happiness and enthusiasm.",
+      "chosen_interpretation": "Her facial expressions and body language convey a sense of happiness and enthusiasm.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_59_1",
+      "reply": "Thinking out loud: The woman's wide smile, crinkled eyes, and head tilt are classic indicators of genuine happiness or amusement, often referred to as a Duchenne smile. Her hand moving from her neck to her chin could suggest thoughtfulness or playful engagement, especially in a social setting like this one. There is no evidence of discomfort or tension in her posture, and the context appears to be a casual, friendly interaction. Therefore, the interpretation that she is expressing positive emotions is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman smiles frequently with her mouth open in a wide, friendly manner.",
+      "inference_A": "Her facial expressions and body language suggest that she is masking her true feelings of disgust with a friendly demeanor.",
+      "inference_B": "Her facial expressions and body language indicate that she is feeling positive emotions such as joy and excitement.",
+      "chosen_interpretation": "Her facial expressions and body language indicate that she is feeling positive emotions such as joy and excitement.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_59_2",
+      "reply": "Thinking out loud: The woman's wide smile, crinkled eyes, and slight head tilt suggest a genuine expression of happiness, often referred to as a Duchenne smile. These cues are typically associated with positive emotions rather than sarcasm, especially in a social setting like a restaurant where she is holding a wine glass and engaging with another person. The man's attentive reaction further supports a positive, connected interaction rather than one tinged with sarcasm or disgust.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is smiling.",
+      "inference_A": "Her facial expression is one of joy and contentment, indicating that she is feeling happy and enjoying the interaction.",
+      "inference_B": "She is smiling sarcastically, indicating her feelings of disgust despite her outward appearance.",
+      "chosen_interpretation": "Her facial expression is one of joy and contentment, indicating that she is feeling happy and enjoying the interaction.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_59_3",
+      "reply": "Thinking out loud: The woman's wide smile, crinkled eyes, and slight head tilt are classic indicators of genuine joy or amusement. Her relaxed posture and leaning toward the man further support a positive emotional state, as these gestures typically signal comfort and interest in social interaction. There is no evidence of discomfort or negative emotion that would suggest she is masking disgust.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her body language includes a relaxed posture and the way she leans slightly towards the man.",
+      "inference_A": "Her body language suggests that she is feeling joy.",
+      "inference_B": "Her body language suggests that she is trying to appear open and engaged despite feeling disgust.",
+      "chosen_interpretation": "Her body language suggests that she is feeling joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 8.076617232996796
+}

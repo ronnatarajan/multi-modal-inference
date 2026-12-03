@@ -1,0 +1,90 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker says, 'The wedding is in less than an hour.'\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s eyebrows are raised.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s forehead is wrinkled.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s eyes are wide.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s eyes are focused forward.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s mouth is open as she speaks.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s lips move with the words.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s head is slightly tilted.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s right hand holds the phone receiver to her ear.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s left arm is bent.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s left hand rests near her waist.\", \"correction\": null, \"claim_id\": \"r3_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker’s torso is upright.\", \"correction\": null, \"claim_id\": \"r3_c12\"}, {\"action\": \"supported\", \"evidence\": \"The speaker remains in the same position for the rest of the clip.\", \"correction\": null, \"claim_id\": \"r3_c13\"}, {\"action\": \"supported\", \"evidence\": \"The speaker continues holding the phone to her ear while speaking.\", \"correction\": null, \"claim_id\": \"r3_c14\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker says, 'The wedding is in less than an hour.'",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s eyebrows are raised.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s forehead is wrinkled.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s eyes are wide.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s eyes are focused forward.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s mouth is open as she speaks.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s lips move with the words.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s head is slightly tilted.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s right hand holds the phone receiver to her ear.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s left arm is bent.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s left hand rests near her waist.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker’s torso is upright.",
+      "correction": null,
+      "claim_id": "r3_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker remains in the same position for the rest of the clip.",
+      "correction": null,
+      "claim_id": "r3_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker continues holding the phone to her ear while speaking.",
+      "correction": null,
+      "claim_id": "r3_c14"
+    }
+  ],
+  "seconds": 29.522227150002436
+}

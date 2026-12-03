@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_419_0",
+      "reply": "Thinking out loud: Raised eyebrows are typically associated with engagement, surprise, or heightened emotion, especially when paired with wide eyes and an open mouth. Given the speaker's overall expressive facial and hand gestures, the raised eyebrows likely indicate enthusiasm or active involvement in the conversation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His eyebrows are raised.",
+      "inference_A": "His raised eyebrows do not suggest that he is engaged or possibly excited or enthusiastic about the topic of discussion.",
+      "inference_B": "His raised eyebrows suggest that he is engaged and possibly excited or enthusiastic about the topic of discussion.",
+      "chosen_interpretation": "His raised eyebrows suggest that he is engaged and possibly excited or enthusiastic about the topic of discussion.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_419_1",
+      "reply": "Thinking out loud: The speaker's wide-open eyes, combined with raised eyebrows, wrinkled forehead, and flared nose, suggest a heightened emotional state. While surprise or interest could be possible, the presence of multiple fear-related facial cues (like flared nostrils and tense forehead) makes fear or anxiety a more likely interpretation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are wide open.",
+      "inference_A": "His wide-open eyes could indicate surprise or interest.",
+      "inference_B": "His wide-open eyes indicate fear or anxiety.",
+      "chosen_interpretation": "His wide-open eyes indicate fear or anxiety.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_419_0",
+      "reply": "Thinking out loud: Raised eyebrows are typically associated with engagement, surprise, or heightened emotion, especially when paired with wide eyes and an open mouth. Given the speaker's overall expressive facial and hand gestures, the raised eyebrows likely indicate enthusiasm or active involvement in the conversation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His eyebrows are raised.",
+      "inference_A": "His raised eyebrows do not suggest that he is engaged or possibly excited or enthusiastic about the topic of discussion.",
+      "inference_B": "His raised eyebrows suggest that he is engaged and possibly excited or enthusiastic about the topic of discussion.",
+      "chosen_interpretation": "His raised eyebrows suggest that he is engaged and possibly excited or enthusiastic about the topic of discussion.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_419_1",
+      "reply": "Thinking out loud: The speaker's wide-open eyes, combined with raised eyebrows, wrinkled forehead, and flared nose, suggest a heightened emotional state. While surprise or interest could be possible, the presence of multiple fear-related facial cues (like flared nostrils and tense forehead) makes fear or anxiety a more likely interpretation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are wide open.",
+      "inference_A": "His wide-open eyes could indicate surprise or interest.",
+      "inference_B": "His wide-open eyes indicate fear or anxiety.",
+      "chosen_interpretation": "His wide-open eyes indicate fear or anxiety.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 3.908981727901846
+}

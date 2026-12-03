@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_282_0",
+      "reply": "Thinking out loud: The woman's intense eye contact, combined with her assertive hand gestures and upward finger-pointing, indicates she is emphasizing a key idea or emotion. Her focused gaze aligns with the act of making a strong point rather than downplaying it. Therefore, the intensity of her eyes supports the interpretation that she is trying to express herself forcefully.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are focused and intense.",
+      "inference_A": "The focused and intense eyes do not suggest that she is trying to make a point or express her feelings strongly.",
+      "inference_B": "The focused and intense eyes suggest that she is trying to make a point or express her feelings strongly.",
+      "chosen_interpretation": "The focused and intense eyes suggest that she is trying to make a point or express her feelings strongly.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_282_1",
+      "reply": "Thinking out loud: The woman's tense facial expression, combined with her defensive hand gestures and the context of her saying \"No, no, the kiss was good,\" suggests she is trying to clarify or justify something rather than expressing anger. Her body language appears more anxious or concerned than aggressive, indicating discomfort or a need to reassure rather than hostility. Therefore, interpretation B is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The tense facial expression suggests she is expressing anger.",
+      "inference_B": "The tense facial expression does not suggest she is expressing anger.",
+      "chosen_interpretation": "The tense facial expression does not suggest she is expressing anger.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_282_2",
+      "reply": "Thinking out loud: The woman's intense mouth movements, combined with her emphatic hand gestures and concerned expression, suggest she is emotionally invested in what she is saying. While she does say \"No, no, the kiss was good,\" her tone and physical cues imply she is trying to correct or clarify something with urgency, which aligns more with frustration than calm explanation. Therefore, the intensity of her speech likely reflects emotional strain rather than neutrality.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth movements suggest she is speaking with intensity.",
+      "inference_A": "The mouth movements indicate she is possibly feeling frustration.",
+      "inference_B": "The mouth movements do not indicate that she is possibly feeling frustration.",
+      "chosen_interpretation": "The mouth movements indicate she is possibly feeling frustration.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_282_3",
+      "reply": "Thinking out loud: The woman's direct eye contact, combined with her expressive hand gestures and concerned facial expression, suggests she is actively engaged in a conversation and trying to convey her point clearly. While direct eye contact can indicate strong emotions, her overall demeanor—especially the context of her saying \"the kiss was good\"—leans more toward sincerity and emotional openness rather than anger. Therefore, the interpretation aligning with confidence and engagement fits better.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She is making direct eye contact.",
+      "inference_A": "Making direct eye contact is a common indicator of anger or strong emotion.",
+      "inference_B": "Making direct eye contact is a sign of confidence and engagement, often associated with positive emotions like joy.",
+      "chosen_interpretation": "Making direct eye contact is a sign of confidence and engagement, often associated with positive emotions like joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_282_0",
+      "reply": "Thinking out loud: The woman's intense eye contact, combined with her assertive hand gestures and upward finger-pointing, indicates she is emphasizing a key idea or emotion. Her focused gaze aligns with the act of making a strong point rather than downplaying it. Therefore, the intensity of her eyes supports the interpretation that she is trying to express herself forcefully.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are focused and intense.",
+      "inference_A": "The focused and intense eyes do not suggest that she is trying to make a point or express her feelings strongly.",
+      "inference_B": "The focused and intense eyes suggest that she is trying to make a point or express her feelings strongly.",
+      "chosen_interpretation": "The focused and intense eyes suggest that she is trying to make a point or express her feelings strongly.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_282_1",
+      "reply": "Thinking out loud: The woman's tense facial expression, combined with her defensive hand gestures and the context of her saying \"No, no, the kiss was good,\" suggests she is trying to clarify or justify something rather than expressing anger. Her body language appears more anxious or concerned than aggressive, indicating discomfort or a need to reassure rather than hostility. Therefore, interpretation B is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The tense facial expression suggests she is expressing anger.",
+      "inference_B": "The tense facial expression does not suggest she is expressing anger.",
+      "chosen_interpretation": "The tense facial expression does not suggest she is expressing anger.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_282_2",
+      "reply": "Thinking out loud: The woman's intense mouth movements, combined with her emphatic hand gestures and concerned expression, suggest she is emotionally invested in what she is saying. While she does say \"No, no, the kiss was good,\" her tone and physical cues imply she is trying to correct or clarify something with urgency, which aligns more with frustration than calm explanation. Therefore, the intensity of her speech likely reflects emotional strain rather than neutrality.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth movements suggest she is speaking with intensity.",
+      "inference_A": "The mouth movements indicate she is possibly feeling frustration.",
+      "inference_B": "The mouth movements do not indicate that she is possibly feeling frustration.",
+      "chosen_interpretation": "The mouth movements indicate she is possibly feeling frustration.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_282_3",
+      "reply": "Thinking out loud: The woman's direct eye contact, combined with her expressive hand gestures and concerned facial expression, suggests she is actively engaged in a conversation and trying to convey her point clearly. While direct eye contact can indicate strong emotions, her overall demeanor—especially the context of her saying \"the kiss was good\"—leans more toward sincerity and emotional openness rather than anger. Therefore, the interpretation aligning with confidence and engagement fits better.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She is making direct eye contact.",
+      "inference_A": "Making direct eye contact is a common indicator of anger or strong emotion.",
+      "inference_B": "Making direct eye contact is a sign of confidence and engagement, often associated with positive emotions like joy.",
+      "chosen_interpretation": "Making direct eye contact is a sign of confidence and engagement, often associated with positive emotions like joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 7.5106380339711905
+}

@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_89_0",
+      "reply": "Thinking out loud: The man is actively gesturing with his hand and displaying facial expressions that align with speaking, such as surprise and pain. Since he is the only person visibly engaged in communication and the gestures coincide with his apparent speech, it is more likely that he is the one speaking.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He is gesturing and talking.",
+      "inference_A": "Gesturing and talking do not indicate that he is the one speaking.",
+      "inference_B": "Gesturing and talking indicate that he is the one speaking.",
+      "chosen_interpretation": "Gesturing and talking indicate that he is the one speaking.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_89_1",
+      "reply": "Thinking out loud: The man's facial expressions, such as looking surprised, exasperated, and pained, along with his stopping gesture and downward gaze, suggest emotional distress rather than happiness. His animated gestures and open mouth may indicate frustration or disbelief, not joy. Therefore, the interpretation that he is not feeling joy aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is gesturing and talking animatedly, with his mouth open and his hands moving.",
+      "inference_A": "Based on these observations, it seems that the speaker is feeling joy.",
+      "inference_B": "Based on these observations, it does not seem that the speaker is feeling joy.",
+      "chosen_interpretation": "Based on these observations, it does not seem that the speaker is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_89_0",
+      "reply": "Thinking out loud: The man is actively gesturing with his hand and displaying facial expressions that align with speaking, such as surprise and pain. Since he is the only person visibly engaged in communication and the gestures coincide with his apparent speech, it is more likely that he is the one speaking.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He is gesturing and talking.",
+      "inference_A": "Gesturing and talking do not indicate that he is the one speaking.",
+      "inference_B": "Gesturing and talking indicate that he is the one speaking.",
+      "chosen_interpretation": "Gesturing and talking indicate that he is the one speaking.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_89_1",
+      "reply": "Thinking out loud: The man's facial expressions, such as looking surprised, exasperated, and pained, along with his stopping gesture and downward gaze, suggest emotional distress rather than happiness. His animated gestures and open mouth may indicate frustration or disbelief, not joy. Therefore, the interpretation that he is not feeling joy aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is gesturing and talking animatedly, with his mouth open and his hands moving.",
+      "inference_A": "Based on these observations, it seems that the speaker is feeling joy.",
+      "inference_B": "Based on these observations, it does not seem that the speaker is feeling joy.",
+      "chosen_interpretation": "Based on these observations, it does not seem that the speaker is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.171610400080681
+}

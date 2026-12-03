@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_393_0",
+      "reply": "Thinking out loud: The speaker's mouth is open as he is actively speaking, which is a natural part of verbal communication. While the open mouth could suggest emphasis, it does not necessarily indicate conviction or determination without additional cues like tone or facial expression. Given the context, the open mouth is simply a functional aspect of speaking rather than a strong indicator of emotional intensity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is open.",
+      "inference_A": "The open mouth indicates that he is speaking with conviction and determination.",
+      "inference_B": "The open mouth does not indicate that he is speaking with conviction and determination.",
+      "chosen_interpretation": "The open mouth does not indicate that he is speaking with conviction and determination.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_393_1",
+      "reply": "Thinking out loud: The man's raised eyebrows and tense posture, combined with his pointing gesture toward the speaker, indicate a strong emotional reaction. This body language is more consistent with frustration or upset than with calmness or neutrality.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man has raised eyebrows and a tense posture.",
+      "inference_A": "His body language, including raised eyebrows and a tense posture, suggests that he is upset or frustrated about something.",
+      "inference_B": "His body language, including raised eyebrows and a tense posture, does not suggest that he is upset or frustrated about something.",
+      "chosen_interpretation": "His body language, including raised eyebrows and a tense posture, suggests that he is upset or frustrated about something.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_393_0",
+      "reply": "Thinking out loud: The speaker's mouth is open as he is actively speaking, which is a natural part of verbal communication. While the open mouth could suggest emphasis, it does not necessarily indicate conviction or determination without additional cues like tone or facial expression. Given the context, the open mouth is simply a functional aspect of speaking rather than a strong indicator of emotional intensity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is open.",
+      "inference_A": "The open mouth indicates that he is speaking with conviction and determination.",
+      "inference_B": "The open mouth does not indicate that he is speaking with conviction and determination.",
+      "chosen_interpretation": "The open mouth does not indicate that he is speaking with conviction and determination.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_393_1",
+      "reply": "Thinking out loud: The man's raised eyebrows and tense posture, combined with his pointing gesture toward the speaker, indicate a strong emotional reaction. This body language is more consistent with frustration or upset than with calmness or neutrality.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man has raised eyebrows and a tense posture.",
+      "inference_A": "His body language, including raised eyebrows and a tense posture, suggests that he is upset or frustrated about something.",
+      "inference_B": "His body language, including raised eyebrows and a tense posture, does not suggest that he is upset or frustrated about something.",
+      "chosen_interpretation": "His body language, including raised eyebrows and a tense posture, suggests that he is upset or frustrated about something.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.0664251030029845
+}

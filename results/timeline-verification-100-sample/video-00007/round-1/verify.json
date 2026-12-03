@@ -1,0 +1,82 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a female voice saying, 'Oh, thank God.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The video shows a woman with blonde hair in a ponytail looking down and then up while speaking.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman is standing still in a kitchen setting.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The background of the video shows wooden cabinets, a white refrigerator, and a decorative hanging item.\", \"correction\": null, \"claim_id\": \"c4\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains a female voice saying, 'Oh, thank God.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The video shows a woman with blonde hair in a ponytail looking down and then up while speaking.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman is standing still in a kitchen setting.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The background of the video shows wooden cabinets, a white refrigerator, and a decorative hanging item.",
+        "correction": null,
+        "claim_id": "c4"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Oh, thank God."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A woman with blonde hair in a ponytail looks down and then up while speaking."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The woman stands still in what appears to be a kitchen."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "In the background are wooden cabinets, a white refrigerator, and a decorative hanging item."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 11.138579534366727
+}

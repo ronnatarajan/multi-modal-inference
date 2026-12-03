@@ -1,0 +1,98 @@
+{
+  "video": "video_236.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Yeah, I don't think you should say that even when"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with dark hair and light skin looks down and to his right with a slight smile."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man sits forward slightly, leaning on what appears to be a wooden table."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a large brown leather recliner chair to the left and a tall green potted plant to the right."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man turns his head further to his right, looking off-camera while speaking with his mouth open."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He remains seated, his upper body turned towards the right side of the frame."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene remains unchanged from the previous moment."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Yeah, I don't think you should say that even when\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man with dark hair and light skin looks down and to his right with a slight smile.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man sits forward slightly, leaning on what appears to be a wooden table.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, there is a large brown leather recliner chair to the left and a tall green potted plant to the right.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man turns his head further to his right, looking off-camera while speaking with his mouth open.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He remains seated, his upper body turned towards the right side of the frame.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The scene remains unchanged from the previous moment.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Yeah, I don't think you should say that even when\n- Moment 1: A man with dark hair and light skin looks down and to his right with a slight smile.\n- Moment 1: The man sits forward slightly, leaning on what appears to be a wooden table.\n- Moment 1: In the background, there is a large brown leather recliner chair to the left and a tall green potted plant to the right.\n- Moment 2: The man turns his head further to his right, looking off-camera while speaking with his mouth open.\n- Moment 2: He remains seated, his upper body turned towards the right side of the frame.\n- Moment 2: The scene remains unchanged from the previous moment.",
+  "predictions": [
+    {
+      "qid": "video_236_0",
+      "reply": "Thinking out loud: The man's slight smile, combined with his forward lean and engaged posture, indicates active participation in the conversation. While the smile is subtle, it appears genuine and contextually aligned with a moment of light-hearted or agreeable interaction, rather than being forced or sarcastic. Therefore, it is more likely that the smile reflects a positive emotional state.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "There is a slight smile on his face.",
+      "inference_A": "The slight smile suggests that he is feeling happy or amused.",
+      "inference_B": "The slight smile does not suggest that he is feeling happy or amused.",
+      "chosen_interpretation": "The slight smile suggests that he is feeling happy or amused.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_236_1",
+      "reply": "Thinking out loud: The slight smile, combined with the speaker looking down and to his right, may suggest a more reserved or contemplative emotion rather than overt happiness. His body language, including leaning forward and turning his head, indicates engagement, but the smile doesn't appear fully relaxed or joyful, possibly signaling amusement or thoughtfulness instead.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the speaker's face.",
+      "inference_A": "The slight smile indicates a positive and happy emotion.",
+      "inference_B": "The slight smile does not indicate a positive and happy emotion.",
+      "chosen_interpretation": "The slight smile does not indicate a positive and happy emotion.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_236_2",
+      "reply": "Thinking out loud: A slight smile typically indicates positive emotions such as relaxation or contentment, especially when paired with a forward-leaning posture that suggests engagement. Given that the man is leaning in slightly and maintaining a calm demeanor, the smile is likely reflecting comfort or ease in the interaction. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the speaker's face.",
+      "inference_A": "The slight smile does not suggest a relaxed and content expression.",
+      "inference_B": "The slight smile suggests a relaxed and content expression.",
+      "chosen_interpretation": "The slight smile suggests a relaxed and content expression.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

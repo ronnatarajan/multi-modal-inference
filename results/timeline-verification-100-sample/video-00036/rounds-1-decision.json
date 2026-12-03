@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_114_0",
+      "reply": "Thinking out loud: The observations show Santa using open palms and expressive hand movements, which are commonly associated with sincerity and clarity in communication. There is no indication of sadness or nostalgia in his tone or posture—instead, his gestures seem aimed at emphasizing his words in a direct, engaging way. Therefore, the interpretation tied to passion and clarity fits the observed behavior better than one suggesting emotional melancholy.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Santa Claus gestures with his hands, often using open palms and expressive movements.",
+      "inference_A": "The hand gestures suggest that he is passionate about what he is saying and wants to ensure that his message is clearly understood.",
+      "inference_B": "The hand gestures indicate that Santa Claus is trying to convey a sense of warmth and nostalgia, reflecting his sadness about the changes in the holiday spirit.",
+      "chosen_interpretation": "The hand gestures suggest that he is passionate about what he is saying and wants to ensure that his message is clearly understood.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_114_1",
+      "reply": "Thinking out loud: The speaker's relaxed posture, combined with his casual gestures and the context of returning a suit, suggests he is in a lighthearted or agreeable mood rather than concealing sadness. His body language does not show signs of tension or emotional suppression, which would be more typical if he were trying to appear calm while feeling sad. Therefore, the relaxed posture aligns better with a positive and cheerful emotional state.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture suggests a positive and cheerful emotion.",
+      "inference_B": "The relaxed posture indicates that the speaker is trying to appear calm despite feeling sad.",
+      "chosen_interpretation": "The relaxed posture suggests a positive and cheerful emotion.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_114_0",
+      "reply": "Thinking out loud: The observations show Santa using open palms and expressive hand movements, which are commonly associated with sincerity and clarity in communication. There is no indication of sadness or nostalgia in his tone or posture—instead, his gestures seem aimed at emphasizing his words in a direct, engaging way. Therefore, the interpretation tied to passion and clarity fits the observed behavior better than one suggesting emotional melancholy.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Santa Claus gestures with his hands, often using open palms and expressive movements.",
+      "inference_A": "The hand gestures suggest that he is passionate about what he is saying and wants to ensure that his message is clearly understood.",
+      "inference_B": "The hand gestures indicate that Santa Claus is trying to convey a sense of warmth and nostalgia, reflecting his sadness about the changes in the holiday spirit.",
+      "chosen_interpretation": "The hand gestures suggest that he is passionate about what he is saying and wants to ensure that his message is clearly understood.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_114_1",
+      "reply": "Thinking out loud: The speaker's relaxed posture, combined with his casual gestures and the context of returning a suit, suggests he is in a lighthearted or agreeable mood rather than concealing sadness. His body language does not show signs of tension or emotional suppression, which would be more typical if he were trying to appear calm while feeling sad. Therefore, the relaxed posture aligns better with a positive and cheerful emotional state.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture suggests a positive and cheerful emotion.",
+      "inference_B": "The relaxed posture indicates that the speaker is trying to appear calm despite feeling sad.",
+      "chosen_interpretation": "The relaxed posture suggests a positive and cheerful emotion.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 5.070023806300014
+}

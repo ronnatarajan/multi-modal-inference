@@ -1,0 +1,60 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"No touch, no touch.\"\nFace and body: The speaker's eyebrows are raised. His forehead is wrinkled. His eyes are wide. His mouth is open. His right hand is raised with the palm facing outward. His left hand is on the door. His torso is slightly turned to the left.\nRest of the clip: A man in a dark sweater stands facing the speaker with his right hand extended towards the speaker's right hand.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The speaker says “No touch, no touch.”"
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The speaker’s eyebrows are raised."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The speaker’s forehead is wrinkled."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The speaker’s eyes are wide."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The speaker’s mouth is open."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The speaker’s right hand is raised with the palm facing outward."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The speaker’s left hand is on the door."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The speaker’s torso is slightly turned to the left."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "A man in a dark sweater stands facing the speaker."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The man’s right hand is extended toward the speaker’s right hand."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.032145857810974e-06
+}

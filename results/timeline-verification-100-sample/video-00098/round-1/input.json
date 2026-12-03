@@ -1,0 +1,55 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "I feel a spreading warmth through my extremities."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman with short brown hair and glasses speaks while looking forward."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The same woman sits at a table with her hands resting on its surface."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "In the background, a bartender pours a drink into two shot glasses placed on red napkins."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "body",
+      "text": "The blonde woman reaches forward and takes one of the filled shot glasses from the table."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "face",
+      "text": "The woman with glasses watches the other woman take the glass."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The bartender finishes pouring and places the bottle down."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

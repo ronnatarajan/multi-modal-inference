@@ -1,0 +1,19 @@
+{
+  "video": "video_23.mp4",
+  "k": 5,
+  "description": "Speech: \"Hey, I just realized...\"\nFace and body: The woman's eyebrows are raised and her forehead is wrinkled. Her eyes are wide and looking forward. Her mouth is slightly open. Her hands are on her hips and her torso is leaning forward slightly.\nRest of the clip: The man stands in the doorway, adjusting his tie with his right hand. He looks at the woman.",
+  "final_claims": "- The woman says, \"Hey, I just realized...\"\n- The woman's eyebrows are raised.\n- The woman's forehead is wrinkled.\n- The woman's eyes are wide.\n- The woman's eyes are looking forward.\n- The woman's mouth is slightly open.\n- The woman's hands are on her hips.\n- The woman's torso is leaning forward slightly.\n- The man stands in the doorway.\n- The man is adjusting his tie with his right hand.\n- The man looks at the woman.",
+  "predictions": [
+    {
+      "qid": "video_23_0",
+      "reply": "Thinking out loud: The woman's hands-on-hips posture, combined with her wide eyes, raised eyebrows, and forward-leaning torso, indicates a heightened emotional state. While this stance can sometimes signal defensiveness, the overall expression and body language suggest assertiveness and intensity rather than vulnerability. Given the context of her saying \"Hey, I just realized...\" and her engaged, forward-leaning posture, the gesture more strongly aligns with a display of strong emotion like anger rather than defensiveness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has her hands on her hips.",
+      "inference_A": "Her hands on her hips suggest that she is feeling defensive or vulnerable.",
+      "inference_B": "Her hands on her hips suggest that she is feeling anger.",
+      "chosen_interpretation": "Her hands on her hips suggest that she is feeling anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

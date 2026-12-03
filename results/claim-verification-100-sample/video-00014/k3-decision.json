@@ -1,0 +1,117 @@
+{
+  "raw": [
+    {
+      "qid": "video_36_0",
+      "reply": "Thinking out loud: The speaker's mouth is slightly open, but this is consistent with her actively speaking and conveying emotion. Given the combination of raised eyebrows, wrinkled forehead, and hand gestures, her overall body language suggests emotional intensity. Therefore, the open mouth is likely a natural part of her expressive delivery rather than a neutral or passive state.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open indicates that she is speaking with intensity.",
+      "inference_B": "Her mouth being slightly open does not indicate that she is speaking with intensity.",
+      "chosen_interpretation": "Her mouth being slightly open indicates that she is speaking with intensity.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_36_1",
+      "reply": "Thinking out loud: The speaker's wide-open eyes, combined with furrowed brows and a wrinkled forehead, are classic indicators of distress or concern. These facial cues, along with her hand placement on her chest and stomach, suggest she is emotionally vulnerable and possibly anxious about how she is being perceived. Therefore, the wide eyes are more likely signaling worry rather than a lack thereof.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are wide open.",
+      "inference_A": "Her wide-open eyes do not suggest that she is feeling worried or anxious about something.",
+      "inference_B": "Her wide-open eyes suggest that she is feeling worried or anxious about something.",
+      "chosen_interpretation": "Her wide-open eyes suggest that she is feeling worried or anxious about something.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_36_2",
+      "reply": "Thinking out loud: The speaker's raised and drawn-together eyebrows, wrinkled forehead, and wide eyes suggest emotional intensity, possibly frustration or earnest pleading. Her hand on her chest and slight movement while speaking reinforce a sense of personal appeal or vulnerability, which aligns more with distress than calmness. The observation that her expression is \"downcast\" may seem contradictory, but in context, it could reflect emotional weight rather than sadness alone.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her facial expression is downcast, and her mouth is slightly open.",
+      "inference_A": "Her facial expression and mouth being slightly open indicate that she is feeling upset or distressed.",
+      "inference_B": "Her facial expression and mouth being slightly open do not indicate that she is feeling upset or distressed.",
+      "chosen_interpretation": "Her facial expression and mouth being slightly open indicate that she is feeling upset or distressed.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_36_3",
+      "reply": "Thinking out loud: The speaker's facial expression is described as downcast, which typically indicates sadness or disappointment. However, her eyebrows are raised and drawn together, her forehead is wrinkled, and her eyes are wide—these features are more consistent with anger or frustration rather than sadness. Additionally, her hand gestures (on chest and stomach) and assertive tone suggest emotional intensity, but not necessarily sadness. Therefore, the downcast description may not align with the rest of her body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is downcast.",
+      "inference_A": "The speaker's demeanor and facial expression do not indicate that she is feeling sad.",
+      "inference_B": "The speaker's demeanor and facial expression indicate that she is feeling sad.",
+      "chosen_interpretation": "The speaker's demeanor and facial expression indicate that she is feeling sad.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_36_4",
+      "reply": "Thinking out loud: The combination of raised and drawn-together eyebrows, a wrinkled forehead, and wide eyes typically signals concern or anxiety rather than excitement. Additionally, her hands placed on her chest and stomach, along with slight movements, suggest an attempt to manage internal discomfort, reinforcing a sense of worry. While open-mouthed speech can sometimes indicate enthusiasm, the overall tension in her facial and hand gestures aligns more closely with anxiety.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language is tense.",
+      "inference_A": "Her body language indicates that she is excited or enthusiastic.",
+      "inference_B": "Her body language suggests that she is feeling anxious or worried.",
+      "chosen_interpretation": "Her body language suggests that she is feeling anxious or worried.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_36_0",
+      "reply": "Thinking out loud: The speaker's mouth is slightly open, but this is consistent with her actively speaking and conveying emotion. Given the combination of raised eyebrows, wrinkled forehead, and hand gestures, her overall body language suggests emotional intensity. Therefore, the open mouth is likely a natural part of her expressive delivery rather than a neutral or passive state.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open indicates that she is speaking with intensity.",
+      "inference_B": "Her mouth being slightly open does not indicate that she is speaking with intensity.",
+      "chosen_interpretation": "Her mouth being slightly open indicates that she is speaking with intensity.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_36_1",
+      "reply": "Thinking out loud: The speaker's wide-open eyes, combined with furrowed brows and a wrinkled forehead, are classic indicators of distress or concern. These facial cues, along with her hand placement on her chest and stomach, suggest she is emotionally vulnerable and possibly anxious about how she is being perceived. Therefore, the wide eyes are more likely signaling worry rather than a lack thereof.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are wide open.",
+      "inference_A": "Her wide-open eyes do not suggest that she is feeling worried or anxious about something.",
+      "inference_B": "Her wide-open eyes suggest that she is feeling worried or anxious about something.",
+      "chosen_interpretation": "Her wide-open eyes suggest that she is feeling worried or anxious about something.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_36_2",
+      "reply": "Thinking out loud: The speaker's raised and drawn-together eyebrows, wrinkled forehead, and wide eyes suggest emotional intensity, possibly frustration or earnest pleading. Her hand on her chest and slight movement while speaking reinforce a sense of personal appeal or vulnerability, which aligns more with distress than calmness. The observation that her expression is \"downcast\" may seem contradictory, but in context, it could reflect emotional weight rather than sadness alone.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her facial expression is downcast, and her mouth is slightly open.",
+      "inference_A": "Her facial expression and mouth being slightly open indicate that she is feeling upset or distressed.",
+      "inference_B": "Her facial expression and mouth being slightly open do not indicate that she is feeling upset or distressed.",
+      "chosen_interpretation": "Her facial expression and mouth being slightly open indicate that she is feeling upset or distressed.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_36_3",
+      "reply": "Thinking out loud: The speaker's facial expression is described as downcast, which typically indicates sadness or disappointment. However, her eyebrows are raised and drawn together, her forehead is wrinkled, and her eyes are wide—these features are more consistent with anger or frustration rather than sadness. Additionally, her hand gestures (on chest and stomach) and assertive tone suggest emotional intensity, but not necessarily sadness. Therefore, the downcast description may not align with the rest of her body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is downcast.",
+      "inference_A": "The speaker's demeanor and facial expression do not indicate that she is feeling sad.",
+      "inference_B": "The speaker's demeanor and facial expression indicate that she is feeling sad.",
+      "chosen_interpretation": "The speaker's demeanor and facial expression indicate that she is feeling sad.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_36_4",
+      "reply": "Thinking out loud: The combination of raised and drawn-together eyebrows, a wrinkled forehead, and wide eyes typically signals concern or anxiety rather than excitement. Additionally, her hands placed on her chest and stomach, along with slight movements, suggest an attempt to manage internal discomfort, reinforcing a sense of worry. While open-mouthed speech can sometimes indicate enthusiasm, the overall tension in her facial and hand gestures aligns more closely with anxiety.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language is tense.",
+      "inference_A": "Her body language indicates that she is excited or enthusiastic.",
+      "inference_B": "Her body language suggests that she is feeling anxious or worried.",
+      "chosen_interpretation": "Her body language suggests that she is feeling anxious or worried.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 7.702653580810875
+}

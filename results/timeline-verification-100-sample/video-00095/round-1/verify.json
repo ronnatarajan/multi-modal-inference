@@ -1,0 +1,82 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a male voice saying, 'Don't you hang up on me.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The video shows a man in a military uniform with a surprised and concerned expression on his face.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man is holding a phone to his right ear and gesturing with his left hand.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The man is standing next to a green plant, and in the background, other people are visible in what looks like a backstage area.\", \"correction\": null, \"claim_id\": \"c4\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains a male voice saying, 'Don't you hang up on me.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The video shows a man in a military uniform with a surprised and concerned expression on his face.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is holding a phone to his right ear and gesturing with his left hand.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is standing next to a green plant, and in the background, other people are visible in what looks like a backstage area.",
+        "correction": null,
+        "claim_id": "c4"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Don't you hang up on me."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A man wearing a military uniform looks surprised and concerned while talking on a phone."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man holds a phone to his ear with his right hand and gestures with his left hand."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "He stands next to a green plant in what appears to be a backstage area with other people in the background."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 16.20980396401137
+}

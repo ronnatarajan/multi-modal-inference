@@ -1,0 +1,41 @@
+{
+  "video": "video_351.mp4",
+  "k": 3,
+  "description": "Speech: \"I can't live like this. What are we going to do? What are we going to do?\"\nFace and body: The woman's eyebrows are raised and her forehead is wrinkled. Her eyes are wide and looking down, then up at the man. Her mouth is open as she speaks, and her lips move with the words. Her head tilts slightly as she looks at the man. Her arms are at her sides, and her hands are slightly clenched.\nRest of the clip: The man stands with his head slightly bowed, looking down at the woman. He remains mostly still, with his arms at his sides.",
+  "final_claims": "- The woman says, “I can’t live like this. What are we going to do? What are we going to do?”  \n- The woman’s eyebrows are raised.  \n- The woman’s forehead is wrinkled.  \n- The woman’s eyes are wide.  \n- The woman looks down, then looks up at the man.  \n- The woman’s mouth is open as she speaks.  \n- The woman’s lips move with the words.  \n- The woman’s head tilts slightly as she looks at the man.  \n- The woman’s arms are at her sides.  \n- The woman’s hands are slightly clenched.  \n- The man stands with his head slightly bowed.  \n- The man looks down at the woman.  \n- The man remains mostly still.  \n- The man’s arms are at his sides.",
+  "predictions": [
+    {
+      "qid": "video_351_0",
+      "reply": "Thinking out loud: The woman's wide eyes and slightly open mouth, combined with her raised eyebrows and wrinkled forehead, strongly indicate a state of heightened emotional arousal. These cues are consistent with surprise and concern, especially given her distressed verbal content. Therefore, interpretation A aligns well with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her wide eyes and slightly open mouth.",
+      "inference_A": "Her facial expression suggests a combination of surprise and concern.",
+      "inference_B": "Her facial expression does not suggest a combination of surprise and concern.",
+      "chosen_interpretation": "Her facial expression suggests a combination of surprise and concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_351_1",
+      "reply": "Thinking out loud: The woman’s wide eyes and slightly open mouth, combined with her raised eyebrows, wrinkled forehead, and anxious tone of voice, strongly suggest a reaction to something startling or troubling. These facial cues are classic indicators of surprise or concern, especially when paired with her repeated questioning and tense body language. Therefore, interpretation B aligns better with the observed signals.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her wide eyes and slightly open mouth.",
+      "inference_A": "She does not seem to be reacting to something unexpected or concerning.",
+      "inference_B": "She seems to be reacting to something unexpected or concerning.",
+      "chosen_interpretation": "She seems to be reacting to something unexpected or concerning.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_351_2",
+      "reply": "Thinking out loud: The woman's raised eyebrows, wrinkled forehead, wide eyes, and clenched hands all point to heightened emotional arousal. Her urgent tone and repeated questioning further reinforce that she is experiencing a strong emotional reaction. Therefore, interpretation A aligns better with the observed body language and vocal cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her posture and tone.",
+      "inference_A": "Her posture and tone suggest a strong emotional reaction.",
+      "inference_B": "Her posture and tone do not suggest a strong emotional reaction.",
+      "chosen_interpretation": "Her posture and tone suggest a strong emotional reaction.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "video": "video_22.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place inside a video rental store, indicated by shelves filled with VHS tapes and signs like 'CHILDREN' and 'CLASSICS'."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with dark hair, wearing a patterned scarf over a blue shirt, smiles warmly while looking up at a man."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man, seen from behind, stands facing the woman, listening to her speak."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "The woman says, 'I missed this.'"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her smile widens slightly as she speaks, then softens into a gentle, content expression."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She maintains eye contact with the man throughout her sentence."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place inside a video rental store, indicated by shelves filled with VHS tapes and signs like 'CHILDREN' and 'CLASSICS'.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with dark hair, wearing a patterned scarf over a blue shirt, smiles warmly while looking up at a man.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man, seen from behind, stands facing the woman, listening to her speak.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"The woman says, 'I missed this.'\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Her smile widens slightly as she speaks, then softens into a gentle, content expression.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She maintains eye contact with the man throughout her sentence.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: The scene takes place inside a video rental store, indicated by shelves filled with VHS tapes and signs like 'CHILDREN' and 'CLASSICS'.\n- Moment 1: A woman with dark hair, wearing a patterned scarf over a blue shirt, smiles warmly while looking up at a man.\n- Moment 1: The man, seen from behind, stands facing the woman, listening to her speak.\n- Moment 2: The woman says, 'I missed this.'\n- Moment 2: Her smile widens slightly as she speaks, then softens into a gentle, content expression.\n- Moment 2: She maintains eye contact with the man throughout her sentence.",
+  "predictions": [
+    {
+      "qid": "video_22_0",
+      "reply": "Thinking out loud: The woman's warm smile, gentle expression, and maintained eye contact suggest emotional openness and comfort. Combined with her relaxed posture, these cues align more closely with positive emotions like joy rather than concealed anger, which would typically involve tension or defensive body language.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a relaxed posture.",
+      "inference_A": "Her relaxed posture is a facade that masks her underlying anger.",
+      "inference_B": "Her relaxed posture indicates that she is feeling joy.",
+      "chosen_interpretation": "Her relaxed posture indicates that she is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

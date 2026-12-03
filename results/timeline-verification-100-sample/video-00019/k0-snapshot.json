@@ -1,0 +1,139 @@
+{
+  "video": "video_59.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Well, here we are."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman smiles while looking at a man."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man holds a green cocktail glass and looks at the woman."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are sitting at a table in what appears to be a restaurant."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman laughs, tilting her head back slightly."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She rests her chin on her hand."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "On the table are two glasses of alcohol, salt and pepper shakers, and a menu stand."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "The woman closes her eyes briefly while smiling."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "The man maintains his gaze on the woman."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 4,
+        "kind": "face",
+        "text": "The woman opens her eyes and continues to smile at the man."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "body",
+        "text": "The man keeps holding his drink and looking at her."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Well, here we are.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman smiles while looking at a man.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man holds a green cocktail glass and looks at the woman.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"They are sitting at a table in what appears to be a restaurant.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The woman laughs, tilting her head back slightly.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She rests her chin on her hand.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"On the table are two glasses of alcohol, salt and pepper shakers, and a menu stand.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The woman closes her eyes briefly while smiling.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"body\", \"text\": \"The man maintains his gaze on the woman.\"}, {\"claim_id\": \"c10\", \"moment\": 4, \"kind\": \"face\", \"text\": \"The woman opens her eyes and continues to smile at the man.\"}, {\"claim_id\": \"c11\", \"moment\": 4, \"kind\": \"body\", \"text\": \"The man keeps holding his drink and looking at her.\"}], \"groups\": [[1], [2], [3], [4]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: Well, here we are.\n- Moment 1: A woman smiles while looking at a man.\n- Moment 1: The man holds a green cocktail glass and looks at the woman.\n- Moment 1: They are sitting at a table in what appears to be a restaurant.\n- Moment 2: The woman laughs, tilting her head back slightly.\n- Moment 2: She rests her chin on her hand.\n- Moment 2: On the table are two glasses of alcohol, salt and pepper shakers, and a menu stand.\n- Moment 3: The woman closes her eyes briefly while smiling.\n- Moment 3: The man maintains his gaze on the woman.\n- Moment 4: The woman opens her eyes and continues to smile at the man.\n- Moment 4: The man keeps holding his drink and looking at her.",
+  "predictions": [
+    {
+      "qid": "video_59_0",
+      "reply": "Thinking out loud: The woman's frequent open-mouthed smiles, head tilt while laughing, and relaxed posture (such as resting her chin on her hand) are consistent with genuine positive emotions. These cues, combined with the man's attentive gaze and the social context of a restaurant date, suggest comfort and enjoyment rather than concealed disgust.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman smiles frequently with her mouth open in a wide, friendly manner.",
+      "inference_A": "Her facial expressions and body language may be masking her true feelings of disgust.",
+      "inference_B": "Her facial expressions and body language convey a sense of happiness and enthusiasm.",
+      "chosen_interpretation": "Her facial expressions and body language convey a sense of happiness and enthusiasm.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_59_1",
+      "reply": "Thinking out loud: The woman's frequent open-mouthed smiles, head tilt while laughing, and relaxed posture (such as resting her chin on her hand) are consistent with genuine positive emotions. There are no signs of discomfort or tension in her body language, and her sustained eye contact with the man suggests engagement and warmth rather than masking negative feelings.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman smiles frequently with her mouth open in a wide, friendly manner.",
+      "inference_A": "Her facial expressions and body language suggest that she is masking her true feelings of disgust with a friendly demeanor.",
+      "inference_B": "Her facial expressions and body language indicate that she is feeling positive emotions such as joy and excitement.",
+      "chosen_interpretation": "Her facial expressions and body language indicate that she is feeling positive emotions such as joy and excitement.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_59_2",
+      "reply": "Thinking out loud: The woman's smile is accompanied by relaxed body language, including tilting her head back while laughing and resting her chin on her hand, which are signs of genuine amusement. Additionally, her closed eyes while smiling and the man's attentive gaze suggest a warm, positive interaction rather than sarcasm. These cues collectively point to authentic enjoyment rather than concealed negativity.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is smiling.",
+      "inference_A": "Her facial expression is one of joy and contentment, indicating that she is feeling happy and enjoying the interaction.",
+      "inference_B": "She is smiling sarcastically, indicating her feelings of disgust despite her outward appearance.",
+      "chosen_interpretation": "Her facial expression is one of joy and contentment, indicating that she is feeling happy and enjoying the interaction.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_59_3",
+      "reply": "Thinking out loud: The woman's relaxed posture, leaning slightly toward the man, and consistent smiling indicate comfort and positive engagement. These cues align with feelings of joy and connection rather than an attempt to mask disgust, which would likely involve more tension or avoidance behaviors.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her body language includes a relaxed posture and the way she leans slightly towards the man.",
+      "inference_A": "Her body language suggests that she is feeling joy.",
+      "inference_B": "Her body language suggests that she is trying to appear open and engaged despite feeling disgust.",
+      "chosen_interpretation": "Her body language suggests that she is feeling joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

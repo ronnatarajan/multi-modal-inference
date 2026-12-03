@@ -1,0 +1,43 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "face",
+      "text": "A blonde woman looks down and speaks."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Right, I know, I know. So it's just not a big deal."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 2,
+      "kind": "face",
+      "text": "The camera cuts to a brunette woman looking up and speaking with a concerned expression."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "body",
+      "text": "She gestures with her hands while talking."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "speech",
+      "text": "I don't think so."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

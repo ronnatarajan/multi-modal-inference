@@ -1,0 +1,159 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman is clearly visible with long blonde hair, hands on hips, and a concerned expression.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman is wearing a black strapless dress and is standing next to a bed with disheveled sheets.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The setting is a bedroom with a bed, lamps, and blinds on the window.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's speech is audible and matches the subtitle.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man enters the room through the doorway, looking surprised.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man holds the door with one hand and places the other on his chest.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman turns her head slightly to her right while maintaining her concerned expression.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman keeps her hands on her hips while turning her head.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The man is seen adjusting his tie with both hands.\", \"correction\": null, \"claim_id\": \"c9\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 3, \"c8\": 3, \"c9\": 3}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The woman is clearly visible with long blonde hair, hands on hips, and a concerned expression.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman is wearing a black strapless dress and is standing next to a bed with disheveled sheets.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The setting is a bedroom with a bed, lamps, and blinds on the window.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's speech is audible and matches the subtitle.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man enters the room through the doorway, looking surprised.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man holds the door with one hand and places the other on his chest.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman turns her head slightly to her right while maintaining her concerned expression.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman keeps her hands on her hips while turning her head.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is seen adjusting his tie with both hands.",
+        "correction": null,
+        "claim_id": "c9"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 3,
+        "c8": 3,
+        "c9": 3
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "face",
+          "text": "A woman with long blonde hair stands with her hands on her hips, looking forward with a concerned expression."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "body",
+          "text": "The woman is wearing a black strapless dress and standing next to a bed with rumpled sheets."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "They are in a bedroom with a bed, lamps, and blinds covering a window."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "speech",
+          "text": "Hey, I just realized..."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "A man in a grey suit jacket and red patterned tie enters through a doorway behind the woman, looking surprised."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "He holds the door handle with his right hand and places his left hand over his chest."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "face",
+          "text": "The woman turns her head slightly to her right, still looking concerned."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "body",
+          "text": "She keeps her hands on her hips while turning."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "surroundings",
+          "text": "The man remains standing in the doorway, now adjusting his tie with both hands."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 27.023216729052365
+}

@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Oh my, it's not a contest.\"\nFace and body: The speaker's eyebrows raise and lower. Her forehead wrinkles. Her eyes look upward and then forward. Her mouth opens and closes. Her lips purse and then open again. Her right hand moves outward and then back in. Her left hand holds a white cup.\nRest of the clip: A man in a dark suit stands with his back to the camera. A woman with short blonde hair stands behind the speaker.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The speaker says, “Oh my, it's not a contest.”"
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The speaker’s eyebrows raise."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The speaker’s eyebrows lower."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The speaker’s forehead wrinkles."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The speaker’s eyes look upward."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The speaker’s eyes look forward."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The speaker’s mouth opens."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The speaker’s mouth closes."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "The speaker’s lips purse."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The speaker’s lips open again."
+      },
+      {
+        "claim_id": "r2_c11",
+        "action": "supported",
+        "text": "The speaker’s right hand moves outward."
+      },
+      {
+        "claim_id": "r2_c12",
+        "action": "supported",
+        "text": "The speaker’s right hand moves back in."
+      },
+      {
+        "claim_id": "r2_c13",
+        "action": "supported",
+        "text": "The speaker’s left hand holds a white cup."
+      },
+      {
+        "claim_id": "r2_c14",
+        "action": "supported",
+        "text": "A man in a dark suit stands with his back to the camera."
+      },
+      {
+        "claim_id": "r2_c15",
+        "action": "supported",
+        "text": "A woman with short blonde hair stands behind the speaker."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 3.10409814119339e-06
+}

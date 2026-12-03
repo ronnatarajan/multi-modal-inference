@@ -1,0 +1,96 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r2_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker says, 'Oh my, it's not a contest.'\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s eyebrows raise.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s eyebrows lower.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s forehead wrinkles.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s eyes look upward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s eyes look forward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s mouth opens.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s mouth closes.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s lips purse.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s lips open again.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s right hand moves outward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s right hand moves back in.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c13\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker’s left hand holds a white cup.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c14\",\n    \"action\": \"supported\",\n    \"evidence\": \"A man in a dark suit stands with his back to the camera.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c15\",\n    \"action\": \"supported\",\n    \"evidence\": \"A woman with short blonde hair stands behind the speaker.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "action": "supported",
+      "evidence": "The speaker says, 'Oh my, it's not a contest.'",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c2",
+      "action": "supported",
+      "evidence": "The speaker’s eyebrows raise.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c3",
+      "action": "supported",
+      "evidence": "The speaker’s eyebrows lower.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c4",
+      "action": "supported",
+      "evidence": "The speaker’s forehead wrinkles.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c5",
+      "action": "supported",
+      "evidence": "The speaker’s eyes look upward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c6",
+      "action": "supported",
+      "evidence": "The speaker’s eyes look forward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c7",
+      "action": "supported",
+      "evidence": "The speaker’s mouth opens.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c8",
+      "action": "supported",
+      "evidence": "The speaker’s mouth closes.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c9",
+      "action": "supported",
+      "evidence": "The speaker’s lips purse.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c10",
+      "action": "supported",
+      "evidence": "The speaker’s lips open again.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c11",
+      "action": "supported",
+      "evidence": "The speaker’s right hand moves outward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c12",
+      "action": "supported",
+      "evidence": "The speaker’s right hand moves back in.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c13",
+      "action": "supported",
+      "evidence": "The speaker’s left hand holds a white cup.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c14",
+      "action": "supported",
+      "evidence": "A man in a dark suit stands with his back to the camera.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c15",
+      "action": "supported",
+      "evidence": "A woman with short blonde hair stands behind the speaker.",
+      "correction": null
+    }
+  ],
+  "seconds": 39.105794467031956
+}

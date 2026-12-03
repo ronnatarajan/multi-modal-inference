@@ -1,0 +1,72 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the speaker saying, 'Well, nothing yet. They really hate you and I want to fit in.'\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised while he is talking.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead has visible wrinkles, indicating a concerned or stressed expression.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are open wide, conveying a sense of urgency or concern.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's gaze is directed towards the other person throughout the interaction.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open as he articulates the words.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker uses hand gestures, moving his hands in front of his body as he speaks.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"The person being spoken to is wearing a white chef's coat.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"A distinct brownish stain is visible on the front of the chef's coat.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The setting includes kitchen equipment like pots and a brick wall, characteristic of a kitchen.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"A brick wall is clearly visible in the background of the scene.\", \"correction\": null, \"claim_id\": \"r3_c11\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the speaker saying, 'Well, nothing yet. They really hate you and I want to fit in.'",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised while he is talking.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead has visible wrinkles, indicating a concerned or stressed expression.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are open wide, conveying a sense of urgency or concern.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's gaze is directed towards the other person throughout the interaction.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open as he articulates the words.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker uses hand gestures, moving his hands in front of his body as he speaks.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The person being spoken to is wearing a white chef's coat.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "A distinct brownish stain is visible on the front of the chef's coat.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The setting includes kitchen equipment like pots and a brick wall, characteristic of a kitchen.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "A brick wall is clearly visible in the background of the scene.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    }
+  ],
+  "seconds": 27.464438126888126
+}

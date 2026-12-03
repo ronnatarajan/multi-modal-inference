@@ -1,0 +1,96 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The man's mouth moves as he says the words, and the audio confirms the speech.\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows are visibly raised.\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's forehead has visible wrinkles.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are open wide and looking forward.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is open while he is speaking.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's lips move in sync with the words he is saying.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's right arm is extended forward with his hand open and palm facing forward.\", \"correction\": null, \"claim_id\": \"r2_c7\"}, {\"action\": \"supported\", \"evidence\": \"The man lowers his right arm and then raises it again, keeping his palm facing forward.\", \"correction\": null, \"claim_id\": \"r2_c8\"}, {\"action\": \"supported\", \"evidence\": \"The man's left hand is holding a black object.\", \"correction\": null, \"claim_id\": \"r2_c9\"}, {\"action\": \"supported\", \"evidence\": \"The man's left hand remains at his side.\", \"correction\": null, \"claim_id\": \"r2_c10\"}, {\"action\": \"supported\", \"evidence\": \"The man's torso is slightly turned to the left.\", \"correction\": null, \"claim_id\": \"r2_c11\"}, {\"action\": \"supported\", \"evidence\": \"A woman with long brown hair walks from the right side of the frame to the left.\", \"correction\": null, \"claim_id\": \"r2_c12\"}, {\"action\": \"supported\", \"evidence\": \"The woman is wearing a black top and a grey skirt.\", \"correction\": null, \"claim_id\": \"r2_c13\"}, {\"action\": \"supported\", \"evidence\": \"The woman passes behind the man.\", \"correction\": null, \"claim_id\": \"r2_c14\"}, {\"action\": \"supported\", \"evidence\": \"The woman is out of the frame by the end of the clip.\", \"correction\": null, \"claim_id\": \"r2_c15\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The man's mouth moves as he says the words, and the audio confirms the speech.",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows are visibly raised.",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's forehead has visible wrinkles.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes are open wide and looking forward.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth is open while he is speaking.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's lips move in sync with the words he is saying.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's right arm is extended forward with his hand open and palm facing forward.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man lowers his right arm and then raises it again, keeping his palm facing forward.",
+      "correction": null,
+      "claim_id": "r2_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's left hand is holding a black object.",
+      "correction": null,
+      "claim_id": "r2_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's left hand remains at his side.",
+      "correction": null,
+      "claim_id": "r2_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's torso is slightly turned to the left.",
+      "correction": null,
+      "claim_id": "r2_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with long brown hair walks from the right side of the frame to the left.",
+      "correction": null,
+      "claim_id": "r2_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is wearing a black top and a grey skirt.",
+      "correction": null,
+      "claim_id": "r2_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman passes behind the man.",
+      "correction": null,
+      "claim_id": "r2_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman is out of the frame by the end of the clip.",
+      "correction": null,
+      "claim_id": "r2_c15"
+    }
+  ],
+  "seconds": 32.883921956999984
+}

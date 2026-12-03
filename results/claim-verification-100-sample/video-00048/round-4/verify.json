@@ -1,0 +1,90 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman is seen speaking, and the audio captures her saying, 'No, I live with Phoebe.'\", \"correction\": null, \"claim_id\": \"r4_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised while she speaks.\", \"correction\": null, \"claim_id\": \"r4_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's forehead is smooth, without visible furrows.\", \"correction\": null, \"claim_id\": \"r4_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are open and looking towards the man.\", \"correction\": null, \"claim_id\": \"r4_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are directed at the man, indicating she is looking at him.\", \"correction\": null, \"claim_id\": \"r4_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's nose is clearly visible in the frame.\", \"correction\": null, \"claim_id\": \"r4_c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman's cheeks are raised, consistent with her speaking.\", \"correction\": null, \"claim_id\": \"r4_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open as she speaks.\", \"correction\": null, \"claim_id\": \"r4_c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman's lips are closed, forming the shape for speech.\", \"correction\": null, \"claim_id\": \"r4_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands are clasped together in front of her.\", \"correction\": null, \"claim_id\": \"r4_c10\"}, {\"action\": \"supported\", \"evidence\": \"The woman moves her hands apart from the clasped position.\", \"correction\": null, \"claim_id\": \"r4_c11\"}, {\"action\": \"supported\", \"evidence\": \"The woman gestures with her hands after unclasping them.\", \"correction\": null, \"claim_id\": \"r4_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man stands still, facing the woman.\", \"correction\": null, \"claim_id\": \"r4_c13\"}, {\"action\": \"supported\", \"evidence\": \"The man is facing the woman, with his body and head oriented towards her.\", \"correction\": null, \"claim_id\": \"r4_c14\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman is seen speaking, and the audio captures her saying, 'No, I live with Phoebe.'",
+      "correction": null,
+      "claim_id": "r4_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised while she speaks.",
+      "correction": null,
+      "claim_id": "r4_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's forehead is smooth, without visible furrows.",
+      "correction": null,
+      "claim_id": "r4_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are open and looking towards the man.",
+      "correction": null,
+      "claim_id": "r4_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are directed at the man, indicating she is looking at him.",
+      "correction": null,
+      "claim_id": "r4_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's nose is clearly visible in the frame.",
+      "correction": null,
+      "claim_id": "r4_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's cheeks are raised, consistent with her speaking.",
+      "correction": null,
+      "claim_id": "r4_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open as she speaks.",
+      "correction": null,
+      "claim_id": "r4_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's lips are closed, forming the shape for speech.",
+      "correction": null,
+      "claim_id": "r4_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands are clasped together in front of her.",
+      "correction": null,
+      "claim_id": "r4_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman moves her hands apart from the clasped position.",
+      "correction": null,
+      "claim_id": "r4_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman gestures with her hands after unclasping them.",
+      "correction": null,
+      "claim_id": "r4_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man stands still, facing the woman.",
+      "correction": null,
+      "claim_id": "r4_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is facing the woman, with his body and head oriented towards her.",
+      "correction": null,
+      "claim_id": "r4_c14"
+    }
+  ],
+  "seconds": 31.544052149998606
+}

@@ -1,0 +1,101 @@
+{
+  "video": "video_294.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Let's also get a hot plate."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man looks intently at the woman while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man has his left hand resting on the woman's right shoulder."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman listens with a neutral expression, then begins to smile slightly."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man keeps his hand on her shoulder, maintaining eye contact."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "face",
+        "text": "The woman breaks into a wide, happy laugh."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "body",
+        "text": "The man smiles back at her, still holding her shoulder."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Let's also get a hot plate.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man looks intently at the woman while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man has his left hand resting on the woman's right shoulder.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The woman listens with a neutral expression, then begins to smile slightly.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man keeps his hand on her shoulder, maintaining eye contact.\"}, {\"claim_id\": \"c6\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The woman breaks into a wide, happy laugh.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"body\", \"text\": \"The man smiles back at her, still holding her shoulder.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Let's also get a hot plate.\n- Moment 1: The man looks intently at the woman while speaking.\n- Moment 1: The man has his left hand resting on the woman's right shoulder.\n- Moment 2: The woman listens with a neutral expression, then begins to smile slightly.\n- Moment 2: The man keeps his hand on her shoulder, maintaining eye contact.\n- Moment 3: The woman breaks into a wide, happy laugh.\n- Moment 3: The man smiles back at her, still holding her shoulder.",
+  "predictions": [
+    {
+      "qid": "video_294_0",
+      "reply": "Thinking out loud: The man's wide and focused eyes, combined with his sustained eye contact and physical touch, suggest engagement and sincerity rather than sadness. His smile and the woman's positive reaction indicate a warm, supportive interaction, making it more likely that he is earnestly trying to connect or convey something meaningful.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man's eyes are wide and focused.",
+      "inference_A": "The wide and focused eyes suggest that he is deeply reflecting on something that causes him sadness.",
+      "inference_B": "The wide and focused eyes could imply that he is earnestly trying to convey his message.",
+      "chosen_interpretation": "The wide and focused eyes could imply that he is earnestly trying to convey his message.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_294_1",
+      "reply": "Thinking out loud: The man's serious expression is paired with attentive eye contact and a comforting hand on the woman's shoulder, which suggests sincerity and engagement rather than sadness. His smile in response to her laughter further indicates that his demeanor is more aligned with earnest communication than emotional distress.  \nAnswer: A",
+      "pred": "A",
+      "fact": "He has a serious expression.",
+      "inference_A": "He appears to be speaking earnestly and with a serious expression.",
+      "inference_B": "He is likely feeling sad and is reflecting that emotion through his serious expression.",
+      "chosen_interpretation": "He appears to be speaking earnestly and with a serious expression.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_294_2",
+      "reply": "Thinking out loud: The man's intense expression is paired with physical closeness (hand on shoulder) and sustained eye contact, which are more consistent with engagement and focus than anger. Additionally, his smile and the woman's positive reaction indicate a warm, joyful interaction, making it unlikely that he is actually angry.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He has an intense and somewhat stern facial expression.",
+      "inference_A": "His intense and somewhat stern facial expression suggests that he is feeling anger.",
+      "inference_B": "His intense and somewhat stern facial expression suggests that he is focused and determined, despite feeling joy.",
+      "chosen_interpretation": "His intense and somewhat stern facial expression suggests that he is focused and determined, despite feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

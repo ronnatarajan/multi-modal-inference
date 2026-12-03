@@ -1,0 +1,96 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r4_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman is seen speaking, and her dialogue matches the provided text.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are raised while she is speaking.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows lower after being raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's forehead wrinkles slightly as she speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes look forward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes shift to the side.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth opens as she speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth closes as she speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's head turns slightly to the side.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's right hand holds a cup with a spoon in it.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's left hand moves slightly.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"A man in a light blue shirt stands next to the woman.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c13\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man turns his head to look at the woman.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c14\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man reaches out with his right hand.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c15\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man takes the cup from the woman's left hand.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "action": "supported",
+      "evidence": "The woman is seen speaking, and her dialogue matches the provided text.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c2",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are raised while she is speaking.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c3",
+      "action": "supported",
+      "evidence": "The woman's eyebrows lower after being raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c4",
+      "action": "supported",
+      "evidence": "The woman's forehead wrinkles slightly as she speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c5",
+      "action": "supported",
+      "evidence": "The woman's eyes look forward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c6",
+      "action": "supported",
+      "evidence": "The woman's eyes shift to the side.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c7",
+      "action": "supported",
+      "evidence": "The woman's mouth opens as she speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c8",
+      "action": "supported",
+      "evidence": "The woman's mouth closes as she speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c9",
+      "action": "supported",
+      "evidence": "The woman's head turns slightly to the side.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c10",
+      "action": "supported",
+      "evidence": "The woman's right hand holds a cup with a spoon in it.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c11",
+      "action": "supported",
+      "evidence": "The woman's left hand moves slightly.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c12",
+      "action": "supported",
+      "evidence": "A man in a light blue shirt stands next to the woman.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c13",
+      "action": "supported",
+      "evidence": "The man turns his head to look at the woman.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c14",
+      "action": "supported",
+      "evidence": "The man reaches out with his right hand.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c15",
+      "action": "supported",
+      "evidence": "The man takes the cup from the woman's left hand.",
+      "correction": null
+    }
+  ],
+  "seconds": 41.43177033634856
+}

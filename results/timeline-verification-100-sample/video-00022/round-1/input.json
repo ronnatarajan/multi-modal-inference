@@ -1,0 +1,70 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "The scene takes place outdoors in what appears to be a park during autumn, indicated by the fallen red leaves covering the ground."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman with dark hair pulled back looks towards a man off-screen to her right, speaking with a questioning expression."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "She stands with her arms slightly extended from her sides, palms up, in a gesture of explanation or exasperation."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "speech",
+      "text": "The woman says, 'No, it's not. It's second.'"
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "Her expression shifts from questioning to more assertive as she speaks, then softens into a slight smile."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "She maintains her open-handed gesturing throughout her statement."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 3,
+      "kind": "face",
+      "text": "The man, seen from behind, turns his head slightly towards the woman as he listens."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 3,
+      "kind": "body",
+      "text": "He remains mostly still, listening to the woman speak."
+    },
+    {
+      "claim_id": "c9",
+      "moment": 3,
+      "kind": "surroundings",
+      "text": "In the background, other people are present: a child swings on a swing set, and two adults stand nearby."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "timing_status": "proposed"
+}

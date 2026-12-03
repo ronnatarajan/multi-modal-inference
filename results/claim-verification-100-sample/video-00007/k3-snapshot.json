@@ -1,0 +1,19 @@
+{
+  "video": "video_20.mp4",
+  "k": 3,
+  "description": "Speech: \"Oh, thank God.\"\nFace and body: The speaker's head is slightly tilted forward. Her eyes are open and looking down and to the right. Her mouth is slightly open, then closes, then opens again as she speaks. Her eyebrows are raised slightly. Her torso is upright and her arms are at her sides.\nRest of the clip: The speaker remains in the same position throughout the clip.",
+  "final_claims": "- The speaker says, “Oh, thank God.”  \n- The speaker’s head is slightly tilted forward.  \n- The speaker’s eyes are open.  \n- The speaker’s eyes are looking down and to the right.  \n- The speaker’s mouth is slightly open, then closes, then opens again as she speaks.  \n- The speaker’s eyebrows are raised slightly.  \n- The speaker’s torso is upright.  \n- The speaker’s arms are at her sides.  \n- The speaker remains in the same position throughout the clip.",
+  "predictions": [
+    {
+      "qid": "video_20_0",
+      "reply": "Thinking out loud: The speaker's relaxed posture, with arms hanging loosely and a slightly forward-tilted head, combined with her verbal expression of relief (\"Oh, thank God\"), indicates a state of ease rather than tension. The open mouth and raised eyebrows further support a genuine emotional release, aligning more with comfort than with suppressed anxiety. Therefore, the relaxed posture is best interpreted as a sign of calmness and confidence.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her posture is relaxed, with her arms hanging loosely by her sides.",
+      "inference_A": "Her relaxed posture does not suggest that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "inference_B": "Her relaxed posture suggests that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "chosen_interpretation": "Her relaxed posture suggests that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

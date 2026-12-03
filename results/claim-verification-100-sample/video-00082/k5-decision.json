@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_333_0",
+      "reply": "Thinking out loud: The woman's clenched fist, downward gaze, and furrowed brows suggest internal tension or discomfort. Although she has a focused gaze, her overall body language—such as the closed mouth, weight shifting, and avoidance of direct eye contact—aligns more with tension and caution rather than relaxation. Therefore, interpretation B is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She has a focused gaze.",
+      "inference_A": "She does not appear tense and cautious.",
+      "inference_B": "She appears tense and cautious.",
+      "chosen_interpretation": "She appears tense and cautious.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_333_0",
+      "reply": "Thinking out loud: The woman's clenched fist, downward gaze, and furrowed brows suggest internal tension or discomfort. Although she has a focused gaze, her overall body language—such as the closed mouth, weight shifting, and avoidance of direct eye contact—aligns more with tension and caution rather than relaxation. Therefore, interpretation B is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She has a focused gaze.",
+      "inference_A": "She does not appear tense and cautious.",
+      "inference_B": "She appears tense and cautious.",
+      "chosen_interpretation": "She appears tense and cautious.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 3.7380750000011176
+}

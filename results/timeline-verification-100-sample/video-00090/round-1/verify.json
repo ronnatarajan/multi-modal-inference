@@ -1,0 +1,140 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"A man with brown hair is seen speaking while looking down at a small white chick in his hands. The audio matches his speech.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's facial expression is focused and gentle as he looks at the chick he is holding.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man is sitting cross-legged on a rug, holding the chick carefully in both hands.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"A large black leather recliner is visible in the background, and the floor is wooden with a patterned rug.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"A second man with dark hair, wearing a blue shirt, is seen listening and then speaking the word 'Yeah'.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The second man's face is shown looking down at the duckling he is holding, and he speaks in response.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The second man is sitting on the floor, holding the duckling gently.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The camera angle changes to show the two men sitting side-by-side, with a wall, door frame, and outlet visible behind them.\", \"correction\": null, \"claim_id\": \"c8\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1, \"c5\": 2, \"c6\": 2, \"c7\": 2, \"c8\": 2}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "A man with brown hair is seen speaking while looking down at a small white chick in his hands. The audio matches his speech.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's facial expression is focused and gentle as he looks at the chick he is holding.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is sitting cross-legged on a rug, holding the chick carefully in both hands.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "A large black leather recliner is visible in the background, and the floor is wooden with a patterned rug.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "A second man with dark hair, wearing a blue shirt, is seen listening and then speaking the word 'Yeah'.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The second man's face is shown looking down at the duckling he is holding, and he speaks in response.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The second man is sitting on the floor, holding the duckling gently.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The camera angle changes to show the two men sitting side-by-side, with a wall, door frame, and outlet visible behind them.",
+        "correction": null,
+        "claim_id": "c8"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 2
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Well, at least we got these little guys out."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A man with brown hair looks down at a small white chick held in his cupped hands. His expression is gentle and he speaks softly while looking at the chick."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man sits cross-legged on a rug, holding the chick carefully in both of his hands."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "In the background, there is a large black leather recliner chair. The setting appears to be a living room with wooden floors and a patterned rug."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "speech",
+          "text": "Yeah."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "face",
+          "text": "Another man with dark hair, wearing a blue shirt, looks down at a small yellow duckling he is holding. He listens to the first man speak and then responds with a simple affirmation."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "body",
+          "text": "This second man also sits on the floor, cradling the duckling gently in his hands."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "The camera angle shifts slightly, showing more of the two men sitting side-by-side on the floor. A light-colored wall with a door frame and an electrical outlet are now visible behind them."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 27.279272384010255
+}

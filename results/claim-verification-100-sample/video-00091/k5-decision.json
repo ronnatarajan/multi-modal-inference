@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_383_0",
+      "reply": "Thinking out loud: The woman's eyes are clearly directed toward the man, and her facial expression—including raised cheeks, parted lips, and a slightly tilted head—suggests openness and interest. These cues, combined with her relaxed posture and the fact that the man turns to look at her, support the idea that she is actively engaged in the interaction. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are focused and directed towards the man.",
+      "inference_A": "Her focused eyes indicate attentiveness and engagement.",
+      "inference_B": "Her focused eyes do not indicate attentiveness and engagement.",
+      "chosen_interpretation": "Her focused eyes indicate attentiveness and engagement.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_383_1",
+      "reply": "Thinking out loud: The woman's slightly raised eyebrows and parted lips suggest a mild surprise, while her smooth forehead and relaxed shoulders indicate she is not genuinely concerned or serious. Her head tilt and direct gaze toward the man further support a sense of curiosity or surprise rather than worry. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression appears to be neutral to slightly concerned.",
+      "inference_A": "The emotion of the speaker can be identified as a combination of concern and seriousness.",
+      "inference_B": "The speaker is surprised by the situation, which is reflected in her neutral to slightly concerned facial expression.",
+      "chosen_interpretation": "The speaker is surprised by the situation, which is reflected in her neutral to slightly concerned facial expression.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_383_2",
+      "reply": "Thinking out loud: The slight furrow in her brow and tension around her mouth, when combined with her otherwise open and engaged facial expressions—such as raised cheeks, parted lips, and direct eye contact—suggest that she is not simply relaxed but is processing something emotionally nuanced. These subtle cues indicate a blend of concern and engagement, rather than pure apprehension or disengagement. Therefore, interpretation A better captures the complexity of her emotional state.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "There is a slight furrow in her brow and tension around her mouth.",
+      "inference_A": "The combination of these features suggests that she is likely experiencing a complex emotional state, possibly a blend of concern, engagement, and perhaps a hint of apprehension.",
+      "inference_B": "The combination of these features does not suggest that she is likely experiencing a complex emotional state, possibly a blend of concern, engagement, and perhaps a hint of apprehension.",
+      "chosen_interpretation": "The combination of these features suggests that she is likely experiencing a complex emotional state, possibly a blend of concern, engagement, and perhaps a hint of apprehension.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_383_3",
+      "reply": "Thinking out loud: The observations show that the woman's eyebrows are slightly raised, her forehead is smooth, and her cheeks are slightly raised—features that typically indicate a friendly or open expression rather than sternness. Additionally, her head tilt and relaxed shoulders suggest approachability, not intensity. These cues contradict the idea of a stern and intense expression.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She is speaking with a stern and intense expression.",
+      "inference_A": "She does not appear to be speaking with a stern and intense expression.",
+      "inference_B": "She appears to be speaking with a stern and intense expression.",
+      "chosen_interpretation": "She does not appear to be speaking with a stern and intense expression.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_383_0",
+      "reply": "Thinking out loud: The woman's eyes are clearly directed toward the man, and her facial expression—including raised cheeks, parted lips, and a slightly tilted head—suggests openness and interest. These cues, combined with her relaxed posture and the fact that the man turns to look at her, support the idea that she is actively engaged in the interaction. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are focused and directed towards the man.",
+      "inference_A": "Her focused eyes indicate attentiveness and engagement.",
+      "inference_B": "Her focused eyes do not indicate attentiveness and engagement.",
+      "chosen_interpretation": "Her focused eyes indicate attentiveness and engagement.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_383_1",
+      "reply": "Thinking out loud: The woman's slightly raised eyebrows and parted lips suggest a mild surprise, while her smooth forehead and relaxed shoulders indicate she is not genuinely concerned or serious. Her head tilt and direct gaze toward the man further support a sense of curiosity or surprise rather than worry. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression appears to be neutral to slightly concerned.",
+      "inference_A": "The emotion of the speaker can be identified as a combination of concern and seriousness.",
+      "inference_B": "The speaker is surprised by the situation, which is reflected in her neutral to slightly concerned facial expression.",
+      "chosen_interpretation": "The speaker is surprised by the situation, which is reflected in her neutral to slightly concerned facial expression.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_383_2",
+      "reply": "Thinking out loud: The slight furrow in her brow and tension around her mouth, when combined with her otherwise open and engaged facial expressions—such as raised cheeks, parted lips, and direct eye contact—suggest that she is not simply relaxed but is processing something emotionally nuanced. These subtle cues indicate a blend of concern and engagement, rather than pure apprehension or disengagement. Therefore, interpretation A better captures the complexity of her emotional state.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "There is a slight furrow in her brow and tension around her mouth.",
+      "inference_A": "The combination of these features suggests that she is likely experiencing a complex emotional state, possibly a blend of concern, engagement, and perhaps a hint of apprehension.",
+      "inference_B": "The combination of these features does not suggest that she is likely experiencing a complex emotional state, possibly a blend of concern, engagement, and perhaps a hint of apprehension.",
+      "chosen_interpretation": "The combination of these features suggests that she is likely experiencing a complex emotional state, possibly a blend of concern, engagement, and perhaps a hint of apprehension.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_383_3",
+      "reply": "Thinking out loud: The observations show that the woman's eyebrows are slightly raised, her forehead is smooth, and her cheeks are slightly raised—features that typically indicate a friendly or open expression rather than sternness. Additionally, her head tilt and relaxed shoulders suggest approachability, not intensity. These cues contradict the idea of a stern and intense expression.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She is speaking with a stern and intense expression.",
+      "inference_A": "She does not appear to be speaking with a stern and intense expression.",
+      "inference_B": "She appears to be speaking with a stern and intense expression.",
+      "chosen_interpretation": "She does not appear to be speaking with a stern and intense expression.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 7.424432878848165
+}

@@ -1,0 +1,30 @@
+{
+  "video": "video_428.mp4",
+  "k": 3,
+  "description": "Speech: \"I feel a spreading warmth through my extremities.\"\nFace and body: The woman with glasses has her mouth open as she speaks. Her eyebrows are slightly raised. Her head is tilted forward. Her hands are resting on the table. The woman in the floral shirt turns her head towards the woman with glasses. Her hands are clasped together on the table.\nRest of the clip: A person's arm enters the frame from the right, holding a bottle and pouring a liquid into a shot glass. The woman in the floral shirt reaches forward and takes the shot glass. The person's arm then moves out of the frame.",
+  "final_claims": "- The speaker says, “I feel a spreading warmth through my extremities.”  \n- The speaker is a woman wearing glasses.  \n- The woman's mouth is open as she speaks.  \n- The woman's eyebrows are slightly raised.  \n- The woman's head is tilted forward.  \n- The woman's hands are resting on the table.  \n- A woman wearing a floral shirt turns her head toward the woman with glasses.  \n- The woman in the floral shirt has her hands clasped together on the table.  \n- A person's arm enters the frame from the right.  \n- The arm is holding a bottle.  \n- The person pours a liquid from the bottle into a shot glass.  \n- The woman in the floral shirt reaches forward and takes the shot glass.  \n- The person's arm moves out of the frame.",
+  "predictions": [
+    {
+      "qid": "video_428_0",
+      "reply": "Thinking out loud: The woman's open mouth, slightly raised eyebrows, and forward head tilt indicate engagement and expressiveness, which align with active participation rather than a sudden emotional reaction like surprise. Since she is speaking about a personal sensation and the other person is attentively listening and responding by offering a drink, her animated gestures seem to reflect involvement in the interaction rather than excitement or surprise.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman exhibits animated body language.",
+      "inference_A": "Her animated body language suggests she is expressing surprise or excitement about the topic being discussed.",
+      "inference_B": "Her animated body language suggests she is actively involved in the conversation.",
+      "chosen_interpretation": "Her animated body language suggests she is actively involved in the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_428_1",
+      "reply": "Thinking out loud: The speaker's firm and deliberate gestures, combined with her open mouth and slightly raised eyebrows, suggest she is emphasizing a point or expressing a strong sensation rather than anger. Her head tilt forward indicates engagement, and the context of describing a physical sensation (\"spreading warmth\") makes it more likely she is conveying intensity of feeling rather than frustration or irritation. Therefore, the gestures are better interpreted as expressive rather than aggressive.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's gestures are firm and deliberate.",
+      "inference_A": "The firm and deliberate gestures further suggest anger.",
+      "inference_B": "The firm and deliberate gestures do not suggest anger.",
+      "chosen_interpretation": "The firm and deliberate gestures do not suggest anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

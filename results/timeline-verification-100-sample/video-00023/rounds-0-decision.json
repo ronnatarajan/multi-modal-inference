@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_72_0",
+      "reply": "Thinking out loud: The main speaker's hands are frequently in motion and gesturing with palms facing upwards, which typically indicates openness and enthusiasm. This kind of expressive hand movement often accompanies passionate or emphatic speech, especially when someone is trying to convey excitement or importance about a topic. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The main speaker's hands are frequently in motion, gesturing as he speaks.",
+      "inference_A": "The gestures suggest he is passionate or emphatic about the topic.",
+      "inference_B": "The gestures do not suggest that he is passionate or emphatic about the topic.",
+      "chosen_interpretation": "The gestures suggest he is passionate or emphatic about the topic.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_72_1",
+      "reply": "Thinking out loud: The man's animated gestures and intense expressions, such as his open mouth and raised eyebrows, suggest a strong emotional reaction. These cues are more consistent with surprise or disbelief rather than indifference or calmness. Therefore, the interpretation that he is reacting to something unexpected aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His body language includes animated gestures and intense expressions.",
+      "inference_A": "He seems to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "inference_B": "He does not seem to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "chosen_interpretation": "He seems to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_72_0",
+      "reply": "Thinking out loud: The main speaker's hands are frequently in motion and gesturing with palms facing upwards, which typically indicates openness and enthusiasm. This kind of expressive hand movement often accompanies passionate or emphatic speech, especially when someone is trying to convey excitement or importance about a topic. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The main speaker's hands are frequently in motion, gesturing as he speaks.",
+      "inference_A": "The gestures suggest he is passionate or emphatic about the topic.",
+      "inference_B": "The gestures do not suggest that he is passionate or emphatic about the topic.",
+      "chosen_interpretation": "The gestures suggest he is passionate or emphatic about the topic.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_72_1",
+      "reply": "Thinking out loud: The man's animated gestures and intense expressions, such as his open mouth and raised eyebrows, suggest a strong emotional reaction. These cues are more consistent with surprise or disbelief rather than indifference or calmness. Therefore, the interpretation that he is reacting to something unexpected aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His body language includes animated gestures and intense expressions.",
+      "inference_A": "He seems to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "inference_B": "He does not seem to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "chosen_interpretation": "He seems to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 4.056137630250305
+}

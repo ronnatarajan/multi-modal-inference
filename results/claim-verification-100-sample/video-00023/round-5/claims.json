@@ -1,0 +1,41 @@
+{
+  "raw": "{\n  \"r5_c1\": \"audio_visual\",\n  \"r5_c2\": \"audio_visual\",\n  \"r5_c3\": \"visual\",\n  \"r5_c4\": \"visual\",\n  \"r5_c5\": \"visual\",\n  \"r5_c6\": \"visual\",\n  \"r5_c7\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "text": "The speaker says, “Let me know about that coconut phone.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r5_c2",
+      "text": "The speaker says, “It might be good for the boat.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r5_c3",
+      "text": "The man is wearing a captain’s hat.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c4",
+      "text": "The man opens his hands with his palms facing up.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c5",
+      "text": "The man brings his hands together in front of his chest.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c6",
+      "text": "The man opens his hands again, palms up, and moves them outward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c7",
+      "text": "The man repeatedly brings his hands together, palms up, and moves them outward.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.0864607260009507
+}

@@ -1,0 +1,30 @@
+{
+  "video": "video_169.mp4",
+  "k": 5,
+  "description": "Speech: \"I wrote that one as a joke for you.\"\nFace and body: The speaker's eyebrows are raised. Her forehead is wrinkled. Her eyes are wide. Her mouth is open. Her hands are moving in front of her body. Her arms are bent at the elbows. Her torso is slightly leaning forward.\nRest of the clip: The speaker brings her hands together in front of her chest. Her hands are clasped together. Her fingers are interlocked. Her hands are moving slightly.",
+  "final_claims": "- The speaker says, \"I wrote that one as a joke for you.\"\n- The speaker's eyebrows are raised.  \n- The speaker's forehead is wrinkled.  \n- The speaker's eyes are wide.  \n- The speaker's mouth is open.  \n- The speaker's hands are moving in front of her body.  \n- The speaker's arms are bent at the elbows.  \n- The speaker's torso is slightly leaning forward.  \n- The speaker brings her hands together in front of her chest.  \n- The speaker's hands are clasped together.  \n- The speaker's fingers are interlocked.  \n- The speaker's hands are moving slightly.",
+  "predictions": [
+    {
+      "qid": "video_169_0",
+      "reply": "Thinking out loud: The speaker's open hands, combined with her wide eyes, raised eyebrows, and forward-leaning posture, indicate a sense of earnestness or vulnerability rather than aggression or dominance. While open hands can sometimes signal pleading, in this context, they seem more aligned with expressing sincerity or emphasizing a lighthearted, personal admission rather than begging. The overall body language supports a tone of playful honesty rather than desperation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her hands are open.",
+      "inference_A": "The open hands suggest she appears to be pleading or begging.",
+      "inference_B": "The open hands do not suggest that she appears to be pleading or begging.",
+      "chosen_interpretation": "The open hands do not suggest that she appears to be pleading or begging.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_169_1",
+      "reply": "Thinking out loud: The speaker's facial expression is described as downcast, but her wide eyes, raised eyebrows, and open mouth suggest surprise or excitement rather than sadness. Additionally, her forward lean and animated hand gestures indicate engagement and emotional involvement, which align more with reflection or playful contemplation than with sadness. Therefore, interpretation A better fits the overall context and emotional cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her facial expression is downcast.",
+      "inference_A": "The downcast expression may indicate a moment of reflection or contemplation despite the speaker feeling surprise and/or joy.",
+      "inference_B": "The downcast expression indicates a feeling of sadness.",
+      "chosen_interpretation": "The downcast expression may indicate a moment of reflection or contemplation despite the speaker feeling surprise and/or joy.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

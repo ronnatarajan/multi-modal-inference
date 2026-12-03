@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_379_0",
+      "reply": "Thinking out loud: The speaker's open posture and slight forward lean suggest attentiveness and a willingness to connect, especially since he is holding a small animal gently and responding to the other person in a calm, supportive manner. This body language aligns with active listening and emotional involvement, making interpretation A more consistent with the observed behavior.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's body language is open and inviting, with a slight lean forward.",
+      "inference_A": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "inference_B": "The open and inviting body language with a slight lean forward does not indicate engagement and interest in the conversation.",
+      "chosen_interpretation": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_379_1",
+      "reply": "Thinking out loud: The speaker is holding a small animal gently, speaking softly, and maintaining a calm demeanor, which aligns more with positive emotions like joy rather than anger. A relaxed posture in this context, especially while interacting tenderly with a chick, suggests comfort and contentment rather than defensiveness.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture indicates that the speaker is feeling joy.",
+      "inference_B": "The relaxed posture may be a defensive mechanism despite the speaker feeling anger.",
+      "chosen_interpretation": "The relaxed posture indicates that the speaker is feeling joy.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_379_0",
+      "reply": "Thinking out loud: The speaker's open posture and slight forward lean suggest attentiveness and a willingness to connect, especially since he is holding a small animal gently and responding to the other person in a calm, supportive manner. This body language aligns with active listening and emotional involvement, making interpretation A more consistent with the observed behavior.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's body language is open and inviting, with a slight lean forward.",
+      "inference_A": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "inference_B": "The open and inviting body language with a slight lean forward does not indicate engagement and interest in the conversation.",
+      "chosen_interpretation": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_379_1",
+      "reply": "Thinking out loud: The speaker is holding a small animal gently, speaking softly, and maintaining a calm demeanor, which aligns more with positive emotions like joy rather than anger. A relaxed posture in this context, especially while interacting tenderly with a chick, suggests comfort and contentment rather than defensiveness.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture indicates that the speaker is feeling joy.",
+      "inference_B": "The relaxed posture may be a defensive mechanism despite the speaker feeling anger.",
+      "chosen_interpretation": "The relaxed posture indicates that the speaker is feeling joy.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.012584096752107
+}

@@ -1,0 +1,87 @@
+{
+  "video": "video_72.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Let me know about that coconut phone. It might be good for the boat."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man in the captain's hat looks up and speaks with his mouth open."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "He gestures with both hands, palms facing upwards."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are inside a room with large windows showing buildings outside."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man in the red shirt has a surprised expression with raised eyebrows and an open mouth."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He stands still, holding a small object in his right hand."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "A purple door with a gold frame is behind him."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Let me know about that coconut phone. It might be good for the boat.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man in the captain's hat looks up and speaks with his mouth open.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"He gestures with both hands, palms facing upwards.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"They are inside a room with large windows showing buildings outside.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man in the red shirt has a surprised expression with raised eyebrows and an open mouth.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He stands still, holding a small object in his right hand.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"A purple door with a gold frame is behind him.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Let me know about that coconut phone. It might be good for the boat.\n- Moment 1: The man in the captain's hat looks up and speaks with his mouth open.\n- Moment 1: He gestures with both hands, palms facing upwards.\n- Moment 1: They are inside a room with large windows showing buildings outside.\n- Moment 2: The man in the red shirt has a surprised expression with raised eyebrows and an open mouth.\n- Moment 2: He stands still, holding a small object in his right hand.\n- Moment 2: A purple door with a gold frame is behind him.",
+  "predictions": [
+    {
+      "qid": "video_72_0",
+      "reply": "Thinking out loud: The main speaker's hands are frequently in motion and gesturing with palms facing upwards, which typically indicates openness and enthusiasm. This kind of expressive hand movement often accompanies passionate or emphatic speech, especially when someone is trying to convey excitement or importance about a topic. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The main speaker's hands are frequently in motion, gesturing as he speaks.",
+      "inference_A": "The gestures suggest he is passionate or emphatic about the topic.",
+      "inference_B": "The gestures do not suggest that he is passionate or emphatic about the topic.",
+      "chosen_interpretation": "The gestures suggest he is passionate or emphatic about the topic.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_72_1",
+      "reply": "Thinking out loud: The man's animated gestures and intense expressions, such as his open mouth and raised eyebrows, suggest a strong emotional reaction. These cues are more consistent with surprise or disbelief rather than indifference or calmness. Therefore, the interpretation that he is reacting to something unexpected aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His body language includes animated gestures and intense expressions.",
+      "inference_A": "He seems to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "inference_B": "He does not seem to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "chosen_interpretation": "He seems to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

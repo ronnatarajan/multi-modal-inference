@@ -1,0 +1,65 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"It's not possible.\"\nFace and body: The woman's eyebrows are slightly raised. Her eyes are open and looking towards the man. Her mouth is slightly open as she speaks, then closes. Her right hand moves from her chest to her left arm, and her left hand rests on the man's shoulder. Her torso remains relatively still.\nRest of the clip: The man lies on his back, looking up at the woman. His mouth is slightly open. The woman is lying on her side, propped up on her left arm, with her right hand resting on her chest.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The woman says, \"It's not possible.\""
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows are slightly raised."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The woman's eyes are open and looking towards the man."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The woman's mouth is slightly open as she speaks, then closes."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The woman's right hand moves from her chest to her left arm."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The woman's left hand rests on the man's shoulder."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The woman's torso remains relatively still."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The man lies on his back, looking up at the woman."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "The man's mouth is slightly open."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The woman is lying on her side, propped up on her left arm."
+      },
+      {
+        "claim_id": "r2_c11",
+        "action": "supported",
+        "text": "The woman's right hand rests on her chest."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.6316771507263184e-06
+}

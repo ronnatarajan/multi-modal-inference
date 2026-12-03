@@ -1,0 +1,159 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The man says 'No, that's not true.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes are closed at the start of the clip and then open as he speaks.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man raises both hands with palms facing forward.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The man says 'That is not true.'\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man keeps his eyes open and looks towards the woman.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man lowers his hands slightly but keeps them raised and gesturing.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The man says 'I don't know what you're talking about.'\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The man closes his eyes briefly, then opens them and looks down before looking back at the woman.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The man brings his hands together in front of him, interlocking his fingers.\", \"correction\": null, \"claim_id\": \"c9\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 3, \"c8\": 3, \"c9\": 3}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The man says 'No, that's not true.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's eyes are closed at the start of the clip and then open as he speaks.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man raises both hands with palms facing forward.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man says 'That is not true.'",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man keeps his eyes open and looks towards the woman.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man lowers his hands slightly but keeps them raised and gesturing.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man says 'I don't know what you're talking about.'",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man closes his eyes briefly, then opens them and looks down before looking back at the woman.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man brings his hands together in front of him, interlocking his fingers.",
+        "correction": null,
+        "claim_id": "c9"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 3,
+        "c8": 3,
+        "c9": 3
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "No, that's not true."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "The man has his eyes closed and then opens them while speaking."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man raises both hands up in front of him with palms facing forward."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "speech",
+          "text": "That is not true."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man keeps his eyes open and looks towards the woman while talking."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "The man lowers his hands slightly but keeps them raised and gesturing."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "speech",
+          "text": "I don't know what you're talking about."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "face",
+          "text": "The man closes his eyes briefly, then opens them and looks down before looking back at the woman."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "body",
+          "text": "The man brings his hands together in front of him, interlocking his fingers."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 26.440867034252733
+}

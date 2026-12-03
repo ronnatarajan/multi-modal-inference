@@ -1,0 +1,90 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open and moving in sync with the audio, and the words are spoken in a manner consistent with the provided transcription.\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised, indicating a state of surprise or emphasis.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly furrowed, indicating a state of concentration or concern.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The skin on the speaker's forehead is wrinkled, consistent with the furrowed eyebrows.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide open, indicating a state of surprise or emphasis.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are directed forward, looking at the person they are conversing with.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open, as seen in the visual frames.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips are parted, consistent with the open mouth.\", \"correction\": null, \"claim_id\": \"r1_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand is raised and moving, as seen in the visual frames.\", \"correction\": null, \"claim_id\": \"r1_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand is moving, as seen in the visual frames.\", \"correction\": null, \"claim_id\": \"r1_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's left hand is placed on their hip, as seen in the visual frames.\", \"correction\": null, \"claim_id\": \"r1_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is leaning forward, as seen in the visual frames.\", \"correction\": null, \"claim_id\": \"r1_c12\"}, {\"action\": \"supported\", \"evidence\": \"A woman with blonde hair is sitting next to the speaker, as seen in the visual frames.\", \"correction\": null, \"claim_id\": \"r1_c13\"}, {\"action\": \"supported\", \"evidence\": \"The blonde-haired woman is looking at the speaker, as seen in the visual frames.\", \"correction\": null, \"claim_id\": \"r1_c14\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open and moving in sync with the audio, and the words are spoken in a manner consistent with the provided transcription.",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised, indicating a state of surprise or emphasis.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly furrowed, indicating a state of concentration or concern.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The skin on the speaker's forehead is wrinkled, consistent with the furrowed eyebrows.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide open, indicating a state of surprise or emphasis.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are directed forward, looking at the person they are conversing with.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open, as seen in the visual frames.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips are parted, consistent with the open mouth.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand is raised and moving, as seen in the visual frames.",
+      "correction": null,
+      "claim_id": "r1_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand is moving, as seen in the visual frames.",
+      "correction": null,
+      "claim_id": "r1_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's left hand is placed on their hip, as seen in the visual frames.",
+      "correction": null,
+      "claim_id": "r1_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is leaning forward, as seen in the visual frames.",
+      "correction": null,
+      "claim_id": "r1_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman with blonde hair is sitting next to the speaker, as seen in the visual frames.",
+      "correction": null,
+      "claim_id": "r1_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The blonde-haired woman is looking at the speaker, as seen in the visual frames.",
+      "correction": null,
+      "claim_id": "r1_c14"
+    }
+  ],
+  "seconds": 38.165939504280686
+}

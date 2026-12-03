@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_349_0",
+      "reply": "Thinking out loud: The woman is actively engaged in a phone conversation, asking urgent questions like \"What? Why? Where are you?\" Her serious expression and steady posture suggest she is processing information intently. While sadness could cause furrowed brows, the context of questioning and urgency points more strongly to concentration or worry.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows indicate that she is feeling sad or distressed.",
+      "inference_B": "The furrowed eyebrows indicate concentration or worry.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or worry.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_349_1",
+      "reply": "Thinking out loud: The tension around her mouth, combined with her serious and questioning expression, suggests she is processing urgent or distressing information. While sadness can cause mouth tension, her active questioning and concerned demeanor point more strongly to worry or upset rather than sorrow.  \nAnswer: A",
+      "pred": "A",
+      "fact": "There is tension around her mouth.",
+      "inference_A": "The tension around her mouth indicates that she is feeling concerned or possibly upset.",
+      "inference_B": "The tension around her mouth indicates that she is feeling sad.",
+      "chosen_interpretation": "The tension around her mouth indicates that she is feeling concerned or possibly upset.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_349_2",
+      "reply": "Thinking out loud: The woman's concerned expression and questioning tone indicate emotional intensity, but there is no evidence of sadness or a need for comfort in her demeanor. Instead, her focused attention and serious expression align more closely with concern or distress related to the conversation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "She holds the phone receiver close to her ear.",
+      "inference_A": "The way she holds the phone receiver close to her ear suggests she is seeking comfort or connection during a sad moment.",
+      "inference_B": "The way she holds the phone receiver close to her ear suggests a sense of concern or distress.",
+      "chosen_interpretation": "The way she holds the phone receiver close to her ear suggests a sense of concern or distress.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_349_0",
+      "reply": "Thinking out loud: The woman is actively engaged in a phone conversation, asking urgent questions like \"What? Why? Where are you?\" Her serious expression and steady posture suggest she is processing information intently. While sadness could cause furrowed brows, the context of questioning and urgency points more strongly to concentration or worry.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows indicate that she is feeling sad or distressed.",
+      "inference_B": "The furrowed eyebrows indicate concentration or worry.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or worry.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_349_1",
+      "reply": "Thinking out loud: The tension around her mouth, combined with her serious and questioning expression, suggests she is processing urgent or distressing information. While sadness can cause mouth tension, her active questioning and concerned demeanor point more strongly to worry or upset rather than sorrow.  \nAnswer: A",
+      "pred": "A",
+      "fact": "There is tension around her mouth.",
+      "inference_A": "The tension around her mouth indicates that she is feeling concerned or possibly upset.",
+      "inference_B": "The tension around her mouth indicates that she is feeling sad.",
+      "chosen_interpretation": "The tension around her mouth indicates that she is feeling concerned or possibly upset.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_349_2",
+      "reply": "Thinking out loud: The woman's concerned expression and questioning tone indicate emotional intensity, but there is no evidence of sadness or a need for comfort in her demeanor. Instead, her focused attention and serious expression align more closely with concern or distress related to the conversation.  \nAnswer: B",
+      "pred": "B",
+      "fact": "She holds the phone receiver close to her ear.",
+      "inference_A": "The way she holds the phone receiver close to her ear suggests she is seeking comfort or connection during a sad moment.",
+      "inference_B": "The way she holds the phone receiver close to her ear suggests a sense of concern or distress.",
+      "chosen_interpretation": "The way she holds the phone receiver close to her ear suggests a sense of concern or distress.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.6573053249157965
+}

@@ -1,0 +1,54 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r4_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman is seen speaking, and her dialogue is confirmed by the audio.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyes are visibly wide open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's mouth is open as she speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's eyebrows are raised, indicating surprise.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman raises her right hand and gestures with it.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The woman's left hand is resting on the wooden cabinet.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is in a crouched position throughout the clip.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r4_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man is looking forward with a neutral expression.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "action": "supported",
+      "evidence": "The woman is seen speaking, and her dialogue is confirmed by the audio.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c2",
+      "action": "supported",
+      "evidence": "The woman's eyes are visibly wide open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c3",
+      "action": "supported",
+      "evidence": "The woman's mouth is open as she speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c4",
+      "action": "supported",
+      "evidence": "The woman's eyebrows are raised, indicating surprise.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c5",
+      "action": "supported",
+      "evidence": "The woman raises her right hand and gestures with it.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c6",
+      "action": "supported",
+      "evidence": "The woman's left hand is resting on the wooden cabinet.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c7",
+      "action": "supported",
+      "evidence": "The man is in a crouched position throughout the clip.",
+      "correction": null
+    },
+    {
+      "claim_id": "r4_c8",
+      "action": "supported",
+      "evidence": "The man is looking forward with a neutral expression.",
+      "correction": null
+    }
+  ],
+  "seconds": 24.181435354053974
+}

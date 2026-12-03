@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_298_0",
+      "reply": "Thinking out loud: The woman is actively engaged in looking at the photo album while speaking, and her eyes remain on the book even as she interacts with the man. This suggests she is focused on the content rather than avoiding emotion, especially since she is initiating a conversation about a sensitive topic. Her engagement appears genuine, not indicative of emotional avoidance.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are focused on the book.",
+      "inference_A": "Her eyes being focused on the book suggests she is using it as a distraction from her sadness.",
+      "inference_B": "Her eyes being focused on the book indicates her engagement with the content.",
+      "chosen_interpretation": "Her eyes being focused on the book indicates her engagement with the content.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_298_1",
+      "reply": "Thinking out loud: The man's smile is accompanied by a downward gaze and a relaxed posture, suggesting comfort and engagement with the photo album rather than emotional concealment. Given the context of a shared, intimate moment involving a photo album, the smile likely reflects genuine enjoyment or nostalgia rather than an attempt to mask negative feelings.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man next to her is smiling.",
+      "inference_A": "The man seems to be enjoying the moment, indicating a positive and joyful atmosphere.",
+      "inference_B": "The man is smiling, which may be masking his true feelings or intentions, causing the speaker to feel fear.",
+      "chosen_interpretation": "The man seems to be enjoying the moment, indicating a positive and joyful atmosphere.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_298_2",
+      "reply": "Thinking out loud: The woman is holding a photo album, not a book, and her attention is directed toward the man as she speaks, indicating her focus is on the conversation rather than the album. Her action of looking up and speaking further supports that she is engaged in dialogue, not reading. Therefore, her body language does not suggest she is focused on the content of the album.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is holding a book and appears to be reading it.",
+      "inference_A": "Her body language suggests that she is engaged and focused on the content of the book.",
+      "inference_B": "Her body language does not suggest that she is engaged and focused on the content of the book.",
+      "chosen_interpretation": "Her body language does not suggest that she is engaged and focused on the content of the book.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_298_3",
+      "reply": "Thinking out loud: The woman's occasional smiles while reading the photo album, combined with her engaged posture and the intimate setting, suggest she is reminiscing fondly. Smiling in this context, especially while looking at photos, typically reflects positive emotions rather than a lack thereof. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She occasionally smiles while reading.",
+      "inference_A": "Her occasional smiles do not indicate a positive and happy emotion.",
+      "inference_B": "Her occasional smiles indicate a positive and happy emotion.",
+      "chosen_interpretation": "Her occasional smiles indicate a positive and happy emotion.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_298_0",
+      "reply": "Thinking out loud: The woman is actively engaged in looking at the photo album while speaking, and her eyes remain on the book even as she interacts with the man. This suggests she is focused on the content rather than avoiding emotion, especially since she is initiating a conversation about a sensitive topic. Her engagement appears genuine, not indicative of emotional avoidance.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are focused on the book.",
+      "inference_A": "Her eyes being focused on the book suggests she is using it as a distraction from her sadness.",
+      "inference_B": "Her eyes being focused on the book indicates her engagement with the content.",
+      "chosen_interpretation": "Her eyes being focused on the book indicates her engagement with the content.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_298_1",
+      "reply": "Thinking out loud: The man's smile is accompanied by a downward gaze and a relaxed posture, suggesting comfort and engagement with the photo album rather than emotional concealment. Given the context of a shared, intimate moment involving a photo album, the smile likely reflects genuine enjoyment or nostalgia rather than an attempt to mask negative feelings.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man next to her is smiling.",
+      "inference_A": "The man seems to be enjoying the moment, indicating a positive and joyful atmosphere.",
+      "inference_B": "The man is smiling, which may be masking his true feelings or intentions, causing the speaker to feel fear.",
+      "chosen_interpretation": "The man seems to be enjoying the moment, indicating a positive and joyful atmosphere.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_298_2",
+      "reply": "Thinking out loud: The woman is holding a photo album, not a book, and her attention is directed toward the man as she speaks, indicating her focus is on the conversation rather than the album. Her action of looking up and speaking further supports that she is engaged in dialogue, not reading. Therefore, her body language does not suggest she is focused on the content of the album.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is holding a book and appears to be reading it.",
+      "inference_A": "Her body language suggests that she is engaged and focused on the content of the book.",
+      "inference_B": "Her body language does not suggest that she is engaged and focused on the content of the book.",
+      "chosen_interpretation": "Her body language does not suggest that she is engaged and focused on the content of the book.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_298_3",
+      "reply": "Thinking out loud: The woman's occasional smiles while reading the photo album, combined with her engaged posture and the intimate setting, suggest she is reminiscing fondly. Smiling in this context, especially while looking at photos, typically reflects positive emotions rather than a lack thereof. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She occasionally smiles while reading.",
+      "inference_A": "Her occasional smiles do not indicate a positive and happy emotion.",
+      "inference_B": "Her occasional smiles indicate a positive and happy emotion.",
+      "chosen_interpretation": "Her occasional smiles indicate a positive and happy emotion.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 6.665550432633609
+}

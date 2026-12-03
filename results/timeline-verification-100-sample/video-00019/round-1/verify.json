@@ -1,0 +1,191 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"A female voice says, 'Well, here we are.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman is smiling and looking at the man.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man is holding a green cocktail glass and looking at the woman.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"They are sitting at a table with drinks and a menu, indicating a restaurant setting.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman laughs and tilts her head back.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman rests her chin on her hand.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"On the table are two glasses of alcohol, salt and pepper shakers, and a menu stand.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman closes her eyes briefly while smiling.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The man maintains his gaze on the woman.\", \"correction\": null, \"claim_id\": \"c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman opens her eyes and continues to smile at the man.\", \"correction\": null, \"claim_id\": \"c10\"}, {\"action\": \"supported\", \"evidence\": \"The man keeps holding his drink and looking at her.\", \"correction\": null, \"claim_id\": \"c11\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3], [4]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1, \"c5\": 2, \"c6\": 2, \"c7\": 2, \"c8\": 3, \"c9\": 3, \"c10\": 4, \"c11\": 4}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "A female voice says, 'Well, here we are.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman is smiling and looking at the man.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is holding a green cocktail glass and looking at the woman.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "They are sitting at a table with drinks and a menu, indicating a restaurant setting.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman laughs and tilts her head back.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman rests her chin on her hand.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "On the table are two glasses of alcohol, salt and pepper shakers, and a menu stand.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman closes her eyes briefly while smiling.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man maintains his gaze on the woman.",
+        "correction": null,
+        "claim_id": "c9"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman opens her eyes and continues to smile at the man.",
+        "correction": null,
+        "claim_id": "c10"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man keeps holding his drink and looking at her.",
+        "correction": null,
+        "claim_id": "c11"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 3,
+        "c9": 3,
+        "c10": 4,
+        "c11": 4
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Well, here we are."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A woman smiles while looking at a man."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man holds a green cocktail glass and looks at the woman."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "They are sitting at a table in what appears to be a restaurant."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "face",
+          "text": "The woman laughs, tilting her head back slightly."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "She rests her chin on her hand."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "On the table are two glasses of alcohol, salt and pepper shakers, and a menu stand."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "face",
+          "text": "The woman closes her eyes briefly while smiling."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "body",
+          "text": "The man maintains his gaze on the woman."
+        },
+        {
+          "claim_id": "c10",
+          "moment": 4,
+          "kind": "face",
+          "text": "The woman opens her eyes and continues to smile at the man."
+        },
+        {
+          "claim_id": "c11",
+          "moment": 4,
+          "kind": "body",
+          "text": "The man keeps holding his drink and looking at her."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 30.077296616975218
+}

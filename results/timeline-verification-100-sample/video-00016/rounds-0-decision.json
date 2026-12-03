@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_45_0",
+      "reply": "Thinking out loud: The woman's arms are crossed while she is speaking in a relaxed setting, and she uncrosses them when she becomes more expressive. This suggests the gesture is more about comfort or self-soothing than defensiveness, especially since she is engaged in conversation and her expression becomes animated later. While crossed arms can indicate defensiveness, the context here—being in a familiar environment with someone she seems comfortable with—makes the interpretation of seeking comfort more plausible.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her arms are crossed.",
+      "inference_A": "The crossed arms often signify defensiveness or contemplation.",
+      "inference_B": "The crossed arms may indicate a feeling of sadness or a desire for comfort.",
+      "chosen_interpretation": "The crossed arms may indicate a feeling of sadness or a desire for comfort.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_45_1",
+      "reply": "Thinking out loud: The woman's arms are crossed at the beginning, but she uncrosses them and begins to gesture while speaking, suggesting openness and engagement. Additionally, her facial expression is relaxed and her mouth is open as if she is speaking freely, which does not align with typical signs of anger. Therefore, the crossed arms likely reflect comfort or a temporary posture rather than anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language includes crossed arms.",
+      "inference_A": "The crossed arms indicate that she is feeling anger.",
+      "inference_B": "The crossed arms do not indicate that she is feeling anger.",
+      "chosen_interpretation": "The crossed arms do not indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_45_0",
+      "reply": "Thinking out loud: The woman's arms are crossed while she is speaking in a relaxed setting, and she uncrosses them when she becomes more expressive. This suggests the gesture is more about comfort or self-soothing than defensiveness, especially since she is engaged in conversation and her expression becomes animated later. While crossed arms can indicate defensiveness, the context here—being in a familiar environment with someone she seems comfortable with—makes the interpretation of seeking comfort more plausible.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her arms are crossed.",
+      "inference_A": "The crossed arms often signify defensiveness or contemplation.",
+      "inference_B": "The crossed arms may indicate a feeling of sadness or a desire for comfort.",
+      "chosen_interpretation": "The crossed arms may indicate a feeling of sadness or a desire for comfort.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_45_1",
+      "reply": "Thinking out loud: The woman's arms are crossed at the beginning, but she uncrosses them and begins to gesture while speaking, suggesting openness and engagement. Additionally, her facial expression is relaxed and her mouth is open as if she is speaking freely, which does not align with typical signs of anger. Therefore, the crossed arms likely reflect comfort or a temporary posture rather than anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language includes crossed arms.",
+      "inference_A": "The crossed arms indicate that she is feeling anger.",
+      "inference_B": "The crossed arms do not indicate that she is feeling anger.",
+      "chosen_interpretation": "The crossed arms do not indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 5.432520289905369
+}

@@ -1,0 +1,30 @@
+{
+  "video": "video_379.mp4",
+  "k": 3,
+  "description": "Speech: \"Well, at least we got these little guys out.\"\nFace and body: The speaker's eyebrows are slightly raised. His forehead is smooth. His eyes are open and looking down. His nose is visible. His cheeks are slightly raised. His mouth is slightly open. His lips are closed. His hands are open and cupped. His arms are bent at the elbows. His torso is upright. His legs are not visible.\nRest of the clip: Another person is sitting next to the speaker, holding a small yellow duckling. The speaker is holding a small white chick in his hands. The person next to him is looking at the duckling. The speaker is looking at the chick.",
+  "final_claims": "- The speaker says, \"Well, at least we got these little guys out.\"  \n- The speaker's eyebrows are slightly raised.  \n- The speaker's forehead is smooth.  \n- The speaker's eyes are open.  \n- The speaker is looking down.  \n- The speaker's nose is visible.  \n- The speaker's cheeks are slightly raised.  \n- The speaker's mouth is slightly open.  \n- The speaker's lips are closed.  \n- The speaker's hands are open and cupped.  \n- The speaker's arms are bent at the elbows.  \n- The speaker's torso is upright.  \n- The speaker's legs are not visible.  \n- Another person is sitting next to the speaker.  \n- The other person is holding a small yellow duckling.  \n- The speaker is holding a small white chick in his hands.  \n- The other person is looking at the duckling.  \n- The speaker is looking at the chick.",
+  "predictions": [
+    {
+      "qid": "video_379_0",
+      "reply": "Thinking out loud: The speaker's open and inviting body language, combined with a slight lean forward, typically signals attentiveness and emotional investment in the interaction. Given that the speaker is holding a chick and looking down at it with a gentle expression, this suggests genuine interest and care, reinforcing the interpretation that they are engaged. Therefore, the body language aligns more closely with active involvement rather than disinterest.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's body language is open and inviting, with a slight lean forward.",
+      "inference_A": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "inference_B": "The open and inviting body language with a slight lean forward does not indicate engagement and interest in the conversation.",
+      "chosen_interpretation": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_379_1",
+      "reply": "Thinking out loud: The speaker's relaxed posture, combined with the open and cupped hands holding a chick, suggests a nurturing and gentle demeanor. The facial expressions—slightly raised eyebrows, smooth forehead, and slightly raised cheeks—align more with positive emotions like relief or tenderness rather than anger. Given the context of rescuing small animals and the calm, upright posture, the interpretation of joy is more consistent with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture indicates that the speaker is feeling joy.",
+      "inference_B": "The relaxed posture may be a defensive mechanism despite the speaker feeling anger.",
+      "chosen_interpretation": "The relaxed posture indicates that the speaker is feeling joy.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

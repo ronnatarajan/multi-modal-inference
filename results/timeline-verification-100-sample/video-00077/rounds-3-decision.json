@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_308_0",
+      "reply": "Thinking out loud: The woman's relaxed posture, combined with her downcast expression and the context of her saying, \"Oh, this is terrible\" and \"they've made so many changes,\" suggests she is reacting negatively to the situation. This aligns more with feelings of defeat or resignation rather than confidence or comfort.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has a relaxed posture with her arms hanging by her sides.",
+      "inference_A": "Her relaxed posture may indicate that she is feeling defeated or resigned in the conversation.",
+      "inference_B": "Her relaxed posture suggests that she is feeling confident and comfortable in the conversation.",
+      "chosen_interpretation": "Her relaxed posture may indicate that she is feeling defeated or resigned in the conversation.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_308_0",
+      "reply": "Thinking out loud: The woman's relaxed posture, combined with her downcast expression and the context of her saying, \"Oh, this is terrible\" and \"they've made so many changes,\" suggests she is reacting negatively to the situation. This aligns more with feelings of defeat or resignation rather than confidence or comfort.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has a relaxed posture with her arms hanging by her sides.",
+      "inference_A": "Her relaxed posture may indicate that she is feeling defeated or resigned in the conversation.",
+      "inference_B": "Her relaxed posture suggests that she is feeling confident and comfortable in the conversation.",
+      "chosen_interpretation": "Her relaxed posture may indicate that she is feeling defeated or resigned in the conversation.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.320133495144546
+}

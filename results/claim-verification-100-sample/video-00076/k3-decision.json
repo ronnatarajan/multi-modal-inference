@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_306_0",
+      "reply": "Thinking out loud: The speaker's mouth is slightly open in combination with wide eyes, raised eyebrows, and a wrinkled forehead, which are all classic indicators of surprise or astonishment. While a slightly open mouth can sometimes suggest vulnerability or introspection, the surrounding facial expressions strongly point toward a reaction to something unexpected rather than internal contemplation. The context of the sentence — \"Emily just went to the airport\" — also supports the idea that this is a spontaneous reaction to new information.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "This suggests that he is reacting to something unexpected or surprising.",
+      "inference_B": "This suggests that he is feeling vulnerable or lost in thought.",
+      "chosen_interpretation": "This suggests that he is reacting to something unexpected or surprising.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_306_1",
+      "reply": "Thinking out loud: The speaker's relaxed posture with arms hanging loosely contradicts the interpretation that he is feeling defeated or resigned, as defeat typically involves slumped shoulders or closed-off body language. Instead, the open hand gesture, wide eyes, and raised eyebrows suggest openness and engagement, aligning more with a positive and at ease demeanor.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker has a relaxed posture with his arms hanging loosely by his sides.",
+      "inference_A": "His body language suggests that he is feeling defeated or resigned.",
+      "inference_B": "His body language suggests that he is feeling positive and at ease.",
+      "chosen_interpretation": "His body language suggests that he is feeling positive and at ease.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_306_2",
+      "reply": "Thinking out loud: The speaker's wide eyes, combined with raised eyebrows and a wrinkled forehead, suggest a reaction to something sudden or surprising rather than distress. His overall posture is open and engaged, and the context of mentioning someone going to the airport doesn't imply a negative or overwhelming situation. Therefore, the interpretation of surprise fits better than distress.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are wide.",
+      "inference_A": "His eyes being wide indicates that he is reacting to something unexpected or surprising.",
+      "inference_B": "His eyes being wide suggests that he is feeling overwhelmed or distressed.",
+      "chosen_interpretation": "His eyes being wide indicates that he is reacting to something unexpected or surprising.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_306_0",
+      "reply": "Thinking out loud: The speaker's mouth is slightly open in combination with wide eyes, raised eyebrows, and a wrinkled forehead, which are all classic indicators of surprise or astonishment. While a slightly open mouth can sometimes suggest vulnerability or introspection, the surrounding facial expressions strongly point toward a reaction to something unexpected rather than internal contemplation. The context of the sentence — \"Emily just went to the airport\" — also supports the idea that this is a spontaneous reaction to new information.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "This suggests that he is reacting to something unexpected or surprising.",
+      "inference_B": "This suggests that he is feeling vulnerable or lost in thought.",
+      "chosen_interpretation": "This suggests that he is reacting to something unexpected or surprising.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_306_1",
+      "reply": "Thinking out loud: The speaker's relaxed posture with arms hanging loosely contradicts the interpretation that he is feeling defeated or resigned, as defeat typically involves slumped shoulders or closed-off body language. Instead, the open hand gesture, wide eyes, and raised eyebrows suggest openness and engagement, aligning more with a positive and at ease demeanor.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker has a relaxed posture with his arms hanging loosely by his sides.",
+      "inference_A": "His body language suggests that he is feeling defeated or resigned.",
+      "inference_B": "His body language suggests that he is feeling positive and at ease.",
+      "chosen_interpretation": "His body language suggests that he is feeling positive and at ease.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_306_2",
+      "reply": "Thinking out loud: The speaker's wide eyes, combined with raised eyebrows and a wrinkled forehead, suggest a reaction to something sudden or surprising rather than distress. His overall posture is open and engaged, and the context of mentioning someone going to the airport doesn't imply a negative or overwhelming situation. Therefore, the interpretation of surprise fits better than distress.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are wide.",
+      "inference_A": "His eyes being wide indicates that he is reacting to something unexpected or surprising.",
+      "inference_B": "His eyes being wide suggests that he is feeling overwhelmed or distressed.",
+      "chosen_interpretation": "His eyes being wide indicates that he is reacting to something unexpected or surprising.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 6.501108533004299
+}

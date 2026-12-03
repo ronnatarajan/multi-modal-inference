@@ -1,0 +1,124 @@
+{
+  "video": "video_94.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors in what appears to be a living room, featuring a large floral-patterned rug, a light-colored sofa with patterned pillows, and a wooden coffee table."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "A woman with long blonde hair (Rachel) is lying on her back on the floor, attempting to do sit-ups while holding onto the leg of the coffee table for support."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "Another woman with dark hair tied up (Monica) is kneeling beside Rachel, holding her legs down to prevent her from cheating by using momentum."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "Rachel says, 'I'm doing.'"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Rachel's face shows strain and effort as she struggles through the exercise."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "Rachel performs several attempted sit-ups, lifting her upper body off the ground before falling back down."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "body",
+        "text": "Monica maintains her grip on Rachel's legs throughout the exertion."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "body",
+        "text": "Rachel attempts another sit-up but fails to complete it, rolling over onto her stomach instead."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "She then pushes herself forward into a plank-like position on her forearms and toes."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "face",
+        "text": "Monica watches Rachel with a focused expression, seemingly giving instructions or encouragement."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "speech",
+        "text": "Monica speaks, saying, 'You're supposed to go like this...'"
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "face",
+        "text": "Monica opens her mouth wide as she demonstrates the correct form for the exercise."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 4,
+        "kind": "body",
+        "text": "Monica gestures with her hand towards Rachel's lower back/hips area, indicating where she should be engaging her core muscles."
+      },
+      {
+        "claim_id": "c14",
+        "moment": 4,
+        "kind": "body",
+        "text": "Rachel remains in the plank position, looking down at the floor."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place indoors in what appears to be a living room, featuring a large floral-patterned rug, a light-colored sofa with patterned pillows, and a wooden coffee table.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"A woman with long blonde hair (Rachel) is lying on her back on the floor, attempting to do sit-ups while holding onto the leg of the coffee table for support.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"Another woman with dark hair tied up (Monica) is kneeling beside Rachel, holding her legs down to prevent her from cheating by using momentum.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"Rachel says, 'I'm doing.'\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Rachel's face shows strain and effort as she struggles through the exercise.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"Rachel performs several attempted sit-ups, lifting her upper body off the ground before falling back down.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"body\", \"text\": \"Monica maintains her grip on Rachel's legs throughout the exertion.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"body\", \"text\": \"Rachel attempts another sit-up but fails to complete it, rolling over onto her stomach instead.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"body\", \"text\": \"She then pushes herself forward into a plank-like position on her forearms and toes.\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"face\", \"text\": \"Monica watches Rachel with a focused expression, seemingly giving instructions or encouragement.\"}, {\"claim_id\": \"c11\", \"moment\": 4, \"kind\": \"speech\", \"text\": \"Monica speaks, saying, 'You're supposed to go like this...'\"}, {\"claim_id\": \"c12\", \"moment\": 4, \"kind\": \"face\", \"text\": \"Monica opens her mouth wide as she demonstrates the correct form for the exercise.\"}, {\"claim_id\": \"c13\", \"moment\": 4, \"kind\": \"body\", \"text\": \"Monica gestures with her hand towards Rachel's lower back/hips area, indicating where she should be engaging her core muscles.\"}, {\"claim_id\": \"c14\", \"moment\": 4, \"kind\": \"body\", \"text\": \"Rachel remains in the plank position, looking down at the floor.\"}], \"groups\": [[1], [2], [3], [4]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: The scene takes place indoors in what appears to be a living room, featuring a large floral-patterned rug, a light-colored sofa with patterned pillows, and a wooden coffee table.\n- Moment 1: A woman with long blonde hair (Rachel) is lying on her back on the floor, attempting to do sit-ups while holding onto the leg of the coffee table for support.\n- Moment 1: Another woman with dark hair tied up (Monica) is kneeling beside Rachel, holding her legs down to prevent her from cheating by using momentum.\n- Moment 2: Rachel says, 'I'm doing.'\n- Moment 2: Rachel's face shows strain and effort as she struggles through the exercise.\n- Moment 2: Rachel performs several attempted sit-ups, lifting her upper body off the ground before falling back down.\n- Moment 2: Monica maintains her grip on Rachel's legs throughout the exertion.\n- Moment 3: Rachel attempts another sit-up but fails to complete it, rolling over onto her stomach instead.\n- Moment 3: She then pushes herself forward into a plank-like position on her forearms and toes.\n- Moment 3: Monica watches Rachel with a focused expression, seemingly giving instructions or encouragement.\n- Moment 4: Monica speaks, saying, 'You're supposed to go like this...'\n- Moment 4: Monica opens her mouth wide as she demonstrates the correct form for the exercise.\n- Moment 4: Monica gestures with her hand towards Rachel's lower back/hips area, indicating where she should be engaging her core muscles.\n- Moment 4: Rachel remains in the plank position, looking down at the floor.",
+  "predictions": [
+    {
+      "qid": "video_94_0",
+      "reply": "Thinking out loud: The speaker is actively assisting the person on the floor by holding their legs to prevent cheating, and later demonstrates the correct form with clear gestures and verbal cues. This supportive and instructional behavior indicates concern and encouragement rather than confrontation or frustration. Therefore, interpretation A aligns better with the observed actions.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker appears to be kneeling next to the person on the floor.",
+      "inference_A": "Their body language suggests that they are concerned and possibly worried about the person on the floor.",
+      "inference_B": "Their body language suggests that they are confrontational and possibly frustrated with the situation involving the person on the floor.",
+      "chosen_interpretation": "Their body language suggests that they are concerned and possibly worried about the person on the floor.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

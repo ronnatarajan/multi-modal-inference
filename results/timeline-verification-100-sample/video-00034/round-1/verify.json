@@ -1,0 +1,249 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's sad expression is visible in the first frame.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The indoor setting with a brown leather couch and wooden furniture is visible in all frames.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The audio contains the speech 'Wow, really?'\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's smile is visible in the second frame.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man is seated with his hands clasped in the second frame.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The wooden door and framed pictures on the purple wall are visible in the background.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's smile widens into a grin in the third frame.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The man maintains his seated posture in the third frame.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The background remains unchanged in the third frame.\", \"correction\": null, \"claim_id\": \"c9\"}, {\"action\": \"supported\", \"evidence\": \"The man's expression shows surprise in the fourth frame.\", \"correction\": null, \"claim_id\": \"c10\"}, {\"action\": \"supported\", \"evidence\": \"The man's hands remain clasped in his lap in the fourth frame.\", \"correction\": null, \"claim_id\": \"c11\"}, {\"action\": \"supported\", \"evidence\": \"The indoor environment is consistent in the fourth frame.\", \"correction\": null, \"claim_id\": \"c12\"}, {\"action\": \"supported\", \"evidence\": \"The man is laughing in the fifth frame.\", \"correction\": null, \"claim_id\": \"c13\"}, {\"action\": \"supported\", \"evidence\": \"The man leans back slightly while laughing in the fifth frame.\", \"correction\": null, \"claim_id\": \"c14\"}, {\"action\": \"supported\", \"evidence\": \"The camera angle shows more of the couch and the woman in the fifth frame.\", \"correction\": null, \"claim_id\": \"c15\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3], [4], [5]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 2, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 3, \"c8\": 3, \"c9\": 3, \"c10\": 4, \"c11\": 4, \"c12\": 4, \"c13\": 5, \"c14\": 5, \"c15\": 5}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The woman's sad expression is visible in the first frame.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The indoor setting with a brown leather couch and wooden furniture is visible in all frames.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio contains the speech 'Wow, really?'",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's smile is visible in the second frame.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is seated with his hands clasped in the second frame.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The wooden door and framed pictures on the purple wall are visible in the background.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's smile widens into a grin in the third frame.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man maintains his seated posture in the third frame.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The background remains unchanged in the third frame.",
+        "correction": null,
+        "claim_id": "c9"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's expression shows surprise in the fourth frame.",
+        "correction": null,
+        "claim_id": "c10"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's hands remain clasped in his lap in the fourth frame.",
+        "correction": null,
+        "claim_id": "c11"
+      },
+      {
+        "action": "supported",
+        "evidence": "The indoor environment is consistent in the fourth frame.",
+        "correction": null,
+        "claim_id": "c12"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man is laughing in the fifth frame.",
+        "correction": null,
+        "claim_id": "c13"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man leans back slightly while laughing in the fifth frame.",
+        "correction": null,
+        "claim_id": "c14"
+      },
+      {
+        "action": "supported",
+        "evidence": "The camera angle shows more of the couch and the woman in the fifth frame.",
+        "correction": null,
+        "claim_id": "c15"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 2,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 3,
+        "c8": 3,
+        "c9": 3,
+        "c10": 4,
+        "c11": 4,
+        "c12": 4,
+        "c13": 5,
+        "c14": 5,
+        "c15": 5
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "face",
+          "text": "A woman with blonde hair looks down with a sad expression."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene takes place indoors, likely in a living room, with a brown leather couch and wooden furniture visible."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 2,
+          "kind": "speech",
+          "text": "Wow, really?"
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "face",
+          "text": "A man with dark hair smiles slightly while looking towards the woman."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "body",
+          "text": "The man sits facing the woman, his hands clasped in front of him."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "The background includes a closed wooden door and framed pictures on a purple wall."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "face",
+          "text": "The man's smile widens into a grin, showing his teeth, as he continues to speak."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "body",
+          "text": "He maintains his seated posture, leaning forward slightly."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "surroundings",
+          "text": "The setting remains unchanged from the previous shot."
+        },
+        {
+          "claim_id": "c10",
+          "moment": 4,
+          "kind": "face",
+          "text": "The man's expression shifts to surprise, with wide eyes and raised eyebrows, before returning to a slight smile."
+        },
+        {
+          "claim_id": "c11",
+          "moment": 4,
+          "kind": "body",
+          "text": "His hands remain clasped in his lap."
+        },
+        {
+          "claim_id": "c12",
+          "moment": 4,
+          "kind": "surroundings",
+          "text": "The indoor environment with the couch and door is still visible."
+        },
+        {
+          "claim_id": "c13",
+          "moment": 5,
+          "kind": "face",
+          "text": "The man breaks into a broad, happy laugh, closing his eyes tightly."
+        },
+        {
+          "claim_id": "c14",
+          "moment": 5,
+          "kind": "body",
+          "text": "He leans back slightly in his seat while laughing."
+        },
+        {
+          "claim_id": "c15",
+          "moment": 5,
+          "kind": "surroundings",
+          "text": "The camera angle shows more of the couch and the woman sitting on it."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 40.24380271276459
+}

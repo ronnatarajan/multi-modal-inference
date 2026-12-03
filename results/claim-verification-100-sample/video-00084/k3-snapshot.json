@@ -1,0 +1,63 @@
+{
+  "video": "video_338.mp4",
+  "k": 3,
+  "description": "Speech: \"The wedding is in less than an hour.\"\nFace and body: The speaker's eyebrows are raised and her forehead is wrinkled. Her eyes are wide and focused forward. Her mouth is open as she speaks, and her lips move with the words. Her head is slightly tilted. Her right hand holds the phone receiver to her ear, and her left arm is bent with the hand resting near her waist. Her torso is upright.\nRest of the clip: The speaker remains in the same position, holding the phone to her ear and speaking.",
+  "final_claims": "- The speaker says, “The wedding is in less than an hour.”  \n- The speaker’s eyebrows are raised.  \n- The speaker’s forehead is wrinkled.  \n- The speaker’s eyes are wide.  \n- The speaker’s eyes are focused forward.  \n- The speaker’s mouth is open as she speaks.  \n- The speaker’s lips move with the words.  \n- The speaker’s head is slightly tilted.  \n- The speaker’s right hand holds the phone receiver to her ear.  \n- The speaker’s left arm is bent.  \n- The speaker’s left hand rests near her waist.  \n- The speaker’s torso is upright.  \n- The speaker remains in the same position for the rest of the clip.  \n- The speaker continues holding the phone to her ear while speaking.",
+  "predictions": [
+    {
+      "qid": "video_338_0",
+      "reply": "Thinking out loud: The speaker’s furrowed eyebrows, combined with a wrinkled forehead and wide eyes, typically signal concern or confusion rather than joy. While she may be focused, the facial cues do not align with joy, which usually involves a relaxed brow and a smile. Therefore, the interpretation suggesting concern or confusion is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are often furrowed.",
+      "inference_A": "The furrowed eyebrows indicate concentration or focus while she is feeling joyful.",
+      "inference_B": "The furrowed eyebrows suggest concern or confusion.",
+      "chosen_interpretation": "The furrowed eyebrows suggest concern or confusion.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_338_1",
+      "reply": "Thinking out loud: The furrowed brows, combined with wide eyes and a tense facial expression, suggest a heightened emotional state. Given that she is discussing a time-sensitive event (\"The wedding is in less than an hour\"), the expression is more likely driven by urgency or concern rather than deep concentration. While concentration can cause furrowed brows, the overall intensity of her expression leans more toward anxiety or worry.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions include furrowed brows.",
+      "inference_A": "The furrowed brows suggest she is concentrating or deeply engaged in the conversation.",
+      "inference_B": "The furrowed brows suggest she is concerned or upset about the conversation.",
+      "chosen_interpretation": "The furrowed brows suggest she is concerned or upset about the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_338_2",
+      "reply": "Thinking out loud: The speaker’s raised eyebrows, wrinkled forehead, and wide eyes all indicate a state of heightened alertness or stress, which aligns more closely with concern than excitement. While a slightly open mouth can signal surprise or excitement, the combination of tense facial features suggests she is reacting to a pressing or worrying situation. Given that she mentions the wedding is in less than an hour, her expression likely reflects urgency or anxiety rather than joy.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions include a slightly open mouth.",
+      "inference_A": "The slightly open mouth suggests she is surprised or excited about the conversation.",
+      "inference_B": "The slightly open mouth suggests she is concerned or upset about the conversation.",
+      "chosen_interpretation": "The slightly open mouth suggests she is concerned or upset about the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_338_3",
+      "reply": "Thinking out loud: The speaker's slightly leaned-forward posture, combined with wide eyes, raised eyebrows, and a focused gaze, suggests heightened attention and alertness. While excitement might also cause forward lean, the overall expression appears more intense and urgent than joyful, aligning more closely with focused attention. The context of the wedding being in less than an hour further supports a sense of urgency rather than excitement.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her posture is slightly leaned forward.",
+      "inference_A": "Her posture could indicate that she is focused and attentive to the conversation.",
+      "inference_B": "Her posture could indicate that she is engaged and excited about the conversation.",
+      "chosen_interpretation": "Her posture could indicate that she is focused and attentive to the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_338_4",
+      "reply": "Thinking out loud: The speaker's raised eyebrows, wrinkled forehead, and wide eyes suggest a sense of urgency or surprise rather than excitement. While her upright posture and focused gaze indicate engagement, the tension in her body aligns more closely with being caught off guard by unexpected information. Excitement typically involves more dynamic movement or smiling, which are absent here.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her slightly tense posture.",
+      "inference_A": "Her slightly tense posture further indicates that she is caught off guard by the conversation.",
+      "inference_B": "Her slightly tense posture suggests that she is excited and eager to engage in the conversation.",
+      "chosen_interpretation": "Her slightly tense posture further indicates that she is caught off guard by the conversation.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

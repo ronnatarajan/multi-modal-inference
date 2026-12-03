@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_52_0",
+      "reply": "Thinking out loud: The speaker's expression becomes more neutral with a slight smile, which typically signals comfort or ease in social interactions. Given the context of casual conversation and the lack of aggressive or tense body language, the expression is more likely to reflect genuine contentment rather than masking negative emotions.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's expression becomes more neutral, with a slight smile.",
+      "inference_A": "The neutral expression with a slight smile suggests a sense of contentment or satisfaction with the conversation.",
+      "inference_B": "The neutral expression with a slight smile indicates that the speaker is masking their true feelings of disgust or anger.",
+      "chosen_interpretation": "The neutral expression with a slight smile suggests a sense of contentment or satisfaction with the conversation.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_52_1",
+      "reply": "Thinking out loud: The speaker's mouth is open, but their overall expression appears neutral and they are speaking in a calm, conversational tone. There are no signs of tension or negative emotion in their facial muscles or body language, which makes it unlikely they are expressing disgust or anger. The context of the conversation also suggests a casual, cooperative tone rather than one of frustration or negativity.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's mouth is open.",
+      "inference_A": "The open mouth and facial expression appearing neutral or slightly positive indicate that they are likely feeling joy or contentment.",
+      "inference_B": "The open mouth and facial expression indicate that the speaker is likely expressing disgust or anger.",
+      "chosen_interpretation": "The open mouth and facial expression appearing neutral or slightly positive indicate that they are likely feeling joy or contentment.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_52_0",
+      "reply": "Thinking out loud: The speaker's expression becomes more neutral with a slight smile, which typically signals comfort or ease in social interactions. Given the context of casual conversation and the lack of aggressive or tense body language, the expression is more likely to reflect genuine contentment rather than masking negative emotions.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's expression becomes more neutral, with a slight smile.",
+      "inference_A": "The neutral expression with a slight smile suggests a sense of contentment or satisfaction with the conversation.",
+      "inference_B": "The neutral expression with a slight smile indicates that the speaker is masking their true feelings of disgust or anger.",
+      "chosen_interpretation": "The neutral expression with a slight smile suggests a sense of contentment or satisfaction with the conversation.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_52_1",
+      "reply": "Thinking out loud: The speaker's mouth is open, but their overall expression appears neutral and they are speaking in a calm, conversational tone. There are no signs of tension or negative emotion in their facial muscles or body language, which makes it unlikely they are expressing disgust or anger. The context of the conversation also suggests a casual, cooperative tone rather than one of frustration or negativity.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's mouth is open.",
+      "inference_A": "The open mouth and facial expression appearing neutral or slightly positive indicate that they are likely feeling joy or contentment.",
+      "inference_B": "The open mouth and facial expression indicate that the speaker is likely expressing disgust or anger.",
+      "chosen_interpretation": "The open mouth and facial expression appearing neutral or slightly positive indicate that they are likely feeling joy or contentment.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 4.423688545357436
+}

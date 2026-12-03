@@ -1,0 +1,4 @@
+{
+  "description": "Speech: \"Oh my god, we killed Bob!\"\nFace and body: The woman's eyes widen and her mouth opens. Her eyebrows raise. She gestures with her right hand, moving it up and down. Her left hand remains on the wooden cabinet.\nRest of the clip: The man remains crouched, looking forward with a neutral expression.",
+  "assertions": "- The woman says, \"Oh my god, we killed Bob!\"  \n- The woman's eyes widen.  \n- The woman's mouth opens.  \n- The woman's eyebrows raise.  \n- The woman gestures with her right hand, moving it up and down.  \n- The woman's left hand remains on the wooden cabinet.  \n- The man remains crouched.  \n- The man looks forward.  \n- The man has a neutral expression."
+}

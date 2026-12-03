@@ -1,0 +1,141 @@
+{
+  "video": "video_319.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with short brown hair looks towards a woman."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands next to a large grey pillar, wearing a dark suit jacket over a white collared shirt and a patterned tie."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, other people are present, including a woman in a red top standing near the man."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "A male voice says, 'Richard used to do it, didn't he?'"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man's expression shifts from neutral to slightly questioning as he speaks."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He remains mostly still, looking at the woman beside him."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene appears to be indoors, possibly at a party or gathering."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "The man turns his head more directly toward the woman, listening intently."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "His posture is relaxed but engaged as he converses with her."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "Other guests are visible in the dimly lit background behind the man."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man with short brown hair looks towards a woman.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man stands next to a large grey pillar, wearing a dark suit jacket over a white collared shirt and a patterned tie.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, other people are present, including a woman in a red top standing near the man.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"A male voice says, 'Richard used to do it, didn't he?'\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man's expression shifts from neutral to slightly questioning as he speaks.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He remains mostly still, looking at the woman beside him.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The scene appears to be indoors, possibly at a party or gathering.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The man turns his head more directly toward the woman, listening intently.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"body\", \"text\": \"His posture is relaxed but engaged as he converses with her.\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"Other guests are visible in the dimly lit background behind the man.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: A man with short brown hair looks towards a woman.\n- Moment 1: The man stands next to a large grey pillar, wearing a dark suit jacket over a white collared shirt and a patterned tie.\n- Moment 1: In the background, other people are present, including a woman in a red top standing near the man.\n- Moment 2: A male voice says, 'Richard used to do it, didn't he?'\n- Moment 2: The man's expression shifts from neutral to slightly questioning as he speaks.\n- Moment 2: He remains mostly still, looking at the woman beside him.\n- Moment 2: The scene appears to be indoors, possibly at a party or gathering.\n- Moment 3: The man turns his head more directly toward the woman, listening intently.\n- Moment 3: His posture is relaxed but engaged as he converses with her.\n- Moment 3: Other guests are visible in the dimly lit background behind the man.",
+  "predictions": [
+    {
+      "qid": "video_319_0",
+      "reply": "Thinking out loud: The man's mouth is open and his lips are pursed while he is speaking, as indicated by the timing of the audio and his engaged expression. This combination is consistent with earnest speech or mild disbelief, especially given his questioning facial shift and attentive posture. Therefore, interpretation A aligns better with the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is open and his lips are pursed at times.",
+      "inference_A": "The open mouth and pursed lips suggest he is either speaking earnestly or expressing disbelief.",
+      "inference_B": "The open mouth and pursed lips do not suggest that he is either speaking earnestly or expressing disbelief.",
+      "chosen_interpretation": "The open mouth and pursed lips suggest he is either speaking earnestly or expressing disbelief.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_319_1",
+      "reply": "Thinking out loud: The man's tight lips, combined with his slightly questioning expression and engaged posture, are more consistent with emotional tension or frustration rather than sadness. Since he is actively listening and responding in a social setting, the tight lips likely reflect suppressed irritation or disagreement rather than sorrow.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has tight lips.",
+      "inference_A": "The tight lips suggest that he is feeling sadness or holding back tears.",
+      "inference_B": "The tight lips suggest that he is feeling anger or frustration.",
+      "chosen_interpretation": "The tight lips suggest that he is feeling anger or frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_319_2",
+      "reply": "Thinking out loud: The man's furrowed brows, combined with his questioning expression and engaged posture, are more consistent with concentration or curiosity rather than anger or frustration. Given the context of a social gathering and his attentive behavior toward the woman, the furrowing likely reflects active listening or thoughtfulness.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man has furrowed brows.",
+      "inference_A": "The furrowed brows do not suggest that he is feeling anger or frustration.",
+      "inference_B": "The furrowed brows suggest that he is feeling anger or frustration.",
+      "chosen_interpretation": "The furrowed brows do not suggest that he is feeling anger or frustration.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_319_3",
+      "reply": "Thinking out loud: The man's posture is slightly hunched, but his overall demeanor appears relaxed and engaged, especially as he listens intently and maintains eye contact with the woman. Given that he is in a social setting and his body language otherwise suggests comfort and attentiveness, the hunch is more likely due to casual positioning rather than tension. Therefore, interpretation A is more consistent with the observed context.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man's posture is slightly hunched.",
+      "inference_A": "The hunched posture does not indicate a sense of tension or unease.",
+      "inference_B": "The hunched posture indicates a sense of tension or unease.",
+      "chosen_interpretation": "The hunched posture does not indicate a sense of tension or unease.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_319_4",
+      "reply": "Thinking out loud: The man's posture is relaxed but engaged, and he turns his head to listen intently, indicating active participation rather than frustration. His expression shifts to slightly questioning, which aligns more with thoughtful engagement than annoyance. Given that he is making strong points, this suggests confidence and interest in the conversation.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is making strong points.",
+      "inference_A": "He is confidently sharing his ideas and feels pleased with the discussion.",
+      "inference_B": "He is possibly expressing frustration or annoyance.",
+      "chosen_interpretation": "He is confidently sharing his ideas and feels pleased with the discussion.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

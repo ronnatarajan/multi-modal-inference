@@ -1,0 +1,19 @@
+{
+  "video": "video_213.mp4",
+  "k": 5,
+  "description": "Speech: \"You'll have a last kiss.\"\nFace and body: The woman's eyebrows are raised. Her forehead is wrinkled. Her eyes are open and looking forward. Her nose is flared. Her cheeks are raised. Her mouth is open and her lips are parted. Her head is tilted slightly to the right. Her torso is facing forward. Her arms are down at her sides.\nRest of the clip: The woman in the blue jacket is standing in a kitchen. She is talking to a woman in a chef's uniform. The woman in the chef's uniform is facing away from the camera. There is a pizza oven in the background.",
+  "final_claims": "- The speaker says, \"You'll have a last kiss.\"\n- The woman's eyebrows are raised.\n- The woman's forehead is wrinkled.\n- The woman's eyes are open and looking forward.\n- The woman's nose is flared.\n- The woman's cheeks are raised.\n- The woman's mouth is open and her lips are parted.\n- The woman's head is tilted slightly to the right.\n- The woman's torso is facing forward.\n- The woman's arms are down at her sides.\n- The woman is wearing a blue jacket.\n- The woman is standing in a kitchen.\n- The woman is talking to a woman in a chef's uniform.\n- The woman in the chef's uniform is facing away from the camera.\n- There is a pizza oven in the background.",
+  "predictions": [
+    {
+      "qid": "video_213_0",
+      "reply": "Thinking out loud: The combination of raised eyebrows, wrinkled forehead, flared nose, and parted lips suggests a strong emotional state, likely frustration or annoyance. The intensity of her gaze, paired with these facial cues, supports the interpretation that she is expressing strong emotions. Therefore, interpretation B is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The intensity of her gaze.",
+      "inference_A": "The intensity of her gaze does not indicate that she is expressing strong emotions, likely frustration or annoyance.",
+      "inference_B": "The intensity of her gaze indicates that she is expressing strong emotions, likely frustration or annoyance.",
+      "chosen_interpretation": "The intensity of her gaze indicates that she is expressing strong emotions, likely frustration or annoyance.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

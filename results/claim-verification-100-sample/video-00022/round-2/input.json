@@ -1,0 +1,4 @@
+{
+  "description": "Speech: \"No, it's not. It's second.\"\nFace and body: The woman's eyebrows are raised. Her eyes are open. Her mouth is open as she speaks. Her hands are open and palms up. Her arms are extended out to her sides.\nRest of the clip: A man in a blue sweatshirt stands with his back to the camera, facing the woman. In the background, a man pushes a child on a swing.",
+  "assertions": "- The woman says, “No, it’s not. It’s second.”  \n- The woman’s eyebrows are raised.  \n- The woman’s eyes are open.  \n- The woman’s mouth is open as she speaks.  \n- The woman’s hands are open with palms up.  \n- The woman’s arms are extended out to her sides.  \n- A man in a blue sweatshirt stands with his back to the camera.  \n- The man in the blue sweatshirt is facing the woman.  \n- In the background, a man pushes a child on a swing."
+}

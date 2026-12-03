@@ -1,0 +1,71 @@
+{
+  "raw": "{\n  \"r2_c1\": \"audio\",\n  \"r2_c2\": \"visual\",\n  \"r2_c3\": \"audio_visual\",\n  \"r2_c4\": \"visual\",\n  \"r2_c5\": \"visual\",\n  \"r2_c6\": \"visual\",\n  \"r2_c7\": \"visual\",\n  \"r2_c8\": \"visual\",\n  \"r2_c9\": \"visual\",\n  \"r2_c10\": \"visual\",\n  \"r2_c11\": \"visual\",\n  \"r2_c12\": \"visual\",\n  \"r2_c13\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "text": "The speaker says, “I feel a spreading warmth through my extremities.”",
+      "modality": "audio"
+    },
+    {
+      "claim_id": "r2_c2",
+      "text": "The speaker is a woman wearing glasses.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c3",
+      "text": "The woman's mouth is open as she speaks.",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r2_c4",
+      "text": "The woman's eyebrows are slightly raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c5",
+      "text": "The woman's head is tilted forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c6",
+      "text": "The woman's hands are resting on the table.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c7",
+      "text": "A woman wearing a floral shirt turns her head toward the woman with glasses.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c8",
+      "text": "The woman in the floral shirt has her hands clasped together on the table.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c9",
+      "text": "A person's arm enters the frame from the right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c10",
+      "text": "The arm is holding a bottle.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c11",
+      "text": "The person pours a liquid from the bottle into a shot glass.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c12",
+      "text": "The woman in the floral shirt reaches forward and takes the shot glass.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c13",
+      "text": "The person's arm moves out of the frame.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 10.819969180003682
+}

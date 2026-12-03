@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"You'll have a last kiss.\"\nFace and body: The woman's eyebrows are raised. Her forehead is wrinkled. Her eyes are open and looking forward. Her nose is flared. Her cheeks are raised. Her mouth is open and her lips are parted. Her head is tilted slightly to the right. Her torso is facing forward. Her arms are down at her sides.\nRest of the clip: The woman in the blue jacket is standing in a kitchen. She is talking to a woman in a chef's uniform. The woman in the chef's uniform is facing away from the camera. There is a pizza oven in the background.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The speaker says, \"You'll have a last kiss.\""
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows are raised."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The woman's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The woman's eyes are open and looking forward."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The woman's nose is flared."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The woman's cheeks are raised."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The woman's mouth is open and her lips are parted."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The woman's head is tilted slightly to the right."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "The woman's torso is facing forward."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The woman's arms are down at her sides."
+      },
+      {
+        "claim_id": "r2_c11",
+        "action": "supported",
+        "text": "The woman is wearing a blue jacket."
+      },
+      {
+        "claim_id": "r2_c12",
+        "action": "supported",
+        "text": "The woman is standing in a kitchen."
+      },
+      {
+        "claim_id": "r2_c13",
+        "action": "supported",
+        "text": "The woman is talking to a woman in a chef's uniform."
+      },
+      {
+        "claim_id": "r2_c14",
+        "action": "supported",
+        "text": "The woman in the chef's uniform is facing away from the camera."
+      },
+      {
+        "claim_id": "r2_c15",
+        "action": "supported",
+        "text": "There is a pizza oven in the background."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.2959353625774384e-06
+}

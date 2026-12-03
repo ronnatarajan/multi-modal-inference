@@ -1,0 +1,64 @@
+{
+  "video": "video_87.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "But we don't do that."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with brown hair looks concerned while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man gestures with his right hand."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "A woman with dark hair pulled up stares intently forward with wide blue eyes."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "In the background, there are framed pictures on the wall and a large mirror."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"But we don't do that.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man with brown hair looks concerned while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man gestures with his right hand.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"A woman with dark hair pulled up stares intently forward with wide blue eyes.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"In the background, there are framed pictures on the wall and a large mirror.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: But we don't do that.\n- Moment 1: A man with brown hair looks concerned while speaking.\n- Moment 1: The man gestures with his right hand.\n- Moment 2: A woman with dark hair pulled up stares intently forward with wide blue eyes.\n- Moment 2: In the background, there are framed pictures on the wall and a large mirror.",
+  "predictions": [
+    {
+      "qid": "video_87_0",
+      "reply": "Thinking out loud: The man's strong hand gestures combined with his concerned expression suggest he is emotionally invested in what he is saying. While strong gestures can indicate frustration, his facial expression leans more toward concern than anger or irritation. Therefore, the gestures likely reflect emphasis or urgency rather than frustration.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is making strong gestures with his hands.",
+      "inference_A": "His gestures suggest that he is upset or frustrated.",
+      "inference_B": "His gestures do not suggest that he is upset or frustrated.",
+      "chosen_interpretation": "His gestures do not suggest that he is upset or frustrated.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

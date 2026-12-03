@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_20_0",
+      "reply": "Thinking out loud: A relaxed posture with arms hanging loosely typically indicates a lack of tension and a sense of ease, which aligns more closely with being calm and collected. Given that she is in a familiar setting like a kitchen and her verbal cue (\"Oh, thank God\") suggests relief, the relaxed body language supports interpretation B.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her posture is relaxed, with her arms hanging loosely by her sides.",
+      "inference_A": "Her relaxed posture does not suggest that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "inference_B": "Her relaxed posture suggests that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "chosen_interpretation": "Her relaxed posture suggests that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_20_0",
+      "reply": "Thinking out loud: A relaxed posture with arms hanging loosely typically indicates a lack of tension and a sense of ease, which aligns more closely with being calm and collected. Given that she is in a familiar setting like a kitchen and her verbal cue (\"Oh, thank God\") suggests relief, the relaxed body language supports interpretation B.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her posture is relaxed, with her arms hanging loosely by her sides.",
+      "inference_A": "Her relaxed posture does not suggest that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "inference_B": "Her relaxed posture suggests that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "chosen_interpretation": "Her relaxed posture suggests that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 3.3151444662362337
+}

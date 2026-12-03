@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_77_0",
+      "reply": "Thinking out loud: The man's direct gaze, combined with his raised eyebrows, wrinkled forehead, and forward head tilt, indicates emotional engagement and emphasis. These cues suggest he is trying to convey something meaningful or emotionally charged, especially given the context of his words about being ignored. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He frequently looks directly at the woman he is speaking to.",
+      "inference_A": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "inference_B": "Looking directly at the woman does not suggest that he is trying to convey something important or emotional.",
+      "chosen_interpretation": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_77_0",
+      "reply": "Thinking out loud: The man's direct gaze, combined with his raised eyebrows, wrinkled forehead, and forward head tilt, indicates emotional engagement and emphasis. These cues suggest he is trying to convey something meaningful or emotionally charged, especially given the context of his words about being ignored. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He frequently looks directly at the woman he is speaking to.",
+      "inference_A": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "inference_B": "Looking directly at the woman does not suggest that he is trying to convey something important or emotional.",
+      "chosen_interpretation": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.4549460870039184
+}

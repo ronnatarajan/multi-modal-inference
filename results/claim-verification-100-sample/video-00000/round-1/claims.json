@@ -1,0 +1,51 @@
+{
+  "raw": "{\n  \"r1_c1\": \"audio_visual\",\n  \"r1_c2\": \"visual\",\n  \"r1_c3\": \"visual\",\n  \"r1_c4\": \"visual\",\n  \"r1_c5\": \"visual\",\n  \"r1_c6\": \"visual\",\n  \"r1_c7\": \"visual\",\n  \"r1_c8\": \"visual\",\n  \"r1_c9\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "text": "The woman says, “No. Those first two windows, that's the”.",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r1_c2",
+      "text": "The woman's eyebrows raise slightly as she begins to speak.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c3",
+      "text": "The woman's mouth opens to form the word “no.”",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c4",
+      "text": "The woman's right hand moves from her chest to her left shoulder.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c5",
+      "text": "The woman's left hand moves to her right shoulder.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c6",
+      "text": "The woman's head turns slightly to her right as she continues speaking.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c7",
+      "text": "The woman continues to gesture with her hands towards her shoulders.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c8",
+      "text": "The man stands behind the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c9",
+      "text": "The man looks forward with a neutral expression.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 2.99375851592049
+}

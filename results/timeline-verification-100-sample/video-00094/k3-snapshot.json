@@ -1,0 +1,183 @@
+{
+  "video": "video_409.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man has his eyes closed."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "He is sitting upright in a large black recliner chair."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a wooden bookshelf filled with books."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "A male voice asks, 'Are you sure?'"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "His eyes open slightly, looking down and to his right with a questioning expression."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He remains seated in the recliner."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The setting appears to be indoors, likely a living room."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "He turns his head further to his right, maintaining a pensive and slightly skeptical expression with raised eyebrows and pursed lips."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "He stays seated in the same position."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The bookshelf and other furniture are still visible in the background."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "face",
+        "text": "His expression shifts to one of mild confusion or disbelief, with furrowed brows and a slight frown."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "He continues to sit in the recliner, turning his head towards the right."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 4,
+        "kind": "surroundings",
+        "text": "The indoor environment with the bookshelf remains unchanged."
+      },
+      {
+        "claim_id": "c14",
+        "moment": 5,
+        "kind": "face",
+        "text": "He looks more directly forward but still angled to his right, his brow remaining furrowed in thought or skepticism."
+      },
+      {
+        "claim_id": "c15",
+        "moment": 5,
+        "kind": "body",
+        "text": "He maintains his seated posture in the recliner."
+      },
+      {
+        "claim_id": "c16",
+        "moment": 5,
+        "kind": "surroundings",
+        "text": "The scene cuts to a different location where he is now standing behind a counter."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man has his eyes closed.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"He is sitting upright in a large black recliner chair.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, there is a wooden bookshelf filled with books.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"A male voice asks, 'Are you sure?'\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"His eyes open slightly, looking down and to his right with a questioning expression.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He remains seated in the recliner.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The setting appears to be indoors, likely a living room.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"face\", \"text\": \"He turns his head further to his right, maintaining a pensive and slightly skeptical expression with raised eyebrows and pursed lips.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"body\", \"text\": \"He stays seated in the same position.\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"The bookshelf and other furniture are still visible in the background.\"}, {\"claim_id\": \"c11\", \"moment\": 4, \"kind\": \"face\", \"text\": \"His expression shifts to one of mild confusion or disbelief, with furrowed brows and a slight frown.\"}, {\"claim_id\": \"c12\", \"moment\": 4, \"kind\": \"body\", \"text\": \"He continues to sit in the recliner, turning his head towards the right.\"}, {\"claim_id\": \"c13\", \"moment\": 4, \"kind\": \"surroundings\", \"text\": \"The indoor environment with the bookshelf remains unchanged.\"}, {\"claim_id\": \"c14\", \"moment\": 5, \"kind\": \"face\", \"text\": \"He looks more directly forward but still angled to his right, his brow remaining furrowed in thought or skepticism.\"}, {\"claim_id\": \"c15\", \"moment\": 5, \"kind\": \"body\", \"text\": \"He maintains his seated posture in the recliner.\"}, {\"claim_id\": \"c16\", \"moment\": 5, \"kind\": \"surroundings\", \"text\": \"The scene cuts to a different location where he is now standing behind a counter.\"}], \"groups\": [[1], [2], [3], [4], [5]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: The man has his eyes closed.\n- Moment 1: He is sitting upright in a large black recliner chair.\n- Moment 1: In the background, there is a wooden bookshelf filled with books.\n- Moment 2: A male voice asks, 'Are you sure?'\n- Moment 2: His eyes open slightly, looking down and to his right with a questioning expression.\n- Moment 2: He remains seated in the recliner.\n- Moment 2: The setting appears to be indoors, likely a living room.\n- Moment 3: He turns his head further to his right, maintaining a pensive and slightly skeptical expression with raised eyebrows and pursed lips.\n- Moment 3: He stays seated in the same position.\n- Moment 3: The bookshelf and other furniture are still visible in the background.\n- Moment 4: His expression shifts to one of mild confusion or disbelief, with furrowed brows and a slight frown.\n- Moment 4: He continues to sit in the recliner, turning his head towards the right.\n- Moment 4: The indoor environment with the bookshelf remains unchanged.\n- Moment 5: He looks more directly forward but still angled to his right, his brow remaining furrowed in thought or skepticism.\n- Moment 5: He maintains his seated posture in the recliner.\n- Moment 5: The scene cuts to a different location where he is now standing behind a counter.",
+  "predictions": [
+    {
+      "qid": "video_409_0",
+      "reply": "Thinking out loud: The man's eyes are consistently directed toward the speaker, and his facial expressions shift from questioning to skeptical to thoughtful, indicating cognitive processing. His focused gaze, combined with head orientation and subtle changes in expression, suggests active mental engagement rather than disengagement. Therefore, the interpretation that his eyes indicate active listening or thinking is more consistent with the observed behavior.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His focused and engaged eyes do not indicate that he is actively listening or thinking about what he is saying.",
+      "inference_B": "His focused and engaged eyes might indicate that he is actively listening or thinking about what he is saying.",
+      "chosen_interpretation": "His focused and engaged eyes might indicate that he is actively listening or thinking about what he is saying.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_409_1",
+      "reply": "Thinking out loud: The man's slightly open mouth, combined with his furrowed brows and skeptical expression, suggests he is processing information or reacting to a question. Given that he was just asked, \"Are you sure?\" and his expression shows disbelief or confusion, the open mouth is more likely a sign of him being in the middle of forming a response rather than being silent. This makes interpretation B more plausible as it aligns with his engaged and reactive demeanor.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "The slightly open mouth does not suggest that he is either speaking or about to speak.",
+      "inference_B": "The slightly open mouth could suggest that he is either speaking or about to speak.",
+      "chosen_interpretation": "The slightly open mouth could suggest that he is either speaking or about to speak.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_409_2",
+      "reply": "Thinking out loud: The man's facial expressions throughout the clip—such as furrowed brows, pursed lips, and a questioning gaze—indicate deep thought or skepticism rather than anger. His gradual shift from pensive to slightly confused, combined with his head movements and lack of aggressive gestures, supports the idea that he is processing information rather than expressing hostility. Therefore, interpretation B aligns better with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth movements and facial expressions.",
+      "inference_A": "His mouth movements and facial expressions suggest that he is expressing frustration or hostility.",
+      "inference_B": "His mouth movements and facial expressions suggest that he is trying to process or understand what is happening.",
+      "chosen_interpretation": "His mouth movements and facial expressions suggest that he is trying to process or understand what is happening.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_409_3",
+      "reply": "Thinking out loud: The man's side glances are consistently paired with expressions of skepticism, confusion, and contemplation rather than signs of frustration or distraction. His furrowed brows and pursed lips suggest he is processing information or reacting to something unexpected, not that he is annoyed or disengaged. Therefore, interpretation A aligns better with his thoughtful and questioning demeanor.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He frequently looks to the side.",
+      "inference_A": "Looking to the side indicates that he is reacting to something unexpected or concerning.",
+      "inference_B": "Looking to the side suggests that he is feeling frustrated or distracted.",
+      "chosen_interpretation": "Looking to the side indicates that he is reacting to something unexpected or concerning.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_409_4",
+      "reply": "Thinking out loud: The combination of a slightly open mouth and raised eyebrows is commonly recognized as a facial expression associated with surprise or astonishment. Although the man's overall demeanor appears pensive and skeptical, this specific facial cue aligns more closely with interpretation B, as it reflects a momentary reaction to the question posed. The context of the question \"Are you sure?\" further supports that he may be processing unexpected information, making surprise a plausible interpretation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open, and his eyebrows are raised.",
+      "inference_A": "A slightly open mouth and raised eyebrows are not typical indicators of surprise.",
+      "inference_B": "A slightly open mouth and raised eyebrows are typical indicators of surprise.",
+      "chosen_interpretation": "A slightly open mouth and raised eyebrows are typical indicators of surprise.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

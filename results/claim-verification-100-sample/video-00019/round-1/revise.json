@@ -1,0 +1,70 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Well, you are.\"\nFace and body: The woman's mouth opens into a wide smile, showing her teeth. Her eyes crinkle at the corners. Her head tilts slightly to her right. Her right hand moves from her neck to her chin. The man's head turns towards her. His mouth opens slightly.\nRest of the clip: The woman holds a glass of white wine in her left hand. The man holds a glass of green liquid in his right hand. A menu card is on the table in front of the woman. A salt and pepper shaker are on the table. A person walks past in the background.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The woman says, \"Well, you are.\""
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The woman's mouth opens into a wide smile, showing her teeth."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The woman's eyes crinkle at the corners."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The woman's head tilts slightly to her right."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The woman's right hand moves from her neck to her chin."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The man's head turns towards the woman."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The man's mouth opens slightly."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The woman holds a glass of white wine in her left hand."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "The man holds a glass of green liquid in his right hand."
+      },
+      {
+        "claim_id": "r1_c10",
+        "action": "supported",
+        "text": "A menu card is on the table in front of the woman."
+      },
+      {
+        "claim_id": "r1_c11",
+        "action": "supported",
+        "text": "A salt and pepper shaker are on the table."
+      },
+      {
+        "claim_id": "r1_c12",
+        "action": "supported",
+        "text": "A person walks past in the background."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.9600050766021013e-06
+}

@@ -1,0 +1,55 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "I mean I could, but I wouldn't."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "Rachel has her mouth open mid-speech, looking slightly surprised or emphatic."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "Rachel holds a blue mug with both hands while speaking."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "The scene takes place indoors, likely in a bar or restaurant, with other people visible in the background."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "Rachel's expression shifts from surprise to confusion, then to skepticism. Her brow furrows and she looks sideways as if questioning something."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "Rachel maintains her grip on the blue mug, holding it close to her chest."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "A man in a black jacket stands with his back to the camera on the left side of the frame."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

@@ -1,0 +1,19 @@
+{
+  "video": "video_227.mp4",
+  "k": 3,
+  "description": "Speech: \"No, that's not true. That is not true.\"\nFace and body: The man's eyebrows raise and lower. His forehead wrinkles. His eyes look down and then up. His mouth opens and closes. His hands move up and down in front of him.\nRest of the clip: A woman sits next to the man, looking at him.",
+  "final_claims": "- The man says, “No, that's not true. That is not true.”  \n- The man's eyebrows raise.  \n- The man's eyebrows lower.  \n- The man's forehead wrinkles.  \n- The man's eyes look down.  \n- The man's eyes look up.  \n- The man's mouth opens.  \n- The man's mouth closes.  \n- The man's hands move up in front of him.  \n- The man's hands move down in front of him.  \n- A woman sits next to the man.  \n- The woman looks at the man.",
+  "predictions": [
+    {
+      "qid": "video_227_0",
+      "reply": "Thinking out loud: The man is emphatically denying something, with furrowed brows and a tense facial expression, suggesting emotional intensity rather than joy. His animated hand movements, combined with his defensive tone and focused gaze, point more toward strong engagement or passion about the subject than happiness. Therefore, interpretation B aligns better with the context and emotional cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His hands are raised and he is making animated gestures.",
+      "inference_A": "His raised hands and animated gestures indicate that he is expressing joy and enthusiasm.",
+      "inference_B": "His raised hands and animated gestures indicate that he is passionate about the topic he is discussing.",
+      "chosen_interpretation": "His raised hands and animated gestures indicate that he is passionate about the topic he is discussing.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

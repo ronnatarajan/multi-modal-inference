@@ -1,0 +1,79 @@
+{
+  "video": "video_8.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Oh my god."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A blonde woman looks up with her mouth open in surprise while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She holds a white mug in both hands and gestures with her right hand."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "The blonde woman closes her mouth slightly, then opens it again as she continues to speak."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "Her left hand remains holding the mug while her right hand moves expressively."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "face",
+        "text": "The blonde woman's expression shifts from surprised to questioning as she speaks."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "body",
+        "text": "She lowers her gaze towards the man she is talking to, still gesturing with her right hand."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Oh my god.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A blonde woman looks up with her mouth open in surprise while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She holds a white mug in both hands and gestures with her right hand.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The blonde woman closes her mouth slightly, then opens it again as she continues to speak.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"Her left hand remains holding the mug while her right hand moves expressively.\"}, {\"claim_id\": \"c6\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The blonde woman's expression shifts from surprised to questioning as she speaks.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"body\", \"text\": \"She lowers her gaze towards the man she is talking to, still gesturing with her right hand.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Oh my god.\n- Moment 1: A blonde woman looks up with her mouth open in surprise while speaking.\n- Moment 1: She holds a white mug in both hands and gestures with her right hand.\n- Moment 2: The blonde woman closes her mouth slightly, then opens it again as she continues to speak.\n- Moment 2: Her left hand remains holding the mug while her right hand moves expressively.\n- Moment 3: The blonde woman's expression shifts from surprised to questioning as she speaks.\n- Moment 3: She lowers her gaze towards the man she is talking to, still gesturing with her right hand.",
+  "predictions": [
+    {
+      "qid": "video_8_0",
+      "reply": "Thinking out loud: The woman's wide eyes, open mouth, and expressive hand gestures suggest a strong emotional reaction, likely surprise or disbelief, rather than joy. Holding the mug tightly while gesturing with her right hand indicates she is emotionally engaged and possibly taken aback by something. Joyful demeanor typically involves relaxed posture and smiling, which are not evident here.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The way she holds the cup and gestures with her hands.",
+      "inference_A": "The way she holds the cup and gestures with her hands further emphasizes her emotional intensity.",
+      "inference_B": "The way she holds the cup and gestures with her hands reflects her joyful demeanor.",
+      "chosen_interpretation": "The way she holds the cup and gestures with her hands further emphasizes her emotional intensity.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

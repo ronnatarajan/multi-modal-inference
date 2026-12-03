@@ -1,0 +1,60 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the phrase 'Why not?'.\", \"correction\": null, \"claim_id\": \"r4_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised.\", \"correction\": null, \"claim_id\": \"r4_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead shows visible wrinkles.\", \"correction\": null, \"claim_id\": \"r4_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are wide open.\", \"correction\": null, \"claim_id\": \"r4_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open as they speak.\", \"correction\": null, \"claim_id\": \"r4_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are open and moving in a gesturing motion.\", \"correction\": null, \"claim_id\": \"r4_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is angled forward towards the other person.\", \"correction\": null, \"claim_id\": \"r4_c7\"}, {\"action\": \"supported\", \"evidence\": \"Another man is standing directly opposite the speaker, facing them.\", \"correction\": null, \"claim_id\": \"r4_c8\"}, {\"action\": \"supported\", \"evidence\": \"The other man is actively moving his hands while speaking.\", \"correction\": null, \"claim_id\": \"r4_c9\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the phrase 'Why not?'.",
+      "correction": null,
+      "claim_id": "r4_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised.",
+      "correction": null,
+      "claim_id": "r4_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead shows visible wrinkles.",
+      "correction": null,
+      "claim_id": "r4_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide open.",
+      "correction": null,
+      "claim_id": "r4_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open as they speak.",
+      "correction": null,
+      "claim_id": "r4_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are open and moving in a gesturing motion.",
+      "correction": null,
+      "claim_id": "r4_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is angled forward towards the other person.",
+      "correction": null,
+      "claim_id": "r4_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "Another man is standing directly opposite the speaker, facing them.",
+      "correction": null,
+      "claim_id": "r4_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other man is actively moving his hands while speaking.",
+      "correction": null,
+      "claim_id": "r4_c9"
+    }
+  ],
+  "seconds": 19.53624776799552
+}

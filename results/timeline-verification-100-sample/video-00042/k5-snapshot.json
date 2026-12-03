@@ -1,0 +1,101 @@
+{
+  "video": "video_168.mp4",
+  "k": 5,
+  "actual_rounds": 5,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene opens in a living room with a yellow couch, a coffee table, and blinds covering the windows."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "speech",
+        "text": "A woman speaks, saying, 'I've been waiting so long to get on that body.'"
+      },
+      {
+        "claim_id": "c3",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman looks towards the man while speaking."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "body",
+        "text": "She stands with her hands on her hips initially, then moves her hands down to her thighs."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "On-screen text appears: 'special appearance by Elliott Gould as Jack Geller'."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "speech",
+        "text": "The woman continues speaking, saying, 'and Christina Pickles as Judy Geller.'"
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The on-screen text updates to display the second special appearance credit."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "unclear"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene opens in a living room with a yellow couch, a coffee table, and blinds covering the windows.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"A woman speaks, saying, 'I've been waiting so long to get on that body.'\"}, {\"claim_id\": \"c3\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The woman looks towards the man while speaking.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She stands with her hands on her hips initially, then moves her hands down to her thighs.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"On-screen text appears: 'special appearance by Elliott Gould as Jack Geller'.\"}, {\"claim_id\": \"c6\", \"moment\": 3, \"kind\": \"speech\", \"text\": \"The woman continues speaking, saying, 'and Christina Pickles as Judy Geller.'\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"The on-screen text updates to display the second special appearance credit.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"unclear\"}",
+  "final_claims": "- Moment 1 (timing uncertain): The scene opens in a living room with a yellow couch, a coffee table, and blinds covering the windows.\n- Moment 1 (timing uncertain): A woman speaks, saying, 'I've been waiting so long to get on that body.'\n- Moment 2 (timing uncertain): The woman looks towards the man while speaking.\n- Moment 2 (timing uncertain): She stands with her hands on her hips initially, then moves her hands down to her thighs.\n- Moment 2 (timing uncertain): On-screen text appears: 'special appearance by Elliott Gould as Jack Geller'.\n- Moment 3 (timing uncertain): The woman continues speaking, saying, 'and Christina Pickles as Judy Geller.'\n- Moment 3 (timing uncertain): The on-screen text updates to display the second special appearance credit.",
+  "predictions": [
+    {
+      "qid": "video_168_0",
+      "reply": "Thinking out loud: The woman is actively speaking during the clip, as evidenced by her dialogue and the on-screen text appearing in sync with her speech. A slightly open mouth is consistent with ongoing speech rather than deep reflection or sadness, especially given her engaged posture and direct gaze toward the man.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open suggests she is speaking or about to speak.",
+      "inference_B": "Her mouth being slightly open indicates she is lost in thought or reflecting on something sad.",
+      "chosen_interpretation": "Her mouth being slightly open suggests she is speaking or about to speak.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_168_1",
+      "reply": "Thinking out loud: The woman stands with her hands on her hips, a posture often associated with confidence or impatience, and her facial expression appears engaged and expressive. Given that she is delivering lines in what seems to be a comedic or dramatic monologue, her stance and expression are more likely conveying enthusiasm or emphasis rather than tension or disagreement. Therefore, interpretation B is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The way she stands and the expression on her face.",
+      "inference_A": "The way she stands and the expression on her face indicate that she is likely expressing a strong emotion, possibly related to a disagreement or a challenging situation.",
+      "inference_B": "The way she stands and the expression on her face do not indicate that she is likely expressing a strong emotion, possibly related to a disagreement or a challenging situation.",
+      "chosen_interpretation": "The way she stands and the expression on her face do not indicate that she is likely expressing a strong emotion, possibly related to a disagreement or a challenging situation.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_168_2",
+      "reply": "Thinking out loud: The woman's hands-on-hips stance, combined with her direct gaze toward the man and the context of her dialogue, suggests confidence or assertiveness rather than anger. In this scenario, the posture appears more aligned with a playful or self-assured demeanor, especially given the lighthearted tone of the special appearance credits being read. Therefore, interpretation A is more fitting.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman is standing with her hands on her hips.",
+      "inference_A": "This posture is not associated with anger or frustration.",
+      "inference_B": "This posture is associated with anger or frustration.",
+      "chosen_interpretation": "This posture is not associated with anger or frustration.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

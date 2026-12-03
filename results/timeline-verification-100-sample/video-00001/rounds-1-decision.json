@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_6_0",
+      "reply": "Thinking out loud: The woman's smile appears genuine, as it is accompanied by subtle head nods and engaged listening behavior, indicating active participation in the conversation. Her relaxed posture and consistent eye contact with the camera further support the interpretation that she is genuinely happy or at least comfortable in the moment. While people can mask emotions, the context here—combined with her open body language—leans toward authenticity rather than concealment.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman appears to be smiling.",
+      "inference_A": "The smile suggests she is in a relaxed and happy state.",
+      "inference_B": "The smile may be a mask for her sadness.",
+      "chosen_interpretation": "The smile suggests she is in a relaxed and happy state.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_6_1",
+      "reply": "Thinking out loud: The woman is lying in bed propped up by pillows, with her legs covered by a blanket, which are typical indicators of a relaxed and comfortable position. Additionally, her calm facial expressions and gentle nodding further support the idea that she is at ease during the phone conversation. Therefore, the evidence points toward a relaxed posture rather than discomfort.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her head is resting on a pillow and her legs are covered with a blanket.",
+      "inference_A": "Her body language suggests a relaxed and comfortable posture.",
+      "inference_B": "Her body language does not suggest a relaxed and comfortable posture.",
+      "chosen_interpretation": "Her body language suggests a relaxed and comfortable posture.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_6_0",
+      "reply": "Thinking out loud: The woman's smile appears genuine, as it is accompanied by subtle head nods and engaged listening behavior, indicating active participation in the conversation. Her relaxed posture and consistent eye contact with the camera further support the interpretation that she is genuinely happy or at least comfortable in the moment. While people can mask emotions, the context here—combined with her open body language—leans toward authenticity rather than concealment.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The woman appears to be smiling.",
+      "inference_A": "The smile suggests she is in a relaxed and happy state.",
+      "inference_B": "The smile may be a mask for her sadness.",
+      "chosen_interpretation": "The smile suggests she is in a relaxed and happy state.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_6_1",
+      "reply": "Thinking out loud: The woman is lying in bed propped up by pillows, with her legs covered by a blanket, which are typical indicators of a relaxed and comfortable position. Additionally, her calm facial expressions and gentle nodding further support the idea that she is at ease during the phone conversation. Therefore, the evidence points toward a relaxed posture rather than discomfort.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her head is resting on a pillow and her legs are covered with a blanket.",
+      "inference_A": "Her body language suggests a relaxed and comfortable posture.",
+      "inference_B": "Her body language does not suggest a relaxed and comfortable posture.",
+      "chosen_interpretation": "Her body language suggests a relaxed and comfortable posture.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.7584759490564466
+}

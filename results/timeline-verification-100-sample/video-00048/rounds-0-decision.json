@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_208_0",
+      "reply": "Thinking out loud: The woman's furrowed brows and stern expression suggest she is conveying seriousness or concern, especially given her initial appearance of worry and the context of her response. While anger can involve similar facial cues, her overall demeanor and the calm tone of her speech do not indicate hostility. Instead, her expression seems more aligned with earnestness or defensiveness, particularly when she gestures with palms up, which often signals openness or sincerity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions include furrowed brows and a stern look.",
+      "inference_A": "Her facial expressions align with the emotion of anger.",
+      "inference_B": "Her facial expressions do not align with the emotion of anger.",
+      "chosen_interpretation": "Her facial expressions do not align with the emotion of anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_208_1",
+      "reply": "Thinking out loud: Clasping hands in front of the body, especially in a tense or serious conversation, often indicates a defensive or anxious stance. Given that the woman appears concerned and maintains a serious expression, this gesture likely reflects internal tension rather than confidence. Therefore, interpretation B aligns better with the context and emotional tone.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her hands are clasped together in front of her.",
+      "inference_A": "This does not suggest nervousness or anxiety.",
+      "inference_B": "This can suggest nervousness or anxiety.",
+      "chosen_interpretation": "This can suggest nervousness or anxiety.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_208_0",
+      "reply": "Thinking out loud: The woman's furrowed brows and stern expression suggest she is conveying seriousness or concern, especially given her initial appearance of worry and the context of her response. While anger can involve similar facial cues, her overall demeanor and the calm tone of her speech do not indicate hostility. Instead, her expression seems more aligned with earnestness or defensiveness, particularly when she gestures with palms up, which often signals openness or sincerity.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions include furrowed brows and a stern look.",
+      "inference_A": "Her facial expressions align with the emotion of anger.",
+      "inference_B": "Her facial expressions do not align with the emotion of anger.",
+      "chosen_interpretation": "Her facial expressions do not align with the emotion of anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_208_1",
+      "reply": "Thinking out loud: Clasping hands in front of the body, especially in a tense or serious conversation, often indicates a defensive or anxious stance. Given that the woman appears concerned and maintains a serious expression, this gesture likely reflects internal tension rather than confidence. Therefore, interpretation B aligns better with the context and emotional tone.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her hands are clasped together in front of her.",
+      "inference_A": "This does not suggest nervousness or anxiety.",
+      "inference_B": "This can suggest nervousness or anxiety.",
+      "chosen_interpretation": "This can suggest nervousness or anxiety.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.944043580442667
+}

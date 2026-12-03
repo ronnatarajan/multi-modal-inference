@@ -1,0 +1,84 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a female voice saying, 'I feel a spreading warmth through my extremities.'\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"A woman wearing glasses is visible in the frame.\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman with glasses is speaking, and her mouth is open.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman with glasses has her eyebrows raised while speaking.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman with glasses is looking forward and slightly down, with her head tilted forward.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman with glasses has her hands resting on the table in front of her.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman in the floral shirt turns her head to her right to look at the woman with glasses.\", \"correction\": null, \"claim_id\": \"r2_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman in the floral shirt has her hands clasped together on the table.\", \"correction\": null, \"claim_id\": \"r2_c8\"}, {\"action\": \"supported\", \"evidence\": \"A person's arm enters the frame from the right side.\", \"correction\": null, \"claim_id\": \"r2_c9\"}, {\"action\": \"supported\", \"evidence\": \"The arm is holding a bottle with a yellow label.\", \"correction\": null, \"claim_id\": \"r2_c10\"}, {\"action\": \"supported\", \"evidence\": \"The person pours a liquid from the bottle into a shot glass on the table.\", \"correction\": null, \"claim_id\": \"r2_c11\"}, {\"action\": \"supported\", \"evidence\": \"The woman in the floral shirt reaches forward and takes the shot glass from the person.\", \"correction\": null, \"claim_id\": \"r2_c12\"}, {\"action\": \"supported\", \"evidence\": \"The person's arm moves out of the frame after placing the bottle down.\", \"correction\": null, \"claim_id\": \"r2_c13\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains a female voice saying, 'I feel a spreading warmth through my extremities.'",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "A woman wearing glasses is visible in the frame.",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman with glasses is speaking, and her mouth is open.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman with glasses has her eyebrows raised while speaking.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman with glasses is looking forward and slightly down, with her head tilted forward.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman with glasses has her hands resting on the table in front of her.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman in the floral shirt turns her head to her right to look at the woman with glasses.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman in the floral shirt has her hands clasped together on the table.",
+      "correction": null,
+      "claim_id": "r2_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "A person's arm enters the frame from the right side.",
+      "correction": null,
+      "claim_id": "r2_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The arm is holding a bottle with a yellow label.",
+      "correction": null,
+      "claim_id": "r2_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The person pours a liquid from the bottle into a shot glass on the table.",
+      "correction": null,
+      "claim_id": "r2_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman in the floral shirt reaches forward and takes the shot glass from the person.",
+      "correction": null,
+      "claim_id": "r2_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The person's arm moves out of the frame after placing the bottle down.",
+      "correction": null,
+      "claim_id": "r2_c13"
+    }
+  ],
+  "seconds": 32.06433400200331
+}

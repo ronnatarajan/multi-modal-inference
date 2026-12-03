@@ -1,0 +1,230 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The scene clearly shows a kitchen and living area of an apartment.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"A blonde woman is visible standing near the center-left of the frame, looking towards her right.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"She is wearing a red and brown patterned top and a long brown skirt, and her arms are slightly away from her sides.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"A man's voice is heard saying, 'I need a good lie.'\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"A man in a black shirt walks from the background towards the dining table.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The blonde woman turns her head slightly to watch him walk by.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"A man in a red sweater enters from the far right, carrying a cardboard box.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"He looks excitedly into the box he is holding.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"He moves forward while gesturing with his free hand.\", \"correction\": null, \"claim_id\": \"c9\"}, {\"action\": \"supported\", \"evidence\": \"In the background, a woman in a blue dress opens a refrigerator door.\", \"correction\": null, \"claim_id\": \"c10\"}, {\"action\": \"supported\", \"evidence\": \"The man in the red sweater speaks animatedly to the man in the black shirt.\", \"correction\": null, \"claim_id\": \"c11\"}, {\"action\": \"supported\", \"evidence\": \"The man in the black shirt stops walking and turns to listen, then begins speaking back.\", \"correction\": null, \"claim_id\": \"c12\"}, {\"action\": \"supported\", \"evidence\": \"They stand facing each other and gesture during their conversation.\", \"correction\": null, \"claim_id\": \"c13\"}, {\"action\": \"supported\", \"evidence\": \"The blonde woman watches them talk with a curious expression.\", \"correction\": null, \"claim_id\": \"c14\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3], [4]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 3, \"c8\": 3, \"c9\": 3, \"c10\": 3, \"c11\": 4, \"c12\": 4, \"c13\": 4, \"c14\": 4}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The scene clearly shows a kitchen and living area of an apartment.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "A blonde woman is visible standing near the center-left of the frame, looking towards her right.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "She is wearing a red and brown patterned top and a long brown skirt, and her arms are slightly away from her sides.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "A man's voice is heard saying, 'I need a good lie.'",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "A man in a black shirt walks from the background towards the dining table.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The blonde woman turns her head slightly to watch him walk by.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "A man in a red sweater enters from the far right, carrying a cardboard box.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "He looks excitedly into the box he is holding.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "He moves forward while gesturing with his free hand.",
+        "correction": null,
+        "claim_id": "c9"
+      },
+      {
+        "action": "supported",
+        "evidence": "In the background, a woman in a blue dress opens a refrigerator door.",
+        "correction": null,
+        "claim_id": "c10"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the red sweater speaks animatedly to the man in the black shirt.",
+        "correction": null,
+        "claim_id": "c11"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man in the black shirt stops walking and turns to listen, then begins speaking back.",
+        "correction": null,
+        "claim_id": "c12"
+      },
+      {
+        "action": "supported",
+        "evidence": "They stand facing each other and gesture during their conversation.",
+        "correction": null,
+        "claim_id": "c13"
+      },
+      {
+        "action": "supported",
+        "evidence": "The blonde woman watches them talk with a curious expression.",
+        "correction": null,
+        "claim_id": "c14"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 3,
+        "c8": 3,
+        "c9": 3,
+        "c10": 3,
+        "c11": 4,
+        "c12": 4,
+        "c13": 4,
+        "c14": 4
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene takes place in a kitchen and living area of an apartment."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A blonde woman stands near the center-left, looking towards her right with a neutral expression."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "She wears a red and brown patterned top and a long brown skirt, standing still with her arms slightly away from her sides."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "speech",
+          "text": "A man says, 'I need a good lie.'"
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "body",
+          "text": "A man in a black shirt walks from the background toward the dining table."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "face",
+          "text": "The blonde woman turns her head slightly to watch him walk by."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 3,
+          "kind": "body",
+          "text": "Another man wearing a red sweater enters from the far right, carrying a cardboard box."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 3,
+          "kind": "face",
+          "text": "He looks excitedly into the box he is holding."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "body",
+          "text": "He moves forward while gesturing with his free hand."
+        },
+        {
+          "claim_id": "c10",
+          "moment": 3,
+          "kind": "surroundings",
+          "text": "In the background, a woman in a blue dress opens a refrigerator door."
+        },
+        {
+          "claim_id": "c11",
+          "moment": 4,
+          "kind": "speech",
+          "text": "The man in the red sweater speaks animatedly to the man in the black shirt."
+        },
+        {
+          "claim_id": "c12",
+          "moment": 4,
+          "kind": "face",
+          "text": "The man in the black shirt stops walking and turns to listen, then begins speaking back."
+        },
+        {
+          "claim_id": "c13",
+          "moment": 4,
+          "kind": "body",
+          "text": "They stand facing each other and gesture during their conversation."
+        },
+        {
+          "claim_id": "c14",
+          "moment": 4,
+          "kind": "face",
+          "text": "The blonde woman watches them talk with a curious expression."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 39.18190712435171
+}

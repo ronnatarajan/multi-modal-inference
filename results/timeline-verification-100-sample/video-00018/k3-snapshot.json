@@ -1,0 +1,129 @@
+{
+  "video": "video_52.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Fine. We don't have to have a roommate agreement meeting if you don't want to."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man wearing glasses looks down and then up while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands behind a counter filled with food items like sandwiches and condiments."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place in a kitchen area of an apartment. A Batman statue sits on top of a microwave next to a Rubik's cube."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "A different man with short brown hair stands still, looking off-camera with his mouth slightly open."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He wears a blue t-shirt over a long-sleeved brown shirt and khaki pants."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene cuts to a living room. The man stands near a door with a dartboard on it. A bookshelf filled with books and various figurines is visible behind him. On-screen text appears: 'producer Anthony Del Broccolo'."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "speech",
+        "text": "I'm going to go get my laptop."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "face",
+        "text": "The man turns his head from side to side while speaking."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "body",
+        "text": "He begins walking forward towards the camera."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The on-screen text remains visible as he walks through the living room."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "The man stops walking and turns his head to the right."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 4,
+        "kind": "surroundings",
+        "text": "The on-screen text disappears. In the background, two other people are now visible sitting at a table."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Fine. We don't have to have a roommate agreement meeting if you don't want to.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man wearing glasses looks down and then up while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man stands behind a counter filled with food items like sandwiches and condiments.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place in a kitchen area of an apartment. A Batman statue sits on top of a microwave next to a Rubik's cube.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"A different man with short brown hair stands still, looking off-camera with his mouth slightly open.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He wears a blue t-shirt over a long-sleeved brown shirt and khaki pants.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The scene cuts to a living room. The man stands near a door with a dartboard on it. A bookshelf filled with books and various figurines is visible behind him. On-screen text appears: 'producer Anthony Del Broccolo'.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"speech\", \"text\": \"I'm going to go get my laptop.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The man turns his head from side to side while speaking.\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"body\", \"text\": \"He begins walking forward towards the camera.\"}, {\"claim_id\": \"c11\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"The on-screen text remains visible as he walks through the living room.\"}, {\"claim_id\": \"c12\", \"moment\": 4, \"kind\": \"body\", \"text\": \"The man stops walking and turns his head to the right.\"}, {\"claim_id\": \"c13\", \"moment\": 4, \"kind\": \"surroundings\", \"text\": \"The on-screen text disappears. In the background, two other people are now visible sitting at a table.\"}], \"groups\": [[1], [2], [3], [4]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Fine. We don't have to have a roommate agreement meeting if you don't want to.\n- Moment 1: A man wearing glasses looks down and then up while speaking.\n- Moment 1: The man stands behind a counter filled with food items like sandwiches and condiments.\n- Moment 1: The scene takes place in a kitchen area of an apartment. A Batman statue sits on top of a microwave next to a Rubik's cube.\n- Moment 2: A different man with short brown hair stands still, looking off-camera with his mouth slightly open.\n- Moment 2: He wears a blue t-shirt over a long-sleeved brown shirt and khaki pants.\n- Moment 2: The scene cuts to a living room. The man stands near a door with a dartboard on it. A bookshelf filled with books and various figurines is visible behind him. On-screen text appears: 'producer Anthony Del Broccolo'.\n- Moment 3: I'm going to go get my laptop.\n- Moment 3: The man turns his head from side to side while speaking.\n- Moment 3: He begins walking forward towards the camera.\n- Moment 3: The on-screen text remains visible as he walks through the living room.\n- Moment 4: The man stops walking and turns his head to the right.\n- Moment 4: The on-screen text disappears. In the background, two other people are now visible sitting at a table.",
+  "predictions": [
+    {
+      "qid": "video_52_0",
+      "reply": "Thinking out loud: The speaker's expression becomes more neutral with a slight smile, which typically signals comfort or ease in social interactions. Given the context of casual conversation and the lack of aggressive or tense body language, the expression is more likely to reflect genuine contentment rather than masking negative emotions.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's expression becomes more neutral, with a slight smile.",
+      "inference_A": "The neutral expression with a slight smile suggests a sense of contentment or satisfaction with the conversation.",
+      "inference_B": "The neutral expression with a slight smile indicates that the speaker is masking their true feelings of disgust or anger.",
+      "chosen_interpretation": "The neutral expression with a slight smile suggests a sense of contentment or satisfaction with the conversation.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_52_1",
+      "reply": "Thinking out loud: The speaker's mouth is open, but their overall expression appears neutral and they are speaking in a calm, conversational tone. There are no signs of tension or negative emotion in their facial muscles or body language, which makes it unlikely they are expressing disgust or anger. The context of the conversation also suggests a casual, cooperative tone rather than one of frustration or negativity.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's mouth is open.",
+      "inference_A": "The open mouth and facial expression appearing neutral or slightly positive indicate that they are likely feeling joy or contentment.",
+      "inference_B": "The open mouth and facial expression indicate that the speaker is likely expressing disgust or anger.",
+      "chosen_interpretation": "The open mouth and facial expression appearing neutral or slightly positive indicate that they are likely feeling joy or contentment.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

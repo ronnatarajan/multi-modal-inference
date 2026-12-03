@@ -1,0 +1,4 @@
+{
+  "description": "Speech: \"I do not have feelings for Rachel, okay?\"\nFace and body: The man's eyebrows raise and lower. His forehead wrinkles. His eyes look toward the woman. His mouth opens and closes. His right hand holds a grey jacket on his shoulder. His left hand moves outward and then back toward his body.\nRest of the clip: A woman with blonde hair is partially visible on the left side of the frame.",
+  "assertions": "- The man says, \"I do not have feelings for Rachel, okay?\"  \n- The man's eyebrows raise.  \n- The man's eyebrows lower.  \n- The man's forehead wrinkles.  \n- The man's eyes look toward the woman.  \n- The man's mouth opens.  \n- The man's mouth closes.  \n- The man's right hand holds a grey jacket on his shoulder.  \n- The man's left hand moves outward.  \n- The man's left hand moves back toward his body.  \n- A woman with blonde hair is partially visible on the left side of the frame."
+}

@@ -1,0 +1,102 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a male voice saying, 'No. No, I'm just tired.'\", \"correction\": null, \"claim_id\": \"r4_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised while speaking.\", \"correction\": null, \"claim_id\": \"r4_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead is smooth and not wrinkled.\", \"correction\": null, \"claim_id\": \"r4_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are open and visible.\", \"correction\": null, \"claim_id\": \"r4_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are directed forward, looking towards the right side of the frame.\", \"correction\": null, \"claim_id\": \"r4_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is open as he articulates the words.\", \"correction\": null, \"claim_id\": \"r4_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's head turns slightly to his right (camera left) while speaking.\", \"correction\": null, \"claim_id\": \"r4_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's arms are hanging down at his sides.\", \"correction\": null, \"claim_id\": \"r4_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are clearly visible inside his pockets.\", \"correction\": null, \"claim_id\": \"r4_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is upright and not slouched.\", \"correction\": null, \"claim_id\": \"r4_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's legs are together and not apart.\", \"correction\": null, \"claim_id\": \"r4_c11\"}, {\"action\": \"supported\", \"evidence\": \"The camera pans to the right, revealing more of the room.\", \"correction\": null, \"claim_id\": \"r4_c12\"}, {\"action\": \"supported\", \"evidence\": \"The scene is a furnished living room.\", \"correction\": null, \"claim_id\": \"r4_c13\"}, {\"action\": \"supported\", \"evidence\": \"A yellow couch is visible in the background.\", \"correction\": null, \"claim_id\": \"r4_c14\"}, {\"action\": \"supported\", \"evidence\": \"An acoustic guitar is leaning against the wall.\", \"correction\": null, \"claim_id\": \"r4_c15\"}, {\"action\": \"supported\", \"evidence\": \"A poster is hanging on the wall in the background.\", \"correction\": null, \"claim_id\": \"r4_c16\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains a male voice saying, 'No. No, I'm just tired.'",
+      "correction": null,
+      "claim_id": "r4_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised while speaking.",
+      "correction": null,
+      "claim_id": "r4_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead is smooth and not wrinkled.",
+      "correction": null,
+      "claim_id": "r4_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are open and visible.",
+      "correction": null,
+      "claim_id": "r4_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are directed forward, looking towards the right side of the frame.",
+      "correction": null,
+      "claim_id": "r4_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is open as he articulates the words.",
+      "correction": null,
+      "claim_id": "r4_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's head turns slightly to his right (camera left) while speaking.",
+      "correction": null,
+      "claim_id": "r4_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's arms are hanging down at his sides.",
+      "correction": null,
+      "claim_id": "r4_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are clearly visible inside his pockets.",
+      "correction": null,
+      "claim_id": "r4_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is upright and not slouched.",
+      "correction": null,
+      "claim_id": "r4_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's legs are together and not apart.",
+      "correction": null,
+      "claim_id": "r4_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The camera pans to the right, revealing more of the room.",
+      "correction": null,
+      "claim_id": "r4_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The scene is a furnished living room.",
+      "correction": null,
+      "claim_id": "r4_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "A yellow couch is visible in the background.",
+      "correction": null,
+      "claim_id": "r4_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "An acoustic guitar is leaning against the wall.",
+      "correction": null,
+      "claim_id": "r4_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "A poster is hanging on the wall in the background.",
+      "correction": null,
+      "claim_id": "r4_c16"
+    }
+  ],
+  "seconds": 34.886814098004834
+}

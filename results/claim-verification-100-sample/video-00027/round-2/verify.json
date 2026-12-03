@@ -1,0 +1,60 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth moves as she speaks, and the audio confirms the words 'I'm just cleaning up.'\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's head is initially turned to her right, then she turns it to her left.\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth opens and her lips move in sync with her speech.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are initially looking forward, then she looks down.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"Her hands are seen moving up and down the handle of the broom.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"Her torso rotates slightly to her left.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"She is holding the broom throughout the clip.\", \"correction\": null, \"claim_id\": \"r2_c7\"}, {\"action\": \"supported\", \"evidence\": \"After looking forward, she looks down and then shifts her gaze to the left.\", \"correction\": null, \"claim_id\": \"r2_c8\"}, {\"action\": \"supported\", \"evidence\": \"Her hands are seen adjusting their grip on the broom handle.\", \"correction\": null, \"claim_id\": \"r2_c9\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth moves as she speaks, and the audio confirms the words 'I'm just cleaning up.'",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's head is initially turned to her right, then she turns it to her left.",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth opens and her lips move in sync with her speech.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are initially looking forward, then she looks down.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "Her hands are seen moving up and down the handle of the broom.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "Her torso rotates slightly to her left.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "She is holding the broom throughout the clip.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "After looking forward, she looks down and then shifts her gaze to the left.",
+      "correction": null,
+      "claim_id": "r2_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "Her hands are seen adjusting their grip on the broom handle.",
+      "correction": null,
+      "claim_id": "r2_c9"
+    }
+  ],
+  "seconds": 22.348156277999806
+}

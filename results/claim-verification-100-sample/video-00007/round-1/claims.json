@@ -1,0 +1,46 @@
+{
+  "raw": "{\n  \"r1_c1\": \"audio_visual\",\n  \"r1_c2\": \"visual\",\n  \"r1_c3\": \"visual\",\n  \"r1_c4\": \"visual\",\n  \"r1_c5\": \"visual\",\n  \"r1_c6\": \"visual\",\n  \"r1_c7\": \"visual\",\n  \"r1_c8\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "text": "The speaker says, “Oh, thank God.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r1_c2",
+      "text": "The speaker’s head is slightly tilted forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c3",
+      "text": "The speaker’s eyes are open and looking down and to the right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c4",
+      "text": "The speaker’s mouth is slightly open, then closes, then opens again as she speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c5",
+      "text": "The speaker’s eyebrows are raised slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c6",
+      "text": "The speaker’s torso is upright.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c7",
+      "text": "The speaker’s arms are at her sides.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c8",
+      "text": "The speaker remains in the same position throughout the clip.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.949422867037356
+}

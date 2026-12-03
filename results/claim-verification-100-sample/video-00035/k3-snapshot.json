@@ -1,0 +1,30 @@
+{
+  "video": "video_112.mp4",
+  "k": 3,
+  "description": "Speech: \"Look, um, about what happened earlier...\"\nFace and body: The speaker's eyebrows are slightly raised and drawn together. Her forehead is smooth. Her eyes are open and looking forward. Her nose is visible and remains still. Her cheeks are slightly puffed. Her mouth is slightly open and her lips are parted. Her head is tilted slightly forward. Her arms are bent at the elbows and held close to her body. Her hands are not visible.\nRest of the clip: The camera pans to the right, showing a shelf with various items.",
+  "final_claims": "- The speaker says, \"Look, um, about what happened earlier...\"\n- The speaker's eyebrows are slightly raised.  \n- The speaker's eyebrows are drawn together.  \n- The speaker's forehead is smooth.  \n- The speaker's eyes are open.  \n- The speaker's eyes are looking forward.  \n- The speaker's nose is visible.  \n- The speaker's nose remains still.  \n- The speaker's cheeks are slightly puffed.  \n- The speaker's mouth is slightly open.  \n- The speaker's lips are parted.  \n- The speaker's head is tilted slightly forward.  \n- The speaker's arms are bent at the elbows.  \n- The speaker's arms are held close to her body.  \n- The speaker's hands are not visible.  \n- The camera pans to the right.  \n- The camera shows a shelf with various items.",
+  "predictions": [
+    {
+      "qid": "video_112_0",
+      "reply": "Thinking out loud: The speaker is actively saying, \"Look, um, about what happened earlier...\" which indicates she is in the middle of speaking. A slightly open mouth is consistent with ongoing speech, especially when combined with other cues like parted lips and forward head tilt. Therefore, interpretation A aligns better with the observed context.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "inference_B": "Her mouth being slightly open does not suggest that she is in the middle of speaking.",
+      "chosen_interpretation": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_112_1",
+      "reply": "Thinking out loud: The speaker's arms are held close to her body and her head is slightly tilted forward, which often indicates a more reserved or cautious stance rather than openness or enthusiasm. Additionally, her mouth is only slightly open and her cheeks are slightly puffed, suggesting hesitation rather than energetic expression. These cues align more with uncertainty or nervousness than with passion.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The slight movement of her mouth and the way she holds her body.",
+      "inference_A": "The slight movement of her mouth and the way she holds her body do not suggest that she is passionate about the topic she is discussing.",
+      "inference_B": "The slight movement of her mouth and the way she holds her body suggest that she is passionate about the topic she is discussing.",
+      "chosen_interpretation": "The slight movement of her mouth and the way she holds her body do not suggest that she is passionate about the topic she is discussing.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

@@ -93,7 +93,10 @@ def make_handler(state):
                 self.wfile.write(body)
             elif path == "/api/state":
                 self.send_json({"name": state["name"], "order": state["order"], "clips": state["clips"],
+                                "review": state["research"] is not None,
                                 "labels": state["labels"], "file": str(state["out"].relative_to(ROOT))})
+            elif path == "/api/research" and state["research"] is not None:
+                self.send_json(state["research"])
             elif path.startswith("/video/"):
                 self.send_video(path[len("/video/"):])
             else:
@@ -168,6 +171,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--name", required=True, help="your name; labels go to labels/<claims file>__<name>.jsonl")
     ap.add_argument("--claims", required=True, help="e.g. results/annotation/baseline_assertions.csv")
+    ap.add_argument("--research", type=Path, help="Enable results review with matching .research.json")
     ap.add_argument("--videos", default=str(ROOT / "data/test100/videos"))
     ap.add_argument("--port", type=int, default=8577)
     ap.add_argument("--clips", default="", help="only clips A to B in claims-file order, 1-based inclusive, e.g. 1:20")
@@ -180,6 +184,21 @@ def main():
         a, b = (int(x) for x in args.clips.split(":"))
         order = order[a - 1:b]
         clips = {v: clips[v] for v in order}
+    research = None
+    if args.research:
+        bundle = json.loads(args.research.read_text())
+        if bundle["claims_file"] != claims_path.name:
+            ap.error("Research bundle does not match the claims CSV")
+        research = {}
+        for video in order:
+            snapshot = bundle["videos"].get(video)
+            if snapshot is None:
+                ap.error(f"Research bundle has no snapshot for {video}")
+            assertions = [line.strip()[2:].strip() for line in snapshot["final_claims"].splitlines()
+                          if line.strip().startswith("- ")]
+            if assertions != [claim["text"] for claim in clips[video]]:
+                ap.error(f"Research assertions differ from the CSV for {video}")
+            research[video] = snapshot["predictions"]
     videos = Path(args.videos)
     missing = [v for v in order if not (videos / v).exists()]
     if missing:
@@ -191,7 +210,7 @@ def main():
     state = {"name": name, "order": order, "clips": clips, "videos": videos, "out": out,
              "token": secrets.token_urlsafe(9),
              "ids": {c["id"]: v for v, cs in clips.items() for c in cs},
-             "labels": load_labels(out), "lock": threading.Lock()}
+             "labels": load_labels(out), "research": research, "lock": threading.Lock()}
 
     for port in range(args.port, args.port + 20):
         try:
@@ -251,16 +270,42 @@ video{width:100%;max-height:70vh;background:#000;border-radius:8px}
 <div class="keys"><kbd>&uarr;</kbd><kbd>&darr;</kbd> claim &nbsp; <kbd>1</kbd> supported &nbsp; <kbd>2</kbd> contradicted &nbsp;
 <kbd>0</kbd> clear &nbsp; <kbd>Space</kbd> play/pause &nbsp; <kbd>r</kbd> replay &nbsp; <kbd>n</kbd>/<kbd>p</kbd> next/prev clip</div>
 <div class="keys">Supported = you can see/hear it in the clip. Contradicted = the clip shows otherwise, or it isn't there.</div>
-<div class="keys" id="file"></div></section>
+<div class="keys" id="file"></div>
+<details id="review" hidden><summary>Review results</summary><div id="research"></div></details></section>
 <section class="right" id="claims"></section></main>
 <script>
 const KEYS={"1":"supported","2":"contradicted"};let S,ci=0,sel=0,pending=0;
 const $=id=>document.getElementById(id);
+let research;
+function showResearch(){
+ const panel=$("research");
+ panel.replaceChildren();
+ for(const row of research?.[S.order[ci]] || []){
+  const question=document.createElement("div");
+  const heading=document.createElement("h3");
+  heading.textContent=row.qid;
+  question.append(heading);
+  for(const line of [row.fact, "A. "+row.inference_A, "B. "+row.inference_B,
+      "Chosen: "+(row.pred ? row.pred+". "+row.chosen_interpretation : "Unparseable"),
+      row.reply]){
+   const paragraph=document.createElement("p");
+   paragraph.textContent=line;
+   question.append(paragraph);
+  }
+  panel.append(question);
+ }
+}
+$("review").addEventListener("toggle",async ()=>{
+ if(!$("review").open || !S.review)return;
+ research ??= await (await fetch("api/research")).json();
+ showResearch();
+});
 async function load(){S=await (await fetch("api/state")).json();$("who").textContent="· "+S.name;$("file").textContent="Saving to "+S.file;
- ci=Math.max(0,firstTodo());render(true)}
+ $("review").hidden=!S.review;ci=Math.max(0,firstTodo());render(true)}
 function done(v){return S.clips[v].every(c=>S.labels[c.id])}
 function firstTodo(){return S.order.findIndex(v=>!done(v))}
 function render(newClip){const v=S.order[ci];
+ if(newClip && $("review").open)showResearch();
  if(newClip){$("vid").src="video/"+encodeURIComponent(v);sel=Math.max(0,S.clips[v].findIndex(c=>!S.labels[c.id]))}
  $("clip").innerHTML=S.order.map((x,i)=>{const cs=S.clips[x],n=cs.filter(c=>S.labels[c.id]).length;
   return `<option value="${i}"${i==ci?" selected":""}>${n==cs.length?"✓ ":""}${x} (${n}/${cs.length})</option>`}).join("");

@@ -1,0 +1,66 @@
+{
+  "raw": "{\n  \"r5_c1\": \"audio_visual\",\n  \"r5_c2\": \"visual\",\n  \"r5_c3\": \"visual\",\n  \"r5_c4\": \"visual\",\n  \"r5_c5\": \"visual\",\n  \"r5_c6\": \"visual\",\n  \"r5_c7\": \"visual\",\n  \"r5_c8\": \"visual\",\n  \"r5_c9\": \"visual\",\n  \"r5_c10\": \"visual\",\n  \"r5_c11\": \"visual\",\n  \"r5_c12\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "text": "The woman says, \"Well, you are.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r5_c2",
+      "text": "The woman's mouth opens into a wide smile, showing her teeth.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c3",
+      "text": "The woman's eyes crinkle at the corners.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c4",
+      "text": "The woman's head tilts slightly to her right.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c5",
+      "text": "The woman's right hand moves from her neck to her chin.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c6",
+      "text": "The man's head turns towards the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c7",
+      "text": "The man's mouth opens slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c8",
+      "text": "The woman holds a glass of white wine in her left hand.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c9",
+      "text": "The man holds a glass of green liquid in his right hand.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c10",
+      "text": "A menu card is on the table in front of the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c11",
+      "text": "A salt and pepper shaker are on the table.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c12",
+      "text": "A person walks past in the background.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 4.446750764000171
+}

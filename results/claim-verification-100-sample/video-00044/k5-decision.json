@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_177_0",
+      "reply": "Thinking out loud: The man's eyebrows are frequently raised, which is a common nonverbal cue associated with expressing surprise or interest. Given that he is saying \"Thank you\" in a context where he may be reacting to something unexpected or appreciating a gesture, the raised eyebrows likely signal genuine interest or mild surprise rather than being unrelated to his emotional state.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often raised.",
+      "inference_A": "The raised eyebrows indicate surprise or interest.",
+      "inference_B": "The raised eyebrows do not indicate surprise or interest.",
+      "chosen_interpretation": "The raised eyebrows indicate surprise or interest.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_177_0",
+      "reply": "Thinking out loud: The man's eyebrows are frequently raised, which is a common nonverbal cue associated with expressing surprise or interest. Given that he is saying \"Thank you\" in a context where he may be reacting to something unexpected or appreciating a gesture, the raised eyebrows likely signal genuine interest or mild surprise rather than being unrelated to his emotional state.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often raised.",
+      "inference_A": "The raised eyebrows indicate surprise or interest.",
+      "inference_B": "The raised eyebrows do not indicate surprise or interest.",
+      "chosen_interpretation": "The raised eyebrows indicate surprise or interest.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 3.6245681589934975
+}

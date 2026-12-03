@@ -1,0 +1,78 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman is seen speaking, and her mouth movements are synchronized with the audio of her saying the line.\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman raises both hands with her palms facing forward, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman lowers both hands after raising them, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman gestures with her right hand while speaking, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth opens and closes as she speaks, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows move up and down as she speaks, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The woman's torso remains mostly still while her arms and hands move, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms and hands move as she speaks, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c8\"}, {\"action\": \"supported\", \"evidence\": \"The man stands with his hands in his pockets, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c9\"}, {\"action\": \"supported\", \"evidence\": \"The man looks at the woman while she is speaking, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c10\"}, {\"action\": \"supported\", \"evidence\": \"The camera zooms in on the woman's face, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c11\"}, {\"action\": \"supported\", \"evidence\": \"The woman continues to speak while the camera is zoomed in on her face, as seen in the video.\", \"correction\": null, \"claim_id\": \"r1_c12\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman is seen speaking, and her mouth movements are synchronized with the audio of her saying the line.",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman raises both hands with her palms facing forward, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman lowers both hands after raising them, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman gestures with her right hand while speaking, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth opens and closes as she speaks, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows move up and down as she speaks, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's torso remains mostly still while her arms and hands move, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's arms and hands move as she speaks, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man stands with his hands in his pockets, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man looks at the woman while she is speaking, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The camera zooms in on the woman's face, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman continues to speak while the camera is zoomed in on her face, as seen in the video.",
+      "correction": null,
+      "claim_id": "r1_c12"
+    }
+  ],
+  "seconds": 32.692925768998975
+}

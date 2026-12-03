@@ -1,0 +1,19 @@
+{
+  "video": "video_193.mp4",
+  "k": 5,
+  "description": "Speech: \"So you know, like, if it was like one and fifty dollars.\"\nFace and body: The speaker's eyebrows are raised and furrowed. Her forehead is wrinkled. Her eyes are wide and looking forward. Her mouth is open and her lips are parted. Her right hand is raised and moving, her left hand is on her hip. Her torso is leaning forward.\nRest of the clip: A woman with blonde hair is sitting next to the speaker, looking at her.",
+  "final_claims": "- The speaker says, \"So you know, like, if it was like one and fifty dollars.\"\n- The speaker's eyebrows are raised.\n- The speaker's eyebrows are furrowed.\n- The speaker's forehead is wrinkled.\n- The speaker's eyes are wide.\n- The speaker's eyes are looking forward.\n- The speaker's mouth is open.\n- The speaker's lips are parted.\n- The speaker's right hand is raised.\n- The speaker's right hand is moving.\n- The speaker's left hand is on her hip.\n- The speaker's torso is leaning forward.\n- A woman with blonde hair is sitting next to the speaker.\n- The blonde-haired woman is looking at the speaker.",
+  "predictions": [
+    {
+      "qid": "video_193_0",
+      "reply": "Thinking out loud: The combination of furrowed eyebrows, wrinkled forehead, and tense facial expression suggests discomfort or frustration rather than joy or surprise. While wide eyes and an open mouth can indicate surprise, the tension in her face and forward-leaning posture align more closely with emotional intensity associated with anger. The hand-on-hip stance and active hand movement further support a confrontational or agitated state.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The overall body language and facial expression indicate that she is feeling surprised or joyful.",
+      "inference_B": "The overall body language and facial expression indicate that she is feeling anger.",
+      "chosen_interpretation": "The overall body language and facial expression indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

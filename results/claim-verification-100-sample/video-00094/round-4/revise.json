@@ -1,0 +1,45 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Are you sure?\"\nFace and body: The man's head turns slightly to his right. His eyebrows raise and lower. His eyes look to his right. His mouth opens slightly and then closes. His head turns back to the front.\nRest of the clip: The scene changes to a different man sitting at a table.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The speaker says, \"Are you sure?\""
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The man's head turns slightly to his right."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The man's eyebrows raise and lower."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The man's eyes look to his right."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The man's mouth opens slightly and then closes."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The man's head turns back to the front."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The scene changes to a different man sitting at a table."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.0320003386586905e-06
+}

@@ -1,0 +1,75 @@
+{
+  "video": "video_419.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Scared happy."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man in a red shirt smiles while looking at someone off-screen."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The same man raises his right hand in a gesture of explanation or uncertainty."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man in the red shirt maintains his smile and continues gesturing with his open palm facing upwards."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "He then brings his right hand down from its raised position."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Scared happy.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man in a red shirt smiles while looking at someone off-screen.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The same man raises his right hand in a gesture of explanation or uncertainty.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man in the red shirt maintains his smile and continues gesturing with his open palm facing upwards.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He then brings his right hand down from its raised position.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Scared happy.\n- Moment 1: A man in a red shirt smiles while looking at someone off-screen.\n- Moment 1: The same man raises his right hand in a gesture of explanation or uncertainty.\n- Moment 2: The man in the red shirt maintains his smile and continues gesturing with his open palm facing upwards.\n- Moment 2: He then brings his right hand down from its raised position.",
+  "predictions": [
+    {
+      "qid": "video_419_0",
+      "reply": "Thinking out loud: Raised eyebrows are commonly associated with engagement, surprise, or enthusiasm, especially when paired with a smile and open hand gestures. Given that the man is smiling and using expressive hand movements, his raised eyebrows likely indicate active involvement and positive emotion rather than disengagement.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His eyebrows are raised.",
+      "inference_A": "His raised eyebrows do not suggest that he is engaged or possibly excited or enthusiastic about the topic of discussion.",
+      "inference_B": "His raised eyebrows suggest that he is engaged and possibly excited or enthusiastic about the topic of discussion.",
+      "chosen_interpretation": "His raised eyebrows suggest that he is engaged and possibly excited or enthusiastic about the topic of discussion.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_419_1",
+      "reply": "Thinking out loud: The man is smiling and using open, explanatory hand gestures, which suggests a positive or engaged emotional state. While wide eyes can signal fear, in this context they align more with surprise or interest, especially since he appears relaxed and not tense.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are wide open.",
+      "inference_A": "His wide-open eyes could indicate surprise or interest.",
+      "inference_B": "His wide-open eyes indicate fear or anxiety.",
+      "chosen_interpretation": "His wide-open eyes could indicate surprise or interest.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

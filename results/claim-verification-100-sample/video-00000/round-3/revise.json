@@ -1,0 +1,60 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"No. Those first two windows, that's the\"\nFace and body: The woman's eyebrows raise slightly as she begins to speak. Her mouth opens to form the word \"no.\" Her right hand moves from her chest to her left shoulder, then her left hand moves to her right shoulder. Her head turns slightly to her right as she continues speaking.\nRest of the clip: The man stands behind the woman, looking forward with a neutral expression. The woman continues to gesture with her hands towards her shoulders.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The woman says, “No. Those first two windows, that’s the.”"
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows raise slightly as she begins to speak."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The woman's mouth opens to form the word “no.”"
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The woman's right hand moves from her chest to her left shoulder."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The woman's left hand moves to her right shoulder."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The woman's head turns slightly to her right as she continues speaking."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The woman continues to gesture with her hands toward her shoulders."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The man stands behind the woman."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The man looks forward."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The man has a neutral expression."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 3.3117830753326416e-06
+}

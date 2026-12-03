@@ -1,0 +1,19 @@
+{
+  "video": "video_177.mp4",
+  "k": 3,
+  "description": "Speech: \"Thank you.\"\nFace and body: The man's eyebrows raise and lower. His forehead wrinkles. His eyes look forward and then shift slightly. His mouth opens and closes. His head moves slightly. His hands hold a white object.\nRest of the clip: A woman with blonde curly hair stands with her back to the camera.",
+  "final_claims": "- The man says, \"Thank you.\"\n- The man's eyebrows raise and lower.  \n- The man's forehead wrinkles.  \n- The man's eyes look forward and then shift slightly.  \n- The man's mouth opens and closes.  \n- The man's head moves slightly.  \n- The man's hands hold a white object.  \n- A woman with blonde curly hair stands with her back to the camera.",
+  "predictions": [
+    {
+      "qid": "video_177_0",
+      "reply": "Thinking out loud: The man's eyebrows are frequently raised, which is a common nonverbal cue associated with expressing surprise or interest. Given that he is saying \"Thank you\" in a context where he may be reacting to something unexpected or appreciating a gesture, the raised eyebrows likely signal genuine interest or mild surprise rather than being unrelated to his emotional state.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often raised.",
+      "inference_A": "The raised eyebrows indicate surprise or interest.",
+      "inference_B": "The raised eyebrows do not indicate surprise or interest.",
+      "chosen_interpretation": "The raised eyebrows indicate surprise or interest.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

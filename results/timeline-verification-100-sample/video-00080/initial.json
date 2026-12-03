@@ -1,0 +1,38 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Holy moly, are we in a pickle now?\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A man with dark hair looks down and then up towards his right while speaking.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man stands still, wearing a grey suit jacket over a light blue collared shirt and a striped tie.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"In the background, there is a brown door with metal studs and a silver doorknob. To the right of the frame, the back of a woman with long blonde wavy hair is visible.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Holy moly, are we in a pickle now?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with dark hair looks down and then up towards his right while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands still, wearing a grey suit jacket over a light blue collared shirt and a striped tie."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a brown door with metal studs and a silver doorknob. To the right of the frame, the back of a woman with long blonde wavy hair is visible."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 16.124971406999975
+}

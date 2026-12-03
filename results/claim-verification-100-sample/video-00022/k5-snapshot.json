@@ -1,0 +1,19 @@
+{
+  "video": "video_64.mp4",
+  "k": 5,
+  "description": "Speech: \"No, it's not. It's second.\"\nFace and body: The woman's eyebrows are raised. Her eyes are open. Her mouth is open as she speaks. Her hands are open and palms up. Her arms are extended out to her sides.\nRest of the clip: A man in a blue sweatshirt stands with his back to the camera, facing the woman. In the background, a man pushes a child on a swing.",
+  "final_claims": "- The woman says, “No, it’s not. It’s second.”  \n- The woman’s eyebrows are raised.  \n- The woman’s eyes are open.  \n- The woman’s mouth is open as she speaks.  \n- The woman’s hands are open with palms up.  \n- The woman’s arms are extended out to her sides.  \n- A man in a blue sweatshirt stands with his back to the camera.  \n- The man in the blue sweatshirt is facing the woman.  \n- In the background, a man pushes a child on a swing.",
+  "predictions": [
+    {
+      "qid": "video_64_0",
+      "reply": "Thinking out loud: The woman’s open hands, combined with her raised eyebrows and extended arms, suggest a gesture of openness and sincerity. While intensity can be conveyed through body language, the overall posture here appears more aligned with openness and a desire to connect rather than assertiveness or forcefulness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has open hands.",
+      "inference_A": "Her open hands suggest that she is expressing herself with some intensity.",
+      "inference_B": "Her open hands indicate a sense of vulnerability or a desire for connection.",
+      "chosen_interpretation": "Her open hands indicate a sense of vulnerability or a desire for connection.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

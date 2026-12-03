@@ -1,0 +1,41 @@
+{
+  "video": "video_359.mp4",
+  "k": 5,
+  "description": "Speech: \"No, no, no, no, we are done here.\"\nFace and body: The man's eyebrows raise and his forehead furrows as he speaks. His eyes widen slightly. His mouth opens as he begins to speak and then closes as he finishes. His torso remains upright as he stands, and his arms are extended forward, holding a tray.\nRest of the clip: The woman on the couch leans back and then stands up, looking up at the man. The man turns and walks away from the couch, still holding the tray.",
+  "final_claims": "- The man says, \"No, no, no, no, we are done here.\"\n- The man's eyebrows raise as he speaks.\n- The man's forehead furrows as he speaks.\n- The man's eyes widen slightly as he speaks.\n- The man's mouth opens as he begins to speak.\n- The man's mouth closes as he finishes speaking.\n- The man's torso remains upright while he stands.\n- The man's arms are extended forward while he holds a tray.\n- The woman on the couch leans back.\n- The woman on the couch then stands up.\n- The woman looks up at the man.\n- The man turns away from the couch.\n- The man walks away from the couch while still holding the tray.",
+  "predictions": [
+    {
+      "qid": "video_359_0",
+      "reply": "Thinking out loud: The man's overall demeanor—combined with his firm tone, furrowed brow, and the fact that he is ending the interaction by walking away—suggests he is not open to further discussion. Raised eyebrows in this context, paired with other signs of tension, are more likely signaling disbelief or frustration rather than curiosity. His body language conveys a sense of finality, not engagement.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are slightly raised.",
+      "inference_A": "His eyebrows being slightly raised could indicate frustration or disbelief in response to the conversation.",
+      "inference_B": "His eyebrows being slightly raised could indicate curiosity or interest in the conversation.",
+      "chosen_interpretation": "His eyebrows being slightly raised could indicate frustration or disbelief in response to the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_359_1",
+      "reply": "Thinking out loud: The man's mouth is open as he is actively saying the words, \"No, no, no, no, we are done here.\" This indicates that the open mouth is directly related to speech rather than expressing happiness. Additionally, his facial expressions, such as furrowed brows and widened eyes, suggest frustration or urgency, not joy. Therefore, the interpretation that the open mouth indicates speaking is more accurate.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is open.",
+      "inference_A": "His mouth being open suggests he is smiling or expressing happiness.",
+      "inference_B": "His mouth being open suggests he is speaking.",
+      "chosen_interpretation": "His mouth being open suggests he is speaking.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_359_2",
+      "reply": "Thinking out loud: The man's open mouth occurs while he is clearly speaking the words \"No, no, no, no, we are done here,\" and his facial expressions (furrowed brow, widened eyes) suggest frustration or finality rather than happiness. Smiling or expressing happiness would typically involve relaxed facial features and possibly a curved mouth, which are not present here. Therefore, the open mouth is best explained as part of his speech.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man consistently has an open mouth.",
+      "inference_A": "The open mouth indicates he is speaking.",
+      "inference_B": "The open mouth suggests he is smiling or expressing happiness.",
+      "chosen_interpretation": "The open mouth indicates he is speaking.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

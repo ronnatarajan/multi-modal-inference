@@ -1,0 +1,41 @@
+{
+  "raw": "{\n  \"r5_c1\": \"audio_visual\",\n  \"r5_c2\": \"visual\",\n  \"r5_c3\": \"visual\",\n  \"r5_c4\": \"visual\",\n  \"r5_c5\": \"visual\",\n  \"r5_c6\": \"visual\",\n  \"r5_c7\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "text": "The man says, \"Oh, there you go.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r5_c2",
+      "text": "The man's right hand moves from his face to his side.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c3",
+      "text": "The man's head tilts down and to the left.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c4",
+      "text": "The man's mouth is open in a smile.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c5",
+      "text": "The man's eyes are partially closed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c6",
+      "text": "A woman wearing a red shirt sits at a table.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c7",
+      "text": "The woman looks down.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 2.3617611336521804
+}

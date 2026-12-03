@@ -1,0 +1,98 @@
+{
+  "video": "video_222.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I mean I could, but I wouldn't."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "Rachel has her mouth open mid-speech, looking slightly surprised or emphatic."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "Rachel holds a blue mug with both hands while speaking."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors, likely in a bar or restaurant, with other people visible in the background."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Rachel's expression shifts from surprise to confusion, then to skepticism. Her brow furrows and she looks sideways as if questioning something."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "Rachel maintains her grip on the blue mug, holding it close to her chest."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "A man in a black jacket stands with his back to the camera on the left side of the frame."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"I mean I could, but I wouldn't.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"Rachel has her mouth open mid-speech, looking slightly surprised or emphatic.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"Rachel holds a blue mug with both hands while speaking.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place indoors, likely in a bar or restaurant, with other people visible in the background.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Rachel's expression shifts from surprise to confusion, then to skepticism. Her brow furrows and she looks sideways as if questioning something.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"Rachel maintains her grip on the blue mug, holding it close to her chest.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"A man in a black jacket stands with his back to the camera on the left side of the frame.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: I mean I could, but I wouldn't.\n- Moment 1: Rachel has her mouth open mid-speech, looking slightly surprised or emphatic.\n- Moment 1: Rachel holds a blue mug with both hands while speaking.\n- Moment 1: The scene takes place indoors, likely in a bar or restaurant, with other people visible in the background.\n- Moment 2: Rachel's expression shifts from surprise to confusion, then to skepticism. Her brow furrows and she looks sideways as if questioning something.\n- Moment 2: Rachel maintains her grip on the blue mug, holding it close to her chest.\n- Moment 2: A man in a black jacket stands with his back to the camera on the left side of the frame.",
+  "predictions": [
+    {
+      "qid": "video_222_0",
+      "reply": "Thinking out loud: Rachel's facial expression is tense, with furrowed brows and a skeptical look, which aligns more closely with negative emotions like anger or frustration rather than joy. Additionally, her holding the mug close to her chest and looking sideways suggests defensiveness or discomfort, further supporting the interpretation of anger over joy.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The speaker is feeling joy despite her tense facial expression.",
+      "inference_B": "These visual cues indicate that the speaker is experiencing anger.",
+      "chosen_interpretation": "These visual cues indicate that the speaker is experiencing anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_222_1",
+      "reply": "Thinking out loud: Rachel's furrowed brow, skeptical expression, and sideways glance indicate she is questioning or challenging something rather than being excited. Holding the mug close to her chest while displaying tension may signal defensiveness or discomfort, which aligns more with skepticism or annoyance than nervous excitement. While tension can sometimes indicate excitement, the context and accompanying expressions point more strongly toward negative emotions like anger or frustration.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The tense facial expression suggests she is feeling nervous excitement.",
+      "inference_B": "The tense facial expression suggests she is feeling anger.",
+      "chosen_interpretation": "The tense facial expression suggests she is feeling anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_222_2",
+      "reply": "Thinking out loud: Holding the mug firmly and leaning forward can indicate emotional intensity, but Rachel's facial expressions—shifting from surprise to confusion and skepticism—do not align with joy or enthusiasm. Instead, these cues suggest she is critically evaluating or reacting defensively to something, which is more consistent with a strong emotional response like anger.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her body language includes holding the mug firmly and leaning slightly forward.",
+      "inference_A": "Her body language suggests a strong emotional response, which aligns with the emotion of anger.",
+      "inference_B": "Her body language suggests engagement and enthusiasm, which aligns with the emotion of joy.",
+      "chosen_interpretation": "Her body language suggests a strong emotional response, which aligns with the emotion of anger.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

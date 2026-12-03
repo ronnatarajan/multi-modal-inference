@@ -1,0 +1,52 @@
+{
+  "video": "video_215.mp4",
+  "k": 5,
+  "description": "Speech: \"What are you talking about? These aren't mine.\"\nFace and body: The woman's eyebrows are raised. Her forehead is wrinkled. Her eyes are wide. Her mouth is open. Her lips are parted. Her head is tilted. Her right hand is raised and holding a black object. Her left hand is resting on her right arm.\nRest of the clip: A man in a blue sweater stands with his back to the camera, facing the woman.",
+  "final_claims": "- The woman says, \"What are you talking about? These aren't mine.\"\n- The woman's eyebrows are raised.  \n- The woman's forehead is wrinkled.  \n- The woman's eyes are wide.  \n- The woman's mouth is open.  \n- The woman's lips are parted.  \n- The woman's head is tilted.  \n- The woman's right hand is raised and holding a black object.  \n- The woman's left hand is resting on her right arm.  \n- A man in a blue sweater stands with his back to the camera, facing the woman.",
+  "predictions": [
+    {
+      "qid": "video_215_0",
+      "reply": "Thinking out loud: The woman's mouth is slightly open with her lips parted, and she is actively speaking the words, \"What are you talking about? These aren't mine.\" This indicates that the open mouth is directly related to her speech. Given that she is clearly in the process of talking, the interpretation that it suggests she is in the middle of speaking is more accurate.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open does not suggest that she is in the middle of speaking.",
+      "inference_B": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "chosen_interpretation": "Her mouth being slightly open suggests that she is in the middle of speaking.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_215_1",
+      "reply": "Thinking out loud: The woman's raised eyebrows, wide eyes, and wrinkled forehead indicate surprise or confusion, not joy. Her defensive posture—holding an object, head tilted, and left hand on her right arm—suggests she is in a tense situation. A smile in this context is more likely a nervous or defensive reaction rather than genuine happiness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her smile and animated gestures.",
+      "inference_A": "Her smile and animated gestures suggest that she is feeling joy and surprise.",
+      "inference_B": "Her smile and animated gestures are a way to mask her sadness.",
+      "chosen_interpretation": "Her smile and animated gestures are a way to mask her sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_215_2",
+      "reply": "Thinking out loud: The woman's raised eyebrows, wrinkled forehead, wide eyes, and parted lips suggest surprise or disbelief rather than genuine happiness. Her defensive posture—holding an object and resting her hand on her arm—combined with her confrontational tone, indicates tension. A sarcastic tone would align better with her body language than a positive, lively interaction.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her smile and animated gestures.",
+      "inference_A": "Her smile and animated gestures are used sarcastically to mask her true feelings of disgust.",
+      "inference_B": "Her smile and animated gestures indicate a positive and lively interaction.",
+      "chosen_interpretation": "Her smile and animated gestures are used sarcastically to mask her true feelings of disgust.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_215_3",
+      "reply": "Thinking out loud: The woman's facial expressions convey strong disbelief and defensiveness, suggesting she is actively trying to communicate her innocence. Her hand gestures, though subtle, appear coordinated with her speech—raising her hand with the object emphasizes her denial, while her other hand resting on her arm may signal self-protection or emphasis. These gestures seem to support her verbal message rather than detract from it.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her hand gestures are subtle but purposeful.",
+      "inference_A": "Her subtle but purposeful hand gestures do not reinforce the points she is making.",
+      "inference_B": "Her subtle but purposeful hand gestures reinforce the points she is making.",
+      "chosen_interpretation": "Her subtle but purposeful hand gestures reinforce the points she is making.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

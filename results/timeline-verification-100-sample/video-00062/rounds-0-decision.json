@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_253_0",
+      "reply": "Thinking out loud: The man's smile appears in response to a friendly greeting (\"How have you been?\") and is accompanied by relaxed body language, such as standing still and maintaining eye contact. There are no signs of distress or emotional suppression in his posture or facial expression, making it more likely that the smile reflects genuine positive emotion rather than masking sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is smiling at times.",
+      "inference_A": "The smile may be a mask to hide his sadness.",
+      "inference_B": "The smile suggests moments of joy or amusement.",
+      "chosen_interpretation": "The smile suggests moments of joy or amusement.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_253_1",
+      "reply": "Thinking out loud: The man's hand gesture is a wave-like motion followed by a relaxed, clasped-hand position, which aligns more with a calm and composed demeanor rather than one expressing sadness. His slight smile and steady posture while speaking further support the interpretation that he is confidently explaining something rather than conveying deep emotional distress.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is using hand gestures.",
+      "inference_A": "His hand gestures indicate that he is expressing his feelings of sadness and perhaps trying to convey a deeper emotional message.",
+      "inference_B": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "chosen_interpretation": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_253_0",
+      "reply": "Thinking out loud: The man's smile appears in response to a friendly greeting (\"How have you been?\") and is accompanied by relaxed body language, such as standing still and maintaining eye contact. There are no signs of distress or emotional suppression in his posture or facial expression, making it more likely that the smile reflects genuine positive emotion rather than masking sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is smiling at times.",
+      "inference_A": "The smile may be a mask to hide his sadness.",
+      "inference_B": "The smile suggests moments of joy or amusement.",
+      "chosen_interpretation": "The smile suggests moments of joy or amusement.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_253_1",
+      "reply": "Thinking out loud: The man's hand gesture is a wave-like motion followed by a relaxed, clasped-hand position, which aligns more with a calm and composed demeanor rather than one expressing sadness. His slight smile and steady posture while speaking further support the interpretation that he is confidently explaining something rather than conveying deep emotional distress.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is using hand gestures.",
+      "inference_A": "His hand gestures indicate that he is expressing his feelings of sadness and perhaps trying to convey a deeper emotional message.",
+      "inference_B": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "chosen_interpretation": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.235835814848542
+}

@@ -1,0 +1,63 @@
+{
+  "video": "video_157.mp4",
+  "k": 3,
+  "description": "Speech: \"Remember how you said that you were really dense about poetry?\"\nFace and body: The speaker's eyebrows raise slightly as she begins speaking. Her forehead shows a slight furrow. Her eyes look towards the other person. Her mouth opens to speak, and her lips move as she articulates the words. After speaking, her mouth closes and her lips purse slightly. Her right hand moves from her hair to her chest, then her hand moves down to hold a glass object. Her left hand remains on the object. Her torso remains mostly still, facing the other person.\nRest of the clip: The other person, standing with her back partially to the camera, listens and then responds. She keeps her left hand on her hip and her right hand on the glass object.",
+  "final_claims": "- The speaker says, \"Remember how you said that you were really dense about poetry?\"  \n- The speaker's eyebrows raise slightly as she begins speaking.  \n- The speaker's forehead shows a slight furrow.  \n- The speaker's eyes look towards the other person.  \n- The speaker's mouth opens to speak.  \n- The speaker's lips move as she articulates the words.  \n- After speaking, the speaker's mouth closes.  \n- After speaking, the speaker's lips purse slightly.  \n- The speaker's right hand moves from her hair to her chest.  \n- The speaker's right hand then moves down to hold a glass object.  \n- The speaker's left hand remains on the glass object.  \n- The speaker's torso remains mostly still.  \n- The speaker faces the other person.  \n- The other person stands with her back partially to the camera.  \n- The other person listens and then responds.  \n- The other person keeps her left hand on her hip.  \n- The other person keeps her right hand on the glass object.",
+  "predictions": [
+    {
+      "qid": "video_157_0",
+      "reply": "Thinking out loud: The slight smile on the woman's face, combined with her engaged eye contact and the context of her words, suggests a lighthearted or teasing tone rather than genuine happiness. Her furrowed brow and pursed lips indicate some emotional complexity, possibly amusement mixed with mild frustration or skepticism, which makes interpretation B less likely.  \nAnswer: A",
+      "pred": "A",
+      "fact": "There is a slight smile on the woman's face.",
+      "inference_A": "Her facial expression is not one of happiness and contentment.",
+      "inference_B": "Her facial expression is one of happiness and contentment.",
+      "chosen_interpretation": "Her facial expression is not one of happiness and contentment.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_157_1",
+      "reply": "Thinking out loud: The slight smile, combined with the speaker's direct gaze and gentle hand movements toward her chest, suggests a sense of warmth and positive engagement. While the furrowed brow might indicate some thoughtfulness or concern, the smile and relaxed posture overall point toward a positive emotional state rather than tension or discomfort. Therefore, the smile likely reflects genuine joy or amusement in the moment.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the woman's face.",
+      "inference_A": "The slight smile and relaxed demeanor do not suggest she is feeling joy.",
+      "inference_B": "The slight smile and relaxed demeanor suggest she is feeling joy.",
+      "chosen_interpretation": "The slight smile and relaxed demeanor suggest she is feeling joy.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_157_2",
+      "reply": "Thinking out loud: The speaker's eyes are slightly narrowed, which in combination with her furrowed forehead and direct gaze, suggests she is concentrating or processing something with some intensity. This is more consistent with focused attention rather than a lack of focus, especially since she is actively engaged in a dialogue and her body language remains directed toward the other person.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are slightly narrowed.",
+      "inference_A": "Her eyes being slightly narrowed indicates that she is focused on the conversation.",
+      "inference_B": "Her eyes being slightly narrowed do not indicate that she is focused on the conversation.",
+      "chosen_interpretation": "Her eyes being slightly narrowed indicates that she is focused on the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_157_3",
+      "reply": "Thinking out loud: The speaker's hand moves from her hair to her chest and then to hold a glass object, which suggests a natural, expressive gesture rather than a passive one. This movement, combined with her direct gaze and facial expressions, indicates engagement and emphasis in the conversation. Therefore, her hand gestures likely reflect active participation and emphasis.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her hand gestures, such as touching her hair and pointing.",
+      "inference_A": "Her hand gestures do not indicate that she is actively participating in the conversation or emphasizing certain points.",
+      "inference_B": "Her hand gestures indicate she is actively participating in the conversation and emphasizing certain points.",
+      "chosen_interpretation": "Her hand gestures indicate she is actively participating in the conversation and emphasizing certain points.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_157_4",
+      "reply": "Thinking out loud: The speaker's smile and relaxed posture, combined with her direct gaze and open hand gestures, suggest a friendly and positive emotional state. While the slight furrow in her forehead could indicate mild concern, the overall body language—including the relaxed torso and gentle hand movements—aligns more closely with comfort and ease rather than tension. Therefore, the smile and relaxed posture are likely genuine indicators of joy or at least a positive emotional engagement.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She is smiling and maintaining a relaxed posture.",
+      "inference_A": "Smiling and maintaining a relaxed posture do not indicate that she is experiencing joy.",
+      "inference_B": "Smiling and maintaining a relaxed posture indicates that she is experiencing joy.",
+      "chosen_interpretation": "Smiling and maintaining a relaxed posture indicates that she is experiencing joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

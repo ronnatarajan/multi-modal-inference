@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_99_0",
+      "reply": "Thinking out loud: The man's hand movements are expansive and rhythmic, involving outward motions and bringing his hands together, which typically indicates emotional engagement or emphasis. These gestures, combined with his raised eyebrows and wide mouth, suggest he is conveying something with noticeable feeling or intensity. Therefore, the gestures align more with expressing strong emotions rather than being neutral or subdued.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "His gesturing suggests that he is expressing strong emotions.",
+      "inference_B": "His gesturing does not suggest that he is expressing strong emotions.",
+      "chosen_interpretation": "His gesturing suggests that he is expressing strong emotions.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_99_0",
+      "reply": "Thinking out loud: The man's hand movements are expansive and rhythmic, involving outward motions and bringing his hands together, which typically indicates emotional engagement or emphasis. These gestures, combined with his raised eyebrows and wide mouth, suggest he is conveying something with noticeable feeling or intensity. Therefore, the gestures align more with expressing strong emotions rather than being neutral or subdued.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "His gesturing suggests that he is expressing strong emotions.",
+      "inference_B": "His gesturing does not suggest that he is expressing strong emotions.",
+      "chosen_interpretation": "His gesturing suggests that he is expressing strong emotions.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.6141457179983263
+}

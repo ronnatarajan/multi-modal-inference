@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_76_0",
+      "reply": "Thinking out loud: The man in the red sweater is described as entering excitedly, looking into the box, and moving forward while gesturing with his free hand. His animated speech and active body language during the conversation with the man in the black shirt further support the idea that he is emotionally invested in what he is saying. Gesturing in this context is a strong indicator of engagement and passion, especially when paired with an excited demeanor.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "The gesturing does not suggest he is engaged and passionate about what he is saying.",
+      "inference_B": "The gesturing suggests he is engaged and passionate about what he is saying.",
+      "chosen_interpretation": "The gesturing suggests he is engaged and passionate about what he is saying.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_76_0",
+      "reply": "Thinking out loud: The man in the red sweater is described as entering excitedly, looking into the box, and moving forward while gesturing with his free hand. His animated speech and active body language during the conversation with the man in the black shirt further support the idea that he is emotionally invested in what he is saying. Gesturing in this context is a strong indicator of engagement and passion, especially when paired with an excited demeanor.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "The gesturing does not suggest he is engaged and passionate about what he is saying.",
+      "inference_B": "The gesturing suggests he is engaged and passionate about what he is saying.",
+      "chosen_interpretation": "The gesturing suggests he is engaged and passionate about what he is saying.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.303690110798925
+}

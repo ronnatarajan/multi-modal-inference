@@ -1,0 +1,61 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "I did."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman with brown hair smiles while talking on the phone."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The woman is lying in bed propped up by pillows, holding a white telephone receiver to her ear with her right hand."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "She is in a bedroom with blue walls, a brass and white metal bed frame, and a nightstand with a lamp and an alarm clock showing approximately 10:10."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "speech",
+      "text": "Now I'm the idiot."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "face",
+      "text": "Her smile widens slightly as she speaks."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "body",
+      "text": "She keeps her left hand resting on her stomach area beneath the covers."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The scene remains static, focused on the woman in bed."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

@@ -1,0 +1,97 @@
+{
+  "video": "video_213.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with blonde hair tied up in a messy bun looks forward with her lips slightly parted."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "She wears a blue jacket with gold floral embroidery over a light blue top, along with a necklace featuring a large blue pendant."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place in what appears to be a kitchen, with stainless steel ovens visible in the background."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "You'll have a last kiss?"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her expression shifts from neutral to surprised, with raised eyebrows and widened eyes."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She remains standing still while speaking."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "Another person wearing a white chef's hat stands with their back to the camera on the right side of the frame."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "Her expression returns to neutral, then she begins to speak again with her mouth open."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "She maintains her stance, looking towards the other person."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "In the background, there are shelves with various bottles and containers."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with blonde hair tied up in a messy bun looks forward with her lips slightly parted.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She wears a blue jacket with gold floral embroidery over a light blue top, along with a necklace featuring a large blue pendant.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place in what appears to be a kitchen, with stainless steel ovens visible in the background.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"You'll have a last kiss?\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Her expression shifts from neutral to surprised, with raised eyebrows and widened eyes.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She remains standing still while speaking.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"Another person wearing a white chef's hat stands with their back to the camera on the right side of the frame.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"face\", \"text\": \"Her expression returns to neutral, then she begins to speak again with her mouth open.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"body\", \"text\": \"She maintains her stance, looking towards the other person.\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"In the background, there are shelves with various bottles and containers.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: A woman with blonde hair tied up in a messy bun looks forward with her lips slightly parted.\n- Moment 1: She wears a blue jacket with gold floral embroidery over a light blue top, along with a necklace featuring a large blue pendant.\n- Moment 1: The scene takes place in what appears to be a kitchen, with stainless steel ovens visible in the background.\n- Moment 2: You'll have a last kiss?\n- Moment 2: Her expression shifts from neutral to surprised, with raised eyebrows and widened eyes.\n- Moment 2: She remains standing still while speaking.\n- Moment 2: Another person wearing a white chef's hat stands with their back to the camera on the right side of the frame.\n- Moment 3: Her expression returns to neutral, then she begins to speak again with her mouth open.\n- Moment 3: She maintains her stance, looking towards the other person.\n- Moment 3: In the background, there are shelves with various bottles and containers.",
+  "predictions": [
+    {
+      "qid": "video_213_0",
+      "reply": "Thinking out loud: The woman's gaze becomes more focused and direct during her response, especially after the initial surprise. This shift in gaze intensity, combined with her slightly parted lips and neutral-to-responding expression, suggests emotional engagement rather than passive observation. Given the context of a direct question (\"You'll have a last kiss?\") and her attentive stance, the intensity likely reflects emotional investment rather than frustration or annoyance.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The intensity of her gaze.",
+      "inference_A": "The intensity of her gaze does not indicate that she is expressing strong emotions, likely frustration or annoyance.",
+      "inference_B": "The intensity of her gaze indicates that she is expressing strong emotions, likely frustration or annoyance.",
+      "chosen_interpretation": "The intensity of her gaze indicates that she is expressing strong emotions, likely frustration or annoyance.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

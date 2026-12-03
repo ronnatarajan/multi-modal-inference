@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_243_0",
+      "reply": "Thinking out loud: The speaker's facial expression is calm and composed, with slightly raised cheeks and parted lips, suggesting a sense of anticipation or hope rather than distress. Her head movements and steady gaze forward indicate she is focused and possibly reflecting on a meaningful moment. Given the context of sitting on a hospital bed, the positive and composed demeanor aligns more with celebrating a milestone than enduring hardship.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She is sitting on a hospital bed.",
+      "inference_A": "Sitting on a hospital bed could indicate that she is recovering from a procedure or celebrating a positive health milestone.",
+      "inference_B": "Sitting on a hospital bed could indicate that she is dealing with a difficult situation or health issue.",
+      "chosen_interpretation": "Sitting on a hospital bed could indicate that she is recovering from a procedure or celebrating a positive health milestone.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_243_0",
+      "reply": "Thinking out loud: The speaker's facial expression is calm and composed, with slightly raised cheeks and parted lips, suggesting a sense of anticipation or hope rather than distress. Her head movements and steady gaze forward indicate she is focused and possibly reflecting on a meaningful moment. Given the context of sitting on a hospital bed, the positive and composed demeanor aligns more with celebrating a milestone than enduring hardship.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She is sitting on a hospital bed.",
+      "inference_A": "Sitting on a hospital bed could indicate that she is recovering from a procedure or celebrating a positive health milestone.",
+      "inference_B": "Sitting on a hospital bed could indicate that she is dealing with a difficult situation or health issue.",
+      "chosen_interpretation": "Sitting on a hospital bed could indicate that she is recovering from a procedure or celebrating a positive health milestone.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 3.814114154782146
+}

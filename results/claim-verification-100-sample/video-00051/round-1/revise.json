@@ -1,0 +1,80 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"The Hitler's will be so disappointed.\"\nFace and body: The speaker's eyebrows are raised and then lowered. His forehead is wrinkled. His eyes are open and looking forward. His mouth is slightly open and then closed. His torso is upright and his arms are at his sides.\nRest of the clip: The background remains static, showing a room with shelves containing books and decorative items.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The speaker says, \"The Hitler's will be so disappointed.\""
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are raised."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The speaker's eyebrows are lowered."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The speaker's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The speaker's eyes are open."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The speaker's eyes are looking forward."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The speaker's mouth is slightly open."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The speaker's mouth is closed."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "The speaker's torso is upright."
+      },
+      {
+        "claim_id": "r1_c10",
+        "action": "supported",
+        "text": "The speaker's arms are at his sides."
+      },
+      {
+        "claim_id": "r1_c11",
+        "action": "supported",
+        "text": "The background remains static."
+      },
+      {
+        "claim_id": "r1_c12",
+        "action": "supported",
+        "text": "The background shows a room with shelves."
+      },
+      {
+        "claim_id": "r1_c13",
+        "action": "supported",
+        "text": "The shelves contain books."
+      },
+      {
+        "claim_id": "r1_c14",
+        "action": "supported",
+        "text": "The shelves contain decorative items."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.8239952623844147e-06
+}

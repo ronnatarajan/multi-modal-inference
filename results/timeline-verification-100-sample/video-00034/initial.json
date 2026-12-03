@@ -1,0 +1,116 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"A woman with blonde hair looks down with a sad expression.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene takes place indoors, likely in a living room, with a brown leather couch and wooden furniture visible.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Wow, really?\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A man with dark hair smiles slightly while looking towards the woman.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man sits facing the woman, his hands clasped in front of him.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The background includes a closed wooden door and framed pictures on a purple wall.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man's smile widens into a grin, showing his teeth, as he continues to speak.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He maintains his seated posture, leaning forward slightly.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The setting remains unchanged from the previous shot.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man's expression shifts to surprise, with wide eyes and raised eyebrows, before returning to a slight smile.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"His hands remain clasped in his lap.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The indoor environment with the couch and door is still visible.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man breaks into a broad, happy laugh, closing his eyes tightly.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He leans back slightly in his seat while laughing.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The camera angle shows more of the couch and the woman sitting on it.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with blonde hair looks down with a sad expression."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors, likely in a living room, with a brown leather couch and wooden furniture visible."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 2,
+        "kind": "speech",
+        "text": "Wow, really?"
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "A man with dark hair smiles slightly while looking towards the woman."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man sits facing the woman, his hands clasped in front of him."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The background includes a closed wooden door and framed pictures on a purple wall."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "face",
+        "text": "The man's smile widens into a grin, showing his teeth, as he continues to speak."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "body",
+        "text": "He maintains his seated posture, leaning forward slightly."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The setting remains unchanged from the previous shot."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 4,
+        "kind": "face",
+        "text": "The man's expression shifts to surprise, with wide eyes and raised eyebrows, before returning to a slight smile."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "body",
+        "text": "His hands remain clasped in his lap."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "surroundings",
+        "text": "The indoor environment with the couch and door is still visible."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 5,
+        "kind": "face",
+        "text": "The man breaks into a broad, happy laugh, closing his eyes tightly."
+      },
+      {
+        "claim_id": "c14",
+        "moment": 5,
+        "kind": "body",
+        "text": "He leans back slightly in his seat while laughing."
+      },
+      {
+        "claim_id": "c15",
+        "moment": 5,
+        "kind": "surroundings",
+        "text": "The camera angle shows more of the couch and the woman sitting on it."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 34.320761122740805
+}

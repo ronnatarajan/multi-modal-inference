@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_169_0",
+      "reply": "Thinking out loud: The woman's open hands, combined with her wide eyes and parted lips in Moment 2, strongly align with a gesture of pleading or begging. Open palms are commonly associated with vulnerability or sincerity, and her clasped hands in front of her chest reinforce this emotional appeal. Therefore, the open hands do suggest she appears to be pleading.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her hands are open.",
+      "inference_A": "The open hands suggest she appears to be pleading or begging.",
+      "inference_B": "The open hands do not suggest that she appears to be pleading or begging.",
+      "chosen_interpretation": "The open hands suggest she appears to be pleading or begging.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_169_1",
+      "reply": "Thinking out loud: The downcast expression, combined with the pleading look and clasped hands, suggests emotional vulnerability rather than joy or surprise. While the initial gesture and speech may imply lightheartedness, the shift to a pleading expression and the physical act of clasping her hands point more toward emotional weight than reflection. Therefore, the expression is more consistent with sadness than contemplation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is downcast.",
+      "inference_A": "The downcast expression may indicate a moment of reflection or contemplation despite the speaker feeling surprise and/or joy.",
+      "inference_B": "The downcast expression indicates a feeling of sadness.",
+      "chosen_interpretation": "The downcast expression indicates a feeling of sadness.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_169_0",
+      "reply": "Thinking out loud: The woman's open hands, combined with her wide eyes and parted lips in Moment 2, strongly align with a gesture of pleading or begging. Open palms are commonly associated with vulnerability or sincerity, and her clasped hands in front of her chest reinforce this emotional appeal. Therefore, the open hands do suggest she appears to be pleading.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her hands are open.",
+      "inference_A": "The open hands suggest she appears to be pleading or begging.",
+      "inference_B": "The open hands do not suggest that she appears to be pleading or begging.",
+      "chosen_interpretation": "The open hands suggest she appears to be pleading or begging.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_169_1",
+      "reply": "Thinking out loud: The downcast expression, combined with the pleading look and clasped hands, suggests emotional vulnerability rather than joy or surprise. While the initial gesture and speech may imply lightheartedness, the shift to a pleading expression and the physical act of clasping her hands point more toward emotional weight than reflection. Therefore, the expression is more consistent with sadness than contemplation.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is downcast.",
+      "inference_A": "The downcast expression may indicate a moment of reflection or contemplation despite the speaker feeling surprise and/or joy.",
+      "inference_B": "The downcast expression indicates a feeling of sadness.",
+      "chosen_interpretation": "The downcast expression indicates a feeling of sadness.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.5094177489954745
+}

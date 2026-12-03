@@ -1,0 +1,108 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker's mouth moves in sync with the audio, and the words are clearly spoken.\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are visibly raised at the start of her sentence.\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"A slight furrow is visible on the speaker's forehead as she speaks.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are directed towards the other person throughout her speech.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth opens as she begins to speak.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips move clearly as she articulates the words.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth closes after she finishes speaking.\", \"correction\": null, \"claim_id\": \"r3_c7\"}, {\"action\": \"supported\", \"evidence\": \"After speaking, the speaker's lips purse slightly.\", \"correction\": null, \"claim_id\": \"r3_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand moves from her hair to her chest.\", \"correction\": null, \"claim_id\": \"r3_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's right hand then moves down to hold a glass object.\", \"correction\": null, \"claim_id\": \"r3_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's left hand remains on the glass object.\", \"correction\": null, \"claim_id\": \"r3_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso remains mostly still.\", \"correction\": null, \"claim_id\": \"r3_c12\"}, {\"action\": \"supported\", \"evidence\": \"The speaker faces the other person.\", \"correction\": null, \"claim_id\": \"r3_c13\"}, {\"action\": \"supported\", \"evidence\": \"The other person stands with her back partially to the camera.\", \"correction\": null, \"claim_id\": \"r3_c14\"}, {\"action\": \"supported\", \"evidence\": \"The other person listens and then responds.\", \"correction\": null, \"claim_id\": \"r3_c15\"}, {\"action\": \"supported\", \"evidence\": \"The other person keeps her left hand on her hip.\", \"correction\": null, \"claim_id\": \"r3_c16\"}, {\"action\": \"supported\", \"evidence\": \"The other person keeps her right hand on the glass object.\", \"correction\": null, \"claim_id\": \"r3_c17\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth moves in sync with the audio, and the words are clearly spoken.",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are visibly raised at the start of her sentence.",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "A slight furrow is visible on the speaker's forehead as she speaks.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are directed towards the other person throughout her speech.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth opens as she begins to speak.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips move clearly as she articulates the words.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth closes after she finishes speaking.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "After speaking, the speaker's lips purse slightly.",
+      "correction": null,
+      "claim_id": "r3_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand moves from her hair to her chest.",
+      "correction": null,
+      "claim_id": "r3_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's right hand then moves down to hold a glass object.",
+      "correction": null,
+      "claim_id": "r3_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's left hand remains on the glass object.",
+      "correction": null,
+      "claim_id": "r3_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso remains mostly still.",
+      "correction": null,
+      "claim_id": "r3_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker faces the other person.",
+      "correction": null,
+      "claim_id": "r3_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person stands with her back partially to the camera.",
+      "correction": null,
+      "claim_id": "r3_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person listens and then responds.",
+      "correction": null,
+      "claim_id": "r3_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person keeps her left hand on her hip.",
+      "correction": null,
+      "claim_id": "r3_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person keeps her right hand on the glass object.",
+      "correction": null,
+      "claim_id": "r3_c17"
+    }
+  ],
+  "seconds": 36.6317257749979
+}

@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_306_0",
+      "reply": "Thinking out loud: The man's mouth being slightly open coincides with a moment where he looks forward with a surprised or concerned expression, indicating a reaction to something in his environment. This aligns more closely with interpretation A, as the context suggests an external stimulus rather than an internal state like vulnerability or deep thought. His body language throughout the clip shows engagement with his surroundings, not introspection.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "This suggests that he is reacting to something unexpected or surprising.",
+      "inference_B": "This suggests that he is feeling vulnerable or lost in thought.",
+      "chosen_interpretation": "This suggests that he is reacting to something unexpected or surprising.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_306_1",
+      "reply": "Thinking out loud: The fact states that the speaker has a relaxed posture with arms hanging loosely, which typically indicates comfort and ease rather than defeat. Defeated or resigned individuals often display slumped shoulders or lack of energy, whereas his posture appears neutral and open. Therefore, the interpretation aligning with relaxation and ease is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker has a relaxed posture with his arms hanging loosely by his sides.",
+      "inference_A": "His body language suggests that he is feeling defeated or resigned.",
+      "inference_B": "His body language suggests that he is feeling positive and at ease.",
+      "chosen_interpretation": "His body language suggests that he is feeling positive and at ease.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_306_2",
+      "reply": "Thinking out loud: The man's eyes are wide in conjunction with a surprised or concerned expression, and he is reacting to a new development in the scene—specifically, the appearance of a woman in a red top. This context supports a reaction to something unexpected rather than distress or overwhelm, especially since his posture remains assertive (hands on hips) and he does not display signs of emotional strain. Therefore, the interpretation tied to surprise fits the moment better.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are wide.",
+      "inference_A": "His eyes being wide indicates that he is reacting to something unexpected or surprising.",
+      "inference_B": "His eyes being wide suggests that he is feeling overwhelmed or distressed.",
+      "chosen_interpretation": "His eyes being wide indicates that he is reacting to something unexpected or surprising.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_306_0",
+      "reply": "Thinking out loud: The man's mouth being slightly open coincides with a moment where he looks forward with a surprised or concerned expression, indicating a reaction to something in his environment. This aligns more closely with interpretation A, as the context suggests an external stimulus rather than an internal state like vulnerability or deep thought. His body language throughout the clip shows engagement with his surroundings, not introspection.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "This suggests that he is reacting to something unexpected or surprising.",
+      "inference_B": "This suggests that he is feeling vulnerable or lost in thought.",
+      "chosen_interpretation": "This suggests that he is reacting to something unexpected or surprising.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_306_1",
+      "reply": "Thinking out loud: The fact states that the speaker has a relaxed posture with arms hanging loosely, which typically indicates comfort and ease rather than defeat. Defeated or resigned individuals often display slumped shoulders or lack of energy, whereas his posture appears neutral and open. Therefore, the interpretation aligning with relaxation and ease is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker has a relaxed posture with his arms hanging loosely by his sides.",
+      "inference_A": "His body language suggests that he is feeling defeated or resigned.",
+      "inference_B": "His body language suggests that he is feeling positive and at ease.",
+      "chosen_interpretation": "His body language suggests that he is feeling positive and at ease.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_306_2",
+      "reply": "Thinking out loud: The man's eyes are wide in conjunction with a surprised or concerned expression, and he is reacting to a new development in the scene—specifically, the appearance of a woman in a red top. This context supports a reaction to something unexpected rather than distress or overwhelm, especially since his posture remains assertive (hands on hips) and he does not display signs of emotional strain. Therefore, the interpretation tied to surprise fits the moment better.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are wide.",
+      "inference_A": "His eyes being wide indicates that he is reacting to something unexpected or surprising.",
+      "inference_B": "His eyes being wide suggests that he is feeling overwhelmed or distressed.",
+      "chosen_interpretation": "His eyes being wide indicates that he is reacting to something unexpected or surprising.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 6.527772272005677
+}

@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_322_0",
+      "reply": "Thinking out loud: The woman's eyebrows are slightly furrowed, but her overall expression is animated and emphatic, with widened eyes and raised eyebrows, suggesting engagement and enthusiasm rather than confusion or concern. In the context of her expressive tone and direct interaction with the man, the furrowing likely reflects intensity or emphasis in her speech rather than a lack of earnestness. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "Her eyebrows being slightly furrowed indicates she might be speaking earnestly or expressing her feelings.",
+      "inference_B": "Her eyebrows being slightly furrowed does not indicate that she might be speaking earnestly or expressing her feelings.",
+      "chosen_interpretation": "Her eyebrows being slightly furrowed indicates she might be speaking earnestly or expressing her feelings.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_322_1",
+      "reply": "Thinking out loud: The woman's mouth is slightly open in the context of her speaking animatedly and emphatically, especially as she says \"Hell yes.\" Her expression is engaged and expressive, not indicative of sadness or vulnerability. Therefore, the interpretation that she is speaking earnestly or expressing her feelings fits the observed context better.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open may indicate that she is feeling vulnerable or overwhelmed by her sadness.",
+      "inference_B": "Her mouth being slightly open indicates she might be speaking earnestly or expressing her feelings.",
+      "chosen_interpretation": "Her mouth being slightly open indicates she might be speaking earnestly or expressing her feelings.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_322_2",
+      "reply": "Thinking out loud: The woman's expression is described as surprised and then becoming emphatic and animated, with raised eyebrows and widened eyes. Furrowed eyebrows in this context are more likely to indicate concentration, emphasis, or engagement rather than sadness and anger. Given her animated tone and the fashion studio setting, the expression seems more aligned with active communication than negative emotions.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows could be interpreted as a combination of sadness and anger.",
+      "inference_B": "The furrowed eyebrows could not be interpreted as a combination of sadness and anger.",
+      "chosen_interpretation": "The furrowed eyebrows could not be interpreted as a combination of sadness and anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_322_0",
+      "reply": "Thinking out loud: The woman's eyebrows are slightly furrowed, but her overall expression is animated and emphatic, with widened eyes and raised eyebrows, suggesting engagement and enthusiasm rather than confusion or concern. In the context of her expressive tone and direct interaction with the man, the furrowing likely reflects intensity or emphasis in her speech rather than a lack of earnestness. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "Her eyebrows being slightly furrowed indicates she might be speaking earnestly or expressing her feelings.",
+      "inference_B": "Her eyebrows being slightly furrowed does not indicate that she might be speaking earnestly or expressing her feelings.",
+      "chosen_interpretation": "Her eyebrows being slightly furrowed indicates she might be speaking earnestly or expressing her feelings.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_322_1",
+      "reply": "Thinking out loud: The woman's mouth is slightly open in the context of her speaking animatedly and emphatically, especially as she says \"Hell yes.\" Her expression is engaged and expressive, not indicative of sadness or vulnerability. Therefore, the interpretation that she is speaking earnestly or expressing her feelings fits the observed context better.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open may indicate that she is feeling vulnerable or overwhelmed by her sadness.",
+      "inference_B": "Her mouth being slightly open indicates she might be speaking earnestly or expressing her feelings.",
+      "chosen_interpretation": "Her mouth being slightly open indicates she might be speaking earnestly or expressing her feelings.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_322_2",
+      "reply": "Thinking out loud: The woman's expression is described as surprised and then becoming emphatic and animated, with raised eyebrows and widened eyes. Furrowed eyebrows in this context are more likely to indicate concentration, emphasis, or engagement rather than sadness and anger. Given her animated tone and the fashion studio setting, the expression seems more aligned with active communication than negative emotions.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows could be interpreted as a combination of sadness and anger.",
+      "inference_B": "The furrowed eyebrows could not be interpreted as a combination of sadness and anger.",
+      "chosen_interpretation": "The furrowed eyebrows could not be interpreted as a combination of sadness and anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 6.186077710241079
+}

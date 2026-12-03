@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_193_0",
+      "reply": "Thinking out loud: Rachel's facial expression is described as tense, and she appears annoyed and frustrated. Her dismissive hand gestures, leaning forward, and emphatic movements suggest emotional intensity, but in a negative direction. These cues align more with frustration or anger rather than surprise or joy.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The overall body language and facial expression indicate that she is feeling surprised or joyful.",
+      "inference_B": "The overall body language and facial expression indicate that she is feeling anger.",
+      "chosen_interpretation": "The overall body language and facial expression indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_193_0",
+      "reply": "Thinking out loud: Rachel's facial expression is described as tense, and she appears annoyed and frustrated. Her dismissive hand gestures, leaning forward, and emphatic movements suggest emotional intensity, but in a negative direction. These cues align more with frustration or anger rather than surprise or joy.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The overall body language and facial expression indicate that she is feeling surprised or joyful.",
+      "inference_B": "The overall body language and facial expression indicate that she is feeling anger.",
+      "chosen_interpretation": "The overall body language and facial expression indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 2.9939140679925913
+}

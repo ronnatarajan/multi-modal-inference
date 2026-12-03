@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_19_0",
+      "reply": "Thinking out loud: The woman's eyes are bright and lively, which typically indicates positive emotions like joy or engagement. Given that her expressions shift from surprise to confusion and then to a gentle, knowing smile, her overall demeanor appears to be one of amusement or lightheartedness rather than anger or disgust. The crossed arms may indicate defensiveness, but the bright eyes and softening expressions suggest she is not genuinely upset.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are bright and lively.",
+      "inference_A": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "inference_B": "The brightness and liveliness of her eyes suggest that she is masking her true feelings of disgust and/or anger.",
+      "chosen_interpretation": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_19_0",
+      "reply": "Thinking out loud: The woman's eyes are bright and lively, which typically indicates positive emotions like joy or engagement. Given that her expressions shift from surprise to confusion and then to a gentle, knowing smile, her overall demeanor appears to be one of amusement or lightheartedness rather than anger or disgust. The crossed arms may indicate defensiveness, but the bright eyes and softening expressions suggest she is not genuinely upset.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are bright and lively.",
+      "inference_A": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "inference_B": "The brightness and liveliness of her eyes suggest that she is masking her true feelings of disgust and/or anger.",
+      "chosen_interpretation": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 4.1805230947211385
+}

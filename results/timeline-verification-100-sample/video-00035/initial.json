@@ -1,0 +1,59 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"A woman with long brown hair looks down with a concerned expression.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She holds a stack of papers in her arms.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene takes place indoors, in front of a purple door decorated with a yellow picture frame.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Look, um, about what happened earlier...\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"Her expression remains serious as she speaks.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She shifts slightly while holding the papers.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The camera pans right, revealing shelves stocked with various items in the background.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with long brown hair looks down with a concerned expression."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "She holds a stack of papers in her arms."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors, in front of a purple door decorated with a yellow picture frame."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "Look, um, about what happened earlier..."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her expression remains serious as she speaks."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She shifts slightly while holding the papers."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The camera pans right, revealing shelves stocked with various items in the background."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 19.336969760712236
+}

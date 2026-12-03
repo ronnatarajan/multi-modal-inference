@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_222_0",
+      "reply": "Thinking out loud: The speaker's tense facial expression, combined with furrowed brows, wide eyes, and pursed lips, suggests emotional strain rather than joy. These cues are more consistent with frustration or anger than positive emotions. The hand gestures and return to holding the mug may indicate an attempt to regain composure, reinforcing the idea of internal tension rather than happiness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The speaker is feeling joy despite her tense facial expression.",
+      "inference_B": "These visual cues indicate that the speaker is experiencing anger.",
+      "chosen_interpretation": "These visual cues indicate that the speaker is experiencing anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_222_1",
+      "reply": "Thinking out loud: The combination of raised and drawn-together eyebrows, a wrinkled forehead, and wide eyes typically signals heightened emotional arousal. While both nervous excitement and anger can produce tension, the absence of aggressive cues like glaring or clenched jaw, along with the speaker's open mouth and hand gestures, suggests a state of internal conflict or hesitation rather than hostility. This aligns more closely with nervous excitement than anger.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The tense facial expression suggests she is feeling nervous excitement.",
+      "inference_B": "The tense facial expression suggests she is feeling anger.",
+      "chosen_interpretation": "The tense facial expression suggests she is feeling nervous excitement.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_222_2",
+      "reply": "Thinking out loud: The speaker's eyebrows are drawn together and her forehead is wrinkled, which often indicates concentration or concern rather than joy. While she is leaning forward, which can signal engagement, the firm grip on the mug and the tense facial expressions suggest she is emotionally invested but not necessarily in a positive way. The combination of these cues leans more toward a strong emotional response, possibly frustration or intensity, rather than joy.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her body language includes holding the mug firmly and leaning slightly forward.",
+      "inference_A": "Her body language suggests a strong emotional response, which aligns with the emotion of anger.",
+      "inference_B": "Her body language suggests engagement and enthusiasm, which aligns with the emotion of joy.",
+      "chosen_interpretation": "Her body language suggests a strong emotional response, which aligns with the emotion of anger.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_222_0",
+      "reply": "Thinking out loud: The speaker's tense facial expression, combined with furrowed brows, wide eyes, and pursed lips, suggests emotional strain rather than joy. These cues are more consistent with frustration or anger than positive emotions. The hand gestures and return to holding the mug may indicate an attempt to regain composure, reinforcing the idea of internal tension rather than happiness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The speaker is feeling joy despite her tense facial expression.",
+      "inference_B": "These visual cues indicate that the speaker is experiencing anger.",
+      "chosen_interpretation": "These visual cues indicate that the speaker is experiencing anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_222_1",
+      "reply": "Thinking out loud: The combination of raised and drawn-together eyebrows, a wrinkled forehead, and wide eyes typically signals heightened emotional arousal. While both nervous excitement and anger can produce tension, the absence of aggressive cues like glaring or clenched jaw, along with the speaker's open mouth and hand gestures, suggests a state of internal conflict or hesitation rather than hostility. This aligns more closely with nervous excitement than anger.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The tense facial expression suggests she is feeling nervous excitement.",
+      "inference_B": "The tense facial expression suggests she is feeling anger.",
+      "chosen_interpretation": "The tense facial expression suggests she is feeling nervous excitement.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_222_2",
+      "reply": "Thinking out loud: The speaker's eyebrows are drawn together and her forehead is wrinkled, which often indicates concentration or concern rather than joy. While she is leaning forward, which can signal engagement, the firm grip on the mug and the tense facial expressions suggest she is emotionally invested but not necessarily in a positive way. The combination of these cues leans more toward a strong emotional response, possibly frustration or intensity, rather than joy.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her body language includes holding the mug firmly and leaning slightly forward.",
+      "inference_A": "Her body language suggests a strong emotional response, which aligns with the emotion of anger.",
+      "inference_B": "Her body language suggests engagement and enthusiasm, which aligns with the emotion of joy.",
+      "chosen_interpretation": "Her body language suggests a strong emotional response, which aligns with the emotion of anger.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 6.150517177004076
+}

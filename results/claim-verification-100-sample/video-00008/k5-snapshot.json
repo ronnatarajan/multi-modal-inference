@@ -1,0 +1,19 @@
+{
+  "video": "video_21.mp4",
+  "k": 5,
+  "description": "Speech: \"Oh my god, we killed Bob!\"\nFace and body: The woman's eyes widen and her mouth opens. Her eyebrows raise. She gestures with her right hand, moving it up and down. Her left hand remains on the wooden cabinet.\nRest of the clip: The man remains crouched, looking forward with a neutral expression.",
+  "final_claims": "- The woman says, “Oh my god, we killed Bob!”  \n- The woman's eyes widen.  \n- The woman's mouth opens.  \n- The woman's eyebrows raise.  \n- The woman gestures with her right hand, moving it up and down.  \n- The woman's left hand remains on the wooden cabinet.  \n- The man remains crouched.  \n- The man looks forward with a neutral expression.",
+  "predictions": [
+    {
+      "qid": "video_21_0",
+      "reply": "Thinking out loud: The woman's wide eyes, raised eyebrows, and open mouth are classic indicators of surprise or shock. Leaning forward in this context amplifies her reaction, suggesting she is engaged and taken aback by something unexpected. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She is leaning forward with her mouth slightly open.",
+      "inference_A": "Leaning forward with her mouth slightly open suggests that she is reacting to something unexpected or surprising.",
+      "inference_B": "Leaning forward with her mouth slightly open does not suggest that she is reacting to something unexpected or surprising.",
+      "chosen_interpretation": "Leaning forward with her mouth slightly open suggests that she is reacting to something unexpected or surprising.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

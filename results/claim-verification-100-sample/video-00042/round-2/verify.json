@@ -1,0 +1,96 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a voiceover stating, 'special appearance by Elliott Gould as Jack Geller.'\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised, indicating surprise or disbelief.\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's forehead has visible wrinkles, consistent with an expression of concern or frustration.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are open wide, conveying a strong emotion.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's gaze is directed towards the man, indicating she is focused on him.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open as she speaks, consistent with the audio.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"The movement of the woman's lips is synchronized with the spoken words.\", \"correction\": null, \"claim_id\": \"r2_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands are placed on her hips, a common posture for expressing impatience or frustration.\", \"correction\": null, \"claim_id\": \"r2_c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman's upper body is angled slightly forward, suggesting engagement in the conversation.\", \"correction\": null, \"claim_id\": \"r2_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms are bent at the elbows, with her hands on her hips.\", \"correction\": null, \"claim_id\": \"r2_c10\"}, {\"action\": \"supported\", \"evidence\": \"The man remains stationary throughout the clip, not moving his feet or body.\", \"correction\": null, \"claim_id\": \"r2_c11\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a white hockey helmet on his head.\", \"correction\": null, \"claim_id\": \"r2_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a red jacket over his shirt.\", \"correction\": null, \"claim_id\": \"r2_c13\"}, {\"action\": \"supported\", \"evidence\": \"The man's head is turned towards the woman, and his eyes are on her.\", \"correction\": null, \"claim_id\": \"r2_c14\"}, {\"action\": \"supported\", \"evidence\": \"The text on the screen changes from 'special appearance by Elliott Gould as Jack Geller' to 'and Christina Pickles as Judy Geller.'\", \"correction\": null, \"claim_id\": \"r2_c15\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains a voiceover stating, 'special appearance by Elliott Gould as Jack Geller.'",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised, indicating surprise or disbelief.",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's forehead has visible wrinkles, consistent with an expression of concern or frustration.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are open wide, conveying a strong emotion.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's gaze is directed towards the man, indicating she is focused on him.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open as she speaks, consistent with the audio.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The movement of the woman's lips is synchronized with the spoken words.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands are placed on her hips, a common posture for expressing impatience or frustration.",
+      "correction": null,
+      "claim_id": "r2_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's upper body is angled slightly forward, suggesting engagement in the conversation.",
+      "correction": null,
+      "claim_id": "r2_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's arms are bent at the elbows, with her hands on her hips.",
+      "correction": null,
+      "claim_id": "r2_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man remains stationary throughout the clip, not moving his feet or body.",
+      "correction": null,
+      "claim_id": "r2_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is wearing a white hockey helmet on his head.",
+      "correction": null,
+      "claim_id": "r2_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is wearing a red jacket over his shirt.",
+      "correction": null,
+      "claim_id": "r2_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head is turned towards the woman, and his eyes are on her.",
+      "correction": null,
+      "claim_id": "r2_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The text on the screen changes from 'special appearance by Elliott Gould as Jack Geller' to 'and Christina Pickles as Judy Geller.'",
+      "correction": null,
+      "claim_id": "r2_c15"
+    }
+  ],
+  "seconds": 36.69851852300053
+}

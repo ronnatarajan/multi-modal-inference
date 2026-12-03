@@ -1,0 +1,95 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"You were with Kenny today, weren't you?\"\nFace and body: The speaker's eyebrows are slightly raised and drawn together. Her forehead is smooth. Her eyes are open and directed towards the person she is speaking to. Her nose is visible and remains still. Her cheeks are slightly elevated. Her mouth is slightly open, and her lips are parted. Her head is tilted slightly to the side. Her torso is upright, and her arms are resting on her lap.\nRest of the clip: The person she is speaking to is wearing a purple shirt and has blonde hair. They are sitting across from her. There is a man in a black shirt sitting to the left of the speaker. There is a bar in the background with various bottles and glasses.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The speaker says, \"You were with Kenny today, weren't you?\""
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are slightly raised and drawn together."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The speaker's forehead is smooth."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The speaker's eyes are open and directed towards the person she is speaking to."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The speaker's nose is visible and remains still."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The speaker's cheeks are slightly elevated."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The speaker's mouth is slightly open."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The speaker's lips are parted."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The speaker's head is tilted slightly to the side."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The speaker's torso is upright."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "The speaker's arms are resting on her lap."
+      },
+      {
+        "claim_id": "r4_c12",
+        "action": "supported",
+        "text": "The person she is speaking to is wearing a purple shirt."
+      },
+      {
+        "claim_id": "r4_c13",
+        "action": "supported",
+        "text": "The person she is speaking to has blonde hair."
+      },
+      {
+        "claim_id": "r4_c14",
+        "action": "supported",
+        "text": "The person she is speaking to is sitting across from her."
+      },
+      {
+        "claim_id": "r4_c15",
+        "action": "supported",
+        "text": "A man in a black shirt is sitting to the left of the speaker."
+      },
+      {
+        "claim_id": "r4_c16",
+        "action": "supported",
+        "text": "A bar is visible in the background."
+      },
+      {
+        "claim_id": "r4_c17",
+        "action": "supported",
+        "text": "The bar contains various bottles and glasses."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.487787812948227e-06
+}

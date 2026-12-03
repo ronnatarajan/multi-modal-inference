@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_278_0",
+      "reply": "Thinking out loud: The man's slightly open mouth and raised eyebrows are classic indicators of surprise or confusion in facial expression. These cues, combined with his hesitant verbal responses (\"No,\" \"I'm just tired,\" \"I don't know\"), suggest he is uncertain or taken aback by something. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is slightly open and his eyebrows are raised.",
+      "inference_A": "His facial expression suggests he is feeling surprised or confused.",
+      "inference_B": "His facial expression does not suggest that he is feeling surprised or confused.",
+      "chosen_interpretation": "His facial expression suggests he is feeling surprised or confused.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_278_1",
+      "reply": "Thinking out loud: The man's eyes being downcast and his mouth turned downwards are classic indicators of negative emotions such as sadness or disappointment. These facial cues, especially when combined with his hesitant verbal responses (\"No,\" \"I'm just tired,\" \"I don't know\"), suggest a state of low mood or emotional fatigue. Interpretation A aligns more closely with these nonverbal and verbal signals.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are slightly downcast and his mouth is turned downwards.",
+      "inference_A": "He seems to be feeling a bit of sadness or disappointment.",
+      "inference_B": "He does not seem to be feeling a bit of sadness or disappointment.",
+      "chosen_interpretation": "He seems to be feeling a bit of sadness or disappointment.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_278_0",
+      "reply": "Thinking out loud: The man's slightly open mouth and raised eyebrows are classic indicators of surprise or confusion in facial expression. These cues, combined with his hesitant verbal responses (\"No,\" \"I'm just tired,\" \"I don't know\"), suggest he is uncertain or taken aback by something. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is slightly open and his eyebrows are raised.",
+      "inference_A": "His facial expression suggests he is feeling surprised or confused.",
+      "inference_B": "His facial expression does not suggest that he is feeling surprised or confused.",
+      "chosen_interpretation": "His facial expression suggests he is feeling surprised or confused.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_278_1",
+      "reply": "Thinking out loud: The man's eyes being downcast and his mouth turned downwards are classic indicators of negative emotions such as sadness or disappointment. These facial cues, especially when combined with his hesitant verbal responses (\"No,\" \"I'm just tired,\" \"I don't know\"), suggest a state of low mood or emotional fatigue. Interpretation A aligns more closely with these nonverbal and verbal signals.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are slightly downcast and his mouth is turned downwards.",
+      "inference_A": "He seems to be feeling a bit of sadness or disappointment.",
+      "inference_B": "He does not seem to be feeling a bit of sadness or disappointment.",
+      "chosen_interpretation": "He seems to be feeling a bit of sadness or disappointment.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 4.710772996768355
+}

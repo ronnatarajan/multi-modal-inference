@@ -1,0 +1,19 @@
+{
+  "video": "video_243.mp4",
+  "k": 3,
+  "description": "Speech: \"And so it begins.\"\nFace and body: The speaker's eyebrows are slightly raised. Her forehead is smooth. Her eyes are open and looking forward. Her nose is visible. Her cheeks are slightly raised. Her mouth is closed. Her lips are slightly parted. Her head is tilted slightly to the right. Her torso is upright. Her arms are resting on her lap. Her hands are resting on her lap.\nRest of the clip: The speaker's head turns slightly to the left. Her eyes look to the left. Her mouth opens slightly. Her head turns back to the right. Her eyes look forward. Her mouth closes. Her head turns slightly to the left again. Her eyes look to the left. Her mouth opens slightly. Her head turns back to the right. Her eyes look forward. Her mouth closes.",
+  "final_claims": "- The speaker says, \"And so it begins.\"\n- The speaker's eyebrows are slightly raised.\n- The speaker's forehead is smooth.\n- The speaker's eyes are open and looking forward.\n- The speaker's nose is visible.\n- The speaker's cheeks are slightly raised.\n- The speaker's mouth is closed.\n- The speaker's lips are slightly parted.\n- The speaker's head is tilted slightly to the right.\n- The speaker's torso is upright.\n- The speaker's arms are resting on her lap.\n- The speaker's hands are resting on her lap.\n- The speaker's head turns slightly to the left.\n- The speaker's eyes look to the left.\n- The speaker's mouth opens slightly.\n- The speaker's head turns back to the right.\n- The speaker's eyes look forward.\n- The speaker's mouth closes.\n- The speaker's head turns slightly to the left again.\n- The speaker's eyes look to the left.\n- The speaker's mouth opens slightly.\n- The speaker's head turns back to the right.\n- The speaker's eyes look forward.\n- The speaker's mouth closes.",
+  "predictions": [
+    {
+      "qid": "video_243_0",
+      "reply": "Thinking out loud: The speaker's facial expression is calm and composed, with slightly raised cheeks and parted lips, suggesting a sense of anticipation or hope rather than distress. Her head movements and steady gaze forward indicate she is focused and possibly reflecting on a meaningful moment. Given the context of sitting on a hospital bed, the positive and composed demeanor aligns more with celebrating a milestone than enduring hardship.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She is sitting on a hospital bed.",
+      "inference_A": "Sitting on a hospital bed could indicate that she is recovering from a procedure or celebrating a positive health milestone.",
+      "inference_B": "Sitting on a hospital bed could indicate that she is dealing with a difficult situation or health issue.",
+      "chosen_interpretation": "Sitting on a hospital bed could indicate that she is recovering from a procedure or celebrating a positive health milestone.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

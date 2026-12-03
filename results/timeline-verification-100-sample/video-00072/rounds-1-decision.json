@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_290_0",
+      "reply": "Thinking out loud: The fact that her mouth movements suggest she is engaged in conversation directly supports Interpretation A. Since she is actively speaking and her facial expressions align with her words, the changing shapes of her lips are consistent with genuine engagement. Interpretation B contradicts the given fact and the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth movements suggest she is engaged in conversation.",
+      "inference_A": "Her lips forming various shapes as she speaks indicates engagement in conversation.",
+      "inference_B": "Her lips forming various shapes as she speaks does not indicate engagement in conversation.",
+      "chosen_interpretation": "Her lips forming various shapes as she speaks indicates engagement in conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_290_1",
+      "reply": "Thinking out loud: The woman's eyes are described as focused and attentive, which typically signals engagement in a conversation. Given that she is actively speaking, gesturing, and reacting to the man's responses, this suggests she is involved in the interaction. Therefore, her attentive gaze likely reflects active listening or responding.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes appear to be focused and attentive.",
+      "inference_A": "Her eyes being focused and attentive do not indicate that she is actively listening or responding to someone.",
+      "inference_B": "Her eyes being focused and attentive indicates she is actively listening or responding to someone.",
+      "chosen_interpretation": "Her eyes being focused and attentive indicates she is actively listening or responding to someone.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_290_2",
+      "reply": "Thinking out loud: The woman's frequent smiling, combined with her confident gestures and direct engagement with the man, suggests a positive and open demeanor. While smiling can sometimes mask emotions, the context here—her active participation, thoughtful expressions, and lack of signs of distress—points more toward genuine joy or comfort in the interaction.  \nAnswer: B",
+      "pred": "B",
+      "fact": "She smiles frequently.",
+      "inference_A": "Smiling frequently may be a way for her to mask her sadness.",
+      "inference_B": "Smiling frequently suggests that she is feeling joy.",
+      "chosen_interpretation": "Smiling frequently suggests that she is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_290_0",
+      "reply": "Thinking out loud: The fact that her mouth movements suggest she is engaged in conversation directly supports Interpretation A. Since she is actively speaking and her facial expressions align with her words, the changing shapes of her lips are consistent with genuine engagement. Interpretation B contradicts the given fact and the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth movements suggest she is engaged in conversation.",
+      "inference_A": "Her lips forming various shapes as she speaks indicates engagement in conversation.",
+      "inference_B": "Her lips forming various shapes as she speaks does not indicate engagement in conversation.",
+      "chosen_interpretation": "Her lips forming various shapes as she speaks indicates engagement in conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_290_1",
+      "reply": "Thinking out loud: The woman's eyes are described as focused and attentive, which typically signals engagement in a conversation. Given that she is actively speaking, gesturing, and reacting to the man's responses, this suggests she is involved in the interaction. Therefore, her attentive gaze likely reflects active listening or responding.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes appear to be focused and attentive.",
+      "inference_A": "Her eyes being focused and attentive do not indicate that she is actively listening or responding to someone.",
+      "inference_B": "Her eyes being focused and attentive indicates she is actively listening or responding to someone.",
+      "chosen_interpretation": "Her eyes being focused and attentive indicates she is actively listening or responding to someone.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_290_2",
+      "reply": "Thinking out loud: The woman's frequent smiling, combined with her confident gestures and direct engagement with the man, suggests a positive and open demeanor. While smiling can sometimes mask emotions, the context here—her active participation, thoughtful expressions, and lack of signs of distress—points more toward genuine joy or comfort in the interaction.  \nAnswer: B",
+      "pred": "B",
+      "fact": "She smiles frequently.",
+      "inference_A": "Smiling frequently may be a way for her to mask her sadness.",
+      "inference_B": "Smiling frequently suggests that she is feeling joy.",
+      "chosen_interpretation": "Smiling frequently suggests that she is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.96673228032887
+}

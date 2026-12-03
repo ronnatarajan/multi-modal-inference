@@ -1,0 +1,30 @@
+{
+  "video": "video_208.mp4",
+  "k": 5,
+  "description": "Speech: \"No, I live with Phoebe.\"\nFace and body: The woman's eyebrows are slightly raised. Her forehead is smooth. Her eyes are open and looking towards the man. Her nose is visible. Her cheeks are slightly raised. Her mouth is slightly open. Her lips are closed. Her hands are clasped together in front of her. She then moves her hands apart and gestures with them.\nRest of the clip: The man stands still, facing the woman.",
+  "final_claims": "- The woman says, \"No, I live with Phoebe.\"\n- The woman's eyebrows are slightly raised.\n- The woman's forehead is smooth.\n- The woman's eyes are open.\n- The woman's eyes are looking towards the man.\n- The woman's nose is visible.\n- The woman's cheeks are slightly raised.\n- The woman's mouth is slightly open.\n- The woman's lips are closed.\n- The woman's hands are clasped together in front of her.\n- The woman moves her hands apart.\n- The woman gestures with her hands.\n- The man stands still.\n- The man is facing the woman.",
+  "predictions": [
+    {
+      "qid": "video_208_0",
+      "reply": "Thinking out loud: The observations describe a woman with slightly raised eyebrows, smooth forehead, and open eyes, which do not match the typical signs of anger such as furrowed brows or tense facial muscles. Additionally, her cheeks are slightly raised and her mouth is slightly open, suggesting a more neutral or possibly surprised expression rather than anger. Therefore, the fact that her facial expressions include furrowed brows and a stern look contradicts the actual observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions include furrowed brows and a stern look.",
+      "inference_A": "Her facial expressions align with the emotion of anger.",
+      "inference_B": "Her facial expressions do not align with the emotion of anger.",
+      "chosen_interpretation": "Her facial expressions do not align with the emotion of anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_208_1",
+      "reply": "Thinking out loud: The woman's hands are clasped together in front of her, which can be a self-soothing gesture often associated with nervousness or anxiety. However, her facial expression is calm—her eyebrows are slightly raised but her forehead is smooth, and her cheeks are slightly raised, suggesting a genuine or relaxed engagement. Combined with her open eyes and direct gaze, the hand clasping may instead reflect thoughtfulness or a desire to appear composed rather than anxiety. Therefore, interpretation A seems more consistent with the overall calm and engaged demeanor.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her hands are clasped together in front of her.",
+      "inference_A": "This does not suggest nervousness or anxiety.",
+      "inference_B": "This can suggest nervousness or anxiety.",
+      "chosen_interpretation": "This does not suggest nervousness or anxiety.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

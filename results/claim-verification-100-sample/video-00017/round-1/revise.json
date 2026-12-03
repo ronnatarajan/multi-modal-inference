@@ -1,0 +1,65 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"So what do we do?\"\nFace and body: The speaker's eyebrows are raised. His forehead is wrinkled. His eyes are wide. His mouth is open. His hands are open and moving. His arms are moving. His torso is leaning forward.\nRest of the clip: Another person is standing next to the speaker, with their hand on their chin. They are looking at the speaker.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The speaker says, \"So what do we do?\""
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are raised."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The speaker's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The speaker's eyes are wide."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The speaker's mouth is open."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The speaker's hands are open and moving."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The speaker's arms are moving."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The speaker's torso is leaning forward."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "Another person is standing next to the speaker."
+      },
+      {
+        "claim_id": "r1_c10",
+        "action": "supported",
+        "text": "The other person has their hand on their chin."
+      },
+      {
+        "claim_id": "r1_c11",
+        "action": "supported",
+        "text": "The other person is looking at the speaker."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.1117739379405975e-06
+}

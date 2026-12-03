@@ -1,0 +1,30 @@
+{
+  "video": "video_9.mp4",
+  "k": 5,
+  "description": "Speech: \"That's great.\"\nFace and body: The man's eyebrows raise and lower slightly. His forehead shows creases when he smiles. His eyes close partially and then open. His mouth opens and closes as he speaks, and his lips move. His head tilts slightly. His hands hold a photograph, and his fingers adjust their grip. His torso remains relatively still, but his shoulders move slightly with his breathing.\nRest of the clip: A different man wearing a brown cap sits at a table, looking down at a piece of paper.",
+  "final_claims": "- The man says, “That’s great.”  \n- The man’s eyebrows raise slightly.  \n- The man’s eyebrows lower slightly.  \n- The man’s forehead shows creases when he smiles.  \n- The man’s eyes close partially.  \n- The man’s eyes open.  \n- The man’s mouth opens as he speaks.  \n- The man’s mouth closes as he speaks.  \n- The man’s lips move.  \n- The man’s head tilts slightly.  \n- The man’s hands hold a photograph.  \n- The man’s fingers adjust their grip on the photograph.  \n- The man’s torso remains relatively still.  \n- The man’s shoulders move slightly with his breathing.  \n- A different man wearing a brown cap sits at a table.  \n- The second man looks down at a piece of paper.",
+  "predictions": [
+    {
+      "qid": "video_9_0",
+      "reply": "Thinking out loud: The speaker's eyebrows raise and lower slightly, and his forehead shows creases when he smiles—these are consistent with a genuine smile (Duchenne smile), which typically involves the muscles around the eyes. Additionally, his eyes partially close and then open, a common feature in authentic smiling, and his head tilts slightly, indicating warmth and engagement. These cues suggest positive emotion rather than sarcasm.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker is holding a photograph and smiling.",
+      "inference_A": "He appears to be happy and content while looking at the photograph.",
+      "inference_B": "He is smiling in a sarcastic or mocking way while holding the photograph.",
+      "chosen_interpretation": "He appears to be happy and content while looking at the photograph.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_9_1",
+      "reply": "Thinking out loud: The speaker’s facial expressions, such as the slight raising and lowering of eyebrows, forehead creases while smiling, and partial eye closure, suggest a mix of emotional engagement and positive affect. These cues, combined with the gentle head tilt and controlled hand movements adjusting the photograph, indicate a reflective and emotionally warm state rather than repulsion. Holding the photograph with a steady grip and subtle adjustments suggests fondness or nostalgia, not disgust.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is holding a photograph.",
+      "inference_A": "The way he is holding the photograph suggests that he is repulsed by the memory associated with it.",
+      "inference_B": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "chosen_interpretation": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

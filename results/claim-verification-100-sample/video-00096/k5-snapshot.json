@@ -1,0 +1,19 @@
+{
+  "video": "video_417.mp4",
+  "k": 5,
+  "description": "Speech: \"Right, I know, I know. So it's it's just not a big deal.\"\nFace and body: The speaker's eyebrows are raised and her forehead is wrinkled. Her eyes are wide and looking upward. Her mouth is slightly open. Her hands are raised and moving in front of her body.\nRest of the clip: A woman with blonde hair is visible from the back, wearing a floral top.",
+  "final_claims": "- The speaker says, \"Right, I know, I know. So it's it's just not a big deal.\"\n- The speaker's eyebrows are raised.\n- The speaker's forehead is wrinkled.\n- The speaker's eyes are wide.\n- The speaker's eyes are looking upward.\n- The speaker's mouth is slightly open.\n- The speaker's hands are raised.\n- The speaker's hands are moving in front of her body.\n- A woman with blonde hair is visible from the back.\n- The woman is wearing a floral top.",
+  "predictions": [
+    {
+      "qid": "video_417_0",
+      "reply": "Thinking out loud: The woman's wide eyes and open mouth, combined with her raised eyebrows and wrinkled forehead, are classic indicators of surprise or astonishment. While her hand gestures could suggest she is trying to emphasize a point, her facial expressions are more consistent with a reaction of surprise rather than pleading.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has wide eyes and an open mouth.",
+      "inference_A": "Her facial expressions suggest she is surprised or astonished.",
+      "inference_B": "Her facial expressions suggest she seems to be pleading or trying to make a point.",
+      "chosen_interpretation": "Her facial expressions suggest she is surprised or astonished.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

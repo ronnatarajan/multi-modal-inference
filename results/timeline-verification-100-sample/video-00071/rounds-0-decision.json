@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_286_0",
+      "reply": "Thinking out loud: The woman is engaged in a heated exchange, using strong gestures and an animated expression. Her eyes widening in this context likely serves to emphasize her words or express surprise at what the other person has said, rather than signaling sadness or vulnerability. The overall tone of the interaction is confrontational and expressive, making surprise or emphasis more plausible than emotional vulnerability.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes widen at times.",
+      "inference_A": "The widening of her eyes may indicate a moment of vulnerability or a deep emotional response related to her sadness.",
+      "inference_B": "The widening of her eyes could indicate surprise or emphasis on a particular point.",
+      "chosen_interpretation": "The widening of her eyes could indicate surprise or emphasis on a particular point.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_286_1",
+      "reply": "Thinking out loud: The woman's mouth movements are described as firm and deliberate, which suggests controlled and intentional speech rather than unfiltered emotion. This aligns more closely with interpretation A, as such clarity and emphasis often accompany strong emotional states like frustration or urgency. Given her animated expression and emphatic gestures, the deliberate mouth movements likely reflect heightened emotion rather than calmness.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth movements are firm and deliberate.",
+      "inference_A": "Her mouth movements indicate a strong emotional response.",
+      "inference_B": "Her mouth movements do not indicate a strong emotional response.",
+      "chosen_interpretation": "Her mouth movements indicate a strong emotional response.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_286_2",
+      "reply": "Thinking out loud: The woman's animated expression, wide-open mouth, and emphatic gestures, such as pointing upward and raising her arm high, indicate a strong emotional state. While seriousness is present, the intensity and physical expressiveness align more closely with anger than with calm or neutral seriousness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman appears to be speaking with a serious and somewhat intense expression on her face.",
+      "inference_A": "Her expression does not suggest she is feeling anger.",
+      "inference_B": "Her expression suggests she is feeling anger.",
+      "chosen_interpretation": "Her expression suggests she is feeling anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_286_0",
+      "reply": "Thinking out loud: The woman is engaged in a heated exchange, using strong gestures and an animated expression. Her eyes widening in this context likely serves to emphasize her words or express surprise at what the other person has said, rather than signaling sadness or vulnerability. The overall tone of the interaction is confrontational and expressive, making surprise or emphasis more plausible than emotional vulnerability.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes widen at times.",
+      "inference_A": "The widening of her eyes may indicate a moment of vulnerability or a deep emotional response related to her sadness.",
+      "inference_B": "The widening of her eyes could indicate surprise or emphasis on a particular point.",
+      "chosen_interpretation": "The widening of her eyes could indicate surprise or emphasis on a particular point.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_286_1",
+      "reply": "Thinking out loud: The woman's mouth movements are described as firm and deliberate, which suggests controlled and intentional speech rather than unfiltered emotion. This aligns more closely with interpretation A, as such clarity and emphasis often accompany strong emotional states like frustration or urgency. Given her animated expression and emphatic gestures, the deliberate mouth movements likely reflect heightened emotion rather than calmness.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth movements are firm and deliberate.",
+      "inference_A": "Her mouth movements indicate a strong emotional response.",
+      "inference_B": "Her mouth movements do not indicate a strong emotional response.",
+      "chosen_interpretation": "Her mouth movements indicate a strong emotional response.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_286_2",
+      "reply": "Thinking out loud: The woman's animated expression, wide-open mouth, and emphatic gestures, such as pointing upward and raising her arm high, indicate a strong emotional state. While seriousness is present, the intensity and physical expressiveness align more closely with anger than with calm or neutral seriousness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman appears to be speaking with a serious and somewhat intense expression on her face.",
+      "inference_A": "Her expression does not suggest she is feeling anger.",
+      "inference_B": "Her expression suggests she is feeling anger.",
+      "chosen_interpretation": "Her expression suggests she is feeling anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 5.372443275002297
+}

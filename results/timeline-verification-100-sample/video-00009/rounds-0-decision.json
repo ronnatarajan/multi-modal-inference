@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_22_0",
+      "reply": "Thinking out loud: The woman's warm smile, gentle expression, and maintained eye contact suggest emotional openness and comfort. Combined with her relaxed posture, these cues align more closely with positive emotions like joy rather than concealed anger, which would typically involve tension or defensive body language.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a relaxed posture.",
+      "inference_A": "Her relaxed posture is a facade that masks her underlying anger.",
+      "inference_B": "Her relaxed posture indicates that she is feeling joy.",
+      "chosen_interpretation": "Her relaxed posture indicates that she is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_22_0",
+      "reply": "Thinking out loud: The woman's warm smile, gentle expression, and maintained eye contact suggest emotional openness and comfort. Combined with her relaxed posture, these cues align more closely with positive emotions like joy rather than concealed anger, which would typically involve tension or defensive body language.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a relaxed posture.",
+      "inference_A": "Her relaxed posture is a facade that masks her underlying anger.",
+      "inference_B": "Her relaxed posture indicates that she is feeling joy.",
+      "chosen_interpretation": "Her relaxed posture indicates that she is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 2.815473362803459
+}

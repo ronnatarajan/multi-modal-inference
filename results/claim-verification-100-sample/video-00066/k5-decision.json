@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_273_0",
+      "reply": "Thinking out loud: The speaker's raised eyebrows, wide eyes, and forward-leaning posture suggest engagement and intensity rather than sadness. The open hands and active gestures indicate a willingness to communicate or challenge, aligning more with determination than with reflective sadness. Therefore, the expression seems to convey intensity and resolve rather than sorrow.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a serious expression on his face.",
+      "inference_A": "The serious expression suggests that the speaker might be feeling a mix of determination and intensity.",
+      "inference_B": "The serious expression indicates that the speaker is feeling sadness and is possibly reflecting on a difficult situation.",
+      "chosen_interpretation": "The serious expression suggests that the speaker might be feeling a mix of determination and intensity.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_273_1",
+      "reply": "Thinking out loud: The speaker's overall body language—including wide eyes, open mouth, and forward-leaning posture—suggests heightened emotional engagement rather than passive worry. While a furrowed brow can indicate concern, in this context, combined with the assertive gestures and direct interaction, it more likely reflects active frustration or challenge rather than passive worry.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight furrow in his brow.",
+      "inference_A": "The slight furrow in his brow indicates that he might be feeling a sense of worry or concern.",
+      "inference_B": "The slight furrow in his brow indicates that he might be feeling a bit of anger or frustration.",
+      "chosen_interpretation": "The slight furrow in his brow indicates that he might be feeling a bit of anger or frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_273_2",
+      "reply": "Thinking out loud: The combination of raised eyebrows, wrinkled forehead, wide eyes, and forward-leaning posture suggests heightened emotional arousal. While sadness can involve intensity, the overall expression and body language are more consistent with frustration or anger, especially given the open hand gestures and confrontational stance toward the other person.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is intensity in his gaze.",
+      "inference_A": "The intensity in his gaze reflects his deep sadness and emotional pain.",
+      "inference_B": "The intensity in his gaze indicates that he might be feeling a bit of anger or frustration.",
+      "chosen_interpretation": "The intensity in his gaze indicates that he might be feeling a bit of anger or frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_273_3",
+      "reply": "Thinking out loud: The speaker's open mouth and gesturing hands, combined with raised eyebrows, wide eyes, and a forward-leaning posture, suggest active engagement and a strong desire to communicate. These cues are more consistent with emphasis and emotional intensity rather than sadness or vulnerability, which typically involve softer expressions and less forward movement.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's open mouth and gesturing hands.",
+      "inference_A": "The open mouth and gesturing hands indicate that he is trying to emphasize his points and convey his emotions strongly.",
+      "inference_B": "The open mouth and gesturing hands indicate that he is expressing his feelings of sadness and vulnerability.",
+      "chosen_interpretation": "The open mouth and gesturing hands indicate that he is trying to emphasize his points and convey his emotions strongly.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_273_0",
+      "reply": "Thinking out loud: The speaker's raised eyebrows, wide eyes, and forward-leaning posture suggest engagement and intensity rather than sadness. The open hands and active gestures indicate a willingness to communicate or challenge, aligning more with determination than with reflective sadness. Therefore, the expression seems to convey intensity and resolve rather than sorrow.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a serious expression on his face.",
+      "inference_A": "The serious expression suggests that the speaker might be feeling a mix of determination and intensity.",
+      "inference_B": "The serious expression indicates that the speaker is feeling sadness and is possibly reflecting on a difficult situation.",
+      "chosen_interpretation": "The serious expression suggests that the speaker might be feeling a mix of determination and intensity.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_273_1",
+      "reply": "Thinking out loud: The speaker's overall body language—including wide eyes, open mouth, and forward-leaning posture—suggests heightened emotional engagement rather than passive worry. While a furrowed brow can indicate concern, in this context, combined with the assertive gestures and direct interaction, it more likely reflects active frustration or challenge rather than passive worry.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight furrow in his brow.",
+      "inference_A": "The slight furrow in his brow indicates that he might be feeling a sense of worry or concern.",
+      "inference_B": "The slight furrow in his brow indicates that he might be feeling a bit of anger or frustration.",
+      "chosen_interpretation": "The slight furrow in his brow indicates that he might be feeling a bit of anger or frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_273_2",
+      "reply": "Thinking out loud: The combination of raised eyebrows, wrinkled forehead, wide eyes, and forward-leaning posture suggests heightened emotional arousal. While sadness can involve intensity, the overall expression and body language are more consistent with frustration or anger, especially given the open hand gestures and confrontational stance toward the other person.  \nAnswer: B",
+      "pred": "B",
+      "fact": "There is intensity in his gaze.",
+      "inference_A": "The intensity in his gaze reflects his deep sadness and emotional pain.",
+      "inference_B": "The intensity in his gaze indicates that he might be feeling a bit of anger or frustration.",
+      "chosen_interpretation": "The intensity in his gaze indicates that he might be feeling a bit of anger or frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_273_3",
+      "reply": "Thinking out loud: The speaker's open mouth and gesturing hands, combined with raised eyebrows, wide eyes, and a forward-leaning posture, suggest active engagement and a strong desire to communicate. These cues are more consistent with emphasis and emotional intensity rather than sadness or vulnerability, which typically involve softer expressions and less forward movement.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's open mouth and gesturing hands.",
+      "inference_A": "The open mouth and gesturing hands indicate that he is trying to emphasize his points and convey his emotions strongly.",
+      "inference_B": "The open mouth and gesturing hands indicate that he is expressing his feelings of sadness and vulnerability.",
+      "chosen_interpretation": "The open mouth and gesturing hands indicate that he is trying to emphasize his points and convey his emotions strongly.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 6.104454663996876
+}

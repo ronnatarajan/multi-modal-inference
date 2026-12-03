@@ -1,0 +1,47 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Scared happy.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A man in a red shirt smiles while looking at someone off-screen.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The same man raises his right hand in a gesture of explanation or uncertainty.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man in the red shirt maintains his smile and continues gesturing with his open palm facing upwards.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He then brings his right hand down from its raised position.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Scared happy."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man in a red shirt smiles while looking at someone off-screen."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The same man raises his right hand in a gesture of explanation or uncertainty."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man in the red shirt maintains his smile and continues gesturing with his open palm facing upwards."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "He then brings his right hand down from its raised position."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 16.445889838039875
+}

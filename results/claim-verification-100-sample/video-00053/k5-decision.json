@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_224_0",
+      "reply": "Thinking out loud: The woman's wide and focused eyes, combined with her slightly furrowed brow and clasped hands, suggest she is in a state of emotional tension or discomfort rather than excitement. Her verbal statement, \"I'm sorry, I can't do this. I'm just not an actor,\" indicates reluctance, which aligns more with attentiveness under stress than with enthusiasm. Therefore, interpretation A is more consistent with the overall context and nonverbal cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are wide and focused.",
+      "inference_A": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "inference_B": "Her eyes being wide and focused indicate excitement and enthusiasm about the topic being discussed.",
+      "chosen_interpretation": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_224_0",
+      "reply": "Thinking out loud: The woman's wide and focused eyes, combined with her slightly furrowed brow and clasped hands, suggest she is in a state of emotional tension or discomfort rather than excitement. Her verbal statement, \"I'm sorry, I can't do this. I'm just not an actor,\" indicates reluctance, which aligns more with attentiveness under stress than with enthusiasm. Therefore, interpretation A is more consistent with the overall context and nonverbal cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are wide and focused.",
+      "inference_A": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "inference_B": "Her eyes being wide and focused indicate excitement and enthusiasm about the topic being discussed.",
+      "chosen_interpretation": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 4.547062079887837
+}

@@ -1,0 +1,55 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Alright, I'll give you a hint.\"\nFace and body: The woman's eyebrows raise slightly as she begins to speak. Her mouth opens to form the words. After speaking, her head tilts back slightly, and her mouth opens wider as she continues to talk. Her eyes look upward and to the side. Her hands move from her lap to her sides as she shifts her body.\nRest of the clip: The man sitting next to her turns his head to look at her. He has a neutral expression on his face.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The woman says, “Alright, I’ll give you a hint.”"
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The woman’s eyebrows raise slightly as she begins to speak."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The woman’s mouth opens to form the words."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "After speaking, the woman’s head tilts back slightly."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The woman’s mouth opens wider as she continues to talk."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The woman’s eyes look upward and to the side."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The woman’s hands move from her lap to her sides as she shifts her body."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The man sitting next to her turns his head to look at her."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The man has a neutral expression on his face."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.968001015484333e-06
+}

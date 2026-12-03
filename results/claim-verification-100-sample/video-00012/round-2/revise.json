@@ -1,0 +1,60 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"They delivered it to the wrong address again.\"\nFace and body: The man's eyebrows are raised. His forehead is wrinkled. His eyes are wide and looking forward. His mouth is slightly open. His hands are on the table, one near a box. His torso is leaning forward slightly.\nRest of the clip: A person in a black shirt walks from the left side of the frame to the right side, partially obscuring the view of the man.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The speaker says, “They delivered it to the wrong address again.”"
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The man's eyebrows are raised."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The man's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The man's eyes are wide and looking forward."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The man's mouth is slightly open."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The man's hands are on the table."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "One of the man's hands is near a box."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The man's torso is leaning forward slightly."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "A person wearing a black shirt walks from the left side of the frame to the right side."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The person in the black shirt partially obscures the view of the man."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.2959353625774384e-06
+}

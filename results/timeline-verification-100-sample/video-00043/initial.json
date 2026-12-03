@@ -1,0 +1,59 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I wrote that one as a joke for you.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman has her mouth open mid-speech, looking towards someone off-screen to her right.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She gestures with both hands, palms up, then brings them together in front of her chest.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"In the background are white horizontal blinds, a wooden cabinet, and a potted plant with green leaves and light-colored flowers.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"Her expression shifts from speaking to pleading, with wide eyes and slightly parted lips.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She clasps her hands tightly together in front of her chest, holding the pose.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The camera pans slightly left, bringing more of the potted plant into view.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I wrote that one as a joke for you."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman has her mouth open mid-speech, looking towards someone off-screen to her right."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She gestures with both hands, palms up, then brings them together in front of her chest."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background are white horizontal blinds, a wooden cabinet, and a potted plant with green leaves and light-colored flowers."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her expression shifts from speaking to pleading, with wide eyes and slightly parted lips."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She clasps her hands tightly together in front of her chest, holding the pose."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The camera pans slightly left, bringing more of the potted plant into view."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 21.325535380994552
+}

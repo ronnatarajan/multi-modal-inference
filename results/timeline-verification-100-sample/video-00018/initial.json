@@ -1,0 +1,101 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Fine. We don't have to have a roommate agreement meeting if you don't want to.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A man wearing glasses looks down and then up while speaking.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man stands behind a counter filled with food items like sandwiches and condiments.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene takes place in a kitchen area of an apartment. A Batman statue sits on top of a microwave next to a Rubik's cube.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"A different man with short brown hair stands still, looking off-camera with his mouth slightly open.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He wears a blue t-shirt over a long-sleeved brown shirt and khaki pants.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene cuts to a living room. The man stands near a door with a dartboard on it. A bookshelf filled with books and various figurines is visible behind him. On-screen text appears: 'producer Anthony Del Broccolo'.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I'm going to go get my laptop.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man turns his head from side to side while speaking.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He begins walking forward towards the camera.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The on-screen text remains visible as he walks through the living room.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man stops walking and turns his head to the right.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The on-screen text disappears. In the background, two other people are now visible sitting at a table.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Fine. We don't have to have a roommate agreement meeting if you don't want to."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man wearing glasses looks down and then up while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands behind a counter filled with food items like sandwiches and condiments."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place in a kitchen area of an apartment. A Batman statue sits on top of a microwave next to a Rubik's cube."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "A different man with short brown hair stands still, looking off-camera with his mouth slightly open."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He wears a blue t-shirt over a long-sleeved brown shirt and khaki pants."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene cuts to a living room. The man stands near a door with a dartboard on it. A bookshelf filled with books and various figurines is visible behind him. On-screen text appears: 'producer Anthony Del Broccolo'."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "speech",
+        "text": "I'm going to go get my laptop."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "face",
+        "text": "The man turns his head from side to side while speaking."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "body",
+        "text": "He begins walking forward towards the camera."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The on-screen text remains visible as he walks through the living room."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "The man stops walking and turns his head to the right."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 4,
+        "kind": "surroundings",
+        "text": "The on-screen text disappears. In the background, two other people are now visible sitting at a table."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 33.85779570322484
+}

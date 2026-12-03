@@ -1,0 +1,28 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Come on, I don't want you thinking of me like that anymore."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "The woman has her mouth open as she speaks, then closes it while listening. Her expression shifts from pleading to annoyed and skeptical."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "She stands with her left hand over her chest and her right hand near her stomach, gesturing slightly as she talks."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ]
+  ],
+  "timing_status": "proposed"
+}

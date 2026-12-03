@@ -1,0 +1,87 @@
+{
+  "video": "video_240.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "What is wrong with this dog?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with blonde hair looks up and to her right with a questioning expression."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She holds a black remote control in her left hand, which she raises slightly."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors, next to a dark leather armchair."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her expression shifts from confusion to concern, then to worry. Her brow furrows, her lips purse, and her gaze moves around anxiously."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She keeps holding the remote control, extending her arm forward."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The background shows a light-colored wall with a white panel."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"What is wrong with this dog?\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with blonde hair looks up and to her right with a questioning expression.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She holds a black remote control in her left hand, which she raises slightly.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place indoors, next to a dark leather armchair.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Her expression shifts from confusion to concern, then to worry. Her brow furrows, her lips purse, and her gaze moves around anxiously.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She keeps holding the remote control, extending her arm forward.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The background shows a light-colored wall with a white panel.\"}], \"groups\": [[1], [2]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: What is wrong with this dog?\n- Moment 1: A woman with blonde hair looks up and to her right with a questioning expression.\n- Moment 1: She holds a black remote control in her left hand, which she raises slightly.\n- Moment 1: The scene takes place indoors, next to a dark leather armchair.\n- Moment 2: Her expression shifts from confusion to concern, then to worry. Her brow furrows, her lips purse, and her gaze moves around anxiously.\n- Moment 2: She keeps holding the remote control, extending her arm forward.\n- Moment 2: The background shows a light-colored wall with a white panel.",
+  "predictions": [
+    {
+      "qid": "video_240_0",
+      "reply": "Thinking out loud: The woman's facial expression clearly shows concern and apprehension, with furrowed brows and a pursed mouth, which contradicts the idea that she is feeling joy. Her gaze moving around anxiously and her focus shifting off-camera suggest she is reacting to something outside the frame rather than experiencing internal joy. Therefore, interpretation B aligns better with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression shows a look of concern and apprehension.",
+      "inference_A": "The facial expression indicates she is feeling joy despite her concerned and apprehensive look.",
+      "inference_B": "The facial expression suggests she is reacting to something off-camera.",
+      "chosen_interpretation": "The facial expression suggests she is reacting to something off-camera.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_240_1",
+      "reply": "Thinking out loud: Wide eyes and furrowed eyebrows are classic indicators of distress or concern in body language. Given that her expression shifts from confusion to worry and her gaze becomes anxious, these facial cues align more closely with emotional discomfort rather than a neutral or positive state. Therefore, the interpretation that she might be feeling anxious or upset is more consistent with the observed behavior.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are wide open, and her eyebrows are furrowed.",
+      "inference_A": "This suggests that she might be feeling anxious or upset.",
+      "inference_B": "This does not suggest that she might be feeling anxious or upset.",
+      "chosen_interpretation": "This suggests that she might be feeling anxious or upset.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"No, that's not true. That is not true.\"\nFace and body: The man's eyebrows raise and lower. His forehead wrinkles. His eyes look down and then up. His mouth opens and closes. His hands move up and down in front of him.\nRest of the clip: A woman sits next to the man, looking at him.",
+    "edits": [
+      {
+        "claim_id": "r5_c1",
+        "action": "supported",
+        "text": "The man says, “No, that's not true. That is not true.”"
+      },
+      {
+        "claim_id": "r5_c2",
+        "action": "supported",
+        "text": "The man's eyebrows raise."
+      },
+      {
+        "claim_id": "r5_c3",
+        "action": "supported",
+        "text": "The man's eyebrows lower."
+      },
+      {
+        "claim_id": "r5_c4",
+        "action": "supported",
+        "text": "The man's forehead wrinkles."
+      },
+      {
+        "claim_id": "r5_c5",
+        "action": "supported",
+        "text": "The man's eyes look down."
+      },
+      {
+        "claim_id": "r5_c6",
+        "action": "supported",
+        "text": "The man's eyes look up."
+      },
+      {
+        "claim_id": "r5_c7",
+        "action": "supported",
+        "text": "The man's mouth opens."
+      },
+      {
+        "claim_id": "r5_c8",
+        "action": "supported",
+        "text": "The man's mouth closes."
+      },
+      {
+        "claim_id": "r5_c9",
+        "action": "supported",
+        "text": "The man's hands move up in front of him."
+      },
+      {
+        "claim_id": "r5_c10",
+        "action": "supported",
+        "text": "The man's hands move down in front of him."
+      },
+      {
+        "claim_id": "r5_c11",
+        "action": "supported",
+        "text": "A woman sits next to the man."
+      },
+      {
+        "claim_id": "r5_c12",
+        "action": "supported",
+        "text": "The woman looks at the man."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.04800016945228e-06
+}

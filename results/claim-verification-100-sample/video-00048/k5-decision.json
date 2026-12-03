@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_208_0",
+      "reply": "Thinking out loud: The observations describe a woman with slightly raised eyebrows, smooth forehead, and open eyes, which do not match the typical signs of anger such as furrowed brows or tense facial muscles. Additionally, her cheeks are slightly raised and her mouth is slightly open, suggesting a more neutral or possibly surprised expression rather than anger. Therefore, the fact that her facial expressions include furrowed brows and a stern look contradicts the actual observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions include furrowed brows and a stern look.",
+      "inference_A": "Her facial expressions align with the emotion of anger.",
+      "inference_B": "Her facial expressions do not align with the emotion of anger.",
+      "chosen_interpretation": "Her facial expressions do not align with the emotion of anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_208_1",
+      "reply": "Thinking out loud: The woman's hands are clasped together in front of her, which can be a self-soothing gesture often associated with nervousness or anxiety. However, her facial expression is calm—her eyebrows are slightly raised but her forehead is smooth, and her cheeks are slightly raised, suggesting a genuine or relaxed engagement. Combined with her open eyes and direct gaze, the hand clasping may instead reflect thoughtfulness or a desire to appear composed rather than anxiety. Therefore, interpretation A seems more consistent with the overall calm and engaged demeanor.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her hands are clasped together in front of her.",
+      "inference_A": "This does not suggest nervousness or anxiety.",
+      "inference_B": "This can suggest nervousness or anxiety.",
+      "chosen_interpretation": "This does not suggest nervousness or anxiety.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_208_0",
+      "reply": "Thinking out loud: The observations describe a woman with slightly raised eyebrows, smooth forehead, and open eyes, which do not match the typical signs of anger such as furrowed brows or tense facial muscles. Additionally, her cheeks are slightly raised and her mouth is slightly open, suggesting a more neutral or possibly surprised expression rather than anger. Therefore, the fact that her facial expressions include furrowed brows and a stern look contradicts the actual observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions include furrowed brows and a stern look.",
+      "inference_A": "Her facial expressions align with the emotion of anger.",
+      "inference_B": "Her facial expressions do not align with the emotion of anger.",
+      "chosen_interpretation": "Her facial expressions do not align with the emotion of anger.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_208_1",
+      "reply": "Thinking out loud: The woman's hands are clasped together in front of her, which can be a self-soothing gesture often associated with nervousness or anxiety. However, her facial expression is calm—her eyebrows are slightly raised but her forehead is smooth, and her cheeks are slightly raised, suggesting a genuine or relaxed engagement. Combined with her open eyes and direct gaze, the hand clasping may instead reflect thoughtfulness or a desire to appear composed rather than anxiety. Therefore, interpretation A seems more consistent with the overall calm and engaged demeanor.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her hands are clasped together in front of her.",
+      "inference_A": "This does not suggest nervousness or anxiety.",
+      "inference_B": "This can suggest nervousness or anxiety.",
+      "chosen_interpretation": "This does not suggest nervousness or anxiety.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 6.0143340270005865
+}

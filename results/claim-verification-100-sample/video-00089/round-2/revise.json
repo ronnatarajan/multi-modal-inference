@@ -1,0 +1,45 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Oh, there you go.\"\nFace and body: The man's right hand moves from his face to his side. His head tilts down and to the left. His mouth is open in a smile. His eyes are partially closed.\nRest of the clip: A woman in a red shirt sits at a table, looking down.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The man says, \"Oh, there you go.\""
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The man's right hand moves from his face to his side."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The man's head tilts down and to the left."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The man's mouth is open in a smile."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The man's eyes are partially closed."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "A woman wearing a red shirt sits at a table."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The woman looks down."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.2561289370059967e-06
+}

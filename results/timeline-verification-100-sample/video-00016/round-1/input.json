@@ -1,0 +1,55 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Tell me something, Joey."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman with blonde hair sits on a red couch, her arms crossed over her chest. Her eyes are closed and her mouth is open as she speaks."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "She remains seated with her arms crossed throughout the scene."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "The setting appears to be a living room, featuring a large red leather couch, a dark abstract sculpture behind the woman, and a black console table with decorative items in the background."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "body",
+      "text": "The woman uncrosses her arms and begins to gesture with her right hand while speaking."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "face",
+      "text": "Her expression becomes more animated as she talks, with her mouth moving expressively."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "A man wearing a black t-shirt is sitting next to her on the couch, facing her and listening attentively."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

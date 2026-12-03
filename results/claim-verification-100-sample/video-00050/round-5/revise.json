@@ -1,0 +1,60 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"What are you talking about? These aren't mine.\"\nFace and body: The woman's eyebrows are raised. Her forehead is wrinkled. Her eyes are wide. Her mouth is open. Her lips are parted. Her head is tilted. Her right hand is raised and holding a black object. Her left hand is resting on her right arm.\nRest of the clip: A man in a blue sweater stands with his back to the camera, facing the woman.",
+    "edits": [
+      {
+        "claim_id": "r5_c1",
+        "action": "supported",
+        "text": "The woman says, \"What are you talking about? These aren't mine.\""
+      },
+      {
+        "claim_id": "r5_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows are raised."
+      },
+      {
+        "claim_id": "r5_c3",
+        "action": "supported",
+        "text": "The woman's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r5_c4",
+        "action": "supported",
+        "text": "The woman's eyes are wide."
+      },
+      {
+        "claim_id": "r5_c5",
+        "action": "supported",
+        "text": "The woman's mouth is open."
+      },
+      {
+        "claim_id": "r5_c6",
+        "action": "supported",
+        "text": "The woman's lips are parted."
+      },
+      {
+        "claim_id": "r5_c7",
+        "action": "supported",
+        "text": "The woman's head is tilted."
+      },
+      {
+        "claim_id": "r5_c8",
+        "action": "supported",
+        "text": "The woman's right hand is raised and holding a black object."
+      },
+      {
+        "claim_id": "r5_c9",
+        "action": "supported",
+        "text": "The woman's left hand is resting on her right arm."
+      },
+      {
+        "claim_id": "r5_c10",
+        "action": "supported",
+        "text": "A man in a blue sweater stands with his back to the camera, facing the woman."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.248001353815198e-06
+}

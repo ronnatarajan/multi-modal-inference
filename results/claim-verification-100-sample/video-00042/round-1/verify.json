@@ -1,0 +1,96 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio clearly states the text that is also displayed on the screen.\", \"correction\": null, \"claim_id\": \"r1_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised, indicating a state of surprise or disbelief.\", \"correction\": null, \"claim_id\": \"r1_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's forehead has visible horizontal wrinkles, consistent with an expression of concern or confusion.\", \"correction\": null, \"claim_id\": \"r1_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are open wider than a neutral expression, conveying surprise or shock.\", \"correction\": null, \"claim_id\": \"r1_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's gaze is directed towards the man, indicating her focus on him.\", \"correction\": null, \"claim_id\": \"r1_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open, consistent with her speaking.\", \"correction\": null, \"claim_id\": \"r1_c6\"}, {\"action\": \"supported\", \"evidence\": \"The movement of the woman's lips corresponds with the words being spoken in the audio.\", \"correction\": null, \"claim_id\": \"r1_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands are placed on her hips, a common posture.\", \"correction\": null, \"claim_id\": \"r1_c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman's upper body is angled slightly forward, leaning towards the man.\", \"correction\": null, \"claim_id\": \"r1_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's arms are bent at the elbows, with her hands on her hips.\", \"correction\": null, \"claim_id\": \"r1_c10\"}, {\"action\": \"supported\", \"evidence\": \"The man remains in a relatively static position, standing and facing the woman.\", \"correction\": null, \"claim_id\": \"r1_c11\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a white helmet with a chin strap, characteristic of a hockey helmet.\", \"correction\": null, \"claim_id\": \"r1_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a red, high-collared jacket.\", \"correction\": null, \"claim_id\": \"r1_c13\"}, {\"action\": \"supported\", \"evidence\": \"The man's head is turned towards the woman, and his gaze is directed at her.\", \"correction\": null, \"claim_id\": \"r1_c14\"}, {\"action\": \"supported\", \"evidence\": \"The text on the screen changes from the first line to the second line as the scene progresses.\", \"correction\": null, \"claim_id\": \"r1_c15\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio clearly states the text that is also displayed on the screen.",
+      "correction": null,
+      "claim_id": "r1_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised, indicating a state of surprise or disbelief.",
+      "correction": null,
+      "claim_id": "r1_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's forehead has visible horizontal wrinkles, consistent with an expression of concern or confusion.",
+      "correction": null,
+      "claim_id": "r1_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are open wider than a neutral expression, conveying surprise or shock.",
+      "correction": null,
+      "claim_id": "r1_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's gaze is directed towards the man, indicating her focus on him.",
+      "correction": null,
+      "claim_id": "r1_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open, consistent with her speaking.",
+      "correction": null,
+      "claim_id": "r1_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The movement of the woman's lips corresponds with the words being spoken in the audio.",
+      "correction": null,
+      "claim_id": "r1_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands are placed on her hips, a common posture.",
+      "correction": null,
+      "claim_id": "r1_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's upper body is angled slightly forward, leaning towards the man.",
+      "correction": null,
+      "claim_id": "r1_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's arms are bent at the elbows, with her hands on her hips.",
+      "correction": null,
+      "claim_id": "r1_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man remains in a relatively static position, standing and facing the woman.",
+      "correction": null,
+      "claim_id": "r1_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is wearing a white helmet with a chin strap, characteristic of a hockey helmet.",
+      "correction": null,
+      "claim_id": "r1_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is wearing a red, high-collared jacket.",
+      "correction": null,
+      "claim_id": "r1_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head is turned towards the woman, and his gaze is directed at her.",
+      "correction": null,
+      "claim_id": "r1_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The text on the screen changes from the first line to the second line as the scene progresses.",
+      "correction": null,
+      "claim_id": "r1_c15"
+    }
+  ],
+  "seconds": 38.781483806000324
+}

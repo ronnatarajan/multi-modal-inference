@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_333_0",
+      "reply": "Thinking out loud: The woman's focused gaze, combined with her leaning posture and deliberate hand movements, suggests she is engaged and attentive rather than anxious. Her brief glance away and return to the man indicate thoughtfulness or emphasis, not avoidance due to tension. Therefore, the focused gaze aligns more with confidence than with caution.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She has a focused gaze.",
+      "inference_A": "She does not appear tense and cautious.",
+      "inference_B": "She appears tense and cautious.",
+      "chosen_interpretation": "She does not appear tense and cautious.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_333_0",
+      "reply": "Thinking out loud: The woman's focused gaze, combined with her leaning posture and deliberate hand movements, suggests she is engaged and attentive rather than anxious. Her brief glance away and return to the man indicate thoughtfulness or emphasis, not avoidance due to tension. Therefore, the focused gaze aligns more with confidence than with caution.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She has a focused gaze.",
+      "inference_A": "She does not appear tense and cautious.",
+      "inference_B": "She appears tense and cautious.",
+      "chosen_interpretation": "She does not appear tense and cautious.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 3.2662144051864743
+}

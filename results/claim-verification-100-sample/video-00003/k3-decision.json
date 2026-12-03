@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_9_0",
+      "reply": "Thinking out loud: The speaker's eyebrows raise and lower slightly, and his forehead shows creases when he smiles—these are consistent with a genuine smile (Duchenne smile), which typically involves the muscles around the eyes. Additionally, his eyes partially close and then open, a common feature in authentic smiling, and his head tilts slightly, indicating warmth and engagement. These cues suggest positive emotion rather than sarcasm.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker is holding a photograph and smiling.",
+      "inference_A": "He appears to be happy and content while looking at the photograph.",
+      "inference_B": "He is smiling in a sarcastic or mocking way while holding the photograph.",
+      "chosen_interpretation": "He appears to be happy and content while looking at the photograph.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_9_1",
+      "reply": "Thinking out loud: The speaker’s facial expressions, such as the slight raising and lowering of eyebrows, forehead creases while smiling, and partial eye closure, suggest a mix of emotional engagement and positive affect. These cues, combined with the gentle head tilt and controlled hand movements adjusting the photograph, indicate a reflective and emotionally warm state rather than repulsion. Holding the photograph with a steady grip and subtle adjustments suggests fondness or nostalgia, not disgust.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is holding a photograph.",
+      "inference_A": "The way he is holding the photograph suggests that he is repulsed by the memory associated with it.",
+      "inference_B": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "chosen_interpretation": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_9_0",
+      "reply": "Thinking out loud: The speaker's eyebrows raise and lower slightly, and his forehead shows creases when he smiles—these are consistent with a genuine smile (Duchenne smile), which typically involves the muscles around the eyes. Additionally, his eyes partially close and then open, a common feature in authentic smiling, and his head tilts slightly, indicating warmth and engagement. These cues suggest positive emotion rather than sarcasm.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker is holding a photograph and smiling.",
+      "inference_A": "He appears to be happy and content while looking at the photograph.",
+      "inference_B": "He is smiling in a sarcastic or mocking way while holding the photograph.",
+      "chosen_interpretation": "He appears to be happy and content while looking at the photograph.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_9_1",
+      "reply": "Thinking out loud: The speaker’s facial expressions, such as the slight raising and lowering of eyebrows, forehead creases while smiling, and partial eye closure, suggest a mix of emotional engagement and positive affect. These cues, combined with the gentle head tilt and controlled hand movements adjusting the photograph, indicate a reflective and emotionally warm state rather than repulsion. Holding the photograph with a steady grip and subtle adjustments suggests fondness or nostalgia, not disgust.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is holding a photograph.",
+      "inference_A": "The way he is holding the photograph suggests that he is repulsed by the memory associated with it.",
+      "inference_B": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "chosen_interpretation": "The way he is holding the photograph suggests that he is reminiscing about a happy memory.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 5.361502671148628
+}

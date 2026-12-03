@@ -1,0 +1,41 @@
+{
+  "video": "video_349.mp4",
+  "k": 3,
+  "description": "Speech: \"What? Why? Where are you?\"\nFace and body: The speaker's eyebrows are raised and furrowed. Her eyes are wide and looking slightly to the left. Her mouth is open as she speaks, then closes slightly. Her head is tilted slightly to the right. Her right hand is holding a white telephone receiver to her right ear. Her left arm is down by her side.\nRest of the clip: The background is a room with brown patterned wallpaper. A lamp with a beige shade is visible on the left side of the frame. A framed picture hangs on the wall in the background.",
+  "final_claims": "- The speaker says, \"What? Why? Where are you?\"  \n- The speaker's eyebrows are raised.  \n- The speaker's eyebrows are furrowed.  \n- The speaker's eyes are wide.  \n- The speaker's eyes are looking slightly to the left.  \n- The speaker's mouth is open as she speaks.  \n- The speaker's mouth then closes slightly.  \n- The speaker's head is tilted slightly to the right.  \n- The speaker's right hand is holding a white telephone receiver to her right ear.  \n- The speaker's left arm is down by her side.  \n- The background is a room with brown patterned wallpaper.  \n- A lamp with a beige shade is visible on the left side of the frame.  \n- A framed picture hangs on the wall in the background.",
+  "predictions": [
+    {
+      "qid": "video_349_0",
+      "reply": "Thinking out loud: The speaker is on a phone and asking urgent questions like \"What? Why? Where are you?\" which suggests she is trying to understand a situation. Furrowed eyebrows in this context are more likely due to concentration or worry rather than sadness, especially since her eyes are wide and her tone seems urgent.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows indicate that she is feeling sad or distressed.",
+      "inference_B": "The furrowed eyebrows indicate concentration or worry.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or worry.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_349_1",
+      "reply": "Thinking out loud: The combination of raised and furrowed eyebrows, wide eyes, and a tense mouth suggests a state of alarm or confusion rather than sadness. The speaker's questioning tone and physical reactions point more toward concern or distress in response to something unexpected. While sadness can involve tension around the mouth, the overall expression aligns more closely with anxiety or urgency.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "There is tension around her mouth.",
+      "inference_A": "The tension around her mouth indicates that she is feeling concerned or possibly upset.",
+      "inference_B": "The tension around her mouth indicates that she is feeling sad.",
+      "chosen_interpretation": "The tension around her mouth indicates that she is feeling concerned or possibly upset.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_349_2",
+      "reply": "Thinking out loud: The speaker's raised and furrowed eyebrows, wide eyes, and open mouth indicate heightened emotional arousal, likely due to surprise or distress. While holding the phone close could imply comfort, the combination of facial expressions points more strongly to concern or distress rather than sadness. The urgency in her tone and body language supports interpretation B more than A.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She holds the phone receiver close to her ear.",
+      "inference_A": "The way she holds the phone receiver close to her ear suggests she is seeking comfort or connection during a sad moment.",
+      "inference_B": "The way she holds the phone receiver close to her ear suggests a sense of concern or distress.",
+      "chosen_interpretation": "The way she holds the phone receiver close to her ear suggests a sense of concern or distress.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

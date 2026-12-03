@@ -1,0 +1,102 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r1_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man says, 'That's great.'\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s eyebrows raise slightly.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s eyebrows lower slightly.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s forehead shows creases when he smiles.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s eyes close partially.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s eyes open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s mouth opens as he speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s mouth closes as he speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s lips move.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s head tilts slightly.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s hands hold a photograph.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s fingers adjust their grip on the photograph.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c13\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s torso remains relatively still.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c14\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man’s shoulders move slightly with his breathing.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c15\",\n    \"action\": \"supported\",\n    \"evidence\": \"A different man wearing a brown cap sits at a table.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r1_c16\",\n    \"action\": \"supported\",\n    \"evidence\": \"The second man looks down at a piece of paper.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "action": "supported",
+      "evidence": "The man says, 'That's great.'",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c2",
+      "action": "supported",
+      "evidence": "The man’s eyebrows raise slightly.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c3",
+      "action": "supported",
+      "evidence": "The man’s eyebrows lower slightly.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c4",
+      "action": "supported",
+      "evidence": "The man’s forehead shows creases when he smiles.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c5",
+      "action": "supported",
+      "evidence": "The man’s eyes close partially.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c6",
+      "action": "supported",
+      "evidence": "The man’s eyes open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c7",
+      "action": "supported",
+      "evidence": "The man’s mouth opens as he speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c8",
+      "action": "supported",
+      "evidence": "The man’s mouth closes as he speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c9",
+      "action": "supported",
+      "evidence": "The man’s lips move.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c10",
+      "action": "supported",
+      "evidence": "The man’s head tilts slightly.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c11",
+      "action": "supported",
+      "evidence": "The man’s hands hold a photograph.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c12",
+      "action": "supported",
+      "evidence": "The man’s fingers adjust their grip on the photograph.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c13",
+      "action": "supported",
+      "evidence": "The man’s torso remains relatively still.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c14",
+      "action": "supported",
+      "evidence": "The man’s shoulders move slightly with his breathing.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c15",
+      "action": "supported",
+      "evidence": "A different man wearing a brown cap sits at a table.",
+      "correction": null
+    },
+    {
+      "claim_id": "r1_c16",
+      "action": "supported",
+      "evidence": "The second man looks down at a piece of paper.",
+      "correction": null
+    }
+  ],
+  "seconds": 45.040984279010445
+}

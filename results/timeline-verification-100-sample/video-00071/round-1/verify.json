@@ -1,0 +1,243 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The scene opens in a living room furnished with a green couch, a glass coffee table, and various chairs.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"A woman in a pink floral cardigan sits on the couch, looking down at something in her lap.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"Another woman stands near a dining area, holding a pair of shoes.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The audio captures the line, 'Now wait a minute!'\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman on the couch looks up from her lap and begins to stand up.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"She moves quickly towards the standing woman.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"Her expression is animated as she speaks.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The standing woman places the shoes on a chair and turns to face the other woman.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The audio captures the line, 'You just took all the work...'\", \"correction\": null, \"claim_id\": \"c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman who was sitting now stands fully, facing the other woman.\", \"correction\": null, \"claim_id\": \"c10\"}, {\"action\": \"supported\", \"evidence\": \"The standing woman gestures emphatically with both hands while speaking.\", \"correction\": null, \"claim_id\": \"c11\"}, {\"action\": \"supported\", \"evidence\": \"Her mouth is open wide as she makes her point.\", \"correction\": null, \"claim_id\": \"c12\"}, {\"action\": \"supported\", \"evidence\": \"The first woman raises her right hand and points upwards.\", \"correction\": null, \"claim_id\": \"c13\"}, {\"action\": \"supported\", \"evidence\": \"The second woman extends her left arm forward, palm open, then raises it high above her head.\", \"correction\": null, \"claim_id\": \"c14\"}, {\"action\": \"supported\", \"evidence\": \"Both women have their mouths open as they continue to speak.\", \"correction\": null, \"claim_id\": \"c15\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3], [4]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 2, \"c7\": 2, \"c8\": 2, \"c9\": 3, \"c10\": 3, \"c11\": 3, \"c12\": 3, \"c13\": 4, \"c14\": 4, \"c15\": 4}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The scene opens in a living room furnished with a green couch, a glass coffee table, and various chairs.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "A woman in a pink floral cardigan sits on the couch, looking down at something in her lap.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "Another woman stands near a dining area, holding a pair of shoes.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio captures the line, 'Now wait a minute!'",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman on the couch looks up from her lap and begins to stand up.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "She moves quickly towards the standing woman.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "Her expression is animated as she speaks.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The standing woman places the shoes on a chair and turns to face the other woman.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The audio captures the line, 'You just took all the work...'",
+        "correction": null,
+        "claim_id": "c9"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman who was sitting now stands fully, facing the other woman.",
+        "correction": null,
+        "claim_id": "c10"
+      },
+      {
+        "action": "supported",
+        "evidence": "The standing woman gestures emphatically with both hands while speaking.",
+        "correction": null,
+        "claim_id": "c11"
+      },
+      {
+        "action": "supported",
+        "evidence": "Her mouth is open wide as she makes her point.",
+        "correction": null,
+        "claim_id": "c12"
+      },
+      {
+        "action": "supported",
+        "evidence": "The first woman raises her right hand and points upwards.",
+        "correction": null,
+        "claim_id": "c13"
+      },
+      {
+        "action": "supported",
+        "evidence": "The second woman extends her left arm forward, palm open, then raises it high above her head.",
+        "correction": null,
+        "claim_id": "c14"
+      },
+      {
+        "action": "supported",
+        "evidence": "Both women have their mouths open as they continue to speak.",
+        "correction": null,
+        "claim_id": "c15"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 2,
+        "c9": 3,
+        "c10": 3,
+        "c11": 3,
+        "c12": 3,
+        "c13": 4,
+        "c14": 4,
+        "c15": 4
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene opens in a living room furnished with a green couch, a glass coffee table, and various chairs."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "body",
+          "text": "A woman in a pink floral cardigan sits on the couch, looking down at something in her lap."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "Another woman stands near a dining area, holding a pair of shoes."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "speech",
+          "text": "Now wait a minute!"
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "body",
+          "text": "The woman on the couch looks up from her lap and begins to stand up."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "body",
+          "text": "She moves quickly towards the standing woman."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "face",
+          "text": "Her expression is animated as she speaks."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 2,
+          "kind": "body",
+          "text": "The standing woman places the shoes on a chair and turns to face the other woman."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "speech",
+          "text": "You just took all the work..."
+        },
+        {
+          "claim_id": "c10",
+          "moment": 3,
+          "kind": "body",
+          "text": "The woman who was sitting now stands fully, facing the other woman."
+        },
+        {
+          "claim_id": "c11",
+          "moment": 3,
+          "kind": "body",
+          "text": "The standing woman gestures emphatically with both hands while speaking."
+        },
+        {
+          "claim_id": "c12",
+          "moment": 3,
+          "kind": "face",
+          "text": "Her mouth is open wide as she makes her point."
+        },
+        {
+          "claim_id": "c13",
+          "moment": 4,
+          "kind": "body",
+          "text": "The first woman raises her right hand and points upwards."
+        },
+        {
+          "claim_id": "c14",
+          "moment": 4,
+          "kind": "body",
+          "text": "The second woman extends her left arm forward, palm open, then raises it high above her head."
+        },
+        {
+          "claim_id": "c15",
+          "moment": 4,
+          "kind": "face",
+          "text": "Both women have their mouths open as they continue to speak."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 41.636368933992344
+}

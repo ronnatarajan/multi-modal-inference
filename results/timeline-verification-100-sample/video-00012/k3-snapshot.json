@@ -1,0 +1,118 @@
+{
+  "video": "video_28.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "They delivered it to the wrong address again."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man wearing glasses looks surprised and speaks directly forward."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man sits at a wooden table with his left hand resting on the table and his right hand open, gesturing outward."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors, likely in a kitchen or dining area. A refrigerator with children's drawings is visible behind the man. An open cardboard box containing a round cake rests on the table in front of him."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man turns his head slightly to his left (screen right) while continuing to speak."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "His right hand remains open and gesturing towards the side he is looking at."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The background shows a living room area with couches and chairs. The lighting appears warm and artificial."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "The man turns back to face forward, then briefly glances down at the cake before looking up again."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "He places both hands flat on the table near the cake box."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The camera angle shifts slightly, revealing more of the dark silhouette of another person sitting opposite him."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "face",
+        "text": "The man looks from the other person to the cake and back, speaking with a questioning expression."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "He keeps his hands on the table by the cake box."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 4,
+        "kind": "surroundings",
+        "text": "The dark silhouette of the other person remains prominent in the foreground on the left."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"They delivered it to the wrong address again.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man wearing glasses looks surprised and speaks directly forward.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man sits at a wooden table with his left hand resting on the table and his right hand open, gesturing outward.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place indoors, likely in a kitchen or dining area. A refrigerator with children's drawings is visible behind the man. An open cardboard box containing a round cake rests on the table in front of him.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man turns his head slightly to his left (screen right) while continuing to speak.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"His right hand remains open and gesturing towards the side he is looking at.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The background shows a living room area with couches and chairs. The lighting appears warm and artificial.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The man turns back to face forward, then briefly glances down at the cake before looking up again.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"body\", \"text\": \"He places both hands flat on the table near the cake box.\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"The camera angle shifts slightly, revealing more of the dark silhouette of another person sitting opposite him.\"}, {\"claim_id\": \"c11\", \"moment\": 4, \"kind\": \"face\", \"text\": \"The man looks from the other person to the cake and back, speaking with a questioning expression.\"}, {\"claim_id\": \"c12\", \"moment\": 4, \"kind\": \"body\", \"text\": \"He keeps his hands on the table by the cake box.\"}, {\"claim_id\": \"c13\", \"moment\": 4, \"kind\": \"surroundings\", \"text\": \"The dark silhouette of the other person remains prominent in the foreground on the left.\"}], \"groups\": [[1], [2], [3], [4]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: They delivered it to the wrong address again.\n- Moment 1: A man wearing glasses looks surprised and speaks directly forward.\n- Moment 1: The man sits at a wooden table with his left hand resting on the table and his right hand open, gesturing outward.\n- Moment 1: The scene takes place indoors, likely in a kitchen or dining area. A refrigerator with children's drawings is visible behind the man. An open cardboard box containing a round cake rests on the table in front of him.\n- Moment 2: The man turns his head slightly to his left (screen right) while continuing to speak.\n- Moment 2: His right hand remains open and gesturing towards the side he is looking at.\n- Moment 2: The background shows a living room area with couches and chairs. The lighting appears warm and artificial.\n- Moment 3: The man turns back to face forward, then briefly glances down at the cake before looking up again.\n- Moment 3: He places both hands flat on the table near the cake box.\n- Moment 3: The camera angle shifts slightly, revealing more of the dark silhouette of another person sitting opposite him.\n- Moment 4: The man looks from the other person to the cake and back, speaking with a questioning expression.\n- Moment 4: He keeps his hands on the table by the cake box.\n- Moment 4: The dark silhouette of the other person remains prominent in the foreground on the left.",
+  "predictions": [
+    {
+      "qid": "video_28_0",
+      "reply": "Thinking out loud: The man's open palm gestures and active hand movements indicate engagement and emphasis, which are common signs of animation or enthusiasm. Although his facial expression appears more surprised or questioning, the consistent use of hand gestures supports the idea that he is actively involved in the conversation. Therefore, interpretation B aligns better with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is gesturing with his hands.",
+      "inference_A": "His body language does not suggest that he is animated or possibly excited or enthusiastic about what he is saying.",
+      "inference_B": "His body language suggests that he is animated and possibly excited or enthusiastic about what he is saying.",
+      "chosen_interpretation": "His body language suggests that he is animated and possibly excited or enthusiastic about what he is saying.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

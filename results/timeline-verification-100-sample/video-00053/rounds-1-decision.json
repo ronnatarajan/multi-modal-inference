@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_224_0",
+      "reply": "Thinking out loud: The woman transitions from a distressed and pleading state to one of confidence and engagement, suggesting she is actively processing and responding to the conversation. Her wide, focused eyes align more with deep attention and emotional investment rather than excitement, especially given the serious hospital setting and her earlier emotional state. This supports attentiveness over enthusiasm.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are wide and focused.",
+      "inference_A": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "inference_B": "Her eyes being wide and focused indicate excitement and enthusiasm about the topic being discussed.",
+      "chosen_interpretation": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_224_0",
+      "reply": "Thinking out loud: The woman transitions from a distressed and pleading state to one of confidence and engagement, suggesting she is actively processing and responding to the conversation. Her wide, focused eyes align more with deep attention and emotional investment rather than excitement, especially given the serious hospital setting and her earlier emotional state. This supports attentiveness over enthusiasm.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are wide and focused.",
+      "inference_A": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "inference_B": "Her eyes being wide and focused indicate excitement and enthusiasm about the topic being discussed.",
+      "chosen_interpretation": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.345006296003703
+}

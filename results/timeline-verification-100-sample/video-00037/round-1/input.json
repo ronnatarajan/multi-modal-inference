@@ -1,0 +1,49 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "I I I can do that."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "The man on the left has his mouth open while speaking."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The man on the right gestures with his hand towards the other man."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "After the cut, the scene shows two men standing in what appears to be a hotel room."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "body",
+      "text": "The man on the right stands with his back mostly to the camera, gesturing with both hands."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "The man on the left stands with his hands by his sides, looking at the other man."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

@@ -1,0 +1,4 @@
+{
+  "description": "Speech: \"Oh, thank God.\"\nFace and body: The speaker's head is slightly tilted forward. Her eyes are open and looking down and to the right. Her mouth is slightly open, then closes, then opens again as she speaks. Her eyebrows are raised slightly. Her torso is upright and her arms are at her sides.\nRest of the clip: The speaker remains in the same position throughout the clip.",
+  "assertions": "- The speaker says, “Oh, thank God.”  \n- The speaker’s head is slightly tilted forward.  \n- The speaker’s eyes are open.  \n- The speaker’s eyes are looking down and to the right.  \n- The speaker’s mouth is slightly open, then closes, then opens again as she speaks.  \n- The speaker’s eyebrows are raised slightly.  \n- The speaker’s torso is upright.  \n- The speaker’s arms are at her sides.  \n- The speaker remains in the same position throughout the clip."
+}

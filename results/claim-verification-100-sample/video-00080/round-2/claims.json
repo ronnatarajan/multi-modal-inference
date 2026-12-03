@@ -1,0 +1,66 @@
+{
+  "raw": "{\n  \"r2_c1\": \"audio_visual\",\n  \"r2_c2\": \"visual\",\n  \"r2_c3\": \"visual\",\n  \"r2_c4\": \"visual\",\n  \"r2_c5\": \"visual\",\n  \"r2_c6\": \"visual\",\n  \"r2_c7\": \"visual\",\n  \"r2_c8\": \"visual\",\n  \"r2_c9\": \"visual\",\n  \"r2_c10\": \"visual\",\n  \"r2_c11\": \"visual\",\n  \"r2_c12\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "text": "The man says, “Holy moly, are we in a pickle now?”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r2_c2",
+      "text": "The man's eyebrows raise.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c3",
+      "text": "The man's eyebrows lower.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c4",
+      "text": "The man's forehead wrinkles.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c5",
+      "text": "The man's eyes look down.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c6",
+      "text": "The man's eyes look up.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c7",
+      "text": "The man's mouth opens.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c8",
+      "text": "The man's mouth closes.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c9",
+      "text": "The man's head turns slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c10",
+      "text": "The man's torso shifts.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c11",
+      "text": "A woman with blonde hair is partially visible on the right side of the frame.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c12",
+      "text": "The woman is facing the man.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 2.806935777000035
+}

@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_253_0",
+      "reply": "Thinking out loud: The speaker's facial expression, including the raised eyebrows and visible cheeks, aligns with genuine positive emotions rather than masking sadness. The context of casual conversation and the presence of a shopping environment suggest a relaxed, everyday interaction, making it more likely that the smile reflects genuine joy or amusement.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is smiling at times.",
+      "inference_A": "The smile may be a mask to hide his sadness.",
+      "inference_B": "The smile suggests moments of joy or amusement.",
+      "chosen_interpretation": "The smile suggests moments of joy or amusement.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_253_1",
+      "reply": "Thinking out loud: The speaker's hand gesture—raising the right hand with the palm forward—is a common open gesture often associated with explanation or offering information. Combined with his upright posture, neutral facial expression, and calm tone, this gesture aligns more with conveying information than expressing sadness. There are no signs of distress or emotional intensity in his body language, making interpretation B more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is using hand gestures.",
+      "inference_A": "His hand gestures indicate that he is expressing his feelings of sadness and perhaps trying to convey a deeper emotional message.",
+      "inference_B": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "chosen_interpretation": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_253_0",
+      "reply": "Thinking out loud: The speaker's facial expression, including the raised eyebrows and visible cheeks, aligns with genuine positive emotions rather than masking sadness. The context of casual conversation and the presence of a shopping environment suggest a relaxed, everyday interaction, making it more likely that the smile reflects genuine joy or amusement.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is smiling at times.",
+      "inference_A": "The smile may be a mask to hide his sadness.",
+      "inference_B": "The smile suggests moments of joy or amusement.",
+      "chosen_interpretation": "The smile suggests moments of joy or amusement.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_253_1",
+      "reply": "Thinking out loud: The speaker's hand gesture—raising the right hand with the palm forward—is a common open gesture often associated with explanation or offering information. Combined with his upright posture, neutral facial expression, and calm tone, this gesture aligns more with conveying information than expressing sadness. There are no signs of distress or emotional intensity in his body language, making interpretation B more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is using hand gestures.",
+      "inference_A": "His hand gestures indicate that he is expressing his feelings of sadness and perhaps trying to convey a deeper emotional message.",
+      "inference_B": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "chosen_interpretation": "His hand gestures suggest that he is explaining something with a sense of calmness and confidence.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.539678326997091
+}

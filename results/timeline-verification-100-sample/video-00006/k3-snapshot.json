@@ -1,0 +1,109 @@
+{
+  "video": "video_19.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "And our butts not hanging out."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman's face shows surprise and concern, her mouth slightly open."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands still, looking towards the woman."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman's expression shifts from surprise to confusion, then to a slight smile as she looks down and away."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "She crosses her arms over her chest."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "face",
+        "text": "The woman's expression becomes more animated as she speaks, smiling widely."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "body",
+        "text": "Her arms remain crossed."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 4,
+        "kind": "face",
+        "text": "The woman's expression turns back to one of questioning disbelief, her brow furrowed and lips pursed."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 4,
+        "kind": "body",
+        "text": "Her arms are still crossed."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 5,
+        "kind": "face",
+        "text": "The woman's expression softens into a gentle, knowing smile as she looks at the man."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 5,
+        "kind": "body",
+        "text": "Her arms remain crossed."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"And our butts not hanging out.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The woman's face shows surprise and concern, her mouth slightly open.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man stands still, looking towards the woman.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The woman's expression shifts from surprise to confusion, then to a slight smile as she looks down and away.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She crosses her arms over her chest.\"}, {\"claim_id\": \"c6\", \"moment\": 3, \"kind\": \"face\", \"text\": \"The woman's expression becomes more animated as she speaks, smiling widely.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"body\", \"text\": \"Her arms remain crossed.\"}, {\"claim_id\": \"c8\", \"moment\": 4, \"kind\": \"face\", \"text\": \"The woman's expression turns back to one of questioning disbelief, her brow furrowed and lips pursed.\"}, {\"claim_id\": \"c9\", \"moment\": 4, \"kind\": \"body\", \"text\": \"Her arms are still crossed.\"}, {\"claim_id\": \"c10\", \"moment\": 5, \"kind\": \"face\", \"text\": \"The woman's expression softens into a gentle, knowing smile as she looks at the man.\"}, {\"claim_id\": \"c11\", \"moment\": 5, \"kind\": \"body\", \"text\": \"Her arms remain crossed.\"}], \"groups\": [[1], [2], [3], [4], [5]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: And our butts not hanging out.\n- Moment 1: The woman's face shows surprise and concern, her mouth slightly open.\n- Moment 1: The man stands still, looking towards the woman.\n- Moment 2: The woman's expression shifts from surprise to confusion, then to a slight smile as she looks down and away.\n- Moment 2: She crosses her arms over her chest.\n- Moment 3: The woman's expression becomes more animated as she speaks, smiling widely.\n- Moment 3: Her arms remain crossed.\n- Moment 4: The woman's expression turns back to one of questioning disbelief, her brow furrowed and lips pursed.\n- Moment 4: Her arms are still crossed.\n- Moment 5: The woman's expression softens into a gentle, knowing smile as she looks at the man.\n- Moment 5: Her arms remain crossed.",
+  "predictions": [
+    {
+      "qid": "video_19_0",
+      "reply": "Thinking out loud: The woman's eyes are bright and lively, which typically indicates positive emotions like joy or engagement. Given that her expressions shift from surprise to confusion and then to a gentle, knowing smile, her overall demeanor appears to be one of amusement or lightheartedness rather than anger or disgust. The crossed arms may indicate defensiveness, but the bright eyes and softening expressions suggest she is not genuinely upset.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are bright and lively.",
+      "inference_A": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "inference_B": "The brightness and liveliness of her eyes suggest that she is masking her true feelings of disgust and/or anger.",
+      "chosen_interpretation": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

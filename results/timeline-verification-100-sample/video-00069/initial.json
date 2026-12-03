@@ -1,0 +1,59 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I do not have feelings for Rachel, okay?\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man's mouth is open as he speaks emphatically.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man holds a grey hoodie over his left shoulder with his right hand and gestures with his left hand while speaking.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"A green door with the number '20' is visible behind the man.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man looks down and away from the woman, appearing exasperated.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man lowers his gesturing hand and keeps holding the hoodie over his shoulder.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene remains unchanged.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I do not have feelings for Rachel, okay?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man's mouth is open as he speaks emphatically."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man holds a grey hoodie over his left shoulder with his right hand and gestures with his left hand while speaking."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "A green door with the number '20' is visible behind the man."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man looks down and away from the woman, appearing exasperated."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man lowers his gesturing hand and keeps holding the hoodie over his shoulder."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene remains unchanged."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 20.330159933000687
+}

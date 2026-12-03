@@ -1,0 +1,84 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The woman's mouth moves and her facial expression matches the intonation of the question as she speaks the words.\", \"correction\": null, \"claim_id\": \"r4_c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyebrows are visibly raised, indicating a questioning or surprised expression.\", \"correction\": null, \"claim_id\": \"r4_c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman's forehead has visible horizontal wrinkles, consistent with a concerned or questioning expression.\", \"correction\": null, \"claim_id\": \"r4_c3\"}, {\"action\": \"supported\", \"evidence\": \"The woman's eyes are open wider than a neutral expression, conveying concern or emphasis.\", \"correction\": null, \"claim_id\": \"r4_c4\"}, {\"action\": \"supported\", \"evidence\": \"The woman's gaze is directed towards the man, indicating she is addressing him.\", \"correction\": null, \"claim_id\": \"r4_c5\"}, {\"action\": \"supported\", \"evidence\": \"The woman's mouth is open, showing her teeth and tongue, as she articulates the words.\", \"correction\": null, \"claim_id\": \"r4_c6\"}, {\"action\": \"supported\", \"evidence\": \"The movement of the woman's lips and jaw precisely matches the phonetic sounds of her speech.\", \"correction\": null, \"claim_id\": \"r4_c7\"}, {\"action\": \"supported\", \"evidence\": \"The woman's palms are facing upwards and her fingers are slightly curled, a gesture of questioning or helplessness.\", \"correction\": null, \"claim_id\": \"r4_c8\"}, {\"action\": \"supported\", \"evidence\": \"The woman's hands move away from her body and then back in a rhythmic motion, emphasizing her words.\", \"correction\": null, \"claim_id\": \"r4_c9\"}, {\"action\": \"supported\", \"evidence\": \"The woman's upper body is angled slightly forward, leaning into the conversation.\", \"correction\": null, \"claim_id\": \"r4_c10\"}, {\"action\": \"supported\", \"evidence\": \"The man is wearing a grey long-sleeved shirt.\", \"correction\": null, \"claim_id\": \"r4_c11\"}, {\"action\": \"supported\", \"evidence\": \"A pink hooded garment is visible underneath the man's grey shirt, around his neck and shoulders.\", \"correction\": null, \"claim_id\": \"r4_c12\"}, {\"action\": \"supported\", \"evidence\": \"The man's head turns from a profile view to face the woman directly as she speaks.\", \"correction\": null, \"claim_id\": \"r4_c13\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth moves and her facial expression matches the intonation of the question as she speaks the words.",
+      "correction": null,
+      "claim_id": "r4_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyebrows are visibly raised, indicating a questioning or surprised expression.",
+      "correction": null,
+      "claim_id": "r4_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's forehead has visible horizontal wrinkles, consistent with a concerned or questioning expression.",
+      "correction": null,
+      "claim_id": "r4_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's eyes are open wider than a neutral expression, conveying concern or emphasis.",
+      "correction": null,
+      "claim_id": "r4_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's gaze is directed towards the man, indicating she is addressing him.",
+      "correction": null,
+      "claim_id": "r4_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's mouth is open, showing her teeth and tongue, as she articulates the words.",
+      "correction": null,
+      "claim_id": "r4_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The movement of the woman's lips and jaw precisely matches the phonetic sounds of her speech.",
+      "correction": null,
+      "claim_id": "r4_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's palms are facing upwards and her fingers are slightly curled, a gesture of questioning or helplessness.",
+      "correction": null,
+      "claim_id": "r4_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's hands move away from her body and then back in a rhythmic motion, emphasizing her words.",
+      "correction": null,
+      "claim_id": "r4_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The woman's upper body is angled slightly forward, leaning into the conversation.",
+      "correction": null,
+      "claim_id": "r4_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is wearing a grey long-sleeved shirt.",
+      "correction": null,
+      "claim_id": "r4_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "A pink hooded garment is visible underneath the man's grey shirt, around his neck and shoulders.",
+      "correction": null,
+      "claim_id": "r4_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head turns from a profile view to face the woman directly as she speaks.",
+      "correction": null,
+      "claim_id": "r4_c13"
+    }
+  ],
+  "seconds": 33.01993402199878
+}

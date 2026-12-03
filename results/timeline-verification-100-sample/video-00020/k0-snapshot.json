@@ -1,0 +1,140 @@
+{
+  "video": "video_60.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Phoebe."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man (Chandler) looks towards his right with a surprised expression."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The same man stands still, looking off-screen."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "Check it out, check it out, check it out, check it out, check it out."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "A man (Joey) enters from a doorway, smiling excitedly and gesturing with his hand."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "Joey walks forward into the room while holding a stack of papers."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The scene takes place inside a cafe or restaurant with other patrons seated at tables."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "body",
+        "text": "Joey walks through the crowded room, moving past people sitting at tables."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "face",
+        "text": "He smiles down at the stack of papers he is carrying."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "The camera follows Joey as he moves through the busy interior of the establishment."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "body",
+        "text": "Joey sits down on a couch next to a woman (Rachel)."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "face",
+        "text": "He leans over and shows her something from the stack of papers he is holding."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 4,
+        "kind": "surroundings",
+        "text": "Other people are seen socializing in the background."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Phoebe.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man (Chandler) looks towards his right with a surprised expression.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The same man stands still, looking off-screen.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"Check it out, check it out, check it out, check it out, check it out.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"A man (Joey) enters from a doorway, smiling excitedly and gesturing with his hand.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"Joey walks forward into the room while holding a stack of papers.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The scene takes place inside a cafe or restaurant with other patrons seated at tables.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"body\", \"text\": \"Joey walks through the crowded room, moving past people sitting at tables.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"face\", \"text\": \"He smiles down at the stack of papers he is carrying.\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"The camera follows Joey as he moves through the busy interior of the establishment.\"}, {\"claim_id\": \"c11\", \"moment\": 4, \"kind\": \"body\", \"text\": \"Joey sits down on a couch next to a woman (Rachel).\"}, {\"claim_id\": \"c12\", \"moment\": 4, \"kind\": \"face\", \"text\": \"He leans over and shows her something from the stack of papers he is holding.\"}, {\"claim_id\": \"c13\", \"moment\": 4, \"kind\": \"surroundings\", \"text\": \"Other people are seen socializing in the background.\"}], \"groups\": [[1], [2], [3], [4]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: Phoebe.\n- Moment 1: A man (Chandler) looks towards his right with a surprised expression.\n- Moment 1: The same man stands still, looking off-screen.\n- Moment 2: Check it out, check it out, check it out, check it out, check it out.\n- Moment 2: A man (Joey) enters from a doorway, smiling excitedly and gesturing with his hand.\n- Moment 2: Joey walks forward into the room while holding a stack of papers.\n- Moment 2: The scene takes place inside a cafe or restaurant with other patrons seated at tables.\n- Moment 3: Joey walks through the crowded room, moving past people sitting at tables.\n- Moment 3: He smiles down at the stack of papers he is carrying.\n- Moment 3: The camera follows Joey as he moves through the busy interior of the establishment.\n- Moment 4: Joey sits down on a couch next to a woman (Rachel).\n- Moment 4: He leans over and shows her something from the stack of papers he is holding.\n- Moment 4: Other people are seen socializing in the background.",
+  "predictions": [
+    {
+      "qid": "video_60_0",
+      "reply": "Thinking out loud: The man's wide eyes and open mouth, combined with his excited smile and energetic gestures as he enters the room, suggest he is eager to share something impressive. While shock or disbelief could also fit the facial cues, the context of his enthusiastic behavior and the phrase \"Check it out\" strongly point to excitement rather than surprise or disbelief.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man has wide eyes and an open mouth.",
+      "inference_A": "His facial expressions suggest enthusiasm and excitement.",
+      "inference_B": "His facial expressions indicate shock or disbelief.",
+      "chosen_interpretation": "His facial expressions suggest enthusiasm and excitement.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_60_1",
+      "reply": "Thinking out loud: The man is smiling while excitedly gesturing and walking into the room, which suggests genuine enthusiasm. His smile appears consistent with his energetic behavior and the context of sharing something with others, indicating positive emotion.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling as he speaks.",
+      "inference_A": "He appears to be feeling joy.",
+      "inference_B": "He does not appear to be feeling joy.",
+      "chosen_interpretation": "He appears to be feeling joy.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_60_2",
+      "reply": "Thinking out loud: The fact states that the man is smiling as he speaks, which directly contradicts interpretation B that claims his expression is not animated and cheerful. Since smiling is a clear indicator of a cheerful and animated expression, interpretation A aligns with the given observation.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling as he speaks.",
+      "inference_A": "His facial expression is animated and cheerful.",
+      "inference_B": "His facial expression is not animated and cheerful.",
+      "chosen_interpretation": "His facial expression is animated and cheerful.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

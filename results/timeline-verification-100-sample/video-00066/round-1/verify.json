@@ -1,0 +1,120 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the speech 'Why not?' at the beginning of the clip, matching the visual of the man on the right speaking.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man on the right is seen with his mouth open, consistent with speaking.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man on the left is gesturing with his right hand, palm up, as he speaks.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The man on the right is looking at the other man with a focused expression, indicating he is listening.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man on the left extends his hand forward, palm up, in a gesture that accompanies his speech.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man on the right places both of his hands into the pockets of his coat.\", \"correction\": null, \"claim_id\": \"c6\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 2, \"c5\": 2, \"c6\": 3}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains the speech 'Why not?' at the beginning of the clip, matching the visual of the man on the right speaking.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the right is seen with his mouth open, consistent with speaking.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the left is gesturing with his right hand, palm up, as he speaks.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the right is looking at the other man with a focused expression, indicating he is listening.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the left extends his hand forward, palm up, in a gesture that accompanies his speech.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man on the right places both of his hands into the pockets of his coat.",
+        "correction": null,
+        "claim_id": "c6"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 2,
+        "c5": 2,
+        "c6": 3
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "Why not?"
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "The man on the right has his mouth open as he speaks."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man on the left gestures with his hand while speaking to the other man."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man on the right listens intently, looking towards the other man."
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "body",
+          "text": "The man on the left extends his hand forward, palm up, continuing to speak."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 3,
+          "kind": "body",
+          "text": "The man on the right puts his hands into his coat pockets."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 20.6615640418604
+}

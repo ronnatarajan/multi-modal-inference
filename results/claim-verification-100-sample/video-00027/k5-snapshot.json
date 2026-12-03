@@ -1,0 +1,63 @@
+{
+  "video": "video_84.mp4",
+  "k": 5,
+  "description": "Speech: \"I'm just cleaning up.\"\nFace and body: The woman's head turns from the right to the left. Her mouth opens and her lips move as she speaks. Her eyes look forward and then down. Her hands move on the handle of the broom. Her torso turns slightly to the left.\nRest of the clip: The woman continues to hold the broom. She looks down and then to the left. Her hands move on the broom handle.",
+  "final_claims": "- The woman says, “I’m just cleaning up.”  \n- The woman’s head turns from right to left.  \n- Her mouth opens and her lips move as she speaks.  \n- Her eyes look forward and then down.  \n- Her hands move on the handle of the broom.  \n- Her torso turns slightly to the left.  \n- The woman continues to hold the broom.  \n- She looks down and then to the left.  \n- Her hands move on the broom handle.",
+  "predictions": [
+    {
+      "qid": "video_84_0",
+      "reply": "Thinking out loud: The woman is holding a broom and appears to be in the middle of cleaning, which suggests a practical context rather than a purely joyful one. While she is smiling, there is no indication of laughter in the observations, and her gaze frequently shifts downward or to the side, which may suggest distraction or modesty rather than overt enjoyment. Therefore, the smile may be polite or situational rather than a sign of genuine pleasure.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is smiling.",
+      "inference_A": "The smile on her face and the way she laughs indicate that she is enjoying herself and is in a positive emotional state.",
+      "inference_B": "The smile on her face and the way she laughs do not indicate that she is enjoying herself and is in a positive emotional state.",
+      "chosen_interpretation": "The smile on her face and the way she laughs do not indicate that she is enjoying herself and is in a positive emotional state.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_84_1",
+      "reply": "Thinking out loud: The woman is holding a broom and cleaning, which may indicate she is engaged in a mundane or unpleasant task. While she is smiling, her eyes look down and away, and her body language appears somewhat tense or guarded, which could suggest discomfort or an attempt to appear pleasant despite negative feelings. Given the context of cleaning, the smile may be a social mask rather than a genuine expression of joy.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman is smiling.",
+      "inference_A": "Her facial expressions suggest that she is in a cheerful and happy mood.",
+      "inference_B": "Her smile is likely masking her feelings of disgust.",
+      "chosen_interpretation": "Her smile is likely masking her feelings of disgust.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_84_2",
+      "reply": "Thinking out loud: The speaker's facial expression includes smiling and laughing, which are clear indicators of positive emotion. Even though she is cleaning and her gaze shifts downward, her overall demeanor, including the movement of her mouth and relaxed hand gestures, aligns more closely with genuine joy rather than discomfort or disinterest.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker appears to be smiling and laughing.",
+      "inference_A": "The emotion of the speaker is not joy.",
+      "inference_B": "The emotion of the speaker is joy.",
+      "chosen_interpretation": "The emotion of the speaker is joy.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_84_3",
+      "reply": "Thinking out loud: The speaker's head and torso movements, combined with her hands on the broom, suggest she is engaged in a lighthearted activity. Her eyes shifting downward and to the side, along with the context of saying \"I'm just cleaning up,\" indicate she may be reacting to something amusing. A smile and laughter are more consistent with joy and amusement than surprise, especially in a casual, everyday setting.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker appears to be smiling and laughing.",
+      "inference_A": "Her facial expression suggests that she is feeling joy and amusement.",
+      "inference_B": "Her facial expression suggests that she is feeling surprised.",
+      "chosen_interpretation": "Her facial expression suggests that she is feeling joy and amusement.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_84_4",
+      "reply": "Thinking out loud: The woman’s movements are fluid and natural, with her hands resting comfortably on the broom handle and her torso turning slightly as she speaks. Her eyes shift downward and to the side, which may suggest thoughtfulness or casualness rather than distress. There is no tension in her posture, and her actions appear consistent with someone performing a routine task without discomfort.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The way she stands and moves around the bar.",
+      "inference_A": "The way she stands and moves around the bar indicates a sense of comfort and ease.",
+      "inference_B": "The way she stands and moves around the bar indicates a sense of anxiety and unease.",
+      "chosen_interpretation": "The way she stands and moves around the bar indicates a sense of comfort and ease.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

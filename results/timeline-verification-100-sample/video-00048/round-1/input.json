@@ -1,0 +1,49 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "face",
+      "text": "A woman with long blonde hair wearing a red top looks concerned while speaking."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "body",
+      "text": "The woman stands in a doorway with her hands clasped in front of her."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "They are standing in what appears to be an apartment hallway."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "speech",
+      "text": "No, I live with Phoebe."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "The woman maintains a serious expression, looking directly at the man she is talking to."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "body",
+      "text": "She unclasps her hands and gestures with both palms up as she speaks."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

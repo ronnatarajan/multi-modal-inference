@@ -1,0 +1,69 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains a female voice speaking the exact words from the claim.\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The woman on the left is visibly speaking with her mouth open and raised eyebrows.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The woman on the left is gesturing with her hands open and palms up. The woman on the right is standing still, facing away from the camera.\", \"correction\": null, \"claim_id\": \"c3\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "The audio contains a female voice speaking the exact words from the claim.",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman on the left is visibly speaking with her mouth open and raised eyebrows.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The woman on the left is gesturing with her hands open and palms up. The woman on the right is standing still, facing away from the camera.",
+        "correction": null,
+        "claim_id": "c3"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "I mean, I don't really like it when Ross goes out with anybody."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "The woman on the left has her mouth open and eyebrows raised while speaking."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The woman on the left gestures with both hands spread wide, palms up. The woman on the right stands still, facing away from the camera."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 14.796645499300212
+}

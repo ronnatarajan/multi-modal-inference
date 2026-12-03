@@ -1,0 +1,73 @@
+{
+  "raw": [
+    {
+      "qid": "video_258_0",
+      "reply": "Thinking out loud: The speaker's eyebrows are slightly furrowed, which often signals cognitive effort or emotional concern. Given the context of saying \"I know it sounds crazy,\" this suggests he may be anticipating skepticism or is internally processing how his statement might be received. This supports the idea that the furrowing reflects concern or thoughtfulness rather than a lack of it.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows indicate concentration or concern.",
+      "inference_B": "The furrowed eyebrows do not indicate concentration or concern.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_258_1",
+      "reply": "Thinking out loud: The speaker's bright eyes, combined with the slight eyebrow raise and focused gaze, suggest heightened emotional engagement. However, the context of saying \"I know it sounds crazy\" and the absence of aggressive cues like clenched jaws or tense posture make passionate anger less likely. Instead, the overall demeanor aligns more with excitement or enthusiasm, supporting the interpretation of joy.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker has bright eyes.",
+      "inference_A": "The bright eyes indicate that he is feeling intense or passionate anger.",
+      "inference_B": "The bright eyes indicate that he is feeling joyful.",
+      "chosen_interpretation": "The bright eyes indicate that he is feeling joyful.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_258_2",
+      "reply": "Thinking out loud: An upright and assertive posture typically conveys self-assurance and a readiness to engage, especially when paired with direct eye contact and controlled hand gestures. Given that the speaker maintains a steady torso, faces the listener directly, and uses subtle but purposeful hand movements, the posture aligns more closely with confidence and determination. Therefore, interpretation B is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's posture is upright and assertive.",
+      "inference_A": "The upright and assertive posture does not indicate confidence and determination.",
+      "inference_B": "The upright and assertive posture indicates confidence and determination.",
+      "chosen_interpretation": "The upright and assertive posture indicates confidence and determination.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_258_0",
+      "reply": "Thinking out loud: The speaker's eyebrows are slightly furrowed, which often signals cognitive effort or emotional concern. Given the context of saying \"I know it sounds crazy,\" this suggests he may be anticipating skepticism or is internally processing how his statement might be received. This supports the idea that the furrowing reflects concern or thoughtfulness rather than a lack of it.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows indicate concentration or concern.",
+      "inference_B": "The furrowed eyebrows do not indicate concentration or concern.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_258_1",
+      "reply": "Thinking out loud: The speaker's bright eyes, combined with the slight eyebrow raise and focused gaze, suggest heightened emotional engagement. However, the context of saying \"I know it sounds crazy\" and the absence of aggressive cues like clenched jaws or tense posture make passionate anger less likely. Instead, the overall demeanor aligns more with excitement or enthusiasm, supporting the interpretation of joy.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker has bright eyes.",
+      "inference_A": "The bright eyes indicate that he is feeling intense or passionate anger.",
+      "inference_B": "The bright eyes indicate that he is feeling joyful.",
+      "chosen_interpretation": "The bright eyes indicate that he is feeling joyful.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_258_2",
+      "reply": "Thinking out loud: An upright and assertive posture typically conveys self-assurance and a readiness to engage, especially when paired with direct eye contact and controlled hand gestures. Given that the speaker maintains a steady torso, faces the listener directly, and uses subtle but purposeful hand movements, the posture aligns more closely with confidence and determination. Therefore, interpretation B is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's posture is upright and assertive.",
+      "inference_A": "The upright and assertive posture does not indicate confidence and determination.",
+      "inference_B": "The upright and assertive posture indicates confidence and determination.",
+      "chosen_interpretation": "The upright and assertive posture indicates confidence and determination.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 5.952798994723707
+}

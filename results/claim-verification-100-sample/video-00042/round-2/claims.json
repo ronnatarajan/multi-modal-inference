@@ -1,0 +1,81 @@
+{
+  "raw": "{\n  \"r2_c1\": \"audio\",\n  \"r2_c2\": \"visual\",\n  \"r2_c3\": \"visual\",\n  \"r2_c4\": \"visual\",\n  \"r2_c5\": \"visual\",\n  \"r2_c6\": \"visual\",\n  \"r2_c7\": \"audio_visual\",\n  \"r2_c8\": \"visual\",\n  \"r2_c9\": \"visual\",\n  \"r2_c10\": \"visual\",\n  \"r2_c11\": \"visual\",\n  \"r2_c12\": \"visual\",\n  \"r2_c13\": \"visual\",\n  \"r2_c14\": \"visual\",\n  \"r2_c15\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "text": "The speaker says “special appearance by Elliott Gould as Jack Geller.”",
+      "modality": "audio"
+    },
+    {
+      "claim_id": "r2_c2",
+      "text": "The woman's eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c3",
+      "text": "The woman's forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c4",
+      "text": "The woman's eyes are wide.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c5",
+      "text": "The woman's eyes are focused on the man.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c6",
+      "text": "The woman's mouth is open as she speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c7",
+      "text": "The woman's lips move with the words.",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r2_c8",
+      "text": "The woman's hands are on her hips.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c9",
+      "text": "The woman's torso is slightly leaning forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c10",
+      "text": "The woman's arms are bent at the elbows.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c11",
+      "text": "The man stands still.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c12",
+      "text": "The man is wearing a white hockey helmet.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c13",
+      "text": "The man is wearing a red jacket.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c14",
+      "text": "The man is looking at the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c15",
+      "text": "The text on the screen changes to “and Christina Pickles as Judy Geller.”",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 5.131725685001584
+}

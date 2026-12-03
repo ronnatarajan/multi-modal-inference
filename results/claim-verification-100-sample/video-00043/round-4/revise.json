@@ -1,0 +1,70 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I wrote that one as a joke for you.\"\nFace and body: The speaker's eyebrows are raised. Her forehead is wrinkled. Her eyes are wide. Her mouth is open. Her hands are moving in front of her body. Her arms are bent at the elbows. Her torso is slightly leaning forward.\nRest of the clip: The speaker brings her hands together in front of her chest. Her hands are clasped together. Her fingers are interlocked. Her hands are moving slightly.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The speaker says, \"I wrote that one as a joke for you.\""
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are raised."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The speaker's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The speaker's eyes are wide."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The speaker's mouth is open."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The speaker's hands are moving in front of her body."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The speaker's arms are bent at the elbows."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The speaker's torso is slightly leaning forward."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The speaker brings her hands together in front of her chest."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The speaker's hands are clasped together."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "The speaker's fingers are interlocked."
+      },
+      {
+        "claim_id": "r4_c12",
+        "action": "supported",
+        "text": "The speaker's hands are moving slightly."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.8479844331741333e-06
+}

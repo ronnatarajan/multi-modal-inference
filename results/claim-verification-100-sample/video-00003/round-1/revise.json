@@ -1,0 +1,90 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"That's great.\"\nFace and body: The man's eyebrows raise and lower slightly. His forehead shows creases when he smiles. His eyes close partially and then open. His mouth opens and closes as he speaks, and his lips move. His head tilts slightly. His hands hold a photograph, and his fingers adjust their grip. His torso remains relatively still, but his shoulders move slightly with his breathing.\nRest of the clip: A different man wearing a brown cap sits at a table, looking down at a piece of paper.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The man says, “That’s great.”"
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The man’s eyebrows raise slightly."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The man’s eyebrows lower slightly."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The man’s forehead shows creases when he smiles."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The man’s eyes close partially."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The man’s eyes open."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The man’s mouth opens as he speaks."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The man’s mouth closes as he speaks."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "The man’s lips move."
+      },
+      {
+        "claim_id": "r1_c10",
+        "action": "supported",
+        "text": "The man’s head tilts slightly."
+      },
+      {
+        "claim_id": "r1_c11",
+        "action": "supported",
+        "text": "The man’s hands hold a photograph."
+      },
+      {
+        "claim_id": "r1_c12",
+        "action": "supported",
+        "text": "The man’s fingers adjust their grip on the photograph."
+      },
+      {
+        "claim_id": "r1_c13",
+        "action": "supported",
+        "text": "The man’s torso remains relatively still."
+      },
+      {
+        "claim_id": "r1_c14",
+        "action": "supported",
+        "text": "The man’s shoulders move slightly with his breathing."
+      },
+      {
+        "claim_id": "r1_c15",
+        "action": "supported",
+        "text": "A different man wearing a brown cap sits at a table."
+      },
+      {
+        "claim_id": "r1_c16",
+        "action": "supported",
+        "text": "The second man looks down at a piece of paper."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.6240013539791107e-06
+}

@@ -1,0 +1,19 @@
+{
+  "video": "video_87.mp4",
+  "k": 5,
+  "description": "Speech: \"But we don't do that.\"\nFace and body: The man's eyebrows are raised and his forehead is wrinkled. His eyes are wide and focused on the woman. His mouth is slightly open as he speaks. He gestures with his right hand, moving it up and down and side to side. The woman's eyebrows are slightly raised and her forehead is smooth. Her eyes are wide and focused on the man. Her mouth is slightly open. Her head is tilted slightly to the side.\nRest of the clip: The camera cuts to a different angle, showing the woman from the front and the man from the side. The woman's hair is pulled back in a bun. She is wearing a red dress with a floral pattern. The man is wearing a blue shirt with a pattern of horses and cowboys. The background includes a mirror, a dresser, and framed pictures on the wall.",
+  "final_claims": "- The speaker says, \"But we don't do that.\"  \n- The man's eyebrows are raised.  \n- The man's forehead is wrinkled.  \n- The man's eyes are wide.  \n- The man's eyes are focused on the woman.  \n- The man's mouth is slightly open.  \n- The man gestures with his right hand.  \n- The man's right hand moves up and down.  \n- The man's right hand moves side to side.  \n- The woman's eyebrows are slightly raised.  \n- The woman's forehead is smooth.  \n- The woman's eyes are wide.  \n- The woman's eyes are focused on the man.  \n- The woman's mouth is slightly open.  \n- The woman's head is tilted slightly to the side.  \n- The camera cuts to a different angle.  \n- The new angle shows the woman from the front.  \n- The new angle shows the man from the side.  \n- The woman's hair is pulled back in a bun.  \n- The woman is wearing a red dress with a floral pattern.  \n- The man is wearing a blue shirt with a pattern of horses and cowboys.  \n- The background includes a mirror.  \n- The background includes a dresser.  \n- The background includes framed pictures on the wall.",
+  "predictions": [
+    {
+      "qid": "video_87_0",
+      "reply": "Thinking out loud: The man's strong, animated hand gestures combined with wide eyes, raised eyebrows, and a wrinkled forehead suggest heightened emotional arousal. While these cues could indicate frustration, they are equally consistent with passionate or emphatic communication, especially given his focused gaze and the context of his statement. The gestures appear purposeful and engaged rather than aggressive or defeated, which makes interpretation A less certain than B.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is making strong gestures with his hands.",
+      "inference_A": "His gestures suggest that he is upset or frustrated.",
+      "inference_B": "His gestures do not suggest that he is upset or frustrated.",
+      "chosen_interpretation": "His gestures do not suggest that he is upset or frustrated.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

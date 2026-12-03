@@ -1,0 +1,70 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Holy moly, are we in a pickle now?\"\nFace and body: The man's eyebrows raise and lower. His forehead wrinkles. His eyes look down and then up. His mouth opens and closes. His head turns slightly. His torso shifts.\nRest of the clip: A woman with blonde hair is partially visible on the right side of the frame, facing the man.",
+    "edits": [
+      {
+        "claim_id": "r5_c1",
+        "action": "supported",
+        "text": "The man says, “Holy moly, are we in a pickle now?”"
+      },
+      {
+        "claim_id": "r5_c2",
+        "action": "supported",
+        "text": "The man's eyebrows raise."
+      },
+      {
+        "claim_id": "r5_c3",
+        "action": "supported",
+        "text": "The man's eyebrows lower."
+      },
+      {
+        "claim_id": "r5_c4",
+        "action": "supported",
+        "text": "The man's forehead wrinkles."
+      },
+      {
+        "claim_id": "r5_c5",
+        "action": "supported",
+        "text": "The man's eyes look down."
+      },
+      {
+        "claim_id": "r5_c6",
+        "action": "supported",
+        "text": "The man's eyes look up."
+      },
+      {
+        "claim_id": "r5_c7",
+        "action": "supported",
+        "text": "The man's mouth opens."
+      },
+      {
+        "claim_id": "r5_c8",
+        "action": "supported",
+        "text": "The man's mouth closes."
+      },
+      {
+        "claim_id": "r5_c9",
+        "action": "supported",
+        "text": "The man's head turns slightly."
+      },
+      {
+        "claim_id": "r5_c10",
+        "action": "supported",
+        "text": "The man's torso shifts."
+      },
+      {
+        "claim_id": "r5_c11",
+        "action": "supported",
+        "text": "A woman with blonde hair is partially visible on the right side of the frame."
+      },
+      {
+        "claim_id": "r5_c12",
+        "action": "supported",
+        "text": "The woman is facing the man."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.9360013538971543e-06
+}

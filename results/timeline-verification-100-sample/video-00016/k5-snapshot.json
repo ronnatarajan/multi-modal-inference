@@ -1,0 +1,87 @@
+{
+  "video": "video_45.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Tell me something, Joey."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with blonde hair sits on a red couch, her arms crossed over her chest. Her eyes are closed and her mouth is open as she speaks."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She remains seated with her arms crossed throughout the scene."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The setting appears to be a living room, featuring a large red leather couch, a dark abstract sculpture behind the woman, and a black console table with decorative items in the background."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The woman uncrosses her arms and begins to gesture with her right hand while speaking."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her expression becomes more animated as she talks, with her mouth moving expressively."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "A man wearing a black t-shirt is sitting next to her on the couch, facing her and listening attentively."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Tell me something, Joey.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with blonde hair sits on a red couch, her arms crossed over her chest. Her eyes are closed and her mouth is open as she speaks.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She remains seated with her arms crossed throughout the scene.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The setting appears to be a living room, featuring a large red leather couch, a dark abstract sculpture behind the woman, and a black console table with decorative items in the background.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The woman uncrosses her arms and begins to gesture with her right hand while speaking.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Her expression becomes more animated as she talks, with her mouth moving expressively.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"A man wearing a black t-shirt is sitting next to her on the couch, facing her and listening attentively.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Tell me something, Joey.\n- Moment 1: A woman with blonde hair sits on a red couch, her arms crossed over her chest. Her eyes are closed and her mouth is open as she speaks.\n- Moment 1: She remains seated with her arms crossed throughout the scene.\n- Moment 1: The setting appears to be a living room, featuring a large red leather couch, a dark abstract sculpture behind the woman, and a black console table with decorative items in the background.\n- Moment 2: The woman uncrosses her arms and begins to gesture with her right hand while speaking.\n- Moment 2: Her expression becomes more animated as she talks, with her mouth moving expressively.\n- Moment 2: A man wearing a black t-shirt is sitting next to her on the couch, facing her and listening attentively.",
+  "predictions": [
+    {
+      "qid": "video_45_0",
+      "reply": "Thinking out loud: The woman's arms are crossed while she is speaking in a relaxed setting, and she uncrosses them when she becomes more expressive. This suggests the gesture is more about comfort or self-soothing than defensiveness, especially since she is engaged in conversation and her expression becomes animated later. While crossed arms can indicate defensiveness, the context here—being in a familiar environment with someone she seems comfortable with—makes the interpretation of seeking comfort more plausible.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her arms are crossed.",
+      "inference_A": "The crossed arms often signify defensiveness or contemplation.",
+      "inference_B": "The crossed arms may indicate a feeling of sadness or a desire for comfort.",
+      "chosen_interpretation": "The crossed arms may indicate a feeling of sadness or a desire for comfort.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_45_1",
+      "reply": "Thinking out loud: The woman's arms are crossed at the beginning, but she uncrosses them and begins to gesture while speaking, suggesting openness and engagement. Additionally, her facial expression is relaxed and her mouth is open as if she is speaking freely, which does not align with typical signs of anger. Therefore, the crossed arms likely reflect comfort or a temporary posture rather than anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language includes crossed arms.",
+      "inference_A": "The crossed arms indicate that she is feeling anger.",
+      "inference_B": "The crossed arms do not indicate that she is feeling anger.",
+      "chosen_interpretation": "The crossed arms do not indicate that she is feeling anger.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

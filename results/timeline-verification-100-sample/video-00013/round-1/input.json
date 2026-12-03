@@ -1,0 +1,43 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Yes, that was mine."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "The man in the red shirt looks down while speaking."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The man in the grey jacket stands still, looking forward with his mouth slightly open."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "face",
+      "text": "The man in the grey jacket raises his eyebrows and opens his mouth as he begins to speak."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "body",
+      "text": "He remains standing in place, facing the other man."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

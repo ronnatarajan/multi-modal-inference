@@ -1,0 +1,19 @@
+{
+  "video": "video_19.mp4",
+  "k": 3,
+  "description": "Speech: \"And our butts not hanging out.\"\nFace and body: The woman's eyebrows raise and lower. Her forehead wrinkles. Her eyes open and close. Her mouth opens and closes. Her cheeks move. Her arms are crossed.\nRest of the clip: The man stands still, facing the woman.",
+  "final_claims": "- The woman says, “And our butts not hanging out.”  \n- The woman's eyebrows raise.  \n- The woman's eyebrows lower.  \n- The woman's forehead wrinkles.  \n- The woman's eyes open.  \n- The woman's eyes close.  \n- The woman's mouth opens.  \n- The woman's mouth closes.  \n- The woman's cheeks move.  \n- The woman's arms are crossed.  \n- The man stands still.  \n- The man is facing the woman.",
+  "predictions": [
+    {
+      "qid": "video_19_0",
+      "reply": "Thinking out loud: The woman's eyes being bright and lively could indicate genuine joy, especially since her facial expressions include raised eyebrows and open eyes, which are often associated with positive emotions. However, her arms are crossed, which can signal defensiveness or discomfort, and her forehead wrinkles might suggest tension. While the liveliness of her eyes could be interpreted as masking negative emotions, the overall context does not strongly support anger or disgust. The combination of open, expressive eyes and a defensive posture may indicate a mix of emotions, but the liveliness most directly aligns with engagement or excitement rather than concealed negativity.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are bright and lively.",
+      "inference_A": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "inference_B": "The brightness and liveliness of her eyes suggest that she is masking her true feelings of disgust and/or anger.",
+      "chosen_interpretation": "The brightness and liveliness of her eyes suggest that she is feeling joy.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

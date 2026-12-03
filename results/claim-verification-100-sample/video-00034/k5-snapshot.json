@@ -1,0 +1,19 @@
+{
+  "video": "video_106.mp4",
+  "k": 5,
+  "description": "Speech: \"Wow, really?\"\nFace and body: The man's eyebrows raise slightly at the beginning of the phrase. His forehead shows a slight crease. His eyes widen a little. His mouth opens as he speaks, and his lips move to form the words. After speaking, his mouth closes and his lips purse slightly. His head tilts forward slightly as he speaks. His hands are clasped together in his lap.\nRest of the clip: A woman with blonde hair, wearing a red jacket, is sitting on a couch and looking at the man. She has a concerned expression on her face.",
+  "final_claims": "- The man says, \"Wow, really?\"  \n- The man's eyebrows raise slightly at the beginning of the phrase.  \n- The man's forehead shows a slight crease.  \n- The man's eyes widen a little.  \n- The man's mouth opens as he speaks.  \n- The man's lips move to form the words.  \n- After speaking, the man's mouth closes.  \n- After speaking, the man's lips purse slightly.  \n- The man's head tilts forward slightly as he speaks.  \n- The man's hands are clasped together in his lap.  \n- A woman with blonde hair is sitting on a couch.  \n- The woman is wearing a red jacket.  \n- The woman is looking at the man.  \n- The woman has a concerned expression on her face.",
+  "predictions": [
+    {
+      "qid": "video_106_0",
+      "reply": "Thinking out loud: The man's forward head tilt, widened eyes, and raised eyebrows suggest active listening and surprise, which are signs of engagement. Additionally, his hands being clasped in his lap may indicate thoughtfulness or slight nervousness, but combined with his attentive facial expressions and posture, it aligns more with interest than disinterest.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His hands are resting on his lap and his posture is slightly leaned forward.",
+      "inference_A": "His body language indicates discomfort and disinterest in the conversation.",
+      "inference_B": "His body language indicates engagement and interest in the conversation.",
+      "chosen_interpretation": "His body language indicates engagement and interest in the conversation.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_18_0",
+      "reply": "Thinking out loud: The man's gestures appear natural and synchronized with his speech, rather than erratic or excessive, which would be more typical of nervousness. Additionally, his actions—turning back to face the woman and later presenting an object—suggest engagement and ease in the interaction, supporting the idea that he is comfortable. Therefore, the gestures are more likely a sign of confidence than anxiety.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man occasionally gestures with his hands while speaking.",
+      "inference_A": "The gestures may indicate nervousness or anxiety during the conversation.",
+      "inference_B": "The gestures indicate confidence and comfort in the conversation.",
+      "chosen_interpretation": "The gestures indicate confidence and comfort in the conversation.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_18_0",
+      "reply": "Thinking out loud: The man's gestures appear natural and synchronized with his speech, rather than erratic or excessive, which would be more typical of nervousness. Additionally, his actions—turning back to face the woman and later presenting an object—suggest engagement and ease in the interaction, supporting the idea that he is comfortable. Therefore, the gestures are more likely a sign of confidence than anxiety.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man occasionally gestures with his hands while speaking.",
+      "inference_A": "The gestures may indicate nervousness or anxiety during the conversation.",
+      "inference_B": "The gestures indicate confidence and comfort in the conversation.",
+      "chosen_interpretation": "The gestures indicate confidence and comfort in the conversation.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 3.8900323533453047
+}

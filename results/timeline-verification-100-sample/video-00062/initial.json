@@ -1,0 +1,65 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"Just a bit of shopping.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A man looks forward with his right hand raised in a wave-like gesture.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man stands still, then lowers his hand and clasps his fingers in front of him.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene takes place inside a grocery store aisle. A woman pushes a shopping cart filled with groceries nearby. Shelves are stocked with various products like chips and canned goods. In the background, other shoppers and employees are seen\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"How have you been?\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man's expression shifts from neutral to slightly smiling as he speaks.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He maintains his standing position while speaking.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"Another shopper walks past in the foreground, momentarily obscuring part of the view. The woman in the colorful shirt remains by her cart, looking towards the man.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Just a bit of shopping."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man looks forward with his right hand raised in a wave-like gesture."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands still, then lowers his hand and clasps his fingers in front of him."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place inside a grocery store aisle. A woman pushes a shopping cart filled with groceries nearby. Shelves are stocked with various products like chips and canned goods. In the background, other shoppers and employees are seen"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "speech",
+        "text": "How have you been?"
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man's expression shifts from neutral to slightly smiling as he speaks."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "body",
+        "text": "He maintains his standing position while speaking."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "Another shopper walks past in the foreground, momentarily obscuring part of the view. The woman in the colorful shirt remains by her cart, looking towards the man."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 23.81592908781022
+}

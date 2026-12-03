@@ -1,0 +1,19 @@
+{
+  "video": "video_37.mp4",
+  "k": 5,
+  "description": "Speech: \"Had you said codependent or self-destructive?\"\nFace and body: The speaker's eyebrows are raised and furrowed. His forehead is wrinkled. His eyes are wide and looking slightly to his right. His mouth is open as he speaks, then closes and forms a slight frown. His head turns slightly to his right. His hands are clasped in front of him on a surface.\nRest of the clip: A white cup with a straw and some food is visible on the surface to the speaker's left.",
+  "final_claims": "- The speaker says, \"Had you said codependent or self‑destructive?\"  \n- The speaker’s eyebrows are raised and furrowed.  \n- The speaker’s forehead is wrinkled.  \n- The speaker’s eyes are wide and looking slightly to his right.  \n- The speaker’s mouth is open as he speaks.  \n- The speaker’s mouth then closes and forms a slight frown.  \n- The speaker’s head turns slightly to his right.  \n- The speaker’s hands are clasped in front of him on a surface.  \n- A white cup with a straw and some food is visible on the surface to the speaker’s left.",
+  "predictions": [
+    {
+      "qid": "video_37_0",
+      "reply": "Thinking out loud: The speaker's eyes are wide and directed slightly to his right, which, combined with his furrowed brow and focused gaze, indicates active engagement with someone or something off-camera. This level of visual focus, especially when paired with a slightly furrowed brow and open mouth, typically reflects concentration and attentiveness rather than disengagement. Therefore, the interpretation that his eyes suggest he is listening intently is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His eyes being focused and engaged do not suggest that he is listening intently to the other person.",
+      "inference_B": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "chosen_interpretation": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_61_0",
+      "reply": "Thinking out loud: The woman's facial expression—tensed muscles, raised cheeks, and open mouth—combined with her arched torso and extended arms, suggests a strong emotional reaction. While lying down could indicate rest, the intensity of her physical response aligns more closely with distress than with relaxation or play.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The person on the floor is lying down.",
+      "inference_A": "The person on the floor is seemingly in distress.",
+      "inference_B": "The person on the floor is likely resting or playing.",
+      "chosen_interpretation": "The person on the floor is seemingly in distress.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_61_0",
+      "reply": "Thinking out loud: The woman's facial expression—tensed muscles, raised cheeks, and open mouth—combined with her arched torso and extended arms, suggests a strong emotional reaction. While lying down could indicate rest, the intensity of her physical response aligns more closely with distress than with relaxation or play.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The person on the floor is lying down.",
+      "inference_A": "The person on the floor is seemingly in distress.",
+      "inference_B": "The person on the floor is likely resting or playing.",
+      "chosen_interpretation": "The person on the floor is seemingly in distress.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.1844199069964816
+}

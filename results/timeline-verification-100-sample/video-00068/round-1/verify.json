@@ -1,0 +1,198 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"A man says 'No.'\", \"correction\": null, \"claim_id\": \"c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth is open as he speaks.\", \"correction\": null, \"claim_id\": \"c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's hands are in his pockets.\", \"correction\": null, \"claim_id\": \"c3\"}, {\"action\": \"supported\", \"evidence\": \"The room contains two brown leather recliner chairs, a wooden cabinet, a yellow couch, and a guitar.\", \"correction\": null, \"claim_id\": \"c4\"}, {\"action\": \"supported\", \"evidence\": \"The man says, 'No, I'm just tired.'.\", \"correction\": null, \"claim_id\": \"c5\"}, {\"action\": \"supported\", \"evidence\": \"The man turns his head to his right and then back to the front.\", \"correction\": null, \"claim_id\": \"c6\"}, {\"action\": \"supported\", \"evidence\": \"The man's hands remain in his pockets.\", \"correction\": null, \"claim_id\": \"c7\"}, {\"action\": \"supported\", \"evidence\": \"The camera pans right, showing a CD tower, a poster, and a window with blinds.\", \"correction\": null, \"claim_id\": \"c8\"}, {\"action\": \"supported\", \"evidence\": \"The man says, 'I don't know.'\", \"correction\": null, \"claim_id\": \"c9\"}, {\"action\": \"supported\", \"evidence\": \"The man looks off to his right with a pensive expression.\", \"correction\": null, \"claim_id\": \"c10\"}, {\"action\": \"supported\", \"evidence\": \"The man shifts his weight slightly.\", \"correction\": null, \"claim_id\": \"c11\"}, {\"action\": \"supported\", \"evidence\": \"The camera continues to pan right, revealing a microwave on a counter.\", \"correction\": null, \"claim_id\": \"c12\"}], \"timing\": {\"status\": \"supported\", \"groups\": [[1], [2], [3]], \"moves\": {\"c1\": 1, \"c2\": 1, \"c3\": 1, \"c4\": 1, \"c5\": 2, \"c6\": 2, \"c7\": 2, \"c8\": 2, \"c9\": 3, \"c10\": 3, \"c11\": 3, \"c12\": 3}, \"missing_evidence\": \"\"}}",
+  "value": {
+    "judgments": [
+      {
+        "action": "supported",
+        "evidence": "A man says 'No.'",
+        "correction": null,
+        "claim_id": "c1"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's mouth is open as he speaks.",
+        "correction": null,
+        "claim_id": "c2"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's hands are in his pockets.",
+        "correction": null,
+        "claim_id": "c3"
+      },
+      {
+        "action": "supported",
+        "evidence": "The room contains two brown leather recliner chairs, a wooden cabinet, a yellow couch, and a guitar.",
+        "correction": null,
+        "claim_id": "c4"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man says, 'No, I'm just tired.'.",
+        "correction": null,
+        "claim_id": "c5"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man turns his head to his right and then back to the front.",
+        "correction": null,
+        "claim_id": "c6"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man's hands remain in his pockets.",
+        "correction": null,
+        "claim_id": "c7"
+      },
+      {
+        "action": "supported",
+        "evidence": "The camera pans right, showing a CD tower, a poster, and a window with blinds.",
+        "correction": null,
+        "claim_id": "c8"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man says, 'I don't know.'",
+        "correction": null,
+        "claim_id": "c9"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man looks off to his right with a pensive expression.",
+        "correction": null,
+        "claim_id": "c10"
+      },
+      {
+        "action": "supported",
+        "evidence": "The man shifts his weight slightly.",
+        "correction": null,
+        "claim_id": "c11"
+      },
+      {
+        "action": "supported",
+        "evidence": "The camera continues to pan right, revealing a microwave on a counter.",
+        "correction": null,
+        "claim_id": "c12"
+      }
+    ],
+    "timing": {
+      "status": "supported",
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "moves": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 2,
+        "c9": 3,
+        "c10": 3,
+        "c11": 3,
+        "c12": 3
+      },
+      "missing_evidence": ""
+    },
+    "timeline": {
+      "claims": [
+        {
+          "claim_id": "c1",
+          "moment": 1,
+          "kind": "speech",
+          "text": "No."
+        },
+        {
+          "claim_id": "c2",
+          "moment": 1,
+          "kind": "face",
+          "text": "A man looks slightly upward and to his right with his mouth open as he speaks."
+        },
+        {
+          "claim_id": "c3",
+          "moment": 1,
+          "kind": "body",
+          "text": "The man stands still with his hands in his pockets."
+        },
+        {
+          "claim_id": "c4",
+          "moment": 1,
+          "kind": "surroundings",
+          "text": "The scene takes place indoors in what appears to be a living room. Two brown leather recliner chairs are prominent in the foreground. A wooden cabinet is to the left of the frame. In the background, there is a yellow couch, a guitar leaning"
+        },
+        {
+          "claim_id": "c5",
+          "moment": 2,
+          "kind": "speech",
+          "text": "No, I'm just tired."
+        },
+        {
+          "claim_id": "c6",
+          "moment": 2,
+          "kind": "face",
+          "text": "The man turns his head further to his right while speaking, then returns his gaze forward."
+        },
+        {
+          "claim_id": "c7",
+          "moment": 2,
+          "kind": "body",
+          "text": "The man remains standing with his hands in his pockets."
+        },
+        {
+          "claim_id": "c8",
+          "moment": 2,
+          "kind": "surroundings",
+          "text": "The camera begins to pan slowly from left to right, revealing more of the room including a purple CD tower, a poster on the wall, and a window with blinds."
+        },
+        {
+          "claim_id": "c9",
+          "moment": 3,
+          "kind": "speech",
+          "text": "I don't know."
+        },
+        {
+          "claim_id": "c10",
+          "moment": 3,
+          "kind": "face",
+          "text": "The man's expression becomes pensive as he looks off to his right."
+        },
+        {
+          "claim_id": "c11",
+          "moment": 3,
+          "kind": "body",
+          "text": "The man shifts his weight slightly but keeps his hands in his pockets."
+        },
+        {
+          "claim_id": "c12",
+          "moment": 3,
+          "kind": "surroundings",
+          "text": "As the camera continues its slow pan to the right, a microwave oven comes into view on a counter in the far right corner of the room."
+        }
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "timing_status": "supported"
+    },
+    "converged": true
+  },
+  "seconds": 32.95609330525622
+}

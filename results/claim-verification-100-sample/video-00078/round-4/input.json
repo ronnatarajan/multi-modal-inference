@@ -1,0 +1,4 @@
+{
+  "description": "Speech: \"Richard used to do it, didn't he?\"\nFace and body: The man's eyebrows raise slightly as he speaks. His forehead shows a slight furrow. His eyes look towards the woman. His mouth opens to speak and then closes. His head turns slightly towards her. His torso remains mostly still.\nRest of the clip: The woman stands with her arms crossed, looking at the man. She shifts her weight slightly.",
+  "assertions": "- The man says, \"Richard used to do it, didn't he?\"  \n- The man's eyebrows raise slightly as he speaks.  \n- The man's forehead shows a slight furrow.  \n- The man's eyes look towards the woman.  \n- The man's mouth opens to speak and then closes.  \n- The man's head turns slightly towards the woman.  \n- The man's torso remains mostly still.  \n- The woman stands with her arms crossed.  \n- The woman looks at the man.  \n- The woman shifts her weight slightly."
+}

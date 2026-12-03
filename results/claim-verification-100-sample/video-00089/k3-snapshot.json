@@ -1,0 +1,30 @@
+{
+  "video": "video_378.mp4",
+  "k": 3,
+  "description": "Speech: \"Oh, there you go.\"\nFace and body: The man's right hand moves from his face to his side. His head tilts down and to the left. His mouth is open in a smile. His eyes are partially closed.\nRest of the clip: A woman in a red shirt sits at a table, looking down.",
+  "final_claims": "- The man says, \"Oh, there you go.\"\n- The man's right hand moves from his face to his side.\n- The man's head tilts down and to the left.\n- The man's mouth is open in a smile.\n- The man's eyes are partially closed.\n- A woman wearing a red shirt sits at a table.\n- The woman looks down.",
+  "predictions": [
+    {
+      "qid": "video_378_0",
+      "reply": "Thinking out loud: The man's smile, combined with his relaxed facial expression and downward head tilt, typically indicates positive emotions such as amusement or contentment. This is further supported by the context of him saying, \"Oh, there you go,\" which suggests a lighthearted reaction to something the woman did. Therefore, interpretation B aligns better with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man smiles and looks down.",
+      "inference_A": "Smiling and looking down does not suggest a moment of amusement or contentment.",
+      "inference_B": "Smiling and looking down suggests a moment of amusement or contentment.",
+      "chosen_interpretation": "Smiling and looking down suggests a moment of amusement or contentment.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_378_1",
+      "reply": "Thinking out loud: The man's smile is accompanied by a head tilt and partially closed eyes, which often signal comfort and positive engagement rather than anxiety. Additionally, his hand moving away from his face suggests a release of tension, reinforcing a relaxed and friendly demeanor. These cues collectively point to genuine positive emotion rather than nervousness.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man is smiling.",
+      "inference_A": "The smiling indicates a positive and happy emotion.",
+      "inference_B": "The smiling is a nervous or anxious response to fear.",
+      "chosen_interpretation": "The smiling indicates a positive and happy emotion.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

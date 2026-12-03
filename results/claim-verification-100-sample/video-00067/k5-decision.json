@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_274_0",
+      "reply": "Thinking out loud: The speaker's combination of widened eyes, raised eyebrows, and a forward-pointing gesture suggests heightened emotion and intent to direct attention. This is consistent with either making a strong point or expressing frustration, but the deliberate hand movement from chest to forward direction emphasizes a communicative intent rather than passive emotion.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language includes a pointing finger.",
+      "inference_A": "This does not indicate that she is trying to make a point or express frustration.",
+      "inference_B": "This indicates she is trying to make a point or express frustration.",
+      "chosen_interpretation": "This indicates she is trying to make a point or express frustration.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_274_0",
+      "reply": "Thinking out loud: The speaker's combination of widened eyes, raised eyebrows, and a forward-pointing gesture suggests heightened emotion and intent to direct attention. This is consistent with either making a strong point or expressing frustration, but the deliberate hand movement from chest to forward direction emphasizes a communicative intent rather than passive emotion.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language includes a pointing finger.",
+      "inference_A": "This does not indicate that she is trying to make a point or express frustration.",
+      "inference_B": "This indicates she is trying to make a point or express frustration.",
+      "chosen_interpretation": "This indicates she is trying to make a point or express frustration.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 3.1774753220379353
+}

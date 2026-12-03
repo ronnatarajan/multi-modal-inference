@@ -1,0 +1,76 @@
+{
+  "video": "video_217.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "The Hitler's will be so disappointed."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with brown hair looks down and then up towards the camera while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "He stands with his hands on his hips."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a bookshelf filled with books and various decorative items."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "After the cut, the same man looks forward with a neutral expression."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "His hands remain on his hips."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The setting remains unchanged, showing the interior of a room with a bookshelf behind him."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"The Hitler's will be so disappointed.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man with brown hair looks down and then up towards the camera while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"He stands with his hands on his hips.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, there is a bookshelf filled with books and various decorative items.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"After the cut, the same man looks forward with a neutral expression.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"His hands remain on his hips.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The setting remains unchanged, showing the interior of a room with a bookshelf behind him.\"}], \"groups\": [[1], [2]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: The Hitler's will be so disappointed.\n- Moment 1: A man with brown hair looks down and then up towards the camera while speaking.\n- Moment 1: He stands with his hands on his hips.\n- Moment 1: In the background, there is a bookshelf filled with books and various decorative items.\n- Moment 2: After the cut, the same man looks forward with a neutral expression.\n- Moment 2: His hands remain on his hips.\n- Moment 2: The setting remains unchanged, showing the interior of a room with a bookshelf behind him.",
+  "predictions": [
+    {
+      "qid": "video_217_0",
+      "reply": "Thinking out loud: The man's posture—hands on hips and direct gaze—combined with the slight tension in his facial muscles, indicates a state of alertness and engagement. This tension likely reflects his effort to communicate clearly or emphasize a point, rather than a lack of focus. Therefore, the tension supports the idea that he is actively trying to convey something important.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is slight tension in his facial muscles.",
+      "inference_A": "The slight tension in his facial muscles does not suggest that he is focused on conveying a message or making a point.",
+      "inference_B": "The slight tension in his facial muscles suggests that he is focused on conveying a message or making a point.",
+      "chosen_interpretation": "The slight tension in his facial muscles suggests that he is focused on conveying a message or making a point.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

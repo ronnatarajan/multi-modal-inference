@@ -1,0 +1,48 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio clearly captures the speaker saying, 'Let me know about that coconut phone.'\", \"correction\": null, \"claim_id\": \"r3_c1\"}, {\"action\": \"supported\", \"evidence\": \"The audio clearly captures the speaker saying, 'It might be good for the boat.'\", \"correction\": null, \"claim_id\": \"r3_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man is visibly wearing a white captain's hat with a gold emblem.\", \"correction\": null, \"claim_id\": \"r3_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man is seen opening his hands with palms facing up.\", \"correction\": null, \"claim_id\": \"r3_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man brings his hands together in front of his chest.\", \"correction\": null, \"claim_id\": \"r3_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man opens his hands again, palms up, and moves them outward.\", \"correction\": null, \"claim_id\": \"r3_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man repeats the gesture of bringing his hands together and then moving them outward.\", \"correction\": null, \"claim_id\": \"r3_c7\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio clearly captures the speaker saying, 'Let me know about that coconut phone.'",
+      "correction": null,
+      "claim_id": "r3_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The audio clearly captures the speaker saying, 'It might be good for the boat.'",
+      "correction": null,
+      "claim_id": "r3_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is visibly wearing a white captain's hat with a gold emblem.",
+      "correction": null,
+      "claim_id": "r3_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is seen opening his hands with palms facing up.",
+      "correction": null,
+      "claim_id": "r3_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man brings his hands together in front of his chest.",
+      "correction": null,
+      "claim_id": "r3_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man opens his hands again, palms up, and moves them outward.",
+      "correction": null,
+      "claim_id": "r3_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man repeats the gesture of bringing his hands together and then moving them outward.",
+      "correction": null,
+      "claim_id": "r3_c7"
+    }
+  ],
+  "seconds": 19.257226251997054
+}

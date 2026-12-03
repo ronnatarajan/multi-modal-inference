@@ -1,0 +1,87 @@
+{
+  "video": "video_334.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Well, nothing yet. They really hate you and I want to fit in."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with dark hair wearing a white shirt and red tie looks concerned while speaking to a woman whose back is mostly to the camera."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man gestures with his right hand as he speaks."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "They are standing in what appears to be a kitchen, with a brick wall behind them and metal pots on shelves."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman turns her head slightly towards the man, listening intently with a neutral expression."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man continues to gesture with both hands as he talks."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "In the background, there is a green 'EXIT' sign above a doorway."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Well, nothing yet. They really hate you and I want to fit in.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man with dark hair wearing a white shirt and red tie looks concerned while speaking to a woman whose back is mostly to the camera.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man gestures with his right hand as he speaks.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"They are standing in what appears to be a kitchen, with a brick wall behind them and metal pots on shelves.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The woman turns her head slightly towards the man, listening intently with a neutral expression.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man continues to gesture with both hands as he talks.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"In the background, there is a green 'EXIT' sign above a doorway.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Well, nothing yet. They really hate you and I want to fit in.\n- Moment 1: A man with dark hair wearing a white shirt and red tie looks concerned while speaking to a woman whose back is mostly to the camera.\n- Moment 1: The man gestures with his right hand as he speaks.\n- Moment 1: They are standing in what appears to be a kitchen, with a brick wall behind them and metal pots on shelves.\n- Moment 2: The woman turns her head slightly towards the man, listening intently with a neutral expression.\n- Moment 2: The man continues to gesture with both hands as he talks.\n- Moment 2: In the background, there is a green 'EXIT' sign above a doorway.",
+  "predictions": [
+    {
+      "qid": "video_334_0",
+      "reply": "Thinking out loud: The man's furrowed eyebrows, combined with his concerned expression and earnest gestures, suggest he is deeply engaged in a serious conversation. Given the context of his worried demeanor and the intimate, somewhat tense setting, it is more likely that his expression reflects concentration or concern rather than playfulness. A humorous interpretation would be inconsistent with the overall tone of the interaction.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often furrowed.",
+      "inference_A": "The furrowed eyebrows indicate concentration or concern.",
+      "inference_B": "The furrowed eyebrows indicate a playful or humorous expression.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_334_1",
+      "reply": "Thinking out loud: The man's wide eyes and slightly open mouth, combined with his concerned expression and active hand gestures, are more consistent with fear or anxiety than with anger. Anger typically involves furrowed brows and a tense jaw, neither of which are described here. His body language seems to convey urgency or distress rather than hostility.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has wide eyes and a slightly open mouth.",
+      "inference_A": "His facial expressions suggest a combination of surprise and anger.",
+      "inference_B": "His facial expressions suggest a combination of fear and anxiety.",
+      "chosen_interpretation": "His facial expressions suggest a combination of fear and anxiety.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

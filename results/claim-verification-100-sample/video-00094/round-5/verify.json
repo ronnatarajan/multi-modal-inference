@@ -1,0 +1,48 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the phrase 'Are you sure?'.\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The man's head turns slightly to his right.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyebrows raise and lower.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man's eyes look to his right.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man's mouth opens slightly and then closes.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man's head turns back to the front.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The scene changes to a different man sitting at a table.\", \"correction\": null, \"claim_id\": \"r5_c7\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the phrase 'Are you sure?'.",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head turns slightly to his right.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyebrows raise and lower.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's eyes look to his right.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's mouth opens slightly and then closes.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man's head turns back to the front.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The scene changes to a different man sitting at a table.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    }
+  ],
+  "seconds": 16.895434516998648
+}

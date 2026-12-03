@@ -1,0 +1,53 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene takes place inside a video rental store, indicated by shelves filled with VHS tapes and signs like 'CHILDREN' and 'CLASSICS'.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A woman with dark hair, wearing a patterned scarf over a blue shirt, smiles warmly while looking up at a man.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man, seen from behind, stands facing the woman, listening to her speak.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The woman says, 'I missed this.'\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"Her smile widens slightly as she speaks, then softens into a gentle, content expression.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"She maintains eye contact with the man throughout her sentence.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place inside a video rental store, indicated by shelves filled with VHS tapes and signs like 'CHILDREN' and 'CLASSICS'."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with dark hair, wearing a patterned scarf over a blue shirt, smiles warmly while looking up at a man."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man, seen from behind, stands facing the woman, listening to her speak."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "The woman says, 'I missed this.'"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "Her smile widens slightly as she speaks, then softens into a gentle, content expression."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "She maintains eye contact with the man throughout her sentence."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 18.39621901884675
+}

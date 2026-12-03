@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_35_0",
+      "reply": "Thinking out loud: The speaker's upright and engaged posture, combined with open facial expressions such as slightly raised eyebrows and cheeks, suggests receptiveness and active involvement. These cues typically indicate openness and engagement rather than defensiveness, which would more likely include crossed arms or averted gaze. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man's posture is upright and engaged.",
+      "inference_A": "His posture shows that he is actively participating in the discussion.",
+      "inference_B": "His posture indicates that he is defensive or confrontational.",
+      "chosen_interpretation": "His posture shows that he is actively participating in the discussion.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_35_1",
+      "reply": "Thinking out loud: The speaker's mouth is only slightly open with closed lips, and there are no signs of tension such as furrowed brows or tight jaw. Combined with the smooth forehead and slightly raised cheeks, the expression appears neutral or mildly affirmative rather than distressed or serious. The context of confirming ownership (\"Yes, that was mine\") also supports a low-stakes interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's mouth movements.",
+      "inference_A": "The mouth movements and the context of the conversation indicate that he is discussing something serious or potentially upsetting.",
+      "inference_B": "The mouth movements and the context of the conversation do not indicate that he is discussing something serious or potentially upsetting.",
+      "chosen_interpretation": "The mouth movements and the context of the conversation do not indicate that he is discussing something serious or potentially upsetting.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_35_0",
+      "reply": "Thinking out loud: The speaker's upright and engaged posture, combined with open facial expressions such as slightly raised eyebrows and cheeks, suggests receptiveness and active involvement. These cues typically indicate openness and engagement rather than defensiveness, which would more likely include crossed arms or averted gaze. Therefore, interpretation A aligns better with the observed body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man's posture is upright and engaged.",
+      "inference_A": "His posture shows that he is actively participating in the discussion.",
+      "inference_B": "His posture indicates that he is defensive or confrontational.",
+      "chosen_interpretation": "His posture shows that he is actively participating in the discussion.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_35_1",
+      "reply": "Thinking out loud: The speaker's mouth is only slightly open with closed lips, and there are no signs of tension such as furrowed brows or tight jaw. Combined with the smooth forehead and slightly raised cheeks, the expression appears neutral or mildly affirmative rather than distressed or serious. The context of confirming ownership (\"Yes, that was mine\") also supports a low-stakes interaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's mouth movements.",
+      "inference_A": "The mouth movements and the context of the conversation indicate that he is discussing something serious or potentially upsetting.",
+      "inference_B": "The mouth movements and the context of the conversation do not indicate that he is discussing something serious or potentially upsetting.",
+      "chosen_interpretation": "The mouth movements and the context of the conversation do not indicate that he is discussing something serious or potentially upsetting.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.631298618391156
+}

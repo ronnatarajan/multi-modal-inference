@@ -1,0 +1,43 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "I do know that it won't be from an asteroid strike."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "The man has his eyes closed and his mouth open as he speaks."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "He stands still with his hands clasped in front of him."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "body",
+      "text": "After the cut, the man opens his eyes, smiles, and raises his right hand to point forward while gesturing with both hands."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "face",
+      "text": "His expression shifts to a smile as he gestures."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

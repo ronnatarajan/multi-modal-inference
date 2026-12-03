@@ -1,0 +1,61 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "You wouldn't return my calls."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A man with dark hair looks down and then up towards a woman, his expression is pleading."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The man holds a bouquet of flowers while talking to the woman."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "They are standing outside a building with a brick wall and a neon sign."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "speech",
+      "text": "You sent back my letters."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 2,
+      "kind": "face",
+      "text": "The man continues to speak, looking directly at the woman with a concerned expression."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 2,
+      "kind": "body",
+      "text": "He gestures slightly with his free hand while holding the flowers."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "The woman stands with her back mostly to the camera, wearing a floral top."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

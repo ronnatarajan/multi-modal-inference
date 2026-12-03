@@ -1,0 +1,19 @@
+{
+  "video": "video_224.mp4",
+  "k": 3,
+  "description": "Speech: \"I'm sorry, I can't do this. I'm just not an actor.\"\nFace and body: The woman's eyebrows raise slightly as she begins speaking. Her forehead shows a slight furrow. Her eyes remain open and focused on the man. Her mouth opens as she speaks, and her lips move to form the words. Her head tilts slightly forward. Her hands are clasped in front of her, and she maintains this position throughout the clip.\nRest of the clip: The man, wearing a blue striped shirt, stands facing the woman. He keeps his hands clasped in front of him and looks at her. The background consists of green tiled walls and shelves with medical supplies.",
+  "final_claims": "- The woman says, \"I'm sorry, I can't do this. I'm just not an actor.\"\n- The woman's eyebrows raise slightly as she begins speaking.\n- The woman's forehead shows a slight furrow.\n- The woman's eyes remain open and focused on the man.\n- The woman's mouth opens as she speaks.\n- The woman's lips move to form the words.\n- The woman's head tilts slightly forward.\n- The woman's hands are clasped in front of her.\n- The woman maintains this hand position throughout the clip.\n- The man is wearing a blue striped shirt.\n- The man stands facing the woman.\n- The man keeps his hands clasped in front of him.\n- The man looks at the woman.\n- The background consists of green tiled walls.\n- The background includes shelves with medical supplies.",
+  "predictions": [
+    {
+      "qid": "video_224_0",
+      "reply": "Thinking out loud: The woman's wide and focused eyes, combined with her slightly furrowed brow and clasped hands, suggest she is in a state of emotional tension or discomfort rather than excitement. Her verbal statement, \"I'm sorry, I can't do this. I'm just not an actor,\" indicates reluctance, which aligns more with attentiveness under stress than with enthusiasm. Therefore, interpretation A is more consistent with the overall context and nonverbal cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are wide and focused.",
+      "inference_A": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "inference_B": "Her eyes being wide and focused indicate excitement and enthusiasm about the topic being discussed.",
+      "chosen_interpretation": "Her eyes being wide and focused indicate attentiveness and engagement in the conversation.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

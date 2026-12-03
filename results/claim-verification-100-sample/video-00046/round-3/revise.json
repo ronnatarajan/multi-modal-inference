@@ -1,0 +1,70 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"And the crown molding and the dormer windows in the attic.\"\nFace and body: The woman raises both hands with palms facing forward, then lowers them and gestures with her right hand. Her mouth opens and closes as she speaks. Her eyebrows move up and down. Her torso remains mostly still, but her arms and hands move as she speaks.\nRest of the clip: The man stands with his hands in his pockets, looking at the woman. The camera zooms in on the woman's face as she continues to speak.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The woman says, “And the crown molding and the dormer windows in the attic.”"
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The woman raises both hands with her palms facing forward."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The woman lowers both hands."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The woman gestures with her right hand."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The woman's mouth opens and closes as she speaks."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The woman's eyebrows move up and down."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The woman's torso remains mostly still."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The woman's arms and hands move as she speaks."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The man stands with his hands in his pockets."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The man looks at the woman."
+      },
+      {
+        "claim_id": "r3_c11",
+        "action": "supported",
+        "text": "The camera zooms in on the woman's face."
+      },
+      {
+        "claim_id": "r3_c12",
+        "action": "supported",
+        "text": "The woman continues to speak while the camera is zoomed in."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 4.2719984776340425e-06
+}

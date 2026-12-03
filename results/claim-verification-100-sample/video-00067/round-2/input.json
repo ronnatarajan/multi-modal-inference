@@ -1,0 +1,4 @@
+{
+  "description": "Speech: \"Big Bear outside!\"\nFace and body: The speaker's eyebrows raise and furrow. Her forehead wrinkles. Her eyes widen. Her mouth opens. Her right hand moves from her chest to point forward.\nRest of the clip: A man in a white shirt sits on a couch, looking at the speaker.",
+  "assertions": "- The speaker says “Big Bear outside!”.  \n- The speaker’s eyebrows raise.  \n- The speaker’s eyebrows furrow.  \n- The speaker’s forehead wrinkles.  \n- The speaker’s eyes widen.  \n- The speaker’s mouth opens.  \n- The speaker moves her right hand from her chest to point forward.  \n- A man in a white shirt sits on a couch.  \n- The man looks at the speaker."
+}

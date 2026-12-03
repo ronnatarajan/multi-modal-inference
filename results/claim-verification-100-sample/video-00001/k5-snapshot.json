@@ -1,0 +1,30 @@
+{
+  "video": "video_6.mp4",
+  "k": 5,
+  "description": "Speech: \"I understand that would be difficult.\"\nFace and body: The woman's eyebrows are slightly raised. Her forehead is smooth. Her eyes are open and looking forward. Her nose is visible. Her cheeks are slightly raised. Her mouth is slightly open. Her lips are slightly parted. Her arms are bent at the elbows. Her hands are holding a phone receiver. Her torso is lying down.\nRest of the clip: The woman is lying in bed, covered with a striped blanket. She is holding a phone receiver to her right ear with her right hand. Her left hand is resting on her chest. There is a lamp and a clock on the nightstand next to her.",
+  "final_claims": "- The speaker says, \"I understand that would be difficult.\"\n- The woman's eyebrows are slightly raised.\n- Her forehead is smooth.\n- Her eyes are open and looking forward.\n- Her nose is visible.\n- Her cheeks are slightly raised.\n- Her mouth is slightly open.\n- Her lips are slightly parted.\n- Her arms are bent at the elbows.\n- Her hands are holding a phone receiver.\n- Her torso is lying down.\n- The woman is lying in bed.\n- She is covered with a striped blanket.\n- She is holding a phone receiver to her right ear with her right hand.\n- Her left hand is resting on her chest.\n- There is a lamp on the nightstand next to her.\n- There is a clock on the nightstand next to her.",
+  "predictions": [
+    {
+      "qid": "video_6_0",
+      "reply": "Thinking out loud: The woman is lying in bed, holding a phone receiver, and her body language—such as the relaxed posture and hands in a non-defensive position—suggests comfort and openness. While the smile could be a mask, the overall context of a private, calm setting and the absence of tension in her facial muscles make it more likely that the smile reflects genuine relaxation or happiness.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman appears to be smiling.",
+      "inference_A": "The smile suggests she is in a relaxed and happy state.",
+      "inference_B": "The smile may be a mask for her sadness.",
+      "chosen_interpretation": "The smile suggests she is in a relaxed and happy state.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_6_1",
+      "reply": "Thinking out loud: The speaker is lying in bed under a blanket with her head on a pillow, holding a phone receiver, and her left hand resting on her chest. Her facial expression, including slightly raised eyebrows and cheeks, along with her open mouth and relaxed posture, indicates she is at ease and engaged in a calm conversation. These cues align more with comfort and relaxation rather than tension or discomfort.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her head is resting on a pillow and her legs are covered with a blanket.",
+      "inference_A": "Her body language suggests a relaxed and comfortable posture.",
+      "inference_B": "Her body language does not suggest a relaxed and comfortable posture.",
+      "chosen_interpretation": "Her body language suggests a relaxed and comfortable posture.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

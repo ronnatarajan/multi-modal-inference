@@ -1,0 +1,123 @@
+{
+  "video": "video_48.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place in a kitchen with light-colored cabinets, countertops, and appliances like a coffee maker and microwave."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "Two men are standing behind a foosball table. The man on the left wears a dark blue button-down shirt and jeans. The man on the right wears a white t-shirt under a striped button-down shirt and khaki pants."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 2,
+        "kind": "speech",
+        "text": "A male voice asks, 'So what do we do?'"
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "The man on the left looks confused and gestures with his hands open, palms up, as he speaks."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man on the right brings his hand to his chin and then opens his mouth in surprise while looking towards the other man."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "face",
+        "text": "Both men have their mouths open in expressions of shock or disbelief."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "body",
+        "text": "They both gesture with their hands, palms facing forward, as if questioning something they just saw."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place in a kitchen with light-colored cabinets, countertops, and appliances like a coffee maker and microwave.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"Two men are standing behind a foosball table. The man on the left wears a dark blue button-down shirt and jeans. The man on the right wears a white t-shirt under a striped button-down shirt and khaki pants.\"}, {\"claim_id\": \"c3\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"A male voice asks, 'So what do we do?'\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The man on the left looks confused and gestures with his hands open, palms up, as he speaks.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"The man on the right brings his hand to his chin and then opens his mouth in surprise while looking towards the other man.\"}, {\"claim_id\": \"c6\", \"moment\": 3, \"kind\": \"face\", \"text\": \"Both men have their mouths open in expressions of shock or disbelief.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"body\", \"text\": \"They both gesture with their hands, palms facing forward, as if questioning something they just saw.\"}], \"groups\": [[1], [2], [3]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: The scene takes place in a kitchen with light-colored cabinets, countertops, and appliances like a coffee maker and microwave.\n- Moment 1: Two men are standing behind a foosball table. The man on the left wears a dark blue button-down shirt and jeans. The man on the right wears a white t-shirt under a striped button-down shirt and khaki pants.\n- Moment 2: A male voice asks, 'So what do we do?'\n- Moment 2: The man on the left looks confused and gestures with his hands open, palms up, as he speaks.\n- Moment 2: The man on the right brings his hand to his chin and then opens his mouth in surprise while looking towards the other man.\n- Moment 3: Both men have their mouths open in expressions of shock or disbelief.\n- Moment 3: They both gesture with their hands, palms facing forward, as if questioning something they just saw.",
+  "predictions": [
+    {
+      "qid": "video_48_0",
+      "reply": "Thinking out loud: The man's slightly open mouth, combined with his open-handed gestures and the context of shared shock with the other man, suggests a reaction to something unexpected rather than sadness or annoyance. His expression aligns more with surprise or disbelief, which is consistent with the group's collective reaction in the scene. Therefore, the interpretation related to emotional overwhelm due to sadness seems less likely given the context.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "The slightly open mouth indicates that he is feeling vulnerable or overwhelmed with sadness.",
+      "inference_B": "The slightly open mouth indicates that he is likely feeling annoyed or upset.",
+      "chosen_interpretation": "The slightly open mouth indicates that he is likely feeling annoyed or upset.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_48_1",
+      "reply": "Thinking out loud: The man's tense facial expression, combined with his open-handed gestures and surprised reaction, aligns more closely with a state of shock or disbelief rather than anger or deep sadness. His body language appears reactive and questioning, indicating he is processing something unexpected, which is more consistent with being overwhelmed by a surprising event than expressing anger or sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression suggests he is feeling anger.",
+      "inference_B": "The tense facial expression suggests he is feeling overwhelmed by sadness.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling overwhelmed by sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_48_2",
+      "reply": "Thinking out loud: The man's tense facial expression, combined with his open-handed gestures and the context of shared shock with the other man, suggests a reaction to something unexpected or distressing. While frustration could be a possibility, the synchronized expressions of disbelief and questioning gestures point more toward a state of being overwhelmed or anxious rather than irritation. Sadness is less likely given the immediate, reactive nature of the expressions and the lack of cues like downturned eyes or a heavy posture.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression suggests he is speaking with a sense of frustration or irritation.",
+      "inference_B": "The tense facial expression suggests he is feeling overwhelmed or anxious due to sadness.",
+      "chosen_interpretation": "The tense facial expression suggests he is feeling overwhelmed or anxious due to sadness.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_48_3",
+      "reply": "Thinking out loud: The man's hand gestures, such as open palms and forward-facing movements, are more consistent with expressing confusion or disbelief rather than sadness or seeking comfort. His gestures occur in reaction to a surprising situation, aligning more with active engagement or questioning than with emotional vulnerability. Therefore, the interpretation involving passion or frustration is more contextually fitting given the scene's tone.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "The man frequently gestures with his hands.",
+      "inference_A": "His hand gestures indicate that he is passionate and possibly frustrated or agitated.",
+      "inference_B": "His hand gestures may indicate that he is trying to express his feelings of sadness or seek comfort.",
+      "chosen_interpretation": "His hand gestures indicate that he is passionate and possibly frustrated or agitated.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_48_4",
+      "reply": "Thinking out loud: The man's open-handed gestures and surprised expression, combined with the context of both men reacting with shock, suggest a strong emotional response to something unexpected. While intensity can signal anger, the lack of aggressive body language and the shared disbelief with the other man point more toward astonishment or disbelief rather than anger or sadness.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He appears to be speaking with intensity.",
+      "inference_A": "Speaking with intensity may indicate a deep emotional struggle or a desire to convey the weight of his sadness.",
+      "inference_B": "Speaking with intensity is a typical indicator of anger.",
+      "chosen_interpretation": "Speaking with intensity is a typical indicator of anger.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

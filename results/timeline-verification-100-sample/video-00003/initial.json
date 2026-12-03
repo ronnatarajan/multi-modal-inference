@@ -1,0 +1,59 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"That's great.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"A man wearing a brown cap looks down with a neutral expression.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man holds a white piece of paper in his hand.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"In the background, there is a brick wall, a shelf with purple flowers, and various items including cups and bottles.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"face\",\n          \"text\": \"A different man sits on a couch, smiling broadly while looking at a photograph he is holding.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He points at the photo with his right index finger.\"\n        },\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The man is sitting on a textured gray couch with striped pillows behind him. The photograph shows a young man's face, and the name 'JOEY TRIBIANI' is printed below it.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "That's great."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man wearing a brown cap looks down with a neutral expression."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man holds a white piece of paper in his hand."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a brick wall, a shelf with purple flowers, and various items including cups and bottles."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "A different man sits on a couch, smiling broadly while looking at a photograph he is holding."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He points at the photo with his right index finger."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The man is sitting on a textured gray couch with striped pillows behind him. The photograph shows a young man's face, and the name 'JOEY TRIBIANI' is printed below it."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 21.16580395307392
+}

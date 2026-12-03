@@ -1,0 +1,95 @@
+{
+  "raw": [
+    {
+      "qid": "video_282_0",
+      "reply": "Thinking out loud: The speaker's eyes are described as focused and intense, which typically indicates emotional engagement or emphasis. Combined with her hand gestures, such as pointing upward and moving her hands in front of her chest, these actions support the idea that she is actively trying to convey something important. Therefore, the intense gaze aligns more with interpretation B.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are focused and intense.",
+      "inference_A": "The focused and intense eyes do not suggest that she is trying to make a point or express her feelings strongly.",
+      "inference_B": "The focused and intense eyes suggest that she is trying to make a point or express her feelings strongly.",
+      "chosen_interpretation": "The focused and intense eyes suggest that she is trying to make a point or express her feelings strongly.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_282_1",
+      "reply": "Thinking out loud: The speaker's facial expression includes raised and furrowed eyebrows, a wrinkled forehead, and wide eyes, which can indicate tension. However, her tone and words (\"the kiss was good\") suggest she is expressing a positive sentiment, and her gestures are animated but not aggressive. This combination makes it more likely that her tension stems from emphasis or emotional intensity rather than anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The tense facial expression suggests she is expressing anger.",
+      "inference_B": "The tense facial expression does not suggest she is expressing anger.",
+      "chosen_interpretation": "The tense facial expression does not suggest she is expressing anger.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_282_2",
+      "reply": "Thinking out loud: The speaker's mouth movements, combined with wide eyes, furrowed brows, and raised eyebrows, suggest heightened emotional engagement rather than frustration. These cues align more with emphasis or passion in speech, especially since her tone seems to convey a positive sentiment (\"the kiss was good\"). Therefore, the intensity in her speech likely reflects enthusiasm, not frustration.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth movements suggest she is speaking with intensity.",
+      "inference_A": "The mouth movements indicate she is possibly feeling frustration.",
+      "inference_B": "The mouth movements do not indicate that she is possibly feeling frustration.",
+      "chosen_interpretation": "The mouth movements do not indicate that she is possibly feeling frustration.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_282_3",
+      "reply": "Thinking out loud: The speaker's facial expressions, such as wide eyes and raised eyebrows, combined with her animated hand gestures and the context of her words (\"the kiss was good\"), suggest a positive and engaged emotional state. While direct eye contact can sometimes signal anger, in this context it aligns more closely with confidence and enthusiasm. Therefore, interpretation B is more consistent with the overall body language and tone.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She is making direct eye contact.",
+      "inference_A": "Making direct eye contact is a common indicator of anger or strong emotion.",
+      "inference_B": "Making direct eye contact is a sign of confidence and engagement, often associated with positive emotions like joy.",
+      "chosen_interpretation": "Making direct eye contact is a sign of confidence and engagement, often associated with positive emotions like joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_282_0",
+      "reply": "Thinking out loud: The speaker's eyes are described as focused and intense, which typically indicates emotional engagement or emphasis. Combined with her hand gestures, such as pointing upward and moving her hands in front of her chest, these actions support the idea that she is actively trying to convey something important. Therefore, the intense gaze aligns more with interpretation B.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are focused and intense.",
+      "inference_A": "The focused and intense eyes do not suggest that she is trying to make a point or express her feelings strongly.",
+      "inference_B": "The focused and intense eyes suggest that she is trying to make a point or express her feelings strongly.",
+      "chosen_interpretation": "The focused and intense eyes suggest that she is trying to make a point or express her feelings strongly.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_282_1",
+      "reply": "Thinking out loud: The speaker's facial expression includes raised and furrowed eyebrows, a wrinkled forehead, and wide eyes, which can indicate tension. However, her tone and words (\"the kiss was good\") suggest she is expressing a positive sentiment, and her gestures are animated but not aggressive. This combination makes it more likely that her tension stems from emphasis or emotional intensity rather than anger.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is tense.",
+      "inference_A": "The tense facial expression suggests she is expressing anger.",
+      "inference_B": "The tense facial expression does not suggest she is expressing anger.",
+      "chosen_interpretation": "The tense facial expression does not suggest she is expressing anger.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_282_2",
+      "reply": "Thinking out loud: The speaker's mouth movements, combined with wide eyes, furrowed brows, and raised eyebrows, suggest heightened emotional engagement rather than frustration. These cues align more with emphasis or passion in speech, especially since her tone seems to convey a positive sentiment (\"the kiss was good\"). Therefore, the intensity in her speech likely reflects enthusiasm, not frustration.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth movements suggest she is speaking with intensity.",
+      "inference_A": "The mouth movements indicate she is possibly feeling frustration.",
+      "inference_B": "The mouth movements do not indicate that she is possibly feeling frustration.",
+      "chosen_interpretation": "The mouth movements do not indicate that she is possibly feeling frustration.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_282_3",
+      "reply": "Thinking out loud: The speaker's facial expressions, such as wide eyes and raised eyebrows, combined with her animated hand gestures and the context of her words (\"the kiss was good\"), suggest a positive and engaged emotional state. While direct eye contact can sometimes signal anger, in this context it aligns more closely with confidence and enthusiasm. Therefore, interpretation B is more consistent with the overall body language and tone.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "She is making direct eye contact.",
+      "inference_A": "Making direct eye contact is a common indicator of anger or strong emotion.",
+      "inference_B": "Making direct eye contact is a sign of confidence and engagement, often associated with positive emotions like joy.",
+      "chosen_interpretation": "Making direct eye contact is a sign of confidence and engagement, often associated with positive emotions like joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 7.053156879999733
+}

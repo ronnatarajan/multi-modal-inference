@@ -1,0 +1,43 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "But we don't do that."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A man with brown hair looks concerned while speaking."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "The man gestures with his right hand."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "face",
+      "text": "A woman with dark hair pulled up stares intently forward with wide blue eyes."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "surroundings",
+      "text": "In the background, there are framed pictures on the wall and a large mirror."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "timing_status": "proposed"
+}

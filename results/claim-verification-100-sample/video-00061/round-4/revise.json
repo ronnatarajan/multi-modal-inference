@@ -1,0 +1,80 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"You okay? What's wrong?\"\nFace and body: The man's eyebrows are raised and his forehead is slightly wrinkled. His eyes are open and focused on the woman. His mouth is slightly open as he speaks. His head is tilted slightly towards her. His arms are wrapped around her waist, and his hands are resting on her stomach. His torso is leaning forward towards her.\nRest of the clip: The woman is lying on the couch, looking up at the man. Her hands are resting on his arms. She is smiling and appears to be listening to him.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The man says, \"You okay? What's wrong?\""
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The man's eyebrows are raised."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The man's forehead is slightly wrinkled."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The man's eyes are open and focused on the woman."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The man's mouth is slightly open as he speaks."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The man's head is tilted slightly towards the woman."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The man's arms are wrapped around the woman's waist."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The man's hands are resting on the woman's stomach."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The man's torso is leaning forward towards the woman."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The woman is lying on the couch."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "The woman is looking up at the man."
+      },
+      {
+        "claim_id": "r4_c12",
+        "action": "supported",
+        "text": "The woman's hands are resting on the man's arms."
+      },
+      {
+        "claim_id": "r4_c13",
+        "action": "supported",
+        "text": "The woman is smiling."
+      },
+      {
+        "claim_id": "r4_c14",
+        "action": "supported",
+        "text": "The woman appears to be listening to the man."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.752058207988739e-06
+}

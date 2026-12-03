@@ -1,0 +1,140 @@
+{
+  "video": "video_306.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man has dark hair and is looking slightly up and to his right."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "He is wearing a black coat over a blue shirt and stands still."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a white door with a gold-colored frame hanging on it, a framed picture above it, and a small wooden box with tassels hanging from a rope."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "A male voice says, 'So uh, Emily just went to the airport.'"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "His expression shifts as he speaks, then returns to neutral."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "He raises his left hand in a brief gesture while speaking."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "To the far left of the frame, a refrigerator covered in magnets becomes partially visible."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "He looks down briefly, then back towards the camera with a questioning expression."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "He places both hands on his hips."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 3,
+        "kind": "surroundings",
+        "text": "More of the refrigerator is now visible on the left side of the frame."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "face",
+        "text": "He looks forward with a surprised or concerned expression, his mouth slightly open."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "He remains standing with his hands on his hips."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 4,
+        "kind": "surroundings",
+        "text": "A woman in a red top appears on the far left edge of the frame."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man has dark hair and is looking slightly up and to his right.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"body\", \"text\": \"He is wearing a black coat over a blue shirt and stands still.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, there is a white door with a gold-colored frame hanging on it, a framed picture above it, and a small wooden box with tassels hanging from a rope.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"A male voice says, 'So uh, Emily just went to the airport.'\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"face\", \"text\": \"His expression shifts as he speaks, then returns to neutral.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He raises his left hand in a brief gesture while speaking.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"To the far left of the frame, a refrigerator covered in magnets becomes partially visible.\"}, {\"claim_id\": \"c8\", \"moment\": 3, \"kind\": \"face\", \"text\": \"He looks down briefly, then back towards the camera with a questioning expression.\"}, {\"claim_id\": \"c9\", \"moment\": 3, \"kind\": \"body\", \"text\": \"He places both hands on his hips.\"}, {\"claim_id\": \"c10\", \"moment\": 3, \"kind\": \"surroundings\", \"text\": \"More of the refrigerator is now visible on the left side of the frame.\"}, {\"claim_id\": \"c11\", \"moment\": 4, \"kind\": \"face\", \"text\": \"He looks forward with a surprised or concerned expression, his mouth slightly open.\"}, {\"claim_id\": \"c12\", \"moment\": 4, \"kind\": \"body\", \"text\": \"He remains standing with his hands on his hips.\"}, {\"claim_id\": \"c13\", \"moment\": 4, \"kind\": \"surroundings\", \"text\": \"A woman in a red top appears on the far left edge of the frame.\"}], \"groups\": [[1], [2], [3], [4]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: The man has dark hair and is looking slightly up and to his right.\n- Moment 1: He is wearing a black coat over a blue shirt and stands still.\n- Moment 1: In the background, there is a white door with a gold-colored frame hanging on it, a framed picture above it, and a small wooden box with tassels hanging from a rope.\n- Moment 2: A male voice says, 'So uh, Emily just went to the airport.'\n- Moment 2: His expression shifts as he speaks, then returns to neutral.\n- Moment 2: He raises his left hand in a brief gesture while speaking.\n- Moment 2: To the far left of the frame, a refrigerator covered in magnets becomes partially visible.\n- Moment 3: He looks down briefly, then back towards the camera with a questioning expression.\n- Moment 3: He places both hands on his hips.\n- Moment 3: More of the refrigerator is now visible on the left side of the frame.\n- Moment 4: He looks forward with a surprised or concerned expression, his mouth slightly open.\n- Moment 4: He remains standing with his hands on his hips.\n- Moment 4: A woman in a red top appears on the far left edge of the frame.",
+  "predictions": [
+    {
+      "qid": "video_306_0",
+      "reply": "Thinking out loud: The man's mouth being slightly open coincides with a moment where he looks forward with a surprised or concerned expression, indicating a reaction to something in his environment. This aligns more closely with interpretation A, as the context suggests an external stimulus rather than an internal state like vulnerability or deep thought. His body language throughout the clip shows engagement with his surroundings, not introspection.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is slightly open.",
+      "inference_A": "This suggests that he is reacting to something unexpected or surprising.",
+      "inference_B": "This suggests that he is feeling vulnerable or lost in thought.",
+      "chosen_interpretation": "This suggests that he is reacting to something unexpected or surprising.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_306_1",
+      "reply": "Thinking out loud: The fact states that the speaker has a relaxed posture with arms hanging loosely, which typically indicates comfort and ease rather than defeat. Defeated or resigned individuals often display slumped shoulders or lack of energy, whereas his posture appears neutral and open. Therefore, the interpretation aligning with relaxation and ease is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker has a relaxed posture with his arms hanging loosely by his sides.",
+      "inference_A": "His body language suggests that he is feeling defeated or resigned.",
+      "inference_B": "His body language suggests that he is feeling positive and at ease.",
+      "chosen_interpretation": "His body language suggests that he is feeling positive and at ease.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_306_2",
+      "reply": "Thinking out loud: The man's eyes are wide in conjunction with a surprised or concerned expression, and he is reacting to a new development in the scene—specifically, the appearance of a woman in a red top. This context supports a reaction to something unexpected rather than distress or overwhelm, especially since his posture remains assertive (hands on hips) and he does not display signs of emotional strain. Therefore, the interpretation tied to surprise fits the moment better.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are wide.",
+      "inference_A": "His eyes being wide indicates that he is reacting to something unexpected or surprising.",
+      "inference_B": "His eyes being wide suggests that he is feeling overwhelmed or distressed.",
+      "chosen_interpretation": "His eyes being wide indicates that he is reacting to something unexpected or surprising.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

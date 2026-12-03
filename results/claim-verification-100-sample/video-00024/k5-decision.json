@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_73_0",
+      "reply": "Thinking out loud: The speaker's eyes are clearly directed forward, aligned with the direction of the woman partially visible in the foreground, indicating he is looking at her. Combined with his slightly raised cheeks and parted lips, this suggests a genuine and attentive response rather than disinterest. Therefore, the focused gaze supports active engagement.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are focused and directed towards the person he is speaking to.",
+      "inference_A": "His eyes being focused and directed suggest engagement and attentiveness.",
+      "inference_B": "His eyes being focused and directed do not suggest engagement and attentiveness.",
+      "chosen_interpretation": "His eyes being focused and directed suggest engagement and attentiveness.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_73_1",
+      "reply": "Thinking out loud: The slightly slumped posture, combined with the relaxed facial features and lack of tension in the forehead, suggests a more subdued or low-energy state rather than surprise, which typically involves raised eyebrows and widened eyes. Since the speaker's expression is neutral and his body language lacks signs of alertness, the slumped posture is more consistent with a negative emotion like sadness or resignation than surprise.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He stands with a slightly slumped posture.",
+      "inference_A": "The slightly slumped posture may indicate that he is feeling surprised or caught off guard.",
+      "inference_B": "The slightly slumped posture indicates that he is experiencing a negative emotion.",
+      "chosen_interpretation": "The slightly slumped posture indicates that he is experiencing a negative emotion.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_73_0",
+      "reply": "Thinking out loud: The speaker's eyes are clearly directed forward, aligned with the direction of the woman partially visible in the foreground, indicating he is looking at her. Combined with his slightly raised cheeks and parted lips, this suggests a genuine and attentive response rather than disinterest. Therefore, the focused gaze supports active engagement.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are focused and directed towards the person he is speaking to.",
+      "inference_A": "His eyes being focused and directed suggest engagement and attentiveness.",
+      "inference_B": "His eyes being focused and directed do not suggest engagement and attentiveness.",
+      "chosen_interpretation": "His eyes being focused and directed suggest engagement and attentiveness.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_73_1",
+      "reply": "Thinking out loud: The slightly slumped posture, combined with the relaxed facial features and lack of tension in the forehead, suggests a more subdued or low-energy state rather than surprise, which typically involves raised eyebrows and widened eyes. Since the speaker's expression is neutral and his body language lacks signs of alertness, the slumped posture is more consistent with a negative emotion like sadness or resignation than surprise.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He stands with a slightly slumped posture.",
+      "inference_A": "The slightly slumped posture may indicate that he is feeling surprised or caught off guard.",
+      "inference_B": "The slightly slumped posture indicates that he is experiencing a negative emotion.",
+      "chosen_interpretation": "The slightly slumped posture indicates that he is experiencing a negative emotion.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.569178498000838
+}

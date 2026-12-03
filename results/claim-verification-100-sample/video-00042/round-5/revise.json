@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"special appearance by Elliott Gould as Jack Geller\"\nFace and body: The woman's eyebrows are raised and her forehead is wrinkled. Her eyes are wide and focused on the man. Her mouth is open as she speaks, and her lips move with the words. Her hands are on her hips, and her torso is slightly leaning forward. Her arms are bent at the elbows.\nRest of the clip: The man stands still, wearing a white hockey helmet and a red jacket. He is looking at the woman. The text on the screen changes to \"and Christina Pickles as Judy Geller\".",
+    "edits": [
+      {
+        "claim_id": "r5_c1",
+        "action": "supported",
+        "text": "The speaker says “special appearance by Elliott Gould as Jack Geller.”"
+      },
+      {
+        "claim_id": "r5_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows are raised."
+      },
+      {
+        "claim_id": "r5_c3",
+        "action": "supported",
+        "text": "The woman's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r5_c4",
+        "action": "supported",
+        "text": "The woman's eyes are wide."
+      },
+      {
+        "claim_id": "r5_c5",
+        "action": "supported",
+        "text": "The woman's eyes are focused on the man."
+      },
+      {
+        "claim_id": "r5_c6",
+        "action": "supported",
+        "text": "The woman's mouth is open as she speaks."
+      },
+      {
+        "claim_id": "r5_c7",
+        "action": "supported",
+        "text": "The woman's lips move with the words."
+      },
+      {
+        "claim_id": "r5_c8",
+        "action": "supported",
+        "text": "The woman's hands are on her hips."
+      },
+      {
+        "claim_id": "r5_c9",
+        "action": "supported",
+        "text": "The woman's torso is slightly leaning forward."
+      },
+      {
+        "claim_id": "r5_c10",
+        "action": "supported",
+        "text": "The woman's arms are bent at the elbows."
+      },
+      {
+        "claim_id": "r5_c11",
+        "action": "supported",
+        "text": "The man stands still."
+      },
+      {
+        "claim_id": "r5_c12",
+        "action": "supported",
+        "text": "The man is wearing a white hockey helmet."
+      },
+      {
+        "claim_id": "r5_c13",
+        "action": "supported",
+        "text": "The man is wearing a red jacket."
+      },
+      {
+        "claim_id": "r5_c14",
+        "action": "supported",
+        "text": "The man is looking at the woman."
+      },
+      {
+        "claim_id": "r5_c15",
+        "action": "supported",
+        "text": "The text on the screen changes to “and Christina Pickles as Judy Geller.”"
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 7.039998308755457e-06
+}

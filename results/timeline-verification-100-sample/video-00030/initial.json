@@ -1,0 +1,32 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I mean, I don't really like it when Ross goes out with anybody.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman on the left has her mouth open and eyebrows raised while speaking.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The woman on the left gestures with both hands spread wide, palms up. The woman on the right stands still, facing away from the camera.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I mean, I don't really like it when Ross goes out with anybody."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman on the left has her mouth open and eyebrows raised while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The woman on the left gestures with both hands spread wide, palms up. The woman on the right stands still, facing away from the camera."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 14.986182931810617
+}

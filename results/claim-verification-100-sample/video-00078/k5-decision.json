@@ -1,0 +1,117 @@
+{
+  "raw": [
+    {
+      "qid": "video_319_0",
+      "reply": "Thinking out loud: The man's open mouth and pursed lips, combined with raised eyebrows and a furrowed forehead, indicate a mix of emphasis and emotional tension. These cues align more closely with someone expressing disbelief or earnest questioning rather than a neutral or dismissive stance. Given the context of his question and the woman's defensive posture, his expression likely reflects genuine surprise or skepticism.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is open and his lips are pursed at times.",
+      "inference_A": "The open mouth and pursed lips suggest he is either speaking earnestly or expressing disbelief.",
+      "inference_B": "The open mouth and pursed lips do not suggest that he is either speaking earnestly or expressing disbelief.",
+      "chosen_interpretation": "The open mouth and pursed lips suggest he is either speaking earnestly or expressing disbelief.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_319_1",
+      "reply": "Thinking out loud: The man's tight lips, combined with the slight furrow in his forehead and raised eyebrows, suggest tension in his facial expression. While sadness could cause tight lips, the furrowed brow and questioning tone indicate more of a confrontational or frustrated emotional state rather than sorrow. His body language, including turning his head and eyes toward the woman, supports engagement in a tense exchange rather than withdrawal or emotional vulnerability.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has tight lips.",
+      "inference_A": "The tight lips suggest that he is feeling sadness or holding back tears.",
+      "inference_B": "The tight lips suggest that he is feeling anger or frustration.",
+      "chosen_interpretation": "The tight lips suggest that he is feeling anger or frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_319_2",
+      "reply": "Thinking out loud: The furrowed brows, combined with the questioning tone and raised eyebrows, are more consistent with curiosity or confusion rather than anger or frustration. The man's overall posture is relatively neutral, and he is engaging with the woman in a conversational manner, which makes it less likely that he is experiencing negative emotions.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man has furrowed brows.",
+      "inference_A": "The furrowed brows do not suggest that he is feeling anger or frustration.",
+      "inference_B": "The furrowed brows suggest that he is feeling anger or frustration.",
+      "chosen_interpretation": "The furrowed brows do not suggest that he is feeling anger or frustration.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_319_3",
+      "reply": "Thinking out loud: The man's slightly hunched posture, combined with raised eyebrows, a furrowed forehead, and direct eye contact, suggests he is in a state of mild tension or uncertainty. These cues often appear together when someone is cautiously probing or seeking confirmation, rather than displaying relaxed or confident body language. Therefore, the hunched posture likely reflects unease rather than a neutral stance.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man's posture is slightly hunched.",
+      "inference_A": "The hunched posture does not indicate a sense of tension or unease.",
+      "inference_B": "The hunched posture indicates a sense of tension or unease.",
+      "chosen_interpretation": "The hunched posture indicates a sense of tension or unease.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_319_4",
+      "reply": "Thinking out loud: The man's raised eyebrows and slight forehead furrow suggest he is engaged and possibly questioning or challenging, rather than pleased. His focused gaze and head turn toward the woman indicate he is directing his statement at her, possibly in a confrontational or frustrated tone. The woman's defensive posture (arms crossed) may contribute to a tense atmosphere, supporting the idea that his strong points are delivered with annoyance rather than confidence.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is making strong points.",
+      "inference_A": "He is confidently sharing his ideas and feels pleased with the discussion.",
+      "inference_B": "He is possibly expressing frustration or annoyance.",
+      "chosen_interpretation": "He is possibly expressing frustration or annoyance.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_319_0",
+      "reply": "Thinking out loud: The man's open mouth and pursed lips, combined with raised eyebrows and a furrowed forehead, indicate a mix of emphasis and emotional tension. These cues align more closely with someone expressing disbelief or earnest questioning rather than a neutral or dismissive stance. Given the context of his question and the woman's defensive posture, his expression likely reflects genuine surprise or skepticism.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His mouth is open and his lips are pursed at times.",
+      "inference_A": "The open mouth and pursed lips suggest he is either speaking earnestly or expressing disbelief.",
+      "inference_B": "The open mouth and pursed lips do not suggest that he is either speaking earnestly or expressing disbelief.",
+      "chosen_interpretation": "The open mouth and pursed lips suggest he is either speaking earnestly or expressing disbelief.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_319_1",
+      "reply": "Thinking out loud: The man's tight lips, combined with the slight furrow in his forehead and raised eyebrows, suggest tension in his facial expression. While sadness could cause tight lips, the furrowed brow and questioning tone indicate more of a confrontational or frustrated emotional state rather than sorrow. His body language, including turning his head and eyes toward the woman, supports engagement in a tense exchange rather than withdrawal or emotional vulnerability.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has tight lips.",
+      "inference_A": "The tight lips suggest that he is feeling sadness or holding back tears.",
+      "inference_B": "The tight lips suggest that he is feeling anger or frustration.",
+      "chosen_interpretation": "The tight lips suggest that he is feeling anger or frustration.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_319_2",
+      "reply": "Thinking out loud: The furrowed brows, combined with the questioning tone and raised eyebrows, are more consistent with curiosity or confusion rather than anger or frustration. The man's overall posture is relatively neutral, and he is engaging with the woman in a conversational manner, which makes it less likely that he is experiencing negative emotions.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The man has furrowed brows.",
+      "inference_A": "The furrowed brows do not suggest that he is feeling anger or frustration.",
+      "inference_B": "The furrowed brows suggest that he is feeling anger or frustration.",
+      "chosen_interpretation": "The furrowed brows do not suggest that he is feeling anger or frustration.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_319_3",
+      "reply": "Thinking out loud: The man's slightly hunched posture, combined with raised eyebrows, a furrowed forehead, and direct eye contact, suggests he is in a state of mild tension or uncertainty. These cues often appear together when someone is cautiously probing or seeking confirmation, rather than displaying relaxed or confident body language. Therefore, the hunched posture likely reflects unease rather than a neutral stance.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man's posture is slightly hunched.",
+      "inference_A": "The hunched posture does not indicate a sense of tension or unease.",
+      "inference_B": "The hunched posture indicates a sense of tension or unease.",
+      "chosen_interpretation": "The hunched posture indicates a sense of tension or unease.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_319_4",
+      "reply": "Thinking out loud: The man's raised eyebrows and slight forehead furrow suggest he is engaged and possibly questioning or challenging, rather than pleased. His focused gaze and head turn toward the woman indicate he is directing his statement at her, possibly in a confrontational or frustrated tone. The woman's defensive posture (arms crossed) may contribute to a tense atmosphere, supporting the idea that his strong points are delivered with annoyance rather than confidence.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is making strong points.",
+      "inference_A": "He is confidently sharing his ideas and feels pleased with the discussion.",
+      "inference_B": "He is possibly expressing frustration or annoyance.",
+      "chosen_interpretation": "He is possibly expressing frustration or annoyance.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 6.609459528001025
+}

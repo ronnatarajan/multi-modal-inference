@@ -1,0 +1,30 @@
+{
+  "video": "video_114.mp4",
+  "k": 5,
+  "description": "Speech: \"Okay, fine. I'll I'll give the suit back.\"\nFace and body: The man in the Santa suit has his head turned slightly to his right. His mouth is open as he speaks. His right hand moves from his side to his right, then back to his side. His head turns further to his right as he continues speaking.\nRest of the clip: A woman in a blue and white patterned shirt stands to the right of the man in the Santa suit. She looks at him as he speaks. A large, brown, textured object moves into the frame from the right, partially obscuring the woman.",
+  "final_claims": "- The speaker says, “Okay, fine. I’ll I’ll give the suit back.”  \n- The man is wearing a Santa suit.  \n- The man’s head is turned slightly to his right.  \n- The man’s mouth is open as he speaks.  \n- The man’s right hand moves from his side to his right, then back to his side.  \n- The man’s head turns further to his right as he continues speaking.  \n- A woman stands to the right of the man in the Santa suit.  \n- The woman is wearing a blue and white patterned shirt.  \n- The woman looks at the man as he speaks.  \n- A large brown textured object moves into the frame from the right.  \n- The object partially obscures the woman.",
+  "predictions": [
+    {
+      "qid": "video_114_0",
+      "reply": "Thinking out loud: The speaker is in a Santa suit and uses open-palmed, expressive hand gestures while speaking in a somewhat resigned tone. Given the context of returning a suit and the presence of another person reacting to him, the gestures seem more aligned with emphasizing his words than expressing nostalgia or sadness. The active, forward motion of his hand suggests a desire to communicate clearly rather than evoke sentimentality.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Santa Claus gestures with his hands, often using open palms and expressive movements.",
+      "inference_A": "The hand gestures suggest that he is passionate about what he is saying and wants to ensure that his message is clearly understood.",
+      "inference_B": "The hand gestures indicate that Santa Claus is trying to convey a sense of warmth and nostalgia, reflecting his sadness about the changes in the holiday spirit.",
+      "chosen_interpretation": "The hand gestures suggest that he is passionate about what he is saying and wants to ensure that his message is clearly understood.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_114_1",
+      "reply": "Thinking out loud: The speaker's relaxed posture could indicate comfort, but the context of reluctantly saying, “Okay, fine. I’ll I’ll give the suit back,” suggests a lack of enthusiasm. Combined with the head turning toward the woman and the movement of the object, it seems the speaker is in a situation where they are complying under pressure. This makes it more likely that the calmness is a facade rather than genuine cheerfulness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture suggests a positive and cheerful emotion.",
+      "inference_B": "The relaxed posture indicates that the speaker is trying to appear calm despite feeling sad.",
+      "chosen_interpretation": "The relaxed posture indicates that the speaker is trying to appear calm despite feeling sad.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

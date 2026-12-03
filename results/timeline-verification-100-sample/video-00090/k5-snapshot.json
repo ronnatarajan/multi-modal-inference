@@ -1,0 +1,93 @@
+{
+  "video": "video_379.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Well, at least we got these little guys out."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with brown hair looks down at a small white chick held in his cupped hands. His expression is gentle and he speaks softly while looking at the chick."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man sits cross-legged on a rug, holding the chick carefully in both of his hands."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a large black leather recliner chair. The setting appears to be a living room with wooden floors and a patterned rug."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "speech",
+        "text": "Yeah."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "face",
+        "text": "Another man with dark hair, wearing a blue shirt, looks down at a small yellow duckling he is holding. He listens to the first man speak and then responds with a simple affirmation."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 2,
+        "kind": "body",
+        "text": "This second man also sits on the floor, cradling the duckling gently in his hands."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 2,
+        "kind": "surroundings",
+        "text": "The camera angle shifts slightly, showing more of the two men sitting side-by-side on the floor. A light-colored wall with a door frame and an electrical outlet are now visible behind them."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Well, at least we got these little guys out.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man with brown hair looks down at a small white chick held in his cupped hands. His expression is gentle and he speaks softly while looking at the chick.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man sits cross-legged on a rug, holding the chick carefully in both of his hands.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, there is a large black leather recliner chair. The setting appears to be a living room with wooden floors and a patterned rug.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"Yeah.\"}, {\"claim_id\": \"c6\", \"moment\": 2, \"kind\": \"face\", \"text\": \"Another man with dark hair, wearing a blue shirt, looks down at a small yellow duckling he is holding. He listens to the first man speak and then responds with a simple affirmation.\"}, {\"claim_id\": \"c7\", \"moment\": 2, \"kind\": \"body\", \"text\": \"This second man also sits on the floor, cradling the duckling gently in his hands.\"}, {\"claim_id\": \"c8\", \"moment\": 2, \"kind\": \"surroundings\", \"text\": \"The camera angle shifts slightly, showing more of the two men sitting side-by-side on the floor. A light-colored wall with a door frame and an electrical outlet are now visible behind them.\"}], \"groups\": [[1], [2]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Well, at least we got these little guys out.\n- Moment 1: A man with brown hair looks down at a small white chick held in his cupped hands. His expression is gentle and he speaks softly while looking at the chick.\n- Moment 1: The man sits cross-legged on a rug, holding the chick carefully in both of his hands.\n- Moment 1: In the background, there is a large black leather recliner chair. The setting appears to be a living room with wooden floors and a patterned rug.\n- Moment 2: Yeah.\n- Moment 2: Another man with dark hair, wearing a blue shirt, looks down at a small yellow duckling he is holding. He listens to the first man speak and then responds with a simple affirmation.\n- Moment 2: This second man also sits on the floor, cradling the duckling gently in his hands.\n- Moment 2: The camera angle shifts slightly, showing more of the two men sitting side-by-side on the floor. A light-colored wall with a door frame and an electrical outlet are now visible behind them.",
+  "predictions": [
+    {
+      "qid": "video_379_0",
+      "reply": "Thinking out loud: The speaker's open posture and slight forward lean suggest attentiveness and a willingness to connect, especially since he is holding a small animal gently and responding to the other person in a calm, supportive manner. This body language aligns with active listening and emotional involvement, making interpretation A more consistent with the observed behavior.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker's body language is open and inviting, with a slight lean forward.",
+      "inference_A": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "inference_B": "The open and inviting body language with a slight lean forward does not indicate engagement and interest in the conversation.",
+      "chosen_interpretation": "The open and inviting body language with a slight lean forward indicates engagement and interest in the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_379_1",
+      "reply": "Thinking out loud: The speaker is holding a small animal gently, speaking softly, and maintaining a calm demeanor, which aligns more with positive emotions like joy rather than anger. A relaxed posture in this context, especially while interacting tenderly with a chick, suggests comfort and contentment rather than defensiveness.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture indicates that the speaker is feeling joy.",
+      "inference_B": "The relaxed posture may be a defensive mechanism despite the speaker feeling anger.",
+      "chosen_interpretation": "The relaxed posture indicates that the speaker is feeling joy.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

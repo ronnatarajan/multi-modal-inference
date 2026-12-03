@@ -1,0 +1,66 @@
+{
+  "video": "video_413.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Don't you hang up on me."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man wearing a military uniform looks surprised and concerned while talking on a phone."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man holds a phone to his ear with his right hand and gestures with his left hand."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "He stands next to a green plant in what appears to be a backstage area with other people in the background."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Don't you hang up on me.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man wearing a military uniform looks surprised and concerned while talking on a phone.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man holds a phone to his ear with his right hand and gestures with his left hand.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"He stands next to a green plant in what appears to be a backstage area with other people in the background.\"}], \"groups\": [[1]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Don't you hang up on me.\n- Moment 1: A man wearing a military uniform looks surprised and concerned while talking on a phone.\n- Moment 1: The man holds a phone to his ear with his right hand and gestures with his left hand.\n- Moment 1: He stands next to a green plant in what appears to be a backstage area with other people in the background.",
+  "predictions": [
+    {
+      "qid": "video_413_0",
+      "reply": "Thinking out loud: The man is in a military uniform and appears surprised and concerned while on the phone, which suggests a serious or urgent situation. The context of the conversation (\"Don't you hang up on me\") further supports that he is reacting to something alarming rather than something joyful. Therefore, the widening of his eyes is more likely a sign of surprise or alarm rather than excitement.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes widen at times.",
+      "inference_A": "The widening of his eyes could indicate surprise or alarm.",
+      "inference_B": "The widening of his eyes could indicate excitement or delight.",
+      "chosen_interpretation": "The widening of his eyes could indicate surprise or alarm.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_413_1",
+      "reply": "Thinking out loud: The man's concerned expression and the phrase \"Don't you hang up on me\" suggest emotional intensity and a need for immediate attention. While his mouth movements are clear, the context implies urgency rather than calm confidence.  \nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth movements are consistent and clear.",
+      "inference_A": "His mouth movements indicate that he is speaking calmly and confidently.",
+      "inference_B": "His mouth movements show that he is speaking with a sense of urgency.",
+      "chosen_interpretation": "His mouth movements show that he is speaking with a sense of urgency.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

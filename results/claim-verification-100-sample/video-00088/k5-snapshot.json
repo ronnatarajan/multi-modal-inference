@@ -1,0 +1,63 @@
+{
+  "video": "video_368.mp4",
+  "k": 5,
+  "description": "Speech: \"Oh my god!\"\nFace and body: The speaker's eyes are wide and looking upward. The mouth is open. The hands are raised with palms facing forward. The hands move upward toward the head and then rest on the sides of the head.\nRest of the clip: The background remains static, showing shelves filled with kitchen items.",
+  "final_claims": "- The speaker says “Oh my god!”.  \n- The speaker’s eyes are wide.  \n- The speaker’s eyes are looking upward.  \n- The speaker’s mouth is open.  \n- The speaker’s hands are raised with palms facing forward.  \n- The speaker’s hands move upward toward the head.  \n- The speaker’s hands rest on the sides of the head.  \n- The background remains static.  \n- The background shows shelves filled with kitchen items.",
+  "predictions": [
+    {
+      "qid": "video_368_0",
+      "reply": "Thinking out loud: The combination of wide eyes, an open mouth, and hands moving toward the head—especially in the context of saying \"Oh my god!\"—strongly indicates a sudden emotional reaction. While excitement can involve wide eyes and an open mouth, the upward gaze and defensive hand gesture toward the head are more characteristic of shock or surprise rather than joy.  \nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is open, and her eyes are wide.",
+      "inference_A": "The open mouth and wide eyes suggest surprise or shock.",
+      "inference_B": "The open mouth and wide eyes suggest excitement or delight.",
+      "chosen_interpretation": "The open mouth and wide eyes suggest surprise or shock.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_368_1",
+      "reply": "Thinking out loud: The speaker's wide eyes, upward gaze, open mouth, and raised hands are classic indicators of surprise. The fact that her expressions shift between surprise, confusion, and concern supports the idea that she is experiencing a blend of emotions rather than just one. Therefore, interpretation B aligns better with the observed body language and emotional cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions shift between surprise, confusion, and a hint of concern.",
+      "inference_A": "The shifting facial expressions do not suggest that she is experiencing a mix of emotions.",
+      "inference_B": "The shifting facial expressions suggest that she is experiencing a mix of emotions.",
+      "chosen_interpretation": "The shifting facial expressions suggest that she is experiencing a mix of emotions.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_368_2",
+      "reply": "Thinking out loud: The slight furrow in her brow and downward glances could indicate internal conflict or concern, which contrasts with the initial expression of surprise. While her wide eyes and raised hands suggest shock or excitement, the subtle brow furrow and downward gaze may hint at a secondary emotion like annoyance or disappointment. These micro-expressions suggest a more complex emotional state than pure surprise.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "There is a slight furrow in her brow and she occasionally looks downwards.",
+      "inference_A": "These suggest that she might also be feeling a bit of annoyance or disappointment.",
+      "inference_B": "These do not suggest that she might also be feeling a bit of annoyance or disappointment.",
+      "chosen_interpretation": "These suggest that she might also be feeling a bit of annoyance or disappointment.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_368_3",
+      "reply": "Thinking out loud: The combination of wide eyes, an open mouth, and upward gaze are classic nonverbal cues associated with surprise. These expressions are commonly observed when someone experiences something unexpected or startling, which aligns with the speaker’s exclamation “Oh my god!” Therefore, the body language strongly supports the interpretation of surprise.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her mouth is slightly open, and her eyes are wide.",
+      "inference_A": "These are not typical indicators of surprise.",
+      "inference_B": "These are typical indicators of surprise.",
+      "chosen_interpretation": "These are typical indicators of surprise.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_368_4",
+      "reply": "Thinking out loud: The speaker's wide eyes, upward gaze, open mouth, and raised hands all point to a strong emotional reaction, likely surprise or confusion. Her hands moving from raised positions to resting on the sides of her head is a common gesture associated with processing unexpected information. This behavior aligns more closely with interpretation B, as touching the head in this context often reflects mental processing during surprise or confusion.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The way she touches her hair.",
+      "inference_A": "The way she touches her hair does not suggest a sense of surprise or confusion.",
+      "inference_B": "The way she touches her hair suggests a sense of surprise or confusion.",
+      "chosen_interpretation": "The way she touches her hair suggests a sense of surprise or confusion.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The audio contains the phrase, 'Let me know about that coconut phone.'\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"The audio contains the phrase, 'It might be good for the boat.'\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The man is visibly wearing a white captain's hat.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"The man is seen opening his hands with palms facing up.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"The man is seen bringing his hands together in front of his chest.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"The man is seen opening his hands again, palms up, and moving them outward.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"The man is seen repeatedly bringing his hands together, palms up, and moving them outward.\", \"correction\": null, \"claim_id\": \"r2_c7\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The audio contains the phrase, 'Let me know about that coconut phone.'",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The audio contains the phrase, 'It might be good for the boat.'",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is visibly wearing a white captain's hat.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is seen opening his hands with palms facing up.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is seen bringing his hands together in front of his chest.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is seen opening his hands again, palms up, and moving them outward.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The man is seen repeatedly bringing his hands together, palms up, and moving them outward.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    }
+  ],
+  "seconds": 19.166557910000847
+}

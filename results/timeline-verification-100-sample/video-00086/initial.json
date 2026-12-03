@@ -1,0 +1,95 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I can't live like this.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman looks down and then up at the man with a worried expression while speaking.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The woman stands facing the man, her hands clasped in front of her.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"What are we going to do?\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman maintains eye contact with the man, her brow furrowed in concern.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man leans against the doorframe, looking down towards the woman.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"What are we going to do?\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The woman repeats the question, her expression remaining anxious.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man remains leaning against the doorframe, his gaze fixed downwards.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"I don't know.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"The man lifts his head slightly to look at the woman, his expression somber.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"The man shifts his weight slightly but stays in the same general position by the doorway.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "I can't live like this."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman looks down and then up at the man with a worried expression while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The woman stands facing the man, her hands clasped in front of her."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "What are we going to do?"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "The woman maintains eye contact with the man, her brow furrowed in concern."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "The man leans against the doorframe, looking down towards the woman."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "speech",
+        "text": "What are we going to do?"
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "The woman repeats the question, her expression remaining anxious."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "The man remains leaning against the doorframe, his gaze fixed downwards."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 4,
+        "kind": "speech",
+        "text": "I don't know."
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "face",
+        "text": "The man lifts his head slightly to look at the woman, his expression somber."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "The man shifts his weight slightly but stays in the same general position by the doorway."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 27.845735017675906
+}

@@ -1,0 +1,102 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r5_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The audio contains the speaker saying, 'Fine. We don't have to have a roommate agreement meeting if you don't want to.'\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's eyebrows are visibly raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's forehead has visible horizontal wrinkles.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's eyes are open wide.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's mouth is open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's head is tilted slightly to the right.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's arms are at his sides.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's hands are open.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's torso is facing forward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The man's legs are together.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"A different man is standing in a room.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"The second man is wearing a blue t-shirt with a Green Arrow logo.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c13\",\n    \"action\": \"supported\",\n    \"evidence\": \"The second man looks to his left.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c14\",\n    \"action\": \"supported\",\n    \"evidence\": \"The second man turns his head to look forward.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c15\",\n    \"action\": \"supported\",\n    \"evidence\": \"The second man turns his head to look to his right.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r5_c16\",\n    \"action\": \"supported\",\n    \"evidence\": \"The second man turns his head to look to his left.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "action": "supported",
+      "evidence": "The audio contains the speaker saying, 'Fine. We don't have to have a roommate agreement meeting if you don't want to.'",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c2",
+      "action": "supported",
+      "evidence": "The man's eyebrows are visibly raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c3",
+      "action": "supported",
+      "evidence": "The man's forehead has visible horizontal wrinkles.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c4",
+      "action": "supported",
+      "evidence": "The man's eyes are open wide.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c5",
+      "action": "supported",
+      "evidence": "The man's mouth is open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c6",
+      "action": "supported",
+      "evidence": "The man's head is tilted slightly to the right.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c7",
+      "action": "supported",
+      "evidence": "The man's arms are at his sides.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c8",
+      "action": "supported",
+      "evidence": "The man's hands are open.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c9",
+      "action": "supported",
+      "evidence": "The man's torso is facing forward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c10",
+      "action": "supported",
+      "evidence": "The man's legs are together.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c11",
+      "action": "supported",
+      "evidence": "A different man is standing in a room.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c12",
+      "action": "supported",
+      "evidence": "The second man is wearing a blue t-shirt with a Green Arrow logo.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c13",
+      "action": "supported",
+      "evidence": "The second man looks to his left.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c14",
+      "action": "supported",
+      "evidence": "The second man turns his head to look forward.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c15",
+      "action": "supported",
+      "evidence": "The second man turns his head to look to his right.",
+      "correction": null
+    },
+    {
+      "claim_id": "r5_c16",
+      "action": "supported",
+      "evidence": "The second man turns his head to look to his left.",
+      "correction": null
+    }
+  ],
+  "seconds": 43.928521963000094
+}

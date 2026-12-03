@@ -1,0 +1,41 @@
+{
+  "video": "video_150.mp4",
+  "k": 3,
+  "description": "Speech: \"You're gonna slice 'em up real nice.\"\nFace and body: The man's eyebrows are raised. His forehead is wrinkled. His eyes are open and looking slightly to the right. His mouth is open as he speaks, and his lips move. His head is tilted slightly to the right. His hands are clasped in front of him.\nRest of the clip: The man remains seated throughout the clip.",
+  "final_claims": "- The man says, \"You're gonna slice 'em up real nice.\"\n- The man's eyebrows are raised.  \n- The man's forehead is wrinkled.  \n- The man's eyes are open.  \n- The man's eyes are looking slightly to the right.  \n- The man's mouth is open as he speaks.  \n- The man's lips move.  \n- The man's head is tilted slightly to the right.  \n- The man's hands are clasped in front of him.  \n- The man remains seated throughout the clip.",
+  "predictions": [
+    {
+      "qid": "video_150_0",
+      "reply": "Thinking out loud: The speaker's relaxed posture, combined with raised eyebrows and a wrinkled forehead, suggests a mix of ease and intensity—possibly indicating focus or mild concern rather than pure contentment. While the posture is physically relaxed, the facial tension and direct gaze imply engagement or seriousness rather than happiness. Therefore, the relaxed posture alone doesn't clearly signal a positive and content demeanor.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker has a relaxed posture.",
+      "inference_A": "The relaxed posture suggests a positive and content demeanor.",
+      "inference_B": "The relaxed posture does not suggest a positive and content demeanor.",
+      "chosen_interpretation": "The relaxed posture does not suggest a positive and content demeanor.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_150_1",
+      "reply": "Thinking out loud: The slight smile, combined with the raised eyebrows and wrinkled forehead, suggests a complex emotional state. While the smile could be interpreted as genuine, the tension in the facial muscles may indicate something other than simple relaxation or contentment. Given the context of the statement, the smile might be more strategic or performative than reflective of true ease.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "There is a slight smile on the speaker's face.",
+      "inference_A": "The slight smile does not indicate a relaxed and content expression.",
+      "inference_B": "The slight smile indicates a relaxed and content expression.",
+      "chosen_interpretation": "The slight smile indicates a relaxed and content expression.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_150_2",
+      "reply": "Thinking out loud: The crinkling of the eyes, especially when paired with raised eyebrows and a wrinkled forehead, often suggests a genuine smile, also known as a Duchenne smile. This type of expression typically involves both the mouth and the eyes, indicating authentic positive emotion. Given that the man is speaking in a friendly and encouraging tone, the crinkled eyes are more likely to reflect a genuine smile rather than a lack thereof.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are slightly crinkled.",
+      "inference_A": "The crinkled eyes do not indicate a genuine smile.",
+      "inference_B": "The crinkled eyes indicate a genuine smile.",
+      "chosen_interpretation": "The crinkled eyes indicate a genuine smile.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

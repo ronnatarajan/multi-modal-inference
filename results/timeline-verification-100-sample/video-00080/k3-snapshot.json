@@ -1,0 +1,66 @@
+{
+  "video": "video_323.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Holy moly, are we in a pickle now?"
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A man with dark hair looks down and then up towards his right while speaking."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "The man stands still, wearing a grey suit jacket over a light blue collared shirt and a striped tie."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "In the background, there is a brown door with metal studs and a silver doorknob. To the right of the frame, the back of a woman with long blonde wavy hair is visible."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Holy moly, are we in a pickle now?\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A man with dark hair looks down and then up towards his right while speaking.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"The man stands still, wearing a grey suit jacket over a light blue collared shirt and a striped tie.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"In the background, there is a brown door with metal studs and a silver doorknob. To the right of the frame, the back of a woman with long blonde wavy hair is visible.\"}], \"groups\": [[1]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Holy moly, are we in a pickle now?\n- Moment 1: A man with dark hair looks down and then up towards his right while speaking.\n- Moment 1: The man stands still, wearing a grey suit jacket over a light blue collared shirt and a striped tie.\n- Moment 1: In the background, there is a brown door with metal studs and a silver doorknob. To the right of the frame, the back of a woman with long blonde wavy hair is visible.",
+  "predictions": [
+    {
+      "qid": "video_323_0",
+      "reply": "Thinking out loud: The slight smile, combined with the speaker's tone of mild surprise (\"Holy moly, are we in a pickle now?\"), suggests a lighthearted or amused reaction rather than genuine happiness. Given the context of being in a \"pickle,\" the smile likely reflects a playful acknowledgment of the situation rather than a neutral or negative emotion.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He has a slight smile on his face.",
+      "inference_A": "The slight smile does not suggest a positive and happy emotion.",
+      "inference_B": "The slight smile suggests a positive and happy emotion.",
+      "chosen_interpretation": "The slight smile suggests a positive and happy emotion.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_323_1",
+      "reply": "Thinking out loud: The speaker's mouth movements are active and consistent, which typically reflects engaged speech rather than emotional outbursts like frustration. Given that he is in a formal outfit and the context seems to be a serious or urgent situation (\"Holy moly, are we in a pickle now?\"), his tone likely reflects earnest concern rather than agitation. Therefore, interpretation B aligns better with the observed body language and context.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker's mouth movements are active and consistent.",
+      "inference_A": "The active and consistent mouth movements indicate that he is expressing frustration or agitation.",
+      "inference_B": "The active and consistent mouth movements indicate that he is speaking earnestly.",
+      "chosen_interpretation": "The active and consistent mouth movements indicate that he is speaking earnestly.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_413_0",
+      "reply": "Thinking out loud: The speaker is in the middle of a tense phone conversation, as indicated by his urgent tone and the fact that he is holding the phone tightly. His raised eyebrows, wrinkled forehead, and wide eyes together suggest a state of alarm or distress rather than positive emotions like excitement. Given the context of pleading not to be hung up on, surprise or alarm is a more plausible interpretation than delight.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes widen at times.",
+      "inference_A": "The widening of his eyes could indicate surprise or alarm.",
+      "inference_B": "The widening of his eyes could indicate excitement or delight.",
+      "chosen_interpretation": "The widening of his eyes could indicate surprise or alarm.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_413_1",
+      "reply": "Thinking out loud: The speaker's raised eyebrows, wrinkled forehead, wide eyes, and parted lips all suggest heightened emotional arousal. Combined with the urgent tone of his words, \"Don't you hang up on me,\" these facial cues point more toward distress or desperation than calm confidence. While his mouth movements are clear, their context and accompanying expressions align better with urgency than composure.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth movements are consistent and clear.",
+      "inference_A": "His mouth movements indicate that he is speaking calmly and confidently.",
+      "inference_B": "His mouth movements show that he is speaking with a sense of urgency.",
+      "chosen_interpretation": "His mouth movements show that he is speaking with a sense of urgency.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_413_0",
+      "reply": "Thinking out loud: The speaker is in the middle of a tense phone conversation, as indicated by his urgent tone and the fact that he is holding the phone tightly. His raised eyebrows, wrinkled forehead, and wide eyes together suggest a state of alarm or distress rather than positive emotions like excitement. Given the context of pleading not to be hung up on, surprise or alarm is a more plausible interpretation than delight.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes widen at times.",
+      "inference_A": "The widening of his eyes could indicate surprise or alarm.",
+      "inference_B": "The widening of his eyes could indicate excitement or delight.",
+      "chosen_interpretation": "The widening of his eyes could indicate surprise or alarm.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_413_1",
+      "reply": "Thinking out loud: The speaker's raised eyebrows, wrinkled forehead, wide eyes, and parted lips all suggest heightened emotional arousal. Combined with the urgent tone of his words, \"Don't you hang up on me,\" these facial cues point more toward distress or desperation than calm confidence. While his mouth movements are clear, their context and accompanying expressions align better with urgency than composure.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth movements are consistent and clear.",
+      "inference_A": "His mouth movements indicate that he is speaking calmly and confidently.",
+      "inference_B": "His mouth movements show that he is speaking with a sense of urgency.",
+      "chosen_interpretation": "His mouth movements show that he is speaking with a sense of urgency.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.772857828065753
+}

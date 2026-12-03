@@ -1,0 +1,105 @@
+{
+  "video": "video_73.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Yeah, I guess so."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The man looks down and then up towards someone off-screen, his expression pensive and slightly sad."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "He stands still, listening intently."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "face",
+        "text": "His gaze shifts downwards, and he gives a slight, almost imperceptible nod of agreement."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "body",
+        "text": "He remains standing in the same spot."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 3,
+        "kind": "face",
+        "text": "He looks back up towards the other person, his expression softening into a small, gentle smile."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "body",
+        "text": "He maintains his upright stance while speaking."
+      },
+      {
+        "claim_id": "c8",
+        "moment": 4,
+        "kind": "face",
+        "text": "He briefly glances away before returning his gaze to the other person, his expression becoming more serious and thoughtful."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 4,
+        "kind": "body",
+        "text": "He remains stationary throughout."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Yeah, I guess so.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The man looks down and then up towards someone off-screen, his expression pensive and slightly sad.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"He stands still, listening intently.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"face\", \"text\": \"His gaze shifts downwards, and he gives a slight, almost imperceptible nod of agreement.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"body\", \"text\": \"He remains standing in the same spot.\"}, {\"claim_id\": \"c6\", \"moment\": 3, \"kind\": \"face\", \"text\": \"He looks back up towards the other person, his expression softening into a small, gentle smile.\"}, {\"claim_id\": \"c7\", \"moment\": 3, \"kind\": \"body\", \"text\": \"He maintains his upright stance while speaking.\"}, {\"claim_id\": \"c8\", \"moment\": 4, \"kind\": \"face\", \"text\": \"He briefly glances away before returning his gaze to the other person, his expression becoming more serious and thoughtful.\"}, {\"claim_id\": \"c9\", \"moment\": 4, \"kind\": \"body\", \"text\": \"He remains stationary throughout.\"}], \"groups\": [[1], [2], [3], [4]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: Yeah, I guess so.\n- Moment 1: The man looks down and then up towards someone off-screen, his expression pensive and slightly sad.\n- Moment 1: He stands still, listening intently.\n- Moment 2: His gaze shifts downwards, and he gives a slight, almost imperceptible nod of agreement.\n- Moment 2: He remains standing in the same spot.\n- Moment 3: He looks back up towards the other person, his expression softening into a small, gentle smile.\n- Moment 3: He maintains his upright stance while speaking.\n- Moment 4: He briefly glances away before returning his gaze to the other person, his expression becoming more serious and thoughtful.\n- Moment 4: He remains stationary throughout.",
+  "predictions": [
+    {
+      "qid": "video_73_0",
+      "reply": "Thinking out loud: The man's consistent eye contact, combined with his attentive posture and responsive facial expressions, indicates that he is actively engaged in the conversation. His gaze shifting between thoughtful downward looks and soft smiles while maintaining focus on the other person supports the idea that he is both listening and emotionally involved. Therefore, interpretation A aligns better with the observed behaviors.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyes are focused and directed towards the person he is speaking to.",
+      "inference_A": "His eyes being focused and directed suggest engagement and attentiveness.",
+      "inference_B": "His eyes being focused and directed do not suggest engagement and attentiveness.",
+      "chosen_interpretation": "His eyes being focused and directed suggest engagement and attentiveness.",
+      "answer": "B",
+      "correct": false
+    },
+    {
+      "qid": "video_73_1",
+      "reply": "Thinking out loud: The man's slumped posture, combined with his pensive expression, downward gaze, and moments of sadness, suggests a state of emotional vulnerability or low mood. While surprise might cause a momentary reaction, the sustained slumped posture and overall somber demeanor align more closely with a negative emotional state rather than surprise.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He stands with a slightly slumped posture.",
+      "inference_A": "The slightly slumped posture may indicate that he is feeling surprised or caught off guard.",
+      "inference_B": "The slightly slumped posture indicates that he is experiencing a negative emotion.",
+      "chosen_interpretation": "The slightly slumped posture indicates that he is experiencing a negative emotion.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

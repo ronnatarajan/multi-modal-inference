@@ -1,0 +1,19 @@
+{
+  "video": "video_308.mp4",
+  "k": 5,
+  "description": "Speech: \"Oh, this is terrible. Oh, they've made so many changes.\"\nFace and body: The speaker's eyebrows are raised. Her forehead is wrinkled. Her eyes are wide. Her mouth is open. Her lips are parted. Her hands are open and gesturing. Her torso is slightly leaning forward.\nRest of the clip: A woman in a black coat and pink scarf walks into the room. She stops and looks around. She turns and walks back out of the room. Another woman in a pink shirt and black cardigan walks into the room. She stops and looks around. She turns and walks back out of the room.",
+  "final_claims": "- The speaker says, \"Oh, this is terrible. Oh, they've made so many changes.\"\n- The speaker's eyebrows are raised.  \n- The speaker's forehead is wrinkled.  \n- The speaker's eyes are wide.  \n- The speaker's mouth is open.  \n- The speaker's lips are parted.  \n- The speaker's hands are open and gesturing.  \n- The speaker's torso is slightly leaning forward.  \n- A woman in a black coat and pink scarf walks into the room.  \n- The woman in the black coat and pink scarf stops and looks around.  \n- The woman in the black coat and pink scarf turns and walks back out of the room.  \n- A woman in a pink shirt and black cardigan walks into the room.  \n- The woman in the pink shirt and black cardigan stops and looks around.  \n- The woman in the pink shirt and black cardigan turns and walks back out of the room.",
+  "predictions": [
+    {
+      "qid": "video_308_0",
+      "reply": "Thinking out loud: The woman's relaxed posture with arms hanging by her sides typically signals comfort and ease, especially when contrasted with the speaker's tense facial expressions and forward-leaning body language. Given that the speaker is expressing frustration and surprise, the relaxed posture likely reflects a lack of concern or emotional investment rather than defeat. Therefore, the interpretation aligning with confidence and comfort is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has a relaxed posture with her arms hanging by her sides.",
+      "inference_A": "Her relaxed posture may indicate that she is feeling defeated or resigned in the conversation.",
+      "inference_B": "Her relaxed posture suggests that she is feeling confident and comfortable in the conversation.",
+      "chosen_interpretation": "Her relaxed posture suggests that she is feeling confident and comfortable in the conversation.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_37_0",
+      "reply": "Thinking out loud: The speaker's eyes are wide and directed slightly to his right, which, combined with his furrowed brow and focused gaze, indicates active engagement with someone or something off-camera. This level of visual focus, especially when paired with a slightly furrowed brow and open mouth, typically reflects concentration and attentiveness rather than disengagement. Therefore, the interpretation that his eyes suggest he is listening intently is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His eyes being focused and engaged do not suggest that he is listening intently to the other person.",
+      "inference_B": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "chosen_interpretation": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_37_0",
+      "reply": "Thinking out loud: The speaker's eyes are wide and directed slightly to his right, which, combined with his furrowed brow and focused gaze, indicates active engagement with someone or something off-camera. This level of visual focus, especially when paired with a slightly furrowed brow and open mouth, typically reflects concentration and attentiveness rather than disengagement. Therefore, the interpretation that his eyes suggest he is listening intently is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His eyes being focused and engaged do not suggest that he is listening intently to the other person.",
+      "inference_B": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "chosen_interpretation": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.472626330330968
+}

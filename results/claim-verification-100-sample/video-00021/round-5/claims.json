@@ -1,0 +1,81 @@
+{
+  "raw": "{\n  \"r5_c1\": \"audio\",\n  \"r5_c2\": \"visual\",\n  \"r5_c3\": \"visual\",\n  \"r5_c4\": \"visual\",\n  \"r5_c5\": \"visual\",\n  \"r5_c6\": \"visual\",\n  \"r5_c7\": \"visual\",\n  \"r5_c8\": \"visual\",\n  \"r5_c9\": \"visual\",\n  \"r5_c10\": \"visual\",\n  \"r5_c11\": \"visual\",\n  \"r5_c12\": \"visual\",\n  \"r5_c13\": \"audio_visual\",\n  \"r5_c14\": \"visual\",\n  \"r5_c15\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "text": "The speaker says, “Oh my god, you really are freakishly strong.”",
+      "modality": "audio"
+    },
+    {
+      "claim_id": "r5_c2",
+      "text": "The woman's head is tilted back.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c3",
+      "text": "The woman's eyes are closed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c4",
+      "text": "The woman's mouth is open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c5",
+      "text": "The woman's facial muscles are tensed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c6",
+      "text": "The woman's cheeks are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c7",
+      "text": "The woman's arms are extended outward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c8",
+      "text": "The woman's hands are open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c9",
+      "text": "The woman's torso is arched.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c10",
+      "text": "The woman's body is lying on the floor.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c11",
+      "text": "The woman remains lying on the floor with her head tilted back.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c12",
+      "text": "The woman keeps her eyes closed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c13",
+      "text": "The woman's mouth opens and closes as she speaks.",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r5_c14",
+      "text": "The woman's arms stay extended outward with open hands.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c15",
+      "text": "The woman's torso remains arched.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 4.147756750004191
+}

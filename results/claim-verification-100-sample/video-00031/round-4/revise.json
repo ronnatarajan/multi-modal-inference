@@ -1,0 +1,65 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I'm turning it on.\"\nFace and body: The speaker's mouth opens wide as she speaks. Her eyebrows raise and her eyes widen. Her head turns slightly to the side as she looks at the other person. Her hands move from the other person's leg to the floor, and her body shifts forward as she leans in.\nRest of the clip: The other person is lying on the floor, moving their arms and legs. The speaker kneels beside them, holding a small object in her hand.",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The speaker says, \"I'm turning it on.\""
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The speaker's mouth opens wide as she speaks."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The speaker's eyebrows raise."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The speaker's eyes widen."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The speaker's head turns slightly to the side as she looks at the other person."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The speaker's hands move from the other person's leg to the floor."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The speaker's body shifts forward as she leans in."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The other person is lying on the floor."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The other person moves their arms and legs."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The speaker kneels beside the other person."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "The speaker holds a small object in her hand."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.736000169534236e-06
+}

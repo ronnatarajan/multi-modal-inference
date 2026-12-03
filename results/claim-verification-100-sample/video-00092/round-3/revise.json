@@ -1,0 +1,50 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Well, that's all right, sir. And that's just one girl.\"\nFace and body: The speaker's mouth is open as he speaks. His head is turned towards the person he is addressing. His right hand is raised with the index finger pointing forward.\nRest of the clip: A man in a dark suit and tie sits next to the speaker, looking at him. The man in the dark suit raises his right hand and points his index finger towards the speaker.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The speaker says, \"Well, that's all right, sir. And that's just one girl.\""
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The speaker's mouth is open as he speaks."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The speaker's head is turned toward the person he is addressing."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The speaker's right hand is raised with his index finger pointing forward."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "A man in a dark suit and tie sits next to the speaker."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The man in the dark suit is looking at the speaker."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The man in the dark suit raises his right hand."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The man in the dark suit points his index finger toward the speaker."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.567997969686985e-06
+}

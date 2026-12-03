@@ -1,0 +1,30 @@
+{
+  "video": "video_72.mp4",
+  "k": 3,
+  "description": "Speech: \"Let me know about that coconut phone. It might be good for the boat.\"\nFace and body: The man in the captain's hat opens his hands with palms up, then brings them together in front of his chest. He then opens his hands again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then brings his hands together again, palms up, and moves them outward. He then",
+  "final_claims": "- The speaker says, “Let me know about that coconut phone.”  \n- The speaker says, “It might be good for the boat.”  \n- The man is wearing a captain’s hat.  \n- The man opens his hands with his palms facing up.  \n- The man brings his hands together in front of his chest.  \n- The man opens his hands again, palms up, and moves them outward.  \n- The man repeatedly brings his hands together, palms up, and moves them outward.",
+  "predictions": [
+    {
+      "qid": "video_72_0",
+      "reply": "Thinking out loud: The speaker's repeated hand movements—opening palms outward and bringing hands together—indicate active engagement and emphasis, which are common indicators of passion or enthusiasm. Given that he is wearing a captain’s hat and discussing practical matters like a \"coconut phone\" and a boat, his animated gestures likely reflect genuine investment in the topic rather than a lack of emotion.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The main speaker's hands are frequently in motion, gesturing as he speaks.",
+      "inference_A": "The gestures suggest he is passionate or emphatic about the topic.",
+      "inference_B": "The gestures do not suggest that he is passionate or emphatic about the topic.",
+      "chosen_interpretation": "The gestures suggest he is passionate or emphatic about the topic.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_72_1",
+      "reply": "Thinking out loud: The speaker’s repeated open-handed gestures and bringing his hands together suggest he is trying to explain or emphasize a point rather than express surprise or displeasure. Given that he is wearing a captain’s hat and discussing practical matters like a \"coconut phone\" and its usefulness for a boat, his animated gestures likely reflect enthusiasm or engagement in the topic. Therefore, the intensity of his expressions seems to stem from active involvement rather than negative reaction.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His body language includes animated gestures and intense expressions.",
+      "inference_A": "He seems to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "inference_B": "He does not seem to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "chosen_interpretation": "He does not seem to be reacting to something unexpected or disagreeable, as indicated by his animated gestures and the intensity of his expressions.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

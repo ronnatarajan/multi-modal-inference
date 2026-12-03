@@ -1,0 +1,55 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Oh my god!\"\nFace and body: The speaker's eyes are wide and looking upward. The mouth is open. The hands are raised with palms facing forward. The hands move upward toward the head and then rest on the sides of the head.\nRest of the clip: The background remains static, showing shelves filled with kitchen items.",
+    "edits": [
+      {
+        "claim_id": "r1_c1",
+        "action": "supported",
+        "text": "The speaker says “Oh my god!”."
+      },
+      {
+        "claim_id": "r1_c2",
+        "action": "supported",
+        "text": "The speaker’s eyes are wide."
+      },
+      {
+        "claim_id": "r1_c3",
+        "action": "supported",
+        "text": "The speaker’s eyes are looking upward."
+      },
+      {
+        "claim_id": "r1_c4",
+        "action": "supported",
+        "text": "The speaker’s mouth is open."
+      },
+      {
+        "claim_id": "r1_c5",
+        "action": "supported",
+        "text": "The speaker’s hands are raised with palms facing forward."
+      },
+      {
+        "claim_id": "r1_c6",
+        "action": "supported",
+        "text": "The speaker’s hands move upward toward the head."
+      },
+      {
+        "claim_id": "r1_c7",
+        "action": "supported",
+        "text": "The speaker’s hands rest on the sides of the head."
+      },
+      {
+        "claim_id": "r1_c8",
+        "action": "supported",
+        "text": "The background remains static."
+      },
+      {
+        "claim_id": "r1_c9",
+        "action": "supported",
+        "text": "The background shows shelves filled with kitchen items."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.6640042304061353e-06
+}

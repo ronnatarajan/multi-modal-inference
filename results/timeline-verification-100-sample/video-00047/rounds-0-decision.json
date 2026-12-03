@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_207_0",
+      "reply": "Thinking out loud: Rachel's downcast expression, combined with her furrowed brow and focused examination of the flowers, suggests she is processing something troubling or unexpected rather than simply feeling sad. Her initial pleasant surprise turning to confusion and concern indicates a shift in emotional tone that aligns more with contemplation or mild annoyance than overt sadness. Therefore, the expression is more likely signaling internal processing than sadness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is downcast.",
+      "inference_A": "The downcast facial expression is often associated with sadness or disappointment.",
+      "inference_B": "The downcast facial expression is not often associated with sadness or disappointment.",
+      "chosen_interpretation": "The downcast facial expression is not often associated with sadness or disappointment.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_207_1",
+      "reply": "Thinking out loud: Rachel's downward gaze is accompanied by a furrowed brow and a shift in expression from surprise to confusion and concern, suggesting she is processing something troubling or unexpected about the flowers. This context makes it more likely that her looking down reflects contemplation or mild annoyance rather than sadness. Therefore, interpretation A aligns better with her emotional state and the situation.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She seems to be looking down.",
+      "inference_A": "Looking down is often associated with sadness or disappointment.",
+      "inference_B": "Looking down is not often associated with sadness or disappointment.",
+      "chosen_interpretation": "Looking down is often associated with sadness or disappointment.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_207_0",
+      "reply": "Thinking out loud: Rachel's downcast expression, combined with her furrowed brow and focused examination of the flowers, suggests she is processing something troubling or unexpected rather than simply feeling sad. Her initial pleasant surprise turning to confusion and concern indicates a shift in emotional tone that aligns more with contemplation or mild annoyance than overt sadness. Therefore, the expression is more likely signaling internal processing than sadness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is downcast.",
+      "inference_A": "The downcast facial expression is often associated with sadness or disappointment.",
+      "inference_B": "The downcast facial expression is not often associated with sadness or disappointment.",
+      "chosen_interpretation": "The downcast facial expression is not often associated with sadness or disappointment.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_207_1",
+      "reply": "Thinking out loud: Rachel's downward gaze is accompanied by a furrowed brow and a shift in expression from surprise to confusion and concern, suggesting she is processing something troubling or unexpected about the flowers. This context makes it more likely that her looking down reflects contemplation or mild annoyance rather than sadness. Therefore, interpretation A aligns better with her emotional state and the situation.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She seems to be looking down.",
+      "inference_A": "Looking down is often associated with sadness or disappointment.",
+      "inference_B": "Looking down is not often associated with sadness or disappointment.",
+      "chosen_interpretation": "Looking down is often associated with sadness or disappointment.",
+      "answer": "B",
+      "correct": false
+    }
+  ],
+  "seconds": 4.572072580995155
+}

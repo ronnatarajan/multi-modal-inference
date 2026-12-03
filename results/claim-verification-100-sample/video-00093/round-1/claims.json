@@ -1,0 +1,61 @@
+{
+  "raw": "{\n  \"r1_c1\": \"audio_visual\",\n  \"r1_c2\": \"visual\",\n  \"r1_c3\": \"visual\",\n  \"r1_c4\": \"visual\",\n  \"r1_c5\": \"visual\",\n  \"r1_c6\": \"visual\",\n  \"r1_c7\": \"visual\",\n  \"r1_c8\": \"visual\",\n  \"r1_c9\": \"visual\",\n  \"r1_c10\": \"visual\",\n  \"r1_c11\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r1_c1",
+      "text": "The woman says, \"It's not possible.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r1_c2",
+      "text": "The woman's eyebrows are slightly raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c3",
+      "text": "The woman's eyes are open and looking towards the man.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c4",
+      "text": "The woman's mouth is slightly open as she speaks, then closes.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c5",
+      "text": "The woman's right hand moves from her chest to her left arm.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c6",
+      "text": "The woman's left hand rests on the man's shoulder.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c7",
+      "text": "The woman's torso remains relatively still.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c8",
+      "text": "The man lies on his back, looking up at the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c9",
+      "text": "The man's mouth is slightly open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c10",
+      "text": "The woman is lying on her side, propped up on her left arm.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r1_c11",
+      "text": "The woman's right hand rests on her chest.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 2.815485266968608
+}

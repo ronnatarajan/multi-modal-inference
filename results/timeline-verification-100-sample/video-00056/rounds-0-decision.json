@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_233_0",
+      "reply": "Thinking out loud: The man's serious expression, combined with the context of holding the woman closely and being outside apartment 20, suggests a moment of emotional weight or tension rather than lighthearted engagement. While surprise is evident in the woman, the man's demeanor appears more protective or concerned, aligning more with anxiety or fear than with positive focus.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is looking at the woman with a serious expression.",
+      "inference_A": "The serious expression indicates that he is focused and engaged in a positive or meaningful conversation with the woman.",
+      "inference_B": "The serious expression and observations suggest he is feeling fear or anxiety.",
+      "chosen_interpretation": "The serious expression and observations suggest he is feeling fear or anxiety.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_233_1",
+      "reply": "Thinking out loud: The woman's mouth is open in surprise, and she is looking up at the man while being held by him, suggesting an unexpected or startling moment. Wide eyes in this context are more consistent with surprise or shock rather than sadness, especially since there are no cues of distress or emotional withdrawal.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has wide eyes.",
+      "inference_A": "Her wide eyes reflect her sadness and vulnerability.",
+      "inference_B": "Her wide eyes indicate that she is in a state of surprise or shock.",
+      "chosen_interpretation": "Her wide eyes indicate that she is in a state of surprise or shock.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_233_0",
+      "reply": "Thinking out loud: The man's serious expression, combined with the context of holding the woman closely and being outside apartment 20, suggests a moment of emotional weight or tension rather than lighthearted engagement. While surprise is evident in the woman, the man's demeanor appears more protective or concerned, aligning more with anxiety or fear than with positive focus.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is looking at the woman with a serious expression.",
+      "inference_A": "The serious expression indicates that he is focused and engaged in a positive or meaningful conversation with the woman.",
+      "inference_B": "The serious expression and observations suggest he is feeling fear or anxiety.",
+      "chosen_interpretation": "The serious expression and observations suggest he is feeling fear or anxiety.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_233_1",
+      "reply": "Thinking out loud: The woman's mouth is open in surprise, and she is looking up at the man while being held by him, suggesting an unexpected or startling moment. Wide eyes in this context are more consistent with surprise or shock rather than sadness, especially since there are no cues of distress or emotional withdrawal.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The woman has wide eyes.",
+      "inference_A": "Her wide eyes reflect her sadness and vulnerability.",
+      "inference_B": "Her wide eyes indicate that she is in a state of surprise or shock.",
+      "chosen_interpretation": "Her wide eyes indicate that she is in a state of surprise or shock.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.2548374379985034
+}

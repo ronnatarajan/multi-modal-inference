@@ -1,0 +1,58 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "speech",
+      "text": "Oh my god."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "face",
+      "text": "A blonde woman looks up with her mouth open in surprise while speaking."
+    },
+    {
+      "claim_id": "c3",
+      "moment": 1,
+      "kind": "body",
+      "text": "She holds a white mug in both hands and gestures with her right hand."
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "face",
+      "text": "The blonde woman closes her mouth slightly, then opens it again as she continues to speak."
+    },
+    {
+      "claim_id": "c5",
+      "moment": 2,
+      "kind": "body",
+      "text": "Her left hand remains holding the mug while her right hand moves expressively."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 3,
+      "kind": "face",
+      "text": "The blonde woman's expression shifts from surprised to questioning as she speaks."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 3,
+      "kind": "body",
+      "text": "She lowers her gaze towards the man she is talking to, still gesturing with her right hand."
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "timing_status": "proposed"
+}

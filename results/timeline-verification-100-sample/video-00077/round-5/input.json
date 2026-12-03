@@ -1,0 +1,88 @@
+{
+  "claims": [
+    {
+      "claim_id": "c1",
+      "moment": 1,
+      "kind": "surroundings",
+      "text": "The scene opens in a large, empty room with beige walls, white baseboards, and light-colored carpeting. A window with blinds shows city lights outside at night."
+    },
+    {
+      "claim_id": "c2",
+      "moment": 1,
+      "kind": "speech",
+      "text": "A woman says, 'Oh, this is terrible.'"
+    },
+    {
+      "claim_id": "c3",
+      "moment": 2,
+      "kind": "body",
+      "text": "Two women are standing in the center of the room. The blonde woman on the left wears a black coat over a long dress, a pink scarf, and red shoes, holding a colorful tote bag. The other woman, with short brown hair, walks towards her from a닫"
+    },
+    {
+      "claim_id": "c4",
+      "moment": 2,
+      "kind": "speech",
+      "text": "The same woman continues, 'Oh, they've made so many changes.'"
+    },
+    {
+      "claim_id": "c5",
+      "moment": 3,
+      "kind": "face",
+      "text": "The blonde woman looks downcast and disappointed."
+    },
+    {
+      "claim_id": "c6",
+      "moment": 3,
+      "kind": "body",
+      "text": "The two women turn to face each other and talk. After their conversation, the woman with short brown hair turns and walks away through a doorway on the right side of the frame."
+    },
+    {
+      "claim_id": "c7",
+      "moment": 4,
+      "kind": "surroundings",
+      "text": "After the cut, the setting appears to be a hallway inside an apartment building. There is a dark wooden door on the left and a light switch on the wall."
+    },
+    {
+      "claim_id": "c8",
+      "moment": 4,
+      "kind": "body",
+      "text": "The blonde woman stands alone in the hallway, looking around with a concerned expression."
+    },
+    {
+      "claim_id": "c9",
+      "moment": 5,
+      "kind": "body",
+      "text": "The woman with short brown hair re-enters the frame from behind the blonde woman, walking up beside her."
+    },
+    {
+      "claim_id": "c10",
+      "moment": 5,
+      "kind": "face",
+      "text": "Both women now have surprised expressions on their faces as they look forward."
+    },
+    {
+      "claim_id": "c11",
+      "moment": 5,
+      "kind": "speech",
+      "text": "A third voice speaks off-screen: 'I'm sorry, I didn't mean to scare you.'"
+    }
+  ],
+  "groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ]
+  ],
+  "timing_status": "unclear"
+}

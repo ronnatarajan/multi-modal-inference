@@ -1,0 +1,130 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"And so it begins.\"\nFace and body: The speaker's eyebrows are slightly raised. Her forehead is smooth. Her eyes are open and looking forward. Her nose is visible. Her cheeks are slightly raised. Her mouth is closed. Her lips are slightly parted. Her head is tilted slightly to the right. Her torso is upright. Her arms are resting on her lap. Her hands are resting on her lap.\nRest of the clip: The speaker's head turns slightly to the left. Her eyes look to the left. Her mouth opens slightly. Her head turns back to the right. Her eyes look forward. Her mouth closes. Her head turns slightly to the left again. Her eyes look to the left. Her mouth opens slightly. Her head turns back to the right. Her eyes look forward. Her mouth closes.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The speaker says, \"And so it begins.\""
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are slightly raised."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The speaker's forehead is smooth."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The speaker's eyes are open and looking forward."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The speaker's nose is visible."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The speaker's cheeks are slightly raised."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The speaker's mouth is closed."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The speaker's lips are slightly parted."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "The speaker's head is tilted slightly to the right."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The speaker's torso is upright."
+      },
+      {
+        "claim_id": "r2_c11",
+        "action": "supported",
+        "text": "The speaker's arms are resting on her lap."
+      },
+      {
+        "claim_id": "r2_c12",
+        "action": "supported",
+        "text": "The speaker's hands are resting on her lap."
+      },
+      {
+        "claim_id": "r2_c13",
+        "action": "supported",
+        "text": "The speaker's head turns slightly to the left."
+      },
+      {
+        "claim_id": "r2_c14",
+        "action": "supported",
+        "text": "The speaker's eyes look to the left."
+      },
+      {
+        "claim_id": "r2_c15",
+        "action": "supported",
+        "text": "The speaker's mouth opens slightly."
+      },
+      {
+        "claim_id": "r2_c16",
+        "action": "supported",
+        "text": "The speaker's head turns back to the right."
+      },
+      {
+        "claim_id": "r2_c17",
+        "action": "supported",
+        "text": "The speaker's eyes look forward."
+      },
+      {
+        "claim_id": "r2_c18",
+        "action": "supported",
+        "text": "The speaker's mouth closes."
+      },
+      {
+        "claim_id": "r2_c19",
+        "action": "supported",
+        "text": "The speaker's head turns slightly to the left again."
+      },
+      {
+        "claim_id": "r2_c20",
+        "action": "supported",
+        "text": "The speaker's eyes look to the left."
+      },
+      {
+        "claim_id": "r2_c21",
+        "action": "supported",
+        "text": "The speaker's mouth opens slightly."
+      },
+      {
+        "claim_id": "r2_c22",
+        "action": "supported",
+        "text": "The speaker's head turns back to the right."
+      },
+      {
+        "claim_id": "r2_c23",
+        "action": "supported",
+        "text": "The speaker's eyes look forward."
+      },
+      {
+        "claim_id": "r2_c24",
+        "action": "supported",
+        "text": "The speaker's mouth closes."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.016313374042511e-06
+}

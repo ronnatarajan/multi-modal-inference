@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_77_0",
+      "reply": "Thinking out loud: The man is holding flowers, has a pleading expression, and is speaking emotionally about being ignored. Frequent direct eye contact in this context supports the idea that he is trying to convey something meaningful and heartfelt. Therefore, interpretation A aligns better with the emotional and contextual cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He frequently looks directly at the woman he is speaking to.",
+      "inference_A": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "inference_B": "Looking directly at the woman does not suggest that he is trying to convey something important or emotional.",
+      "chosen_interpretation": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_77_0",
+      "reply": "Thinking out loud: The man is holding flowers, has a pleading expression, and is speaking emotionally about being ignored. Frequent direct eye contact in this context supports the idea that he is trying to convey something meaningful and heartfelt. Therefore, interpretation A aligns better with the emotional and contextual cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "He frequently looks directly at the woman he is speaking to.",
+      "inference_A": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "inference_B": "Looking directly at the woman does not suggest that he is trying to convey something important or emotional.",
+      "chosen_interpretation": "Looking directly at the woman suggests that he is trying to convey something important or emotional.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.037886014673859
+}

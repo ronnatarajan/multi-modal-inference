@@ -1,0 +1,91 @@
+{
+  "raw": "{\n  \"r2_c1\": \"audio_visual\",\n  \"r2_c2\": \"visual\",\n  \"r2_c3\": \"visual\",\n  \"r2_c4\": \"visual\",\n  \"r2_c5\": \"visual\",\n  \"r2_c6\": \"visual\",\n  \"r2_c7\": \"visual\",\n  \"r2_c8\": \"visual\",\n  \"r2_c9\": \"visual\",\n  \"r2_c10\": \"visual\",\n  \"r2_c11\": \"visual\",\n  \"r2_c12\": \"visual\",\n  \"r2_c13\": \"visual\",\n  \"r2_c14\": \"visual\",\n  \"r2_c15\": \"visual\",\n  \"r2_c16\": \"visual\",\n  \"r2_c17\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "text": "The speaker says, \"I understand that would be difficult.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r2_c2",
+      "text": "The woman's eyebrows are slightly raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c3",
+      "text": "Her forehead is smooth.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c4",
+      "text": "Her eyes are open and looking forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c5",
+      "text": "Her nose is visible.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c6",
+      "text": "Her cheeks are slightly raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c7",
+      "text": "Her mouth is slightly open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c8",
+      "text": "Her lips are slightly parted.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c9",
+      "text": "Her arms are bent at the elbows.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c10",
+      "text": "Her hands are holding a phone receiver.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c11",
+      "text": "Her torso is lying down.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c12",
+      "text": "The woman is lying in bed.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c13",
+      "text": "She is covered with a striped blanket.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c14",
+      "text": "She is holding a phone receiver to her right ear with her right hand.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c15",
+      "text": "Her left hand is resting on her chest.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c16",
+      "text": "There is a lamp on the nightstand next to her.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r2_c17",
+      "text": "There is a clock on the nightstand next to her.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.553371623158455
+}

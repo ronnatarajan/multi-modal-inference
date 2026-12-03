@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_37_0",
+      "reply": "Thinking out loud: The speaker's eyes are wide and directed slightly to his right, which, combined with the furrowed brows and wrinkled forehead, indicates deep concentration or concern. Since his eyes are described as focused and engaged, this strongly suggests he is actively processing or responding to someone else's input rather than being distracted or disengaged. Therefore, the interpretation that he is listening intently aligns best with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His eyes being focused and engaged do not suggest that he is listening intently to the other person.",
+      "inference_B": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "chosen_interpretation": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_37_0",
+      "reply": "Thinking out loud: The speaker's eyes are wide and directed slightly to his right, which, combined with the furrowed brows and wrinkled forehead, indicates deep concentration or concern. Since his eyes are described as focused and engaged, this strongly suggests he is actively processing or responding to someone else's input rather than being distracted or disengaged. Therefore, the interpretation that he is listening intently aligns best with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyes are focused and engaged.",
+      "inference_A": "His eyes being focused and engaged do not suggest that he is listening intently to the other person.",
+      "inference_B": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "chosen_interpretation": "His eyes being focused and engaged suggest that he is listening intently to the other person.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.232582124415785
+}

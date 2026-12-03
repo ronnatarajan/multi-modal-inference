@@ -1,0 +1,91 @@
+{
+  "raw": "{\n  \"r3_c1\": \"audio_visual\",\n  \"r3_c2\": \"visual\",\n  \"r3_c3\": \"visual\",\n  \"r3_c4\": \"visual\",\n  \"r3_c5\": \"visual\",\n  \"r3_c6\": \"visual\",\n  \"r3_c7\": \"visual\",\n  \"r3_c8\": \"visual\",\n  \"r3_c9\": \"visual\",\n  \"r3_c10\": \"visual\",\n  \"r3_c11\": \"visual\",\n  \"r3_c12\": \"visual\",\n  \"r3_c13\": \"visual\",\n  \"r3_c14\": \"visual\",\n  \"r3_c15\": \"audio_visual\",\n  \"r3_c16\": \"visual\",\n  \"r3_c17\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r3_c1",
+      "text": "The speaker says, \"Remember how you said that you were really dense about poetry?\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r3_c2",
+      "text": "The speaker's eyebrows raise slightly as she begins speaking.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c3",
+      "text": "The speaker's forehead shows a slight furrow.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c4",
+      "text": "The speaker's eyes look towards the other person.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c5",
+      "text": "The speaker's mouth opens to speak.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c6",
+      "text": "The speaker's lips move as she articulates the words.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c7",
+      "text": "After speaking, the speaker's mouth closes.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c8",
+      "text": "After speaking, the speaker's lips purse slightly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c9",
+      "text": "The speaker's right hand moves from her hair to her chest.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c10",
+      "text": "The speaker's right hand then moves down to hold a glass object.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c11",
+      "text": "The speaker's left hand remains on the glass object.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c12",
+      "text": "The speaker's torso remains mostly still.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c13",
+      "text": "The speaker faces the other person.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c14",
+      "text": "The other person stands with her back partially to the camera.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c15",
+      "text": "The other person listens and then responds.",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r3_c16",
+      "text": "The other person keeps her left hand on her hip.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c17",
+      "text": "The other person keeps her right hand on the glass object.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 6.170916294002382
+}

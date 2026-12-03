@@ -1,0 +1,30 @@
+{
+  "video": "video_240.mp4",
+  "k": 5,
+  "description": "Speech: \"What is wrong with this dog?\"\nFace and body: The speaker's head turns to the right. The eyebrows raise and furrow. The forehead wrinkles. The eyes look upward and to the right. The mouth opens. The right arm extends forward, holding a remote control. The hand grips the remote control.\nRest of the clip: A black leather armchair is visible on the right side of the frame.",
+  "final_claims": "- The speaker says, \"What is wrong with this dog?\"  \n- The speaker's head turns to the right.  \n- The speaker's eyebrows raise.  \n- The speaker's eyebrows furrow.  \n- The speaker's forehead wrinkles.  \n- The speaker's eyes look upward and to the right.  \n- The speaker's mouth opens.  \n- The speaker's right arm extends forward, holding a remote control.  \n- The speaker's hand grips the remote control.  \n- A black leather armchair is visible on the right side of the frame.",
+  "predictions": [
+    {
+      "qid": "video_240_0",
+      "reply": "Thinking out loud: The speaker's eyebrows furrowing, forehead wrinkling, and eyes looking upward and to the right suggest she is processing something unexpected or concerning. Her head turning and arm extending toward the armchair imply she is reacting to something in that direction, possibly off-camera. The combination of her concerned expression and physical gestures supports the idea that she is responding to an external stimulus rather than experiencing internal joy.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression shows a look of concern and apprehension.",
+      "inference_A": "The facial expression indicates she is feeling joy despite her concerned and apprehensive look.",
+      "inference_B": "The facial expression suggests she is reacting to something off-camera.",
+      "chosen_interpretation": "The facial expression suggests she is reacting to something off-camera.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_240_1",
+      "reply": "Thinking out loud: The combination of wide eyes, furrowed eyebrows, and a wrinkled forehead typically signals concern or confusion rather than relaxation. Given that she is asking, \"What is wrong with this dog?\" and her body language shows tension, it aligns more with emotional engagement or distress. Therefore, the first interpretation is more consistent with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her eyes are wide open, and her eyebrows are furrowed.",
+      "inference_A": "This suggests that she might be feeling anxious or upset.",
+      "inference_B": "This does not suggest that she might be feeling anxious or upset.",
+      "chosen_interpretation": "This suggests that she might be feeling anxious or upset.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

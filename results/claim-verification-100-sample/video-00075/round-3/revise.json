@@ -1,0 +1,70 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"The winner is...\"\nFace and body: The man's eyebrows are slightly furrowed. His eyes are looking down. His mouth is closed. He brings his right hand up to his mouth and covers it. He then lowers his hand and brings it back up to his mouth, covering it again.\nRest of the clip: The man remains seated in the black recliner chair. His hands are clasped in his lap. He brings his right hand up to his mouth and covers it. He then lowers his hand and brings it back up to his mouth, covering it again.",
+    "edits": [
+      {
+        "claim_id": "r3_c1",
+        "action": "supported",
+        "text": "The speaker says, “The winner is...”."
+      },
+      {
+        "claim_id": "r3_c2",
+        "action": "supported",
+        "text": "The man's eyebrows are slightly furrowed."
+      },
+      {
+        "claim_id": "r3_c3",
+        "action": "supported",
+        "text": "The man's eyes are looking down."
+      },
+      {
+        "claim_id": "r3_c4",
+        "action": "supported",
+        "text": "The man's mouth is closed."
+      },
+      {
+        "claim_id": "r3_c5",
+        "action": "supported",
+        "text": "The man brings his right hand up to his mouth and covers it."
+      },
+      {
+        "claim_id": "r3_c6",
+        "action": "supported",
+        "text": "The man lowers his right hand."
+      },
+      {
+        "claim_id": "r3_c7",
+        "action": "supported",
+        "text": "The man brings his right hand up to his mouth again and covers it."
+      },
+      {
+        "claim_id": "r3_c8",
+        "action": "supported",
+        "text": "The man remains seated in a black recliner chair."
+      },
+      {
+        "claim_id": "r3_c9",
+        "action": "supported",
+        "text": "The man's hands are clasped in his lap."
+      },
+      {
+        "claim_id": "r3_c10",
+        "action": "supported",
+        "text": "The man brings his right hand up to his mouth and covers it."
+      },
+      {
+        "claim_id": "r3_c11",
+        "action": "supported",
+        "text": "The man lowers his right hand."
+      },
+      {
+        "claim_id": "r3_c12",
+        "action": "supported",
+        "text": "The man brings his right hand up to his mouth again and covers it."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.0638108253479004e-06
+}

@@ -1,0 +1,41 @@
+{
+  "video": "video_280.mp4",
+  "k": 3,
+  "description": "Speech: \"I do not have feelings for Rachel, okay?\"\nFace and body: The man's eyebrows raise and lower. His forehead wrinkles. His eyes look toward the woman. His mouth opens and closes. His right hand holds a grey jacket on his shoulder. His left hand moves outward and then back toward his body.\nRest of the clip: A woman with blonde hair is partially visible on the left side of the frame.",
+  "final_claims": "- The man says, \"I do not have feelings for Rachel, okay?\"  \n- The man's eyebrows raise.  \n- The man's eyebrows lower.  \n- The man's forehead wrinkles.  \n- The man's eyes look toward the woman.  \n- The man's mouth opens.  \n- The man's mouth closes.  \n- The man's right hand holds a grey jacket on his shoulder.  \n- The man's left hand moves outward.  \n- The man's left hand moves back toward his body.  \n- A woman with blonde hair is partially visible on the left side of the frame.",
+  "predictions": [
+    {
+      "qid": "video_280_0",
+      "reply": "Thinking out loud: The furrowed eyebrows, combined with the forehead wrinkles and the man's direct gaze toward the woman, suggest a state of mental engagement and emotional tension. Given that he is denying feelings for someone while displaying these facial cues, it's likely that he is internally processing or concerned about the topic, rather than being indifferent. Therefore, the furrowing appears to reflect focus and worry rather than a lack thereof.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His eyebrows are slightly furrowed.",
+      "inference_A": "The furrowed eyebrows do not indicate that he is focused or worried about the topic of discussion.",
+      "inference_B": "The furrowed eyebrows indicate that he is focused and possibly worried about the topic of discussion.",
+      "chosen_interpretation": "The furrowed eyebrows indicate that he is focused and possibly worried about the topic of discussion.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_280_1",
+      "reply": "Thinking out loud: The man's mouth is open, but his tone and the context of his statement (\"I do not have feelings for Rachel, okay?\") suggest he is trying to assert himself rather than shout. His other body language, such as holding his jacket and moving his hand outward, indicates a defensive or explanatory gesture, not aggression. Therefore, the open mouth is more likely part of a declarative statement than an aggressive outburst.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth is open.",
+      "inference_A": "His mouth being open suggests he is shouting or speaking forcefully.",
+      "inference_B": "His mouth being open does not suggest that he is shouting or speaking forcefully.",
+      "chosen_interpretation": "His mouth being open does not suggest that he is shouting or speaking forcefully.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_280_2",
+      "reply": "Thinking out loud: The man's tense facial expression, combined with raised and then lowered eyebrows, forehead wrinkling, and a defensive hand gesture (holding the jacket), suggests internal conflict or discomfort rather than outright anger. His gaze toward the woman and the way he opens and closes his mouth indicate he is trying to justify or explain himself, which aligns more with stress or anxiety than aggression. Therefore, the tension likely reflects emotional discomfort rather than anger.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His facial expression is tense.",
+      "inference_A": "The tense facial expression does not suggest he is feeling anger.",
+      "inference_B": "The tense facial expression suggests he is feeling anger.",
+      "chosen_interpretation": "The tense facial expression does not suggest he is feeling anger.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

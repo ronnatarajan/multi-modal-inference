@@ -1,0 +1,64 @@
+{
+  "video": "video_417.mp4",
+  "k": 0,
+  "actual_rounds": 0,
+  "converged": false,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "face",
+        "text": "A blonde woman looks down and speaks."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Right, I know, I know. So it's just not a big deal."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 2,
+        "kind": "face",
+        "text": "The camera cuts to a brunette woman looking up and speaking with a concerned expression."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "body",
+        "text": "She gestures with her hands while talking."
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "speech",
+        "text": "I don't think so."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A blonde woman looks down and speaks.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Right, I know, I know. So it's just not a big deal.\"}, {\"claim_id\": \"c3\", \"moment\": 2, \"kind\": \"face\", \"text\": \"The camera cuts to a brunette woman looking up and speaking with a concerned expression.\"}, {\"claim_id\": \"c4\", \"moment\": 2, \"kind\": \"body\", \"text\": \"She gestures with her hands while talking.\"}, {\"claim_id\": \"c5\", \"moment\": 2, \"kind\": \"speech\", \"text\": \"I don't think so.\"}], \"groups\": [[1], [2]], \"timing_status\": \"proposed\"}",
+  "final_claims": "- Moment 1: A blonde woman looks down and speaks.\n- Moment 1: Right, I know, I know. So it's just not a big deal.\n- Moment 2: The camera cuts to a brunette woman looking up and speaking with a concerned expression.\n- Moment 2: She gestures with her hands while talking.\n- Moment 2: I don't think so.",
+  "predictions": [
+    {
+      "qid": "video_417_0",
+      "reply": "Thinking out loud: The woman's wide eyes and open mouth are classic indicators of surprise or astonishment, especially when paired with a concerned expression. While she is making a point, the facial cues are more aligned with shock or disbelief than with pleading.  \nAnswer: A",
+      "pred": "A",
+      "fact": "The woman has wide eyes and an open mouth.",
+      "inference_A": "Her facial expressions suggest she is surprised or astonished.",
+      "inference_B": "Her facial expressions suggest she seems to be pleading or trying to make a point.",
+      "chosen_interpretation": "Her facial expressions suggest she is surprised or astonished.",
+      "answer": "B",
+      "correct": false
+    }
+  ]
+}

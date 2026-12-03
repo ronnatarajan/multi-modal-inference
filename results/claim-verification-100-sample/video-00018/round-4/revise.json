@@ -1,0 +1,90 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Fine. We don't have to have a roommate agreement meeting if you don't want to.\"\nFace and body: The man's eyebrows are raised. His forehead is wrinkled. His eyes are open wide. His mouth is open. His head is tilted slightly to the right. His arms are at his sides. His hands are open. His torso is facing forward. His legs are together.\nRest of the clip: The scene cuts to a different man standing in a room. He is wearing a blue t-shirt with a Green Arrow logo. He is looking to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to his left. He turns his head to look forward. He turns his head to look to his right. He turns his head to look forward. He turns his head to look to",
+    "edits": [
+      {
+        "claim_id": "r4_c1",
+        "action": "supported",
+        "text": "The speaker says, “Fine. We don't have to have a roommate agreement meeting if you don't want to.”"
+      },
+      {
+        "claim_id": "r4_c2",
+        "action": "supported",
+        "text": "The man's eyebrows are raised."
+      },
+      {
+        "claim_id": "r4_c3",
+        "action": "supported",
+        "text": "The man's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r4_c4",
+        "action": "supported",
+        "text": "The man's eyes are open wide."
+      },
+      {
+        "claim_id": "r4_c5",
+        "action": "supported",
+        "text": "The man's mouth is open."
+      },
+      {
+        "claim_id": "r4_c6",
+        "action": "supported",
+        "text": "The man's head is tilted slightly to the right."
+      },
+      {
+        "claim_id": "r4_c7",
+        "action": "supported",
+        "text": "The man's arms are at his sides."
+      },
+      {
+        "claim_id": "r4_c8",
+        "action": "supported",
+        "text": "The man's hands are open."
+      },
+      {
+        "claim_id": "r4_c9",
+        "action": "supported",
+        "text": "The man's torso is facing forward."
+      },
+      {
+        "claim_id": "r4_c10",
+        "action": "supported",
+        "text": "The man's legs are together."
+      },
+      {
+        "claim_id": "r4_c11",
+        "action": "supported",
+        "text": "A different man is standing in a room."
+      },
+      {
+        "claim_id": "r4_c12",
+        "action": "supported",
+        "text": "The second man is wearing a blue t‑shirt with a Green Arrow logo."
+      },
+      {
+        "claim_id": "r4_c13",
+        "action": "supported",
+        "text": "The second man looks to his left."
+      },
+      {
+        "claim_id": "r4_c14",
+        "action": "supported",
+        "text": "The second man turns his head to look forward."
+      },
+      {
+        "claim_id": "r4_c15",
+        "action": "supported",
+        "text": "The second man turns his head to look to his right."
+      },
+      {
+        "claim_id": "r4_c16",
+        "action": "supported",
+        "text": "The second man turns his head to look to his left."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.1119994926266372e-06
+}

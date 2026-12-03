@@ -1,0 +1,30 @@
+{
+  "video": "video_89.mp4",
+  "k": 5,
+  "description": "Speech: \"I can't, I can't.\"\nFace and body: The man's eyebrows are raised and his forehead is wrinkled. His eyes are wide and focused forward. His mouth is open as he speaks, and his lips move with the words. His right arm is extended forward with the hand open, palm facing forward, then he lowers it and brings it back up with the palm still facing forward. His left hand is holding a black object and remains at his side. His torso is slightly turned to the left.\nRest of the clip: A woman with long brown hair, wearing a black top and a grey skirt, walks from the right side of the frame to the left, passing behind the man. She is out of the frame by the end of the clip.",
+  "final_claims": "- The man says, “I can’t, I can’t.”  \n- The man’s eyebrows are raised.  \n- The man’s forehead is wrinkled.  \n- The man’s eyes are wide and focused forward.  \n- The man’s mouth is open as he speaks.  \n- The man’s lips move with the words.  \n- The man’s right arm is extended forward with the hand open, palm facing forward.  \n- The man lowers his right arm and then brings it back up, with the palm still facing forward.  \n- The man’s left hand is holding a black object.  \n- The man’s left hand remains at his side.  \n- The man’s torso is slightly turned to the left.  \n- A woman with long brown hair walks from the right side of the frame to the left.  \n- The woman is wearing a black top and a grey skirt.  \n- The woman passes behind the man.  \n- The woman is out of the frame by the end of the clip.",
+  "predictions": [
+    {
+      "qid": "video_89_0",
+      "reply": "Thinking out loud: The man is clearly vocalizing the words \"I can’t, I can’t\" with his mouth moving in sync with the speech, and his facial expressions (wide eyes, raised eyebrows, wrinkled forehead) suggest active communication. His repeated forward hand gestures with an open palm further emphasize that he is actively trying to convey something, which aligns with someone speaking rather than just gesturing in silence.  \nAnswer: B",
+      "pred": "B",
+      "fact": "He is gesturing and talking.",
+      "inference_A": "Gesturing and talking do not indicate that he is the one speaking.",
+      "inference_B": "Gesturing and talking indicate that he is the one speaking.",
+      "chosen_interpretation": "Gesturing and talking indicate that he is the one speaking.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_89_1",
+      "reply": "Thinking out loud: The man’s facial expressions—raised eyebrows, wrinkled forehead, wide eyes—indicate stress or distress rather than joy. His repeated phrase “I can’t, I can’t” and forceful hand gestures with an open palm suggest resistance or an attempt to push something away, which aligns more with frustration or anxiety than happiness. Therefore, the interpretation that he is not feeling joy is more consistent with the observed body language.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man is gesturing and talking animatedly, with his mouth open and his hands moving.",
+      "inference_A": "Based on these observations, it seems that the speaker is feeling joy.",
+      "inference_B": "Based on these observations, it does not seem that the speaker is feeling joy.",
+      "chosen_interpretation": "Based on these observations, it does not seem that the speaker is feeling joy.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

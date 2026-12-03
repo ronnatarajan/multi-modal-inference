@@ -1,0 +1,150 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker says, 'And so it begins.'\", \"correction\": null, \"claim_id\": \"r2_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are slightly raised.\", \"correction\": null, \"claim_id\": \"r2_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead is smooth.\", \"correction\": null, \"claim_id\": \"r2_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are open and looking forward.\", \"correction\": null, \"claim_id\": \"r2_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's nose is visible.\", \"correction\": null, \"claim_id\": \"r2_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's cheeks are slightly raised.\", \"correction\": null, \"claim_id\": \"r2_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is closed.\", \"correction\": null, \"claim_id\": \"r2_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips are slightly parted.\", \"correction\": null, \"claim_id\": \"r2_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's head is tilted slightly to the right.\", \"correction\": null, \"claim_id\": \"r2_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is upright.\", \"correction\": null, \"claim_id\": \"r2_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's arms are resting on her lap.\", \"correction\": null, \"claim_id\": \"r2_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are resting on her lap.\", \"correction\": null, \"claim_id\": \"r2_c12\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's head turns slightly to the left.\", \"correction\": null, \"claim_id\": \"r2_c13\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes look to the left.\", \"correction\": null, \"claim_id\": \"r2_c14\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth opens slightly.\", \"correction\": null, \"claim_id\": \"r2_c15\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's head turns back to the right.\", \"correction\": null, \"claim_id\": \"r2_c16\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes look forward.\", \"correction\": null, \"claim_id\": \"r2_c17\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth closes.\", \"correction\": null, \"claim_id\": \"r2_c18\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's head turns slightly to the left again.\", \"correction\": null, \"claim_id\": \"r2_c19\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes look to the left.\", \"correction\": null, \"claim_id\": \"r2_c20\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth opens slightly.\", \"correction\": null, \"claim_id\": \"r2_c21\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's head turns back to the right.\", \"correction\": null, \"claim_id\": \"r2_c22\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes look forward.\", \"correction\": null, \"claim_id\": \"r2_c23\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth closes.\", \"correction\": null, \"claim_id\": \"r2_c24\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker says, 'And so it begins.'",
+      "correction": null,
+      "claim_id": "r2_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are slightly raised.",
+      "correction": null,
+      "claim_id": "r2_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead is smooth.",
+      "correction": null,
+      "claim_id": "r2_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are open and looking forward.",
+      "correction": null,
+      "claim_id": "r2_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's nose is visible.",
+      "correction": null,
+      "claim_id": "r2_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's cheeks are slightly raised.",
+      "correction": null,
+      "claim_id": "r2_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is closed.",
+      "correction": null,
+      "claim_id": "r2_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips are slightly parted.",
+      "correction": null,
+      "claim_id": "r2_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's head is tilted slightly to the right.",
+      "correction": null,
+      "claim_id": "r2_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is upright.",
+      "correction": null,
+      "claim_id": "r2_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's arms are resting on her lap.",
+      "correction": null,
+      "claim_id": "r2_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are resting on her lap.",
+      "correction": null,
+      "claim_id": "r2_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's head turns slightly to the left.",
+      "correction": null,
+      "claim_id": "r2_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes look to the left.",
+      "correction": null,
+      "claim_id": "r2_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth opens slightly.",
+      "correction": null,
+      "claim_id": "r2_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's head turns back to the right.",
+      "correction": null,
+      "claim_id": "r2_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes look forward.",
+      "correction": null,
+      "claim_id": "r2_c17"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth closes.",
+      "correction": null,
+      "claim_id": "r2_c18"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's head turns slightly to the left again.",
+      "correction": null,
+      "claim_id": "r2_c19"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes look to the left.",
+      "correction": null,
+      "claim_id": "r2_c20"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth opens slightly.",
+      "correction": null,
+      "claim_id": "r2_c21"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's head turns back to the right.",
+      "correction": null,
+      "claim_id": "r2_c22"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes look forward.",
+      "correction": null,
+      "claim_id": "r2_c23"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth closes.",
+      "correction": null,
+      "claim_id": "r2_c24"
+    }
+  ],
+  "seconds": 45.93591131735593
+}

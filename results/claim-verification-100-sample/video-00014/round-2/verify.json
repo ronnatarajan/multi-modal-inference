@@ -1,0 +1,78 @@
+{
+  "raw": "```json\n[\n  {\n    \"claim_id\": \"r2_c1\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker says, \\\"Come on, I don't want you thinking of me like that anymore.\\\"\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c2\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyebrows are raised.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c3\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyebrows are drawn together.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c4\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's forehead is wrinkled.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c5\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyes are wide.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c6\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's eyes are looking towards the left of the frame.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c7\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's mouth is open as she speaks.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c8\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's lips are pursed.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c9\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's right hand is placed on her chest.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c10\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker's left hand is on her stomach.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c11\",\n    \"action\": \"supported\",\n    \"evidence\": \"The speaker moves her right hand slightly while speaking.\",\n    \"correction\": null\n  },\n  {\n    \"claim_id\": \"r2_c12\",\n    \"action\": \"supported\",\n    \"evidence\": \"A hand enters the frame from the bottom left.\",\n    \"correction\": null\n  }\n]\n```",
+  "value": [
+    {
+      "claim_id": "r2_c1",
+      "action": "supported",
+      "evidence": "The speaker says, \"Come on, I don't want you thinking of me like that anymore.\"",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c2",
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are raised.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c3",
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are drawn together.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c4",
+      "action": "supported",
+      "evidence": "The speaker's forehead is wrinkled.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c5",
+      "action": "supported",
+      "evidence": "The speaker's eyes are wide.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c6",
+      "action": "supported",
+      "evidence": "The speaker's eyes are looking towards the left of the frame.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c7",
+      "action": "supported",
+      "evidence": "The speaker's mouth is open as she speaks.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c8",
+      "action": "supported",
+      "evidence": "The speaker's lips are pursed.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c9",
+      "action": "supported",
+      "evidence": "The speaker's right hand is placed on her chest.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c10",
+      "action": "supported",
+      "evidence": "The speaker's left hand is on her stomach.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c11",
+      "action": "supported",
+      "evidence": "The speaker moves her right hand slightly while speaking.",
+      "correction": null
+    },
+    {
+      "claim_id": "r2_c12",
+      "action": "supported",
+      "evidence": "A hand enters the frame from the bottom left.",
+      "correction": null
+    }
+  ],
+  "seconds": 34.75281209917739
+}

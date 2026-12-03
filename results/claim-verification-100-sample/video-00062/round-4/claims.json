@@ -1,0 +1,81 @@
+{
+  "raw": "{\n  \"r4_c1\": \"audio_visual\",\n  \"r4_c2\": \"visual\",\n  \"r4_c3\": \"visual\",\n  \"r4_c4\": \"visual\",\n  \"r4_c5\": \"visual\",\n  \"r4_c6\": \"visual\",\n  \"r4_c7\": \"visual\",\n  \"r4_c8\": \"visual\",\n  \"r4_c9\": \"visual\",\n  \"r4_c10\": \"visual\",\n  \"r4_c11\": \"visual\",\n  \"r4_c12\": \"visual\",\n  \"r4_c13\": \"visual\",\n  \"r4_c14\": \"visual\",\n  \"r4_c15\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r4_c1",
+      "text": "The speaker says, \"Just a bit of shopping. How've you been?\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r4_c2",
+      "text": "The speaker's eyebrows are slightly raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c3",
+      "text": "The speaker's forehead is smooth.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c4",
+      "text": "The speaker's eyes are open and looking forward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c5",
+      "text": "The speaker's nose is visible.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c6",
+      "text": "The speaker's cheeks are neutral.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c7",
+      "text": "The speaker's mouth is slightly open as he speaks, then closes.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c8",
+      "text": "The speaker's lips move as he talks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c9",
+      "text": "The speaker's right hand is raised with the palm facing forward, then lowered.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c10",
+      "text": "The speaker's left hand is near his waist.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c11",
+      "text": "The speaker's torso is upright.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c12",
+      "text": "The speaker's arms are at his sides.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c13",
+      "text": "A person walks past in the foreground.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c14",
+      "text": "A woman pushes a shopping cart.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r4_c15",
+      "text": "A man in a red apron stands behind a counter.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 4.820117785995535
+}

@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_21_0",
+      "reply": "Thinking out loud: The woman's initial reaction of exclaiming \"Oh my god, we killed Bob\" with her eyes closed and mouth open indicates shock or surprise. Her subsequent forward lean and slightly open mouth while speaking further suggest she is still processing or reacting to the unexpected event. This behavior aligns more closely with interpretation A, as it reflects a natural response to something startling.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She is leaning forward with her mouth slightly open.",
+      "inference_A": "Leaning forward with her mouth slightly open suggests that she is reacting to something unexpected or surprising.",
+      "inference_B": "Leaning forward with her mouth slightly open does not suggest that she is reacting to something unexpected or surprising.",
+      "chosen_interpretation": "Leaning forward with her mouth slightly open suggests that she is reacting to something unexpected or surprising.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_21_0",
+      "reply": "Thinking out loud: The woman's initial reaction of exclaiming \"Oh my god, we killed Bob\" with her eyes closed and mouth open indicates shock or surprise. Her subsequent forward lean and slightly open mouth while speaking further suggest she is still processing or reacting to the unexpected event. This behavior aligns more closely with interpretation A, as it reflects a natural response to something startling.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "She is leaning forward with her mouth slightly open.",
+      "inference_A": "Leaning forward with her mouth slightly open suggests that she is reacting to something unexpected or surprising.",
+      "inference_B": "Leaning forward with her mouth slightly open does not suggest that she is reacting to something unexpected or surprising.",
+      "chosen_interpretation": "Leaning forward with her mouth slightly open suggests that she is reacting to something unexpected or surprising.",
+      "answer": "A",
+      "correct": true
+    }
+  ],
+  "seconds": 3.7560362317599356
+}

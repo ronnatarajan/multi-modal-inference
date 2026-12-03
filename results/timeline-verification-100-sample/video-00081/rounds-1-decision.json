@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_330_0",
+      "reply": "Thinking out loud: The woman's brows are furrowed and her mouth is slightly open, which aligns more with surprise than fear. Additionally, her eyes are wide and she is looking intently at the money, indicating astonishment rather than distress. The context of discovering money and the other woman's subsequent smiling and explanatory gestures further support that her expression is more consistent with surprise or disbelief than fear.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression appears to be one of concern or worry.",
+      "inference_A": "The facial expression suggests that the speaker is likely feeling fear.",
+      "inference_B": "The facial expression suggests that the speaker is likely feeling surprised or joyful despite appearing concerned.",
+      "chosen_interpretation": "The facial expression suggests that the speaker is likely feeling surprised or joyful despite appearing concerned.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_330_0",
+      "reply": "Thinking out loud: The woman's brows are furrowed and her mouth is slightly open, which aligns more with surprise than fear. Additionally, her eyes are wide and she is looking intently at the money, indicating astonishment rather than distress. The context of discovering money and the other woman's subsequent smiling and explanatory gestures further support that her expression is more consistent with surprise or disbelief than fear.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression appears to be one of concern or worry.",
+      "inference_A": "The facial expression suggests that the speaker is likely feeling fear.",
+      "inference_B": "The facial expression suggests that the speaker is likely feeling surprised or joyful despite appearing concerned.",
+      "chosen_interpretation": "The facial expression suggests that the speaker is likely feeling surprised or joyful despite appearing concerned.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.008819288108498
+}

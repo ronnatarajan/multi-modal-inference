@@ -41,3 +41,18 @@ Every click is appended to `labels/<claims file>__<name>.jsonl` (e.g. `labels/ba
 and flushed to disk at once, so a crash or an expired OnDemand session loses nothing; rerun the same command
 to continue where you stopped (the last label per claim wins). Commit your own labels file; each person
 writes a separate file, so there are no merge conflicts.
+
+## Reviewing Stage 2 verification results
+
+The flat-claim and timeline results under `results/*-verification-100-sample/`
+use sampled100. To review a checkpoint, pick an annotation CSV and its matching
+`.research.json` from the same run's `annotation/` directory. Pass both files
+to the annotator and point it to the sampled100 videos.
+
+```bash
+python3 results/annotation/annotate.py --name <your name> --claims <claims.csv> \
+  --research <matching.research.json> --videos data/sampled100/videos
+```
+
+Open **Review results** in the annotator to see the selected clip's A/B
+predictions and model explanations.

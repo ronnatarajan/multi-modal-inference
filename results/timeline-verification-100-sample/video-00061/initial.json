@@ -1,0 +1,137 @@
+{
+  "raw": "{\n  \"moments\": [\n    {\n      \"observations\": [\n        {\n          \"kind\": \"surroundings\",\n          \"text\": \"The scene opens in a living room with a brown leather couch, patterned cushions, curtains over a window, and a wooden cabinet.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"A man in a blue shirt and khaki pants leans over a woman lying on the couch. The woman wears a green top and white pants. Both have their hands placed on her stomach.\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"They are looking into each other's eyes with gentle expressions.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The woman asks, 'Are you okay?'\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"She maintains eye contact while speaking.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"Her hand remains on his arm, which is resting on her stomach.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The man replies, 'What's wrong?'\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"He looks down at her with concern.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"His hand stays on her stomach.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The woman says, 'I'm fine.'\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"She smiles slightly as she speaks.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"Their hands remain on her stomach.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The man responds, 'You don't sound like it.'\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"He raises his eyebrows and furrows his brow, showing continued concern.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"He keeps leaning towards her.\"\n        }\n      ]\n    },\n    {\n      \"observations\": [\n        {\n          \"kind\": \"speech\",\n          \"text\": \"The woman says, 'I am fine.'\"\n        },\n        {\n          \"kind\": \"face\",\n          \"text\": \"She nods reassuringly.\"\n        },\n        {\n          \"kind\": \"body\",\n          \"text\": \"Both of their hands stay on her stomach.\"\n        }\n      ]\n    }\n  ]\n}",
+  "value": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene opens in a living room with a brown leather couch, patterned cushions, curtains over a window, and a wooden cabinet."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "body",
+        "text": "A man in a blue shirt and khaki pants leans over a woman lying on the couch. The woman wears a green top and white pants. Both have their hands placed on her stomach."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "face",
+        "text": "They are looking into each other's eyes with gentle expressions."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 2,
+        "kind": "speech",
+        "text": "The woman asks, 'Are you okay?'"
+      },
+      {
+        "claim_id": "c5",
+        "moment": 2,
+        "kind": "face",
+        "text": "She maintains eye contact while speaking."
+      },
+      {
+        "claim_id": "c6",
+        "moment": 2,
+        "kind": "body",
+        "text": "Her hand remains on his arm, which is resting on her stomach."
+      },
+      {
+        "claim_id": "c7",
+        "moment": 3,
+        "kind": "speech",
+        "text": "The man replies, 'What's wrong?'"
+      },
+      {
+        "claim_id": "c8",
+        "moment": 3,
+        "kind": "face",
+        "text": "He looks down at her with concern."
+      },
+      {
+        "claim_id": "c9",
+        "moment": 3,
+        "kind": "body",
+        "text": "His hand stays on her stomach."
+      },
+      {
+        "claim_id": "c10",
+        "moment": 4,
+        "kind": "speech",
+        "text": "The woman says, 'I'm fine.'"
+      },
+      {
+        "claim_id": "c11",
+        "moment": 4,
+        "kind": "face",
+        "text": "She smiles slightly as she speaks."
+      },
+      {
+        "claim_id": "c12",
+        "moment": 4,
+        "kind": "body",
+        "text": "Their hands remain on her stomach."
+      },
+      {
+        "claim_id": "c13",
+        "moment": 5,
+        "kind": "speech",
+        "text": "The man responds, 'You don't sound like it.'"
+      },
+      {
+        "claim_id": "c14",
+        "moment": 5,
+        "kind": "face",
+        "text": "He raises his eyebrows and furrows his brow, showing continued concern."
+      },
+      {
+        "claim_id": "c15",
+        "moment": 5,
+        "kind": "body",
+        "text": "He keeps leaning towards her."
+      },
+      {
+        "claim_id": "c16",
+        "moment": 6,
+        "kind": "speech",
+        "text": "The woman says, 'I am fine.'"
+      },
+      {
+        "claim_id": "c17",
+        "moment": 6,
+        "kind": "face",
+        "text": "She nods reassuringly."
+      },
+      {
+        "claim_id": "c18",
+        "moment": 6,
+        "kind": "body",
+        "text": "Both of their hands stay on her stomach."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "timing_status": "proposed"
+  },
+  "seconds": 37.590406749004615
+}

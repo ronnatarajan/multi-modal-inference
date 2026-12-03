@@ -1,0 +1,52 @@
+{
+  "video": "video_160.mp4",
+  "k": 5,
+  "description": "Speech: \"How do you know so much about this?\"\nFace and body: The man's eyebrows are raised and drawn together. His forehead is wrinkled. His eyes are open and looking towards the woman. His mouth is slightly open as he speaks, and his lips move with the words. His head is tilted slightly to his right. His torso is angled towards the woman, and his arms are down at his sides.\nRest of the clip: A woman in a red top stands facing the man, her head tilted as she speaks. Another man in a dark suit is partially visible in the background, standing with his back to the camera.",
+  "final_claims": "- The man says, \"How do you know so much about this?\"  \n- The man's eyebrows are raised.  \n- The man's eyebrows are drawn together.  \n- The man's forehead is wrinkled.  \n- The man's eyes are open.  \n- The man's eyes are looking towards the woman.  \n- The man's mouth is slightly open as he speaks.  \n- The man's lips move with the words.  \n- The man's head is tilted slightly to his right.  \n- The man's torso is angled towards the woman.  \n- The man's arms are down at his sides.  \n- A woman in a red top stands facing the man.  \n- The woman's head is tilted as she speaks.  \n- Another man in a dark suit is partially visible in the background.  \n- The second man is standing with his back to the camera.",
+  "predictions": [
+    {
+      "qid": "video_160_0",
+      "reply": "Thinking out loud: The combination of raised and drawn-together eyebrows, a wrinkled forehead, and an open mouth suggests a sudden or intense emotional reaction. While anger can involve tension, the specific brow configuration and head tilt indicate a more reactive, questioning state rather than hostility. This aligns better with surprise or disbelief, especially given the context of his question, \"How do you know so much about this?\"\n\nAnswer: B",
+      "pred": "B",
+      "fact": "He has a tense expression on his face.",
+      "inference_A": "The tense expression on his face is a typical sign of anger.",
+      "inference_B": "The tense expression on his face is a sign of surprise.",
+      "chosen_interpretation": "The tense expression on his face is a sign of surprise.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_160_1",
+      "reply": "Thinking out loud: The man's mouth is slightly open and his lips are moving in sync with his words, which suggests active and engaged speech. Combined with his raised and furrowed eyebrows, direct eye contact, and forward-leaning posture, these cues indicate that he is speaking with intensity and emotional engagement. Therefore, the mouth movements reflect a certain level of intensity in his speech.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "His mouth movements indicate that he is speaking.",
+      "inference_A": "His mouth movements do not indicate that he is speaking with a certain level of intensity.",
+      "inference_B": "His mouth movements indicate that he is speaking with a certain level of intensity.",
+      "chosen_interpretation": "His mouth movements indicate that he is speaking with a certain level of intensity.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_160_2",
+      "reply": "Thinking out loud: The man's raised and drawn-together eyebrows, wrinkled forehead, and focused gaze toward the woman suggest he is expressing curiosity or skepticism rather than sternness. His open mouth and engaged posture indicate he is actively seeking information, which aligns more with genuine inquiry than with a serious or stern demeanor.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man is not smiling.",
+      "inference_A": "His lack of a smile and facial expression appears to be serious and somewhat stern.",
+      "inference_B": "His lack of a smile and facial expression does not appear to be serious or somewhat stern.",
+      "chosen_interpretation": "His lack of a smile and facial expression does not appear to be serious or somewhat stern.",
+      "answer": "A",
+      "correct": false
+    },
+    {
+      "qid": "video_160_3",
+      "reply": "Thinking out loud: The man's open mouth and direct gaze, combined with his raised and furrowed eyebrows, suggest he is actively engaged in a conversation and possibly emphasizing a point. His body orientation—head tilted, torso angled—toward the woman indicates focused attention, supporting the idea that he is trying to convey something important. This aligns more with interpretation B, as the combination of facial and body cues reflects assertive communication rather than passive inquiry.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man has an open mouth and direct gaze.",
+      "inference_A": "His open mouth and direct gaze do not suggest that he is making a point or explaining something.",
+      "inference_B": "His open mouth and direct gaze suggest he is making a point or explaining something.",
+      "chosen_interpretation": "His open mouth and direct gaze suggest he is making a point or explaining something.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"And so she comes to the wedding.\"\nFace and body: The woman's eyebrows raise slightly as she begins speaking. Her mouth opens to form the words. Her head tilts slightly to the left. Her right hand moves from her side to gesture outward, then returns to her side. Her left hand also moves outward in a gesture before returning to her side. Her shoulders shift slightly as she speaks.\nRest of the clip: The man in the red sweater stands with his back mostly to the camera, facing the woman. He remains relatively still, with only slight shifts in his posture. The woman continues to gesture with her hands as she speaks.",
+    "edits": [
+      {
+        "claim_id": "r2_c1",
+        "action": "supported",
+        "text": "The speaker says, “And so she comes to the wedding.”"
+      },
+      {
+        "claim_id": "r2_c2",
+        "action": "supported",
+        "text": "The woman's eyebrows raise slightly as she begins speaking."
+      },
+      {
+        "claim_id": "r2_c3",
+        "action": "supported",
+        "text": "The woman's mouth opens to form the words."
+      },
+      {
+        "claim_id": "r2_c4",
+        "action": "supported",
+        "text": "The woman's head tilts slightly to the left."
+      },
+      {
+        "claim_id": "r2_c5",
+        "action": "supported",
+        "text": "The woman's right hand moves from her side to gesture outward, then returns to her side."
+      },
+      {
+        "claim_id": "r2_c6",
+        "action": "supported",
+        "text": "The woman's left hand moves outward in a gesture, then returns to her side."
+      },
+      {
+        "claim_id": "r2_c7",
+        "action": "supported",
+        "text": "The woman's shoulders shift slightly as she speaks."
+      },
+      {
+        "claim_id": "r2_c8",
+        "action": "supported",
+        "text": "The man in the red sweater stands with his back mostly to the camera, facing the woman."
+      },
+      {
+        "claim_id": "r2_c9",
+        "action": "supported",
+        "text": "The man remains relatively still, with only slight shifts in his posture."
+      },
+      {
+        "claim_id": "r2_c10",
+        "action": "supported",
+        "text": "The woman continues to gesture with her hands as she speaks."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 1.9520011846907437e-06
+}

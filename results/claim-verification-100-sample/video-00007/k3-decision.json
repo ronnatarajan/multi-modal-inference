@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_20_0",
+      "reply": "Thinking out loud: The speaker's relaxed posture, with arms hanging loosely and a slightly forward-tilted head, combined with her verbal expression of relief (\"Oh, thank God\"), indicates a state of ease rather than tension. The open mouth and raised eyebrows further support a genuine emotional release, aligning more with comfort than with suppressed anxiety. Therefore, the relaxed posture is best interpreted as a sign of calmness and confidence.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her posture is relaxed, with her arms hanging loosely by her sides.",
+      "inference_A": "Her relaxed posture does not suggest that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "inference_B": "Her relaxed posture suggests that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "chosen_interpretation": "Her relaxed posture suggests that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_20_0",
+      "reply": "Thinking out loud: The speaker's relaxed posture, with arms hanging loosely and a slightly forward-tilted head, combined with her verbal expression of relief (\"Oh, thank God\"), indicates a state of ease rather than tension. The open mouth and raised eyebrows further support a genuine emotional release, aligning more with comfort than with suppressed anxiety. Therefore, the relaxed posture is best interpreted as a sign of calmness and confidence.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her posture is relaxed, with her arms hanging loosely by her sides.",
+      "inference_A": "Her relaxed posture does not suggest that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "inference_B": "Her relaxed posture suggests that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "chosen_interpretation": "Her relaxed posture suggests that she is calm and collected, possibly feeling confident or comfortable in the situation.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 4.105805853381753
+}

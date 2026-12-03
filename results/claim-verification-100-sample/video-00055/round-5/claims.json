@@ -1,0 +1,56 @@
+{
+  "raw": "{\n  \"r5_c1\": \"audio_visual\",\n  \"r5_c2\": \"visual\",\n  \"r5_c3\": \"visual\",\n  \"r5_c4\": \"visual\",\n  \"r5_c5\": \"visual\",\n  \"r5_c6\": \"visual\",\n  \"r5_c7\": \"visual\",\n  \"r5_c8\": \"visual\",\n  \"r5_c9\": \"visual\",\n  \"r5_c10\": \"visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r5_c1",
+      "text": "The speaker says “No touch, no touch.”",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r5_c2",
+      "text": "The speaker’s eyebrows are raised.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c3",
+      "text": "The speaker’s forehead is wrinkled.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c4",
+      "text": "The speaker’s eyes are wide.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c5",
+      "text": "The speaker’s mouth is open.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c6",
+      "text": "The speaker’s right hand is raised with the palm facing outward.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c7",
+      "text": "The speaker’s left hand is on the door.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c8",
+      "text": "The speaker’s torso is slightly turned to the left.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c9",
+      "text": "A man in a dark sweater stands facing the speaker.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r5_c10",
+      "text": "The man’s right hand is extended toward the speaker’s right hand.",
+      "modality": "visual"
+    }
+  ],
+  "seconds": 3.3609952977858484
+}

@@ -1,0 +1,19 @@
+{
+  "video": "video_18.mp4",
+  "k": 3,
+  "description": "Speech: \"Look, if I wanted to see a fireman, I would date one, okay?\"\nFace and body: The woman's eyebrows raise and lower. Her forehead wrinkles slightly. Her eyes look forward and then shift to the side. Her mouth opens and closes as she speaks. Her head turns slightly to the side. Her right hand holds a cup with a spoon in it. Her left hand moves slightly.\nRest of the clip: A man in a light blue shirt stands next to the woman. He turns his head to look at her. He reaches out with his right hand and takes the cup from her left hand.",
+  "final_claims": "- The woman says, \"Look, if I wanted to see a fireman, I would date one, okay?\"  \n- The woman's eyebrows raise.  \n- The woman's eyebrows lower.  \n- The woman's forehead wrinkles slightly.  \n- The woman's eyes look forward.  \n- The woman's eyes shift to the side.  \n- The woman's mouth opens as she speaks.  \n- The woman's mouth closes as she speaks.  \n- The woman's head turns slightly to the side.  \n- The woman's right hand holds a cup with a spoon in it.  \n- The woman's left hand moves slightly.  \n- A man in a light blue shirt stands next to the woman.  \n- The man turns his head to look at the woman.  \n- The man reaches out with his right hand.  \n- The man takes the cup from the woman's left hand.",
+  "predictions": [
+    {
+      "qid": "video_18_0",
+      "reply": "Thinking out loud: The man's gestures appear natural and synchronized with his speech, suggesting he is engaged and at ease. There are no signs of tension such as fidgeting or avoiding eye contact, and his actions—like taking the cup—show familiarity and comfort with the woman. Therefore, the gestures are more likely a sign of confidence rather than nervousness.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The man occasionally gestures with his hands while speaking.",
+      "inference_A": "The gestures may indicate nervousness or anxiety during the conversation.",
+      "inference_B": "The gestures indicate confidence and comfort in the conversation.",
+      "chosen_interpretation": "The gestures indicate confidence and comfort in the conversation.",
+      "answer": "A",
+      "correct": false
+    }
+  ]
+}

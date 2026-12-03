@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_267_0",
+      "reply": "Thinking out loud: The speaker's open hand gestures, combined with the slight eyebrow raise and head tilt, indicate a sense of openness and engagement. These cues are more consistent with positive emotional expression, such as joy or enthusiasm, rather than a neutral or negative state. The continuous gesturing while speaking also supports the idea that she is emotionally invested in her narrative.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is gesturing with open hands.",
+      "inference_A": "The open hand gestures do not suggest the speaker is feeling joy.",
+      "inference_B": "The open hand gestures suggest the speaker is feeling joy.",
+      "chosen_interpretation": "The open hand gestures suggest the speaker is feeling joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_267_0",
+      "reply": "Thinking out loud: The speaker's open hand gestures, combined with the slight eyebrow raise and head tilt, indicate a sense of openness and engagement. These cues are more consistent with positive emotional expression, such as joy or enthusiasm, rather than a neutral or negative state. The continuous gesturing while speaking also supports the idea that she is emotionally invested in her narrative.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "The speaker is gesturing with open hands.",
+      "inference_A": "The open hand gestures do not suggest the speaker is feeling joy.",
+      "inference_B": "The open hand gestures suggest the speaker is feeling joy.",
+      "chosen_interpretation": "The open hand gestures suggest the speaker is feeling joy.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 3.549763021997933
+}

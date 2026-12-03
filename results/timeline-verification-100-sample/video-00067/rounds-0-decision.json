@@ -1,0 +1,29 @@
+{
+  "raw": [
+    {
+      "qid": "video_274_0",
+      "reply": "Thinking out loud: The woman's expression shifts from surprise to anger, and she points forward emphatically with her right index finger, which is a strong nonverbal cue often associated with asserting a point or expressing frustration. This gesture, combined with her furrowed brow and parted lips, supports the interpretation that she is actively communicating a strong emotion or argument.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language includes a pointing finger.",
+      "inference_A": "This does not indicate that she is trying to make a point or express frustration.",
+      "inference_B": "This indicates she is trying to make a point or express frustration.",
+      "chosen_interpretation": "This indicates she is trying to make a point or express frustration.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_274_0",
+      "reply": "Thinking out loud: The woman's expression shifts from surprise to anger, and she points forward emphatically with her right index finger, which is a strong nonverbal cue often associated with asserting a point or expressing frustration. This gesture, combined with her furrowed brow and parted lips, supports the interpretation that she is actively communicating a strong emotion or argument.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language includes a pointing finger.",
+      "inference_A": "This does not indicate that she is trying to make a point or express frustration.",
+      "inference_B": "This indicates she is trying to make a point or express frustration.",
+      "chosen_interpretation": "This indicates she is trying to make a point or express frustration.",
+      "answer": "A",
+      "correct": false
+    }
+  ],
+  "seconds": 3.6262200599885546
+}

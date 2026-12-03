@@ -1,0 +1,99 @@
+{
+  "video": "video_338.mp4",
+  "k": 3,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "The wedding is in less than an hour."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "A woman with brown hair pulled back looks concerned while talking on the phone. Her brow is furrowed, her lips are parted, and she blinks slowly."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She holds a white corded telephone receiver to her right ear with her right hand. She wears a light-colored dress with gold embroidery, a necklace, earrings, and bracelets."
+      },
+      {
+        "claim_id": "c4",
+        "moment": 1,
+        "kind": "surroundings",
+        "text": "The scene takes place indoors against a wall with dark patterned wallpaper. A lamp and flowers are partially visible in the foreground to the left."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"The wedding is in less than an hour.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"A woman with brown hair pulled back looks concerned while talking on the phone. Her brow is furrowed, her lips are parted, and she blinks slowly.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She holds a white corded telephone receiver to her right ear with her right hand. She wears a light-colored dress with gold embroidery, a necklace, earrings, and bracelets.\"}, {\"claim_id\": \"c4\", \"moment\": 1, \"kind\": \"surroundings\", \"text\": \"The scene takes place indoors against a wall with dark patterned wallpaper. A lamp and flowers are partially visible in the foreground to the left.\"}], \"groups\": [[1]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: The wedding is in less than an hour.\n- Moment 1: A woman with brown hair pulled back looks concerned while talking on the phone. Her brow is furrowed, her lips are parted, and she blinks slowly.\n- Moment 1: She holds a white corded telephone receiver to her right ear with her right hand. She wears a light-colored dress with gold embroidery, a necklace, earrings, and bracelets.\n- Moment 1: The scene takes place indoors against a wall with dark patterned wallpaper. A lamp and flowers are partially visible in the foreground to the left.",
+  "predictions": [
+    {
+      "qid": "video_338_0",
+      "reply": "Thinking out loud: The woman's furrowed brows, combined with her parted lips and slow blinking, align more closely with signs of concern rather than joy. While furrowed brows can sometimes indicate concentration, the context of a wedding being \"in less than an hour\" and her overall tense expression suggest anxiety or worry rather than positive focus. Therefore, the interpretation that the furrowed eyebrows indicate concern or confusion is more consistent with the observed cues.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyebrows are often furrowed.",
+      "inference_A": "The furrowed eyebrows indicate concentration or focus while she is feeling joyful.",
+      "inference_B": "The furrowed eyebrows suggest concern or confusion.",
+      "chosen_interpretation": "The furrowed eyebrows suggest concern or confusion.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_338_1",
+      "reply": "Thinking out loud: The furrowed brows, combined with her parted lips and slow blinking, indicate emotional tension rather than focused concentration. Given the context that the wedding is in less than an hour and she appears concerned, it's more likely she is reacting to stressful or upsetting information.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions include furrowed brows.",
+      "inference_A": "The furrowed brows suggest she is concentrating or deeply engaged in the conversation.",
+      "inference_B": "The furrowed brows suggest she is concerned or upset about the conversation.",
+      "chosen_interpretation": "The furrowed brows suggest she is concerned or upset about the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_338_2",
+      "reply": "Thinking out loud: The woman's furrowed brow and slow blinking indicate tension or worry, and the context of the wedding being in less than an hour suggests urgency or stress. While a slightly open mouth can signal surprise or excitement, in this context it aligns more with concern or emotional strain.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expressions include a slightly open mouth.",
+      "inference_A": "The slightly open mouth suggests she is surprised or excited about the conversation.",
+      "inference_B": "The slightly open mouth suggests she is concerned or upset about the conversation.",
+      "chosen_interpretation": "The slightly open mouth suggests she is concerned or upset about the conversation.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_338_3",
+      "reply": "Thinking out loud: The woman's furrowed brow and slow blinking suggest concern or stress, not excitement. Leaning forward in such a context typically signals deep attention or worry, especially when combined with a tense facial expression. Therefore, the interpretation that she is focused and attentive aligns better with the observed cues.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her posture is slightly leaned forward.",
+      "inference_A": "Her posture could indicate that she is focused and attentive to the conversation.",
+      "inference_B": "Her posture could indicate that she is engaged and excited about the conversation.",
+      "chosen_interpretation": "Her posture could indicate that she is focused and attentive to the conversation.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_338_4",
+      "reply": "Thinking out loud: The woman's furrowed brow, parted lips, and slow blinking suggest anxiety or concern rather than excitement. A tense posture in this context aligns more with being caught off guard or stressed by unexpected information, especially given the time-sensitive situation of the wedding being in less than an hour. Excitement typically involves more open, energetic body language, which is not evident here.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her slightly tense posture.",
+      "inference_A": "Her slightly tense posture further indicates that she is caught off guard by the conversation.",
+      "inference_B": "Her slightly tense posture suggests that she is excited and eager to engage in the conversation.",
+      "chosen_interpretation": "Her slightly tense posture further indicates that she is caught off guard by the conversation.",
+      "answer": "A",
+      "correct": true
+    }
+  ]
+}

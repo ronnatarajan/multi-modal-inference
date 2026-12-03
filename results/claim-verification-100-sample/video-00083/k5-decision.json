@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_334_0",
+      "reply": "Thinking out loud: The speaker's eyebrows are furrowed, but combined with wide eyes, a slightly open mouth, and animated hand gestures, the expression appears more intense and earnest rather than lighthearted. Given the context of the dialogue—expressing a desire to fit in despite being disliked—the furrowing likely reflects genuine concern or emotional tension rather than humor.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often furrowed.",
+      "inference_A": "The furrowed eyebrows indicate concentration or concern.",
+      "inference_B": "The furrowed eyebrows indicate a playful or humorous expression.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_334_1",
+      "reply": "Thinking out loud: The wide eyes and slightly open mouth, combined with the raised eyebrows and wrinkled forehead, are more consistent with fear or anxiety than anger. Anger typically involves a furrowed brow and tightened jaw, neither of which are present here. The speaker's focused gaze and hand gestures also suggest nervousness or concern rather than aggression.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has wide eyes and a slightly open mouth.",
+      "inference_A": "His facial expressions suggest a combination of surprise and anger.",
+      "inference_B": "His facial expressions suggest a combination of fear and anxiety.",
+      "chosen_interpretation": "His facial expressions suggest a combination of fear and anxiety.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_334_0",
+      "reply": "Thinking out loud: The speaker's eyebrows are furrowed, but combined with wide eyes, a slightly open mouth, and animated hand gestures, the expression appears more intense and earnest rather than lighthearted. Given the context of the dialogue—expressing a desire to fit in despite being disliked—the furrowing likely reflects genuine concern or emotional tension rather than humor.  \nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often furrowed.",
+      "inference_A": "The furrowed eyebrows indicate concentration or concern.",
+      "inference_B": "The furrowed eyebrows indicate a playful or humorous expression.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_334_1",
+      "reply": "Thinking out loud: The wide eyes and slightly open mouth, combined with the raised eyebrows and wrinkled forehead, are more consistent with fear or anxiety than anger. Anger typically involves a furrowed brow and tightened jaw, neither of which are present here. The speaker's focused gaze and hand gestures also suggest nervousness or concern rather than aggression.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has wide eyes and a slightly open mouth.",
+      "inference_A": "His facial expressions suggest a combination of surprise and anger.",
+      "inference_B": "His facial expressions suggest a combination of fear and anxiety.",
+      "chosen_interpretation": "His facial expressions suggest a combination of fear and anxiety.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.451555914245546
+}

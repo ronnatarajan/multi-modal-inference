@@ -1,0 +1,75 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"Yes, that was mine.\"\nFace and body: The speaker's eyebrows are slightly raised. His forehead is smooth. His eyes are open and looking forward. His nose is visible. His cheeks are slightly raised. His mouth is slightly open. His lips are closed. His torso is facing forward. His arms are down by his sides.\nRest of the clip: A man in a red shirt is standing with his back to the camera. He is facing the speaker.",
+    "edits": [
+      {
+        "claim_id": "r5_c1",
+        "action": "supported",
+        "text": "The speaker says, \"Yes, that was mine.\""
+      },
+      {
+        "claim_id": "r5_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are slightly raised."
+      },
+      {
+        "claim_id": "r5_c3",
+        "action": "supported",
+        "text": "The speaker's forehead is smooth."
+      },
+      {
+        "claim_id": "r5_c4",
+        "action": "supported",
+        "text": "The speaker's eyes are open."
+      },
+      {
+        "claim_id": "r5_c5",
+        "action": "supported",
+        "text": "The speaker's eyes are looking forward."
+      },
+      {
+        "claim_id": "r5_c6",
+        "action": "supported",
+        "text": "The speaker's nose is visible."
+      },
+      {
+        "claim_id": "r5_c7",
+        "action": "supported",
+        "text": "The speaker's cheeks are slightly raised."
+      },
+      {
+        "claim_id": "r5_c8",
+        "action": "supported",
+        "text": "The speaker's mouth is slightly open."
+      },
+      {
+        "claim_id": "r5_c9",
+        "action": "supported",
+        "text": "The speaker's lips are closed."
+      },
+      {
+        "claim_id": "r5_c10",
+        "action": "supported",
+        "text": "The speaker's torso is facing forward."
+      },
+      {
+        "claim_id": "r5_c11",
+        "action": "supported",
+        "text": "The speaker's arms are down by his sides."
+      },
+      {
+        "claim_id": "r5_c12",
+        "action": "supported",
+        "text": "A man in a red shirt is standing with his back to the camera."
+      },
+      {
+        "claim_id": "r5_c13",
+        "action": "supported",
+        "text": "The man in the red shirt is facing the speaker."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.6402994990348816e-06
+}

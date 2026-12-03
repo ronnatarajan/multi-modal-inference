@@ -1,0 +1,76 @@
+{
+  "raw": "{\n  \"r3_c1\": \"audio_visual\",\n  \"r3_c2\": \"visual\",\n  \"r3_c3\": \"visual\",\n  \"r3_c4\": \"visual\",\n  \"r3_c5\": \"visual\",\n  \"r3_c6\": \"visual\",\n  \"r3_c7\": \"visual\",\n  \"r3_c8\": \"visual\",\n  \"r3_c9\": \"visual\",\n  \"r3_c10\": \"visual\",\n  \"r3_c11\": \"visual\",\n  \"r3_c12\": \"visual\",\n  \"r3_c13\": \"visual\",\n  \"r3_c14\": \"audio_visual\"\n}",
+  "value": [
+    {
+      "claim_id": "r3_c1",
+      "text": "The man says, \"Let's also get a hot plate.\"",
+      "modality": "audio_visual"
+    },
+    {
+      "claim_id": "r3_c2",
+      "text": "The man's eyebrows raise slightly as he speaks.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c3",
+      "text": "The man's mouth opens to form the words.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c4",
+      "text": "The man's lips move accordingly.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c5",
+      "text": "The man's eyes remain focused on the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c6",
+      "text": "The man's right arm is extended towards the woman.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c7",
+      "text": "The man's right hand rests on the woman's shoulder.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c8",
+      "text": "The man's left arm is bent.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c9",
+      "text": "The man's left hand holds a folder on his lap.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c10",
+      "text": "The woman is wearing a red top.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c11",
+      "text": "The woman listens to the man.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c12",
+      "text": "The woman's head is slightly tilted towards the man.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c13",
+      "text": "The woman smiles.",
+      "modality": "visual"
+    },
+    {
+      "claim_id": "r3_c14",
+      "text": "The woman nods in response to what the man said.",
+      "modality": "audio_visual"
+    }
+  ],
+  "seconds": 5.117488408926874
+}

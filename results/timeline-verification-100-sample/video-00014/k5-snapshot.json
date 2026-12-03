@@ -1,0 +1,93 @@
+{
+  "video": "video_36.mp4",
+  "k": 5,
+  "actual_rounds": 1,
+  "converged": true,
+  "timeline": {
+    "claims": [
+      {
+        "claim_id": "c1",
+        "moment": 1,
+        "kind": "speech",
+        "text": "Come on, I don't want you thinking of me like that anymore."
+      },
+      {
+        "claim_id": "c2",
+        "moment": 1,
+        "kind": "face",
+        "text": "The woman has her mouth open as she speaks, then closes it while listening. Her expression shifts from pleading to annoyed and skeptical."
+      },
+      {
+        "claim_id": "c3",
+        "moment": 1,
+        "kind": "body",
+        "text": "She stands with her left hand over her chest and her right hand near her stomach, gesturing slightly as she talks."
+      }
+    ],
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "timing_status": "supported"
+  },
+  "description": "{\"claims\": [{\"claim_id\": \"c1\", \"moment\": 1, \"kind\": \"speech\", \"text\": \"Come on, I don't want you thinking of me like that anymore.\"}, {\"claim_id\": \"c2\", \"moment\": 1, \"kind\": \"face\", \"text\": \"The woman has her mouth open as she speaks, then closes it while listening. Her expression shifts from pleading to annoyed and skeptical.\"}, {\"claim_id\": \"c3\", \"moment\": 1, \"kind\": \"body\", \"text\": \"She stands with her left hand over her chest and her right hand near her stomach, gesturing slightly as she talks.\"}], \"groups\": [[1]], \"timing_status\": \"supported\"}",
+  "final_claims": "- Moment 1: Come on, I don't want you thinking of me like that anymore.\n- Moment 1: The woman has her mouth open as she speaks, then closes it while listening. Her expression shifts from pleading to annoyed and skeptical.\n- Moment 1: She stands with her left hand over her chest and her right hand near her stomach, gesturing slightly as she talks.",
+  "predictions": [
+    {
+      "qid": "video_36_0",
+      "reply": "Thinking out loud: The woman's mouth is slightly open during her speech, which aligns with her expressive and emotionally charged delivery. Given her pleading tone and the shift in expression, the open mouth likely reflects her emotional investment rather than a neutral or relaxed state. Therefore, the slight opening of her mouth supports the idea that she is speaking with intensity.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her mouth is slightly open.",
+      "inference_A": "Her mouth being slightly open indicates that she is speaking with intensity.",
+      "inference_B": "Her mouth being slightly open does not indicate that she is speaking with intensity.",
+      "chosen_interpretation": "Her mouth being slightly open indicates that she is speaking with intensity.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_36_1",
+      "reply": "Thinking out loud: The woman's wide-open eyes, combined with her pleading and then annoyed expression, suggest heightened emotional arousal. Given her defensive posture and the context of her words (\"I don't want you thinking of me like that\"), the wide eyes are more likely signaling concern or anxiety about how she is perceived rather than a lack of worry.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her eyes are wide open.",
+      "inference_A": "Her wide-open eyes do not suggest that she is feeling worried or anxious about something.",
+      "inference_B": "Her wide-open eyes suggest that she is feeling worried or anxious about something.",
+      "chosen_interpretation": "Her wide-open eyes suggest that she is feeling worried or anxious about something.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_36_2",
+      "reply": "Thinking out loud: The woman's downcast expression combined with her slightly open mouth, along with her earlier shift from pleading to annoyed and skeptical, suggests emotional discomfort. Her hand gestures near her chest and stomach also reinforce a sense of inner turmoil or vulnerability, which aligns more with feeling upset or distressed. Therefore, interpretation A better captures the emotional state conveyed through her body language.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "Her facial expression is downcast, and her mouth is slightly open.",
+      "inference_A": "Her facial expression and mouth being slightly open indicate that she is feeling upset or distressed.",
+      "inference_B": "Her facial expression and mouth being slightly open do not indicate that she is feeling upset or distressed.",
+      "chosen_interpretation": "Her facial expression and mouth being slightly open indicate that she is feeling upset or distressed.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_36_3",
+      "reply": "Thinking out loud: The speaker's facial expression is described as downcast, which typically suggests sadness or disappointment. However, her tone and body language—such as the hand over her chest and the shift from pleading to annoyed—indicate emotional resistance or frustration rather than sadness. The downcast expression may instead reflect defensiveness or weariness in the moment, not genuine sorrow.\n\nAnswer: B",
+      "pred": "B",
+      "fact": "Her facial expression is downcast.",
+      "inference_A": "The speaker's demeanor and facial expression do not indicate that she is feeling sad.",
+      "inference_B": "The speaker's demeanor and facial expression indicate that she is feeling sad.",
+      "chosen_interpretation": "The speaker's demeanor and facial expression indicate that she is feeling sad.",
+      "answer": "B",
+      "correct": true
+    },
+    {
+      "qid": "video_36_4",
+      "reply": "Thinking out loud: The woman's tense body language, combined with her shifting expression from pleading to annoyed and skeptical, suggests emotional discomfort rather than excitement. Her hand placement over her chest and stomach, along with her closed mouth during listening, indicates an internal struggle or concern, aligning more with anxiety than enthusiasm.  \nAnswer: B",
+      "pred": "B",
+      "fact": "Her body language is tense.",
+      "inference_A": "Her body language indicates that she is excited or enthusiastic.",
+      "inference_B": "Her body language suggests that she is feeling anxious or worried.",
+      "chosen_interpretation": "Her body language suggests that she is feeling anxious or worried.",
+      "answer": "B",
+      "correct": true
+    }
+  ]
+}

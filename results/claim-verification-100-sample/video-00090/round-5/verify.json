@@ -1,0 +1,114 @@
+{
+  "raw": "{\"judgments\": [{\"action\": \"supported\", \"evidence\": \"The speaker says, 'Well, at least we got these little guys out.'\", \"correction\": null, \"claim_id\": \"r5_c1\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyebrows are slightly raised.\", \"correction\": null, \"claim_id\": \"r5_c2\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's forehead is smooth.\", \"correction\": null, \"claim_id\": \"r5_c3\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's eyes are open.\", \"correction\": null, \"claim_id\": \"r5_c4\"}, {\"action\": \"supported\", \"evidence\": \"The speaker is looking down.\", \"correction\": null, \"claim_id\": \"r5_c5\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's nose is visible.\", \"correction\": null, \"claim_id\": \"r5_c6\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's cheeks are slightly raised.\", \"correction\": null, \"claim_id\": \"r5_c7\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's mouth is slightly open.\", \"correction\": null, \"claim_id\": \"r5_c8\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's lips are closed.\", \"correction\": null, \"claim_id\": \"r5_c9\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's hands are open and cupped.\", \"correction\": null, \"claim_id\": \"r5_c10\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's arms are bent at the elbows.\", \"correction\": null, \"claim_id\": \"r5_c11\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's torso is upright.\", \"correction\": null, \"claim_id\": \"r5_c12\"}, {\"action\": \"supported\", \"evidence\": \"The speaker's legs are not visible.\", \"correction\": null, \"claim_id\": \"r5_c13\"}, {\"action\": \"supported\", \"evidence\": \"Another person is sitting next to the speaker.\", \"correction\": null, \"claim_id\": \"r5_c14\"}, {\"action\": \"supported\", \"evidence\": \"The other person is holding a small yellow duckling.\", \"correction\": null, \"claim_id\": \"r5_c15\"}, {\"action\": \"supported\", \"evidence\": \"The speaker is holding a small white chick in his hands.\", \"correction\": null, \"claim_id\": \"r5_c16\"}, {\"action\": \"supported\", \"evidence\": \"The other person is looking at the duckling.\", \"correction\": null, \"claim_id\": \"r5_c17\"}, {\"action\": \"supported\", \"evidence\": \"The speaker is looking at the chick.\", \"correction\": null, \"claim_id\": \"r5_c18\"}]}",
+  "value": [
+    {
+      "action": "supported",
+      "evidence": "The speaker says, 'Well, at least we got these little guys out.'",
+      "correction": null,
+      "claim_id": "r5_c1"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyebrows are slightly raised.",
+      "correction": null,
+      "claim_id": "r5_c2"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's forehead is smooth.",
+      "correction": null,
+      "claim_id": "r5_c3"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's eyes are open.",
+      "correction": null,
+      "claim_id": "r5_c4"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker is looking down.",
+      "correction": null,
+      "claim_id": "r5_c5"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's nose is visible.",
+      "correction": null,
+      "claim_id": "r5_c6"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's cheeks are slightly raised.",
+      "correction": null,
+      "claim_id": "r5_c7"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's mouth is slightly open.",
+      "correction": null,
+      "claim_id": "r5_c8"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's lips are closed.",
+      "correction": null,
+      "claim_id": "r5_c9"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's hands are open and cupped.",
+      "correction": null,
+      "claim_id": "r5_c10"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's arms are bent at the elbows.",
+      "correction": null,
+      "claim_id": "r5_c11"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's torso is upright.",
+      "correction": null,
+      "claim_id": "r5_c12"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker's legs are not visible.",
+      "correction": null,
+      "claim_id": "r5_c13"
+    },
+    {
+      "action": "supported",
+      "evidence": "Another person is sitting next to the speaker.",
+      "correction": null,
+      "claim_id": "r5_c14"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person is holding a small yellow duckling.",
+      "correction": null,
+      "claim_id": "r5_c15"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker is holding a small white chick in his hands.",
+      "correction": null,
+      "claim_id": "r5_c16"
+    },
+    {
+      "action": "supported",
+      "evidence": "The other person is looking at the duckling.",
+      "correction": null,
+      "claim_id": "r5_c17"
+    },
+    {
+      "action": "supported",
+      "evidence": "The speaker is looking at the chick.",
+      "correction": null,
+      "claim_id": "r5_c18"
+    }
+  ],
+  "seconds": 35.241624882000906
+}

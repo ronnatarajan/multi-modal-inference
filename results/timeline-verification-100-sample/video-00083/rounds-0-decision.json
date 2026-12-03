@@ -1,0 +1,51 @@
+{
+  "raw": [
+    {
+      "qid": "video_334_0",
+      "reply": "Thinking out loud: The man's furrowed eyebrows, combined with his concerned expression and earnest gestures, suggest he is deeply engaged in a serious conversation. Given the context of his worried demeanor and the intimate, somewhat tense setting, it is more likely that his expression reflects concentration or concern rather than playfulness. A humorous interpretation would be inconsistent with the overall tone of the interaction.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often furrowed.",
+      "inference_A": "The furrowed eyebrows indicate concentration or concern.",
+      "inference_B": "The furrowed eyebrows indicate a playful or humorous expression.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_334_1",
+      "reply": "Thinking out loud: The man's wide eyes and slightly open mouth, combined with his concerned expression and active hand gestures, are more consistent with fear or anxiety than with anger. Anger typically involves furrowed brows and a tense jaw, neither of which are described here. His body language seems to convey urgency or distress rather than hostility.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has wide eyes and a slightly open mouth.",
+      "inference_A": "His facial expressions suggest a combination of surprise and anger.",
+      "inference_B": "His facial expressions suggest a combination of fear and anxiety.",
+      "chosen_interpretation": "His facial expressions suggest a combination of fear and anxiety.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "value": [
+    {
+      "qid": "video_334_0",
+      "reply": "Thinking out loud: The man's furrowed eyebrows, combined with his concerned expression and earnest gestures, suggest he is deeply engaged in a serious conversation. Given the context of his worried demeanor and the intimate, somewhat tense setting, it is more likely that his expression reflects concentration or concern rather than playfulness. A humorous interpretation would be inconsistent with the overall tone of the interaction.\n\nAnswer: A",
+      "pred": "A",
+      "fact": "His eyebrows are often furrowed.",
+      "inference_A": "The furrowed eyebrows indicate concentration or concern.",
+      "inference_B": "The furrowed eyebrows indicate a playful or humorous expression.",
+      "chosen_interpretation": "The furrowed eyebrows indicate concentration or concern.",
+      "answer": "A",
+      "correct": true
+    },
+    {
+      "qid": "video_334_1",
+      "reply": "Thinking out loud: The man's wide eyes and slightly open mouth, combined with his concerned expression and active hand gestures, are more consistent with fear or anxiety than with anger. Anger typically involves furrowed brows and a tense jaw, neither of which are described here. His body language seems to convey urgency or distress rather than hostility.  \nAnswer: B",
+      "pred": "B",
+      "fact": "The man has wide eyes and a slightly open mouth.",
+      "inference_A": "His facial expressions suggest a combination of surprise and anger.",
+      "inference_B": "His facial expressions suggest a combination of fear and anxiety.",
+      "chosen_interpretation": "His facial expressions suggest a combination of fear and anxiety.",
+      "answer": "B",
+      "correct": true
+    }
+  ],
+  "seconds": 4.42647337494418
+}

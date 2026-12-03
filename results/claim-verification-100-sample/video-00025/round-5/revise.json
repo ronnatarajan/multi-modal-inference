@@ -1,0 +1,85 @@
+{
+  "raw": null,
+  "value": {
+    "description": "Speech: \"I need a good lie.\"\nFace and body: The speaker's eyebrows are raised. The forehead is wrinkled. The eyes are wide. The mouth is slightly open. The lips are parted. The arms are extended forward with hands open. The torso is leaning forward.\nRest of the clip: A woman in a red top and brown skirt stands in the foreground, looking towards the right. A man in a black shirt stands in the background, looking towards the right. Another man in a red shirt enters from the right, holding a cardboard box. He turns to face the man in the black shirt. The woman in the red top turns her head to look at the man in the red shirt. The man in the black shirt gestures with his right hand. The man in the red shirt gestures with his hands.",
+    "edits": [
+      {
+        "claim_id": "r5_c1",
+        "action": "supported",
+        "text": "The speaker says, \"I need a good lie.\""
+      },
+      {
+        "claim_id": "r5_c2",
+        "action": "supported",
+        "text": "The speaker's eyebrows are raised."
+      },
+      {
+        "claim_id": "r5_c3",
+        "action": "supported",
+        "text": "The speaker's forehead is wrinkled."
+      },
+      {
+        "claim_id": "r5_c4",
+        "action": "supported",
+        "text": "The speaker's eyes are wide."
+      },
+      {
+        "claim_id": "r5_c5",
+        "action": "supported",
+        "text": "The speaker's mouth is slightly open."
+      },
+      {
+        "claim_id": "r5_c6",
+        "action": "supported",
+        "text": "The speaker's lips are parted."
+      },
+      {
+        "claim_id": "r5_c7",
+        "action": "supported",
+        "text": "The speaker's arms are extended forward with hands open."
+      },
+      {
+        "claim_id": "r5_c8",
+        "action": "supported",
+        "text": "The speaker's torso is leaning forward."
+      },
+      {
+        "claim_id": "r5_c9",
+        "action": "supported",
+        "text": "A woman in a red top and brown skirt stands in the foreground, looking towards the right."
+      },
+      {
+        "claim_id": "r5_c10",
+        "action": "supported",
+        "text": "A man in a black shirt stands in the background, looking towards the right."
+      },
+      {
+        "claim_id": "r5_c11",
+        "action": "supported",
+        "text": "A man in a red shirt enters from the right, holding a cardboard box."
+      },
+      {
+        "claim_id": "r5_c12",
+        "action": "supported",
+        "text": "The man in the red shirt turns to face the man in the black shirt."
+      },
+      {
+        "claim_id": "r5_c13",
+        "action": "supported",
+        "text": "The woman in the red top turns her head to look at the man in the red shirt."
+      },
+      {
+        "claim_id": "r5_c14",
+        "action": "supported",
+        "text": "The man in the black shirt gestures with his right hand."
+      },
+      {
+        "claim_id": "r5_c15",
+        "action": "supported",
+        "text": "The man in the red shirt gestures with his hands."
+      }
+    ],
+    "skipped": "all claims supported or empty"
+  },
+  "seconds": 2.0320003386586905e-06
+}
