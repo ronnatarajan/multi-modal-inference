@@ -78,7 +78,7 @@ tmux attach -t vlm
 
 For the 238-question sampled test set, start with `bash scripts/start.sh --data data/sampled100`. The launcher currently checks for the default `vibe/vibe_task.jsonl` even when `--data` is supplied.
 
-**Application prompt:** Wait about 5.5 minutes for `Ready.`, then enter `prompts/describe_speaker_focused.txt` at `describe>`. Enter another description prompt path to rerun, or append a question limit, for example `prompts/describe_speaker_focused.txt 50`. The description, decomposition and decision prompts are read from disk for each run. Python changes take effect when a new runner starts.
+**Application prompt:** Wait about 5.5 minutes for `Ready.`, then enter `prompts/describe_speaker_focused.txt` at `describe>`. Enter another description prompt path to rerun, or append a question limit, for example `prompts/describe_speaker_focused.txt 50`. To use a decide prompt other than `prompts/decide.txt`, append `decide=<file>`, for example `prompts/mainprompt_v3 decide=prompts/decide/d4_both_orders.txt` (results go to `<name>__d4_both_orders.jsonl`). The description, decomposition and decision prompts are read from disk for each run. Python changes take effect when a new runner starts.
 
 Results go to `results/<prompt name>.jsonl` with the exact description prompt in `results/<name>.prompt.txt`. Reruns get suffixes such as `_2`. Results for `--data data/sampled100` go under `results/sampled100/`.
 
