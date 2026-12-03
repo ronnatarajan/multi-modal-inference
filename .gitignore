@@ -12,3 +12,6 @@ __pycache__/
 
 # Secrets (commit .env.example instead)
 .env
+
+# Audio-level test clips: rebuilt by data/test100_audio/make_audio.py (~360 MB)
+data/test100_audio_*/videos/
