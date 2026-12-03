@@ -1,4 +1,4 @@
-"""Build the audio-level test sets (proposal §4.6): data/test100 with the clip audio at 0, -6 and +6 dB.
+"""Build the audio-level test sets (proposal §4.6): data/test100 with the clip audio at 0, -6, +6, -12 and +12 dB.
 
 For each level this writes data/test100_audio_<level>/ laid out like data/test100 (vibe_task.jsonl,
 video_ids.txt, videos/), so the runners work unchanged:  bash scripts/start.sh --data data/test100_audio_m6db
@@ -7,7 +7,7 @@ video_ids.txt, videos/), so the runners work unchanged:  bash scripts/start.sh -
 - Audio: decoded, scaled by the gain, and re-encoded as MP3 at the source's sample rate, channels and bitrate.
   The 0 dB set goes through the same decode + re-encode with no gain: it is the control, so the three sets
   differ only in volume (compare -6 and +6 with 0 dB, not with the raw files).
-- No clip clips: the loudest test100 clip peaks at -14.3 dBFS, so +6 dB stays far below 0 dBFS (checked below).
+- No clip clips: the loudest test100 clip peaks at -14.3 dBFS, so even +12 dB stays below 0 dBFS (checked below).
 
 The re-encoded clips (~120 MB per level) are not in git; rerun this to rebuild them. It also writes
 data/test100_audio/loudness.csv (peak and RMS level of every clip at every level, in dBFS) and
@@ -30,7 +30,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "data" / "test100"
 HERE = ROOT / "data" / "test100_audio"
-LEVELS = {"0db": 0.0, "m6db": -6.0, "p6db": 6.0}
+LEVELS = {"0db": 0.0, "m6db": -6.0, "p6db": 6.0, "m12db": -12.0, "p12db": 12.0}
 FFMPEG = ROOT / ".venv" / "bin" / "ffmpeg"
 
 
@@ -104,7 +104,7 @@ def main():
         original = video_digest(ROOT / "vibe" / "videos" / v)
         for name in LEVELS:
             assert video_digest(ROOT / "data" / f"test100_audio_{name}" / "videos" / v) == original, (name, v)
-    print("video streams identical to the originals (checked 5 clips x 3 levels)")
+    print(f"video streams identical to the originals (checked 5 clips x {len(LEVELS)} levels)")
     by = {name: {r["video"]: r for r in rows if r["level"] == name} for name in [*LEVELS, "original"]}
     for name in LEVELS:
         rms = np.array([by[name][v]["rms_dbfs"] for v in videos])
