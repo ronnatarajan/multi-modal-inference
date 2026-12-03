@@ -2,8 +2,10 @@
 set -euo pipefail
 cd "${SLURM_SUBMIT_DIR:?Submit from the checkout root}"
 [[ -n "${SLURM_JOB_ID:-}" ]] || { echo "Run inside Scholar Slurm" >&2; exit 1; }
+set +u
 source /etc/profile
 module load modtree/spark
+set -u
 source scripts/env.sh
 out=$1
 python3 scripts/prepare_annotated_decide.py "$out"
