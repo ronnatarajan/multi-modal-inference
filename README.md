@@ -259,4 +259,111 @@ Two candidates (which should we use?):
 
 ## Results
 
-Results will be added as the implementation develops.
+### Notes for all experiments
+
+- Dev set: 238 questions, used to develop prompts. Test set: 232 held-out questions.
+- The step that splits each description into statements (GPT-OSS) uses the same prompt in every experiment. GPT-OSS runs on RCAC's server, not on our GPU, so we could not freeze it.
+
+### 1. Baseline
+
+**What:** Our starting pipeline. Every experiment is compared to it.
+
+**Setup:** Baseline describe prompt + original decide prompt
+
+**Results:**
+
+- Dev set: 164 / 238 (68.9%)
+- Test set: 170 / 232 (73.3%)
+
+### 2. Structured prompting: describe prompt
+
+**What:** Does a different describe prompt help?
+
+**Setup:** Describe prompt changes, original decide prompt, dev set
+
+**Results:**
+
+- Baseline: 164 / 238 (68.9%)
+- V3 (structured slots): **174 / 238 (73.1%)**
+- V7 (VIBE prompt + voice): 163 / 238 (68.5%)
+- V8 (V7 + voice quality): 161 / 238 (67.6%)
+- VIBE prompt: 170 / 238 (71.4%)
+
+**Takeaway:** V3 scored highest
+
+### 3. Structured prompting: decide prompt
+
+**What:** Does a different decide prompt help?
+
+**Setup:** Baseline describe prompt, decide prompt changes, dev set
+
+**Results:**
+
+- d0 original: 164 / 238 (68.9%)
+- d1 evidence: 163 / 238 (68.5%)
+- d2 negation: 171 / 238 (71.8%)
+- d3 few-shot: 165 / 238 (69.3%)
+- d4 both orders: **175 / 238 (73.5%)**
+- Order check (options A and B swapped): d0 gives 160 / 238 (67.2%), d4 gives 172 / 238 (72.3%)
+
+**Takeaway:** d4 is the best decide prompt (+11 questions). D4 keeps its higher accuracy in swap test as well.
+
+### 4. Temporal prompting
+
+**What:** Does describing the clip piece by piece, in time order, help?
+
+**Setup:** Clip split into m = 2 or 3 time pieces, described in order, original decide prompt
+
+**Results:**
+
+- Dev set: baseline 164 / 238 (68.9%), m=2 170 / 238 (71.4%), m=3 165 / 238 (69.3%)
+- Test set: baseline 170 / 232 (73.3%), m=2 163 / 232 (70.3%), m=3 163 / 232 (70.3%)
+
+**Takeaway:** No real effect either way, so it was not used.
+
+### 5. Verification loop
+
+**What:** Qwen re-watches the clip and fixes wrong statements, for up to 5 rounds.
+
+**Setup:** Original decide prompt, dev set, two versions:
+
+- Flat: starts from the baseline description; GPT-OSS rewrites it after each check
+- Timeline: Qwen writes a time-ordered list and checks each statement and its timing
+
+**Results:**
+
+- Flat: Qwen flagged 1 of 6,457 statements. Score 164 / 238 (68.9%) before and after.
+- Timeline: Qwen flagged 0 statements. Score 160 / 238 (67.2%) before and after.
+
+**Takeaway:** Qwen approves its own statements, so the loop changes nothing.
+
+### 6. Hallucination rate
+
+**What:** How many of Qwen's statements are wrong? Humans watched each clip and labeled every statement.
+
+**Setup:** Test set, statements from the baseline and V3 describe prompts
+
+**Results:**
+
+- Baseline: 211 / 1,284 statements wrong (16.4%), four annotators
+- V3: 347 / 2,298 statements wrong (15.1%), four annotators
+
+**Takeaway:** About 1 in 6 statements is wrong. V3 showed a little less hallucination rate.
+
+### 7. Removing hallucinations
+
+**What:** Since the loop caught nothing, we used the human labels to see whether removing wrong statements helps.
+
+**Setup:** V3 describe prompt only, test set, two methods with two decide prompts each:
+
+- Supported_only: wrong statements are deleted, so the decider never sees them
+- Labeled: the decider sees every statement with its label
+
+**Results** (V3 with nothing removed: 173 / 232, 74.6%):
+
+| | Original decide | d4 decide |
+|---|---|---|
+| Supported_only | 170 / 232 (73.3%) | **177 / 232 (76.3%)** |
+| Labeled | 169 / 232 (72.8%) | 174 / 232 (75.0%) |
+
+**Takeaway:** With the original decide prompt, removing wrong statements does not help.
