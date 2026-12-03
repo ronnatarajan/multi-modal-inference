@@ -49,10 +49,12 @@ def decompose(description):
 
 
 #this is the call to vlm to make the final decision (no video sent here)
-def decide_request(processor, assertions, item):
+def decide_request(processor, assertions, item, template_path=None):
     """VLM call 2: text only. Reads the assertions + fact + A/B and answers.
+    template_path: the decide prompt (default prompts/decide.txt), e.g. prompts/decide/d4_both_orders.txt.
     The prompt is re-read every call so edits apply without restarting."""
-    prompt = fill((PROMPTS / "decide.txt").read_text(), assertions=assertions, fact_text=item["fact"],
+    template = (template_path or PROMPTS / "decide.txt").read_text()
+    prompt = fill(template, assertions=assertions, fact_text=item["fact"],
                   inference_A=item["inference_A"], inference_B=item["inference_B"])
     return build_request(processor, [{"type": "text", "text": prompt}])
 

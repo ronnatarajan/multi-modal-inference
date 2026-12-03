@@ -13,6 +13,9 @@ Then at the prompt:
     describe> prompts/describe_speaker_focused.txt 30:60    # questions 31-60 only (-> <name>_q31-60.jsonl)
     describe> prompts/describe_speaker_focused.txt+prompts/mainprompt_v4 50:100
                                                             # combined: describe with both, join, then decompose
+    describe> prompts/mainprompt_v3 decide=prompts/decide/d4_both_orders.txt
+                                                            # another decide prompt (default prompts/decide.txt)
+                                                            # -> <name>__d4_both_orders.jsonl
     describe> q                                             # quit (or Ctrl-D)
 
 The describe prompt, decompose.txt and decide.txt are re-read every run, so edit them and run again.
@@ -73,9 +76,11 @@ def parse_range(arg, n_items):
     return None
 
 
-def run_experiment(llm, processor, items, prompt_paths, data_dir, out_dir, tag=""):
+def run_experiment(llm, processor, items, prompt_paths, data_dir, out_dir, tag="", decide_path=None):
     """prompt_paths: one describe prompt, or several (combined run): each clip is described once per prompt and
-    the descriptions are joined ("Description 1: ...", "Description 2: ...") before decompose."""
+    the descriptions are joined ("Description 1: ...", "Description 2: ...") before decompose.
+    decide_path: the decide prompt, or None for prompts/decide.txt; any other one is added to the output name
+    (<name>__<decide prompt>) and saved next to it (<name>.decide.txt)."""
     prompts = [p.read_text() for p in prompt_paths]
     describe_prompt = prompts[0] if len(prompts) == 1 else "\n\n".join(
         f"--- Description {i + 1}: {p.name} ---\n{text}" for i, (p, text) in enumerate(zip(prompt_paths, prompts)))
@@ -95,9 +100,12 @@ def run_experiment(llm, processor, items, prompt_paths, data_dir, out_dir, tag="
 
     # Save the descriptions now, so a failure in the steps below doesn't lose them and slow clips can be
     # inspected. A failed run leaves this file without a .jsonl; the next run with this prompt overwrites it.
-    out_path = new_out_path(out_dir, "+".join(p.stem for p in prompt_paths), tag)
+    decide_suffix = f"__{decide_path.stem}" if decide_path else ""
+    out_path = new_out_path(out_dir, "+".join(p.stem for p in prompt_paths) + decide_suffix, tag)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.with_suffix(".prompt.txt").write_text(describe_prompt)
+    if decide_path:
+        out_path.with_suffix(".decide.txt").write_text(decide_path.read_text())
     out_path.with_suffix(".descriptions.json").write_text(json.dumps(descriptions, ensure_ascii=False, indent=1))
 
     # 2. Decompose (GPT-OSS on RCAC). Few threads: the server allows 20 calls/min and ask_llm retries on 429.
@@ -120,11 +128,14 @@ def run_experiment(llm, processor, items, prompt_paths, data_dir, out_dir, tag="
     t0 = time.time()
     todo = [item for item in items if assertions[item["video"]] is not None]
     decided = dict(zip((item["qid"] for item in todo),
-                       generate(llm, [decide_request(processor, assertions[item["video"]], item) for item in todo])))
+                       generate(llm, [decide_request(processor, assertions[item["video"]], item, decide_path)
+                                      for item in todo])))
     replies = [decided.get(item["qid"]) for item in items]
     print(f"Decided {len(todo)} questions in {time.time() - t0:.0f}s", flush=True)
 
-    rel_prompt = "+".join(str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p) for p in prompt_paths)
+    rel = lambda p: str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p)
+    rel_prompt = "+".join(rel(p) for p in prompt_paths)
+    rel_decide = rel(decide_path) if decide_path else "prompts/decide.txt"
     correct = unparsed = 0
     with open(out_path, "w") as f:
         for item, reply in zip(items, replies):
@@ -132,7 +143,7 @@ def run_experiment(llm, processor, items, prompt_paths, data_dir, out_dir, tag="
             correct += pred == item["answer"]
             unparsed += pred is None and reply is not None
             f.write(json.dumps({"qid": item["qid"], "video": item["video"], "model": MODEL_NAME,
-                                "describe_prompt": rel_prompt,
+                                "describe_prompt": rel_prompt, "decide_prompt": rel_decide,
                                 "fact": item["fact"],
                                 "inference_A": item["inference_A"], "inference_B": item["inference_B"],
                                 "description": descriptions[item["video"]],
@@ -186,15 +197,23 @@ def main():
         if missing:
             print(f"No such file: {missing[0]}")
             continue
-        start, end, tag = 0, args.limit, ""
-        if len(parts) > 1:
-            parsed = parse_range(parts[1], len(all_items))
-            if parsed is None:
-                print("Usage: <prompt file> [N | A:B]   (N = first N questions; A:B = questions A+1..B, e.g. 30:60)")
-                continue
-            start, end, tag = parsed
+        start, end, tag, decide_path, ok = 0, args.limit, "", None, True
+        for part in parts[1:]:
+            if part.startswith("decide="):
+                decide_path = Path(part[7:]) if Path(part[7:]).is_absolute() else ROOT / part[7:]
+                if not decide_path.is_file():
+                    print(f"No such decide prompt: {decide_path}")
+                    ok = False
+            elif (parsed := parse_range(part, len(all_items))) is not None:
+                start, end, tag = parsed
+            else:
+                ok = False
+                print("Usage: <prompt file> [N | A:B] [decide=<decide prompt>]   (N = first N questions; "
+                      "A:B = questions A+1..B, e.g. 30:60)")
+        if not ok:
+            continue
         try:
-            run_experiment(llm, processor, all_items[start:end], prompt_paths, data_dir, out_dir, tag)
+            run_experiment(llm, processor, all_items[start:end], prompt_paths, data_dir, out_dir, tag, decide_path)
         except KeyboardInterrupt:
             print("\nRun stopped. Model is still loaded.")
         except Exception as e:  # e.g. RCAC API down: report it and keep the model loaded
