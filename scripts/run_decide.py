@@ -63,7 +63,7 @@ def save(rows, replies, results_path, prompt_path, swap, decider):
                        decide_prompt=str(prompt_path.relative_to(ROOT)), decider=decider, swapped=swap)
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
     print(f"Accuracy: {correct}/{len(rows)} = {correct / len(rows):.3f}   unparseable: {unparsed}   -> "
-          f"{out.relative_to(ROOT)}", flush=True)
+          f"{out}", flush=True)
 
 
 def parse_line(parts):
