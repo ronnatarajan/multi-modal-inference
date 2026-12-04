@@ -397,6 +397,5 @@ Notes:
 
 - English test set, combined: d4 run on V3's saved statements.
 - Sarcasm/contradiction: held-out = 30 English held-out + 39 Chinese questions (the other 36 are dev-set questions). The baseline lost 4 questions to failed statement splitting.
-- Audio: +6 dB baseline lost 6 questions and −12 dB combined lost 4 to failed statement splitting. For −6 dB and +12 dB, four clips were re-described with a 1.15 repetition penalty to fix this ([`results/AUDIO_M6_P12.md`](results/AUDIO_M6_P12.md)); +12 dB baseline is 165 if one "Neither, but B" answer is counted.
 
 **Takeaway:** Chinese clips score as well as English ones (different shows, so not a clean comparison). Sarcasm and contradiction are much harder (about 54%) for both pipelines. Volume changes of ±6 dB move the score by a few questions; combined stays above baseline at every level except −12 dB, where they tie.
