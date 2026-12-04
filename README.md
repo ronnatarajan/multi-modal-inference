@@ -367,3 +367,36 @@ Two candidates (which should we use?):
 | Labeled | 169 / 232 (72.8%) | 174 / 232 (75.0%) |
 
 **Takeaway:** With the original decide prompt, removing wrong statements does not help.
+
+### 8. Additional evaluations
+
+**What:** Does the pipeline hold up on Chinese clips, on sarcasm and contradiction, and at different audio volumes?
+
+**Setup:** Two pipelines on each set: baseline (baseline describe + original decide) and combined (V3 describe + d4 decide). A question whose statement-splitting step failed counts as wrong.
+
+**Results:**
+
+| Set | Questions | Baseline | Combined (V3 + d4) |
+|---|---|---|---|
+| English test set | 232 | 170 (73.3%) | 170 (73.3%) |
+| Chinese clips | 247 | 181 (73.3%) | **191 (77.3%)** |
+| Sarcasm/contradiction, all | 105 | 56 (53.3%) | 56 (53.3%) |
+| Sarcasm/contradiction, held-out only | 69 | 39 (56.5%) | 37 (53.6%) |
+
+Audio volume (test set, 232 questions; 0 dB is the re-encoded control, so compare with it):
+
+| Audio | Baseline | Combined (V3 + d4) |
+|---|---|---|
+| −12 dB | 165 (71.1%) | 165 (71.1%) |
+| −6 dB | 164 (70.7%) | **178 (76.7%)** |
+| 0 dB (control) | 163 (70.3%) | 177 (76.3%) |
+| +6 dB | 157 (67.7%) | 175 (75.4%) |
+| +12 dB | 164 (70.7%) | 172 (74.1%) |
+
+Notes:
+
+- English test set, combined: d4 run on V3's saved statements.
+- Sarcasm/contradiction: held-out = 30 English held-out + 39 Chinese questions (the other 36 are dev-set questions). The baseline lost 4 questions to failed statement splitting.
+- Audio: +6 dB baseline lost 6 questions and −12 dB combined lost 4 to failed statement splitting. For −6 dB and +12 dB, four clips were re-described with a 1.15 repetition penalty to fix this ([`results/AUDIO_M6_P12.md`](results/AUDIO_M6_P12.md)); +12 dB baseline is 165 if one "Neither, but B" answer is counted.
+
+**Takeaway:** Chinese clips score as well as English ones (different shows, so not a clean comparison). Sarcasm and contradiction are much harder (about 54%) for both pipelines. Volume changes of ±6 dB move the score by a few questions; combined stays above baseline at every level except −12 dB, where they tie.
