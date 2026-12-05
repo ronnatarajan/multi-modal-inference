@@ -28,11 +28,11 @@ comparisons use **questions 51–238** where it matters.
 
 | Prompt | All 238 | Qs 1–50 | **Qs 51–238** |
 | --- | --- | --- | --- |
-| **Baseline** | 164 (0.689) | 28 | **136 (0.723)** |
-| v3 | 174 (0.731) | 38 | 136 (0.723) |
-| v7 | 163 (0.685) | 31 | 132 (0.702) |
-| v8 | 161 (0.676) | 27 | 134 (0.713) |
-| VIBE prompt (reference) | 170 (0.714) | 30 | 140 (0.745) |
+| **Baseline** | 164 (68.9%) | 28 (56.0%) | **136 (72.3%)** |
+| v3 | 174 (73.1%) | 38 (76.0%) | 136 (72.3%) |
+| v7 | 163 (68.5%) | 31 (62.0%) | 132 (70.2%) |
+| v8 | 161 (67.6%) | 27 (54.0%) | 134 (71.3%) |
+| VIBE prompt (reference) | 170 (71.4%) | 30 (60.0%) | 140 (74.5%) |
 
 v3's lead on all 238 comes entirely from questions 1–50, which it was designed on; on 51–238 it ties the
 baseline.
@@ -69,13 +69,13 @@ Re-running the original decide prompt reproduces the baseline's 238 answers exac
 
 | Decide prompt | What it does | All 238 | Qs 51–238 | vs original: only original / only this (p) |
 | --- | --- | --- | --- | --- |
-| `d0_original` | `prompts/decide.txt` unchanged | 164 (0.689) | 136 | — |
-| `d0_swap` | check: `d0_original` with the options listed in reverse order (see Position bias) | 160 (0.672) | 132 | 30 / 26 (0.69) |
-| `d1_evidence` | list support and contradictions for each option, then decide | 163 (0.685) | 134 | 26 / 25 (1.00) |
-| `d2_negation` | handle "does / does not" pairs and non-literal readings explicitly | 171 (0.718) | 137 | 13 / 20 (0.30) |
-| `d3_fewshot` | three invented worked examples (none from VIBE) | 165 (0.693) | 135 | 17 / 18 (1.00) |
-| **`d4_both_orders`** | order is random; rate each option 1–5 on its own; re-check in reverse order; pick the higher | **175 (0.735)** | **141** | **9 / 20 (0.06)** |
-| `d4_both_orders_swap` | check: `d4_both_orders` with the options listed in reverse order (see Position bias) | 172 (0.723) | 142 | |
+| `d0_original` | `prompts/decide.txt` unchanged | 164 (68.9%) | 136 (72.3%) | — |
+| `d0_swap` | check: `d0_original` with the options listed in reverse order (see Position bias) | 160 (67.2%) | 132 (70.2%) | 30 / 26 (0.69) |
+| `d1_evidence` | list support and contradictions for each option, then decide | 163 (68.5%) | 134 (71.3%) | 26 / 25 (1.00) |
+| `d2_negation` | handle "does / does not" pairs and non-literal readings explicitly | 171 (71.8%) | 137 (72.9%) | 13 / 20 (0.30) |
+| `d3_fewshot` | three invented worked examples (none from VIBE) | 165 (69.3%) | 135 (71.8%) | 17 / 18 (1.00) |
+| **`d4_both_orders`** | order is random; rate each option 1–5 on its own; re-check in reverse order; pick the higher | **175 (73.5%)** | **141 (75.0%)** | **9 / 20 (0.06)** |
+| `d4_both_orders_swap` | check: `d4_both_orders` with the options listed in reverse order (see Position bias) | 172 (72.3%) | 142 (75.5%) | |
 
 d4_both_orders_swap is to verify that d4_both_orders actually worked and that reswitching orders does not affect anything anymore
 Where the changes land:
