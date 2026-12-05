@@ -6,16 +6,27 @@
 All runs below use the original decide prompt (`prompts/decide.txt`, identical to
 `prompts/decide/d0_original.txt`), no verification loop (k = 0), and Qwen3-Omni-30B. Only the describe
 prompt differs. Each run was made in two parts (questions 1–200, then 201–232); the totals combine them.
-No questions were skipped (decompose failed: 0 in every run).
+No questions were skipped (decompose failed: 0 in every run). No decide-only reruns (d1–d4, swap) have been
+run on the test set; those exist only for the dev set (`results/sampled100/decide/`).
 
 | Run | Describe prompt | Questions | Accuracy |
 | --- | --- | --- | --- |
 | Baseline | `prompts/describe_speaker_and_surroundings.txt` | 232 | **170/232 = 0.733** |
 | V3 | `prompts/mainprompt_v3` | 232 | **173/232 = 0.746** |
 
-Result files: `describe_speaker_and_surroundings.jsonl` + `describe_speaker_and_surroundings_q201-232.jsonl`,
-and `mainprompt_v3.jsonl` + `mainprompt_v3_q201-232.jsonl`. `results/test100/` holds the same runs merged
-into one 232-question file each.
+## Where the runs are and who ran them
+
+| Run | Questions | File (in `results/`) | Run by | When |
+| --- | --- | --- | --- | --- |
+| Baseline | 1–200 | `test391/describe_speaker_and_surroundings.jsonl` | Sophia | Nov 26 (commit `8742722`) |
+| V3 | 1–200 | `test391/mainprompt_v3.jsonl` | Sophia | Nov 26 (commit `8742722`) |
+| Baseline | 201–232 | `test391/describe_speaker_and_surroundings_q201-232.jsonl` | Minwoo | by Nov 30 (commit `f39e9ee`) |
+| V3 | 201–232 | `test391/mainprompt_v3_q201-232.jsonl` | Minwoo | by Nov 30 (commit `f39e9ee`) |
+| Both, merged | 1–232 | `test100/describe_speaker_and_surroundings.jsonl`, `test100/mainprompt_v3.jsonl` | Minwoo | by Nov 30 (commit `f39e9ee`) |
+| Temporal, m = 2 and m = 3 | 1–232 | `../experiments/temporal/results/test100/` | Neha | by Dec 1 (commit `2e1ac32`) |
+
+Each run in `test391/` also has a `.prompt.txt` (the exact describe prompt used) and a `.descriptions.json`.
+"By" dates are commit times; the actual run time of those runs is not recorded.
 
 ## By part
 
