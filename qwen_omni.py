@@ -83,7 +83,12 @@ def _keep_dropping_weight_cache(stop):
         drop_weight_cache()
 
 
-def load_llm(gpu_memory_utilization=0.70):
+# Fraction of GPU memory vLLM may use. 0.70 is for the GB10's 128 GB unified memory (shared with the CPU); on a
+# dedicated GPU, set VLM_GPU_MEMORY_UTILIZATION (e.g. 0.92). It sizes the KV cache only; outputs don't change.
+GPU_MEMORY_UTILIZATION = float(os.environ.get("VLM_GPU_MEMORY_UTILIZATION", "0.70"))
+
+
+def load_llm(gpu_memory_utilization=GPU_MEMORY_UTILIZATION):
     """Load Qwen3-Omni (text output only). Takes a few minutes the first time (compiles kernels)."""
     drop_weight_cache()
     # On GB10 nodes, memory from an earlier model run stays held after it exits (it did not drain in 10+ min).

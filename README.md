@@ -2,7 +2,58 @@
 
 Exploring how visual, audio, and textual information can improve social perception and emotion reasoning in video, with a focus on communication between vision-language models (VLMs) and large language models (LLMs).
 
-> **Status:** Research planning. This README describes proposed experiments; it does not report completed implementations or results.
+## How to run this code (graders start here)
+
+Pipeline: Qwen3-Omni-30B-A3B-Instruct (on vLLM) describes each VIBE clip from its video and audio → GPT-OSS-120B splits the description into single observations → Qwen3-Omni, text only, picks interpretation A or B. Every result in the report is saved in [`results/`](results/) (see [Results](#results) below).
+
+**Requirements**
+
+- Linux with one NVIDIA GPU, in the `nvidia/cuda:13.1.2-cudnn-devel-ubuntu24.04` container with `uv` installed. We ran everything on an NVIDIA GB10 (128 GB unified memory). The model weights alone are 66 GB, so the GPU needs well over 66 GB of memory; we have not tested other GPUs.
+- About 80 GB of disk (66 GB of weights, ~10 GB of Python packages).
+- The VIBE dataset ([Hugging Face](https://huggingface.co/datasets/taniarini/vibe/tree/main)), not included in this zip.
+- A Purdue RCAC GenAI API key ([genai.rcac.purdue.edu](https://genai.rcac.purdue.edu)) for the GPT-OSS-120B step.
+
+**1. Set up** (from this folder; downloads the pinned packages and the pinned model weights and verifies their checksums):
+
+```bash
+bash setup.sh
+```
+
+Everything goes to `.scratch/` in this folder (set `PROJECT_SCRATCH=/some/large/disk` to change that). `SKIP_MODEL=1 bash setup.sh` sets up only the Python environment.
+
+**2. Add the dataset and the API key:**
+
+```bash
+mkdir -p vibe            # put vibe_task.jsonl and the videos/ folder from VIBE in here
+cp .env.example .env     # then replace your-key-here with your RCAC GenAI API key
+```
+
+**3. Run.** The runner loads the model once (about 5.5 minutes), then reads one run per line from standard input. This runs the baseline on the first 5 questions of our test set:
+
+```bash
+source scripts/env.sh
+printf 'prompts/describe_speaker_and_surroundings.txt 5\n' | .venv/bin/python run_baseline.py --data data/test100
+```
+
+On a GPU other than the GB10, add `VLM_GPU_MEMORY_UTILIZATION=0.92` in front of `.venv/bin/python` (the default, 0.70, leaves room for the CPU on the GB10's shared memory). Results go to `results/test100/<prompt name>.jsonl` (one line per question, with the description, the observations, the model's reasoning, its answer and whether it is correct), and the accuracy is printed at the end. Drop the `5` to run all 232 questions. Several lines can be piped in one run, so the model loads only once.
+
+**Main experiments in the report** (one line each, piped as above; `--data data/test100` is the test set, `--data data/sampled100` the development set):
+
+| Experiment | Input line |
+| --- | --- |
+| Baseline | `prompts/describe_speaker_and_surroundings.txt` |
+| V3 describe prompt (also `mainprompt`, `mainprompt_v7`, `mainprompt_v8`, `describe_speaker_focused.txt` = VIBE prompt) | `prompts/mainprompt_v3` |
+| Decide prompts d0–d4 | `prompts/describe_speaker_and_surroundings.txt decide=prompts/decide/d4_both_orders.txt` |
+| Combined (V3 + d4) | `prompts/mainprompt_v3 decide=prompts/decide/d4_both_orders.txt` |
+
+- Decide prompts on saved observations (no describe step): [`scripts/run_decide.py`](scripts/run_decide.py), e.g. `printf 'results/test100/mainprompt_v3.jsonl prompts/decide/d4_both_orders.txt\n' | .venv/bin/python scripts/run_decide.py`.
+- Temporal prompting: [`experiments/temporal/README.md`](experiments/temporal/README.md). Verification loop: [`experiments/verification/README.md`](experiments/verification/README.md). Hallucination labels and removal: [`results/annotation/README.md`](results/annotation/README.md).
+- Additional evaluations: `--data data/chinese100`, `--data data/nonliteral`, and the audio-level sets `--data data/test100_audio_<level>` (build their clips first with `.venv/bin/python data/test100_audio/make_audio.py`).
+
+Outputs are deterministic for Qwen3-Omni on the same GPU type (greedy decoding, batch-invariant kernels), but the GPT-OSS-120B step runs on RCAC's server and can split a description differently between runs, so reruns can differ from our saved results by a few questions.
+
+The sections below are the team's notes for running on Purdue's Scholar cluster.
+
 
 ## Running the baseline
 

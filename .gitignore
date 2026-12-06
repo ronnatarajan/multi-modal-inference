@@ -1,6 +1,7 @@
 # Large files live on scratch; these are just local symlinks to them (see scripts/setup.sh)
 .venv
 models/
+.scratch/
 
 # VIBE dataset: too large for git and contains answer labels
 vibe/

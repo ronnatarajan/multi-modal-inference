@@ -10,7 +10,8 @@ MODEL = "gpt-oss:120b"
 MAX_TIMEOUTS = 2  # tries per request on timeouts / 5xx before giving up (see ask_llm)
 
 # Read RCAC_API_KEY from .env (unless it's already set in the shell).
-for line in (Path(__file__).resolve().parent / ".env").read_text().splitlines():
+_ENV = Path(__file__).resolve().parent / ".env"
+for line in (_ENV.read_text().splitlines() if _ENV.is_file() else []):
     if "=" in line and not line.startswith("#"):
         key, value = line.split("=", 1)
         os.environ.setdefault(key.strip(), value.strip())

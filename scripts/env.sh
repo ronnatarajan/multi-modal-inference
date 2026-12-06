@@ -4,7 +4,11 @@
 # Purdue RCAC sets $RCAC_SCRATCH (e.g. /scratch/scholar/<user>); override PROJECT_SCRATCH to use elsewhere.
 # Also pins the exact model snapshot to download.
 
-export PROJECT_SCRATCH="${PROJECT_SCRATCH:-${RCAC_SCRATCH:-${SCRATCH:?Set PROJECT_SCRATCH to a large-storage directory}}/multi-modal-inference}"
+# Without $RCAC_SCRATCH / $SCRATCH (e.g. in a plain container), everything goes to .scratch/ inside the repo.
+_MMI_REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+_MMI_BASE="${RCAC_SCRATCH:-${SCRATCH:-}}"
+export PROJECT_SCRATCH="${PROJECT_SCRATCH:-${_MMI_BASE:+$_MMI_BASE/multi-modal-inference}}"
+export PROJECT_SCRATCH="${PROJECT_SCRATCH:-$_MMI_REPO/.scratch}"
 
 export HF_HOME="$PROJECT_SCRATCH/cache/huggingface"   # Hugging Face hub/datasets cache
 export UV_CACHE_DIR="$PROJECT_SCRATCH/cache/uv"       # uv package cache (this is what filled home last time)

@@ -3,7 +3,7 @@
 # Safe to re-run: it skips finished steps and resumes partial downloads.
 # Run it on a GB10 (spark) node so the GPU matches everyone else's.
 #
-# Usage (from the repo root):  bash scripts/setup.sh
+# Usage (from the repo root):  bash setup.sh   (or bash scripts/setup.sh)
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -24,6 +24,9 @@ ln -sfn "$PROJECT_SCRATCH/venv-vllm" .venv
 # 2. Python packages (exact versions).
 uv pip install --python .venv/bin/python -r requirements.txt
 ln -sfn "$(.venv/bin/python -c 'import os, imageio_ffmpeg; print(os.path.realpath(imageio_ffmpeg.get_ffmpeg_exe()))')" .venv/bin/ffmpeg
+
+# SKIP_MODEL=1 stops here (environment only, e.g. to test setup without the 66 GB download).
+if [ "${SKIP_MODEL:-0}" = 1 ]; then echo "==> SKIP_MODEL=1: environment ready, weights not downloaded."; exit 0; fi
 
 # 3. Model weights at the pinned commit, symlinked into models/.
 #    By default, use the team's shared read-only copy on Scholar scratch (no 66 GB download).
